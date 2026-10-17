@@ -1,3 +1,46 @@
+# Qucs-S 26.2.0
+
+## New features
+
+* Added Monte Carlo simulation support #1476
+* Added legends on Cartesian diagrams #1728
+* Moved simulation log from separte window to the lower dock #1730 #235
+* Implemented schematic validation before simulation #1700
+* Integration between substrates library and Transcalc tool #1722
+* Added possibility to define white graphs background #1715
+* Added A0, A1, A2 title frames #1644
+* Added possibility to use SVG image as subcircuit symbol #1707
+* Implement wire property styles; allow to define wire colors #1701
+* Added substrate material selector to Transcalc tool #1722 #354
+* Inline document rename #1698
+
+## Bug fixes and general improvements
+
+* Tuber improvements #1648
+* Different XYCE improvements for HB simulaiton #1664, #1666, #1731
+* Removed digital simulation tools wrapper scripts, provide tool location setting instead  #1724
+* Image painting component improvements #1714
+* Fix filled arrow heads in component symbols #1691
+* Fixed Spice library device dialog #1733
+* Added EU polar capacitor symbol #1686
+* Don't render bias voltage on voltage probe pins #1316
+* Fixed dashed and dotted graph lines rendering for large points number #1723
+* Fixed transformers #1734
+* Fixed non-square Smith charts rendering #1747
+* Fixed cancellation of keyboard moves #1718
+* Fixed SPDT and SPST models for XYCE #1752
+
+## Library update
+
+* Added output devices library #1740
+* Increase default diode breakdown voltage #1709
+* Added analog switches library #1739
+
+## Localization
+
+* Updated Spanish and Catalan translation
+* Updated Turkish translation
+
 # Qucs-S 26.1.1
 
 ## Bug fixes and general improvements
