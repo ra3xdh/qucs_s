@@ -130,7 +130,7 @@ QString Switch::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompat
     QString port3 = spicecompat::normalize_node_name(Ports.at(2)->Connection->Name);
     s = "X" + s;
     s += QStringLiteral(" %1 %2 %3 control_net%4 0 spdt ").arg(port1, port2, port3, Name);
-    s += QStringLiteral(" vt=0.5 vh=0.05 ron =%1 roff =%2\n").arg(Ron, Roff);
+    s += QStringLiteral(" vt=0.5 vh=0.05 ron=%1 roff=%2\n").arg(Ron, Roff);
   } else {
     s += QStringLiteral(" %1 %2 control_net%3 0 switch_model%3\n").arg(port1, port2, Name);
 
@@ -192,7 +192,7 @@ QString Switch::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompat
   s += ")\n";
 
   if (getProperty("Type")->Value == "SPST") {
-    s += QStringLiteral(".model switch_model%1 sw vt =0.5 ron =%2 roff =%3\n").arg(Name, Ron, Roff);
+    s += QStringLiteral(".model switch_model%1 sw vt=0.5 ron=%2 roff=%3\n").arg(Name, Ron, Roff);
   }
   return s;
 }
