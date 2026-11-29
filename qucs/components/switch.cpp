@@ -192,7 +192,12 @@ QString Switch::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompat
   s += ")\n";
 
   if (getProperty("Type")->Value == "SPST") {
-    s += QStringLiteral(".model switch_model%1 sw vt=0.5 ron=%2 roff=%3\n").arg(Name, Ron, Roff);
+    if (dialect == spicecompat::SPICEXyce) {
+      s += QStringLiteral(".MODEL switch_model%1 vswitch VON=0.5 RON=%2 ROFF=%3\n").arg(Name, Ron, Roff);
+    }
+    else {
+      s += QStringLiteral(".model switch_model%1 sw vt=0.5 ron=%2 roff=%3\n").arg(Name, Ron, Roff);
+    }
   }
   return s;
 }
