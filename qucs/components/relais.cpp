@@ -140,8 +140,6 @@ QString Relais::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompat
         s += QStringLiteral(".MODEL %1 sw vt=%2 vh=%3 ron=%4 roff=%5 \n").arg(model).arg(Vt).arg(Vh).arg(Ron, Roff);
       }
     } else {
-      QString subckt = "spdt";
-      QString vt_arg = "vt";
       s = "X";
       s += Name;
       QList<int> seq; // nodes sequence
@@ -151,14 +149,11 @@ QString Relais::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompat
         QString nam = spicecompat::normalize_node_name(Ports.at(i)->Connection->Name);
         s += " "+ nam;   // node names
       }
-      if (dialect == spicecompat::SPICEXyce) {
-        // "VT" is a reserved keyword in Xyce, so the subcircuit parameter is
-        // named vthresh, and Xyce needs its own subckt (VSWITCH VON/VOFF)
-        subckt = "SPDT_XYCE";
-        vt_arg = "vthresh";
-      }
-
-      s += QStringLiteral(" %1 %2=%3 vh=%4 ron=%5 roff=%6\n").arg(subckt).arg(vt_arg).arg(Vt).arg(Vh).arg(Ron, Roff);
+      // Xyce uses VSWITCH VON/VOFF vs SPICE's SW Vt/Vh,
+      // so we need to select the subckt model based on dialect.
+      // "VT" is a reserved keyword in Xyce, so use "vthresh" as parameter for all dialects
+      QString subckt = (dialect == spicecompat::SPICEXyce) ? "SPDT_XYCE" : "spdt";
+      s += QStringLiteral(" %1 vthresh=%2 vh=%3 ron=%4 roff=%5\n").arg(subckt).arg(Vt).arg(Vh).arg(Ron, Roff);
     }
 
     return s;
