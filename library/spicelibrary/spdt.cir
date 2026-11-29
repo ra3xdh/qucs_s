@@ -7,3 +7,10 @@ S2 COM NC NEG POS MYSW2 ON
 .model MYSW2 SW(Ron={ron} Roff={roff} Vh={vh} Vt={-vt})
 .ends
 
+.subckt SPDT_XYCE COM NO NC POS NEG vthresh=1.0 vh=0.25 ron=0.1 roff=1e12
+* NOTE: VHOFF/VHON doesn't work as expected; use VON/VOFF to mimic NGSpice behaviour.
+S1 COM NO POS NEG MYSW1 OFF
+S2 COM NC NEG POS MYSW2 ON
+.model MYSW1 VSWITCH(RON={ron} ROFF={roff} VON={vthresh+vh} VOFF={vthresh-vh})
+.model MYSW2 VSWITCH(RON={ron} ROFF={roff} VON={-vthresh+vh} VOFF={-vthresh-vh})
+.ends

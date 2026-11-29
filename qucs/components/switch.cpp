@@ -111,8 +111,6 @@ QString Switch::netlist()
 
 QString Switch::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompat::SPICEDefault */)
 {
-  Q_UNUSED(dialect);
-
   QString s = spicecompat::check_refdes(Name,SpiceModel);
 
   QString port1 = spicecompat::normalize_node_name(Ports.at(0)->Connection->Name);
@@ -128,9 +126,18 @@ QString Switch::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompat
 
   if (getProperty("Type")->Value == "SPDT") {
     QString port3 = spicecompat::normalize_node_name(Ports.at(2)->Connection->Name);
+    QString subckt = "spdt";
+    QString vt_arg = "vt";
+
+    if (dialect == spicecompat::SPICEXyce) {
+      // "VT" is a reserved keyword in Xyce, so the subcircuit parameter is
+      // named vthresh, and Xyce needs its own subckt (VSWITCH VON/VOFF)
+      subckt = "SPDT_XYCE";
+      vt_arg = "vthresh";
+    }
     s = "X" + s;
-    s += QStringLiteral(" %1 %2 %3 control_net%4 0 spdt ").arg(port1, port2, port3, Name);
-    s += QStringLiteral(" vt=0.5 vh=0.05 ron=%1 roff=%2\n").arg(Ron, Roff);
+    s += QStringLiteral(" %1 %2 %3 control_net%4 0 %5 ").arg(port1, port2, port3, Name, subckt);
+    s += QStringLiteral(" %1=0.5 vh=0.05 ron=%2 roff=%3\n").arg(vt_arg, Ron, Roff);
   } else {
     s += QStringLiteral(" %1 %2 control_net%3 0 switch_model%3\n").arg(port1, port2, Name);
 
