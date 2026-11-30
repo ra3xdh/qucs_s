@@ -21,6 +21,7 @@
 
 #include "extsimkernels/spicecompat.h"
 #include "main.h"
+#include "messagedock.h"
 #include "misc.h"
 #include "octave_window.h"
 #include "qucs.h"
@@ -34,6 +35,7 @@
 #include <QMessageBox>
 #include <QShortcut>
 #include <QStatusBar>
+#include <QStyle>
 #include <QTimer>
 #include <QToolBar>
 
@@ -709,6 +711,15 @@ void QucsApp::initActions() {
   simulate->setWhatsThis(tr("Simulate\n\nSimulates the current schematic"));
   connect(simulate, SIGNAL(triggered()), SLOT(slotSimulate()));
 
+  simulationStop = new QAction(style()->standardIcon(QStyle::SP_MediaStop),
+                               tr("Stop"), this);
+  simulationStop->setStatusTip(tr("Stops the running simulation"));
+  simulationStop->setWhatsThis(
+      tr("Stop\n\nStops the running SPICE simulation"));
+  simulationStop->setEnabled(false); // enabled while a session can be stopped
+  connect(simulationStop, SIGNAL(triggered()), SLOT(slotStopSimulation()));
+  messageDock->setSimulationActions(simulate, simulationStop);
+
   tune = new QAction(QIcon((":/bitmaps/svg/tune.svg")), tr("Tune"), this);
   tune->setShortcut(Qt::Key_F3);
   tune->setStatusTip(tr("Tuner"));
@@ -792,6 +803,18 @@ void QucsApp::initActions() {
   showGrid->setWhatsThis(tr(
       "Show / Hide Grid\n\nShow or hide the grid for the current document."));
   connect(showGrid, SIGNAL(triggered()), SLOT(slotShowGrid()));
+
+  showNetNames = new QAction(QIcon(":/bitmaps/svg/nodename.svg"),
+                             tr("Show Net Names"), this);
+  showNetNames->setCheckable(true);
+  showNetNames->setChecked(QucsSettings.ShowNetNames);
+  showNetNames->setStatusTip(
+      tr("Show or hide the netlist node names of unlabeled nets."));
+  showNetNames->setWhatsThis(tr(
+      "Show / Hide Net Names\n\nShow or hide the netlist node names over the "
+      "schematic. Only nets without a label are annotated, as _net0, _net1, "
+      "..."));
+  connect(showNetNames, SIGNAL(toggled(bool)), SLOT(slotShowNetNames(bool)));
 
   showMsg = new QAction(tr("Show Last Messages"), this);
   showMsg->setShortcut(Qt::Key_F5);
@@ -1000,6 +1023,7 @@ void QucsApp::initMenuBar() {
 
   simMenu = new QMenu(tr("&Simulation")); // menuBar entry simMenu
   simMenu->addAction(simulate);
+  simMenu->addAction(simulationStop);
   simMenu->addAction(tune);
   simMenu->addAction(dpl_sch);
   simMenu->addAction(dcbias);
@@ -1021,10 +1045,12 @@ void QucsApp::initMenuBar() {
   viewMenu->addAction(setDiagramLimits);
   viewMenu->addSeparator();
   viewMenu->addAction(showGrid);
+  viewMenu->addAction(showNetNames);
   viewMenu->addSeparator();
   // viewMenu->setCheckable(true);
   viewMenu->addAction(viewBrowseDock);
   viewMenu->addAction(viewOctaveDock);
+  viewMenu->addAction(messageDock->msgDock->toggleViewAction());
 
   helpMenu = new QMenu(tr("&Help")); // menuBar entry helpMenu
   helpMenu->addAction(helpIndex);
@@ -1134,6 +1160,8 @@ void QucsApp::initToolBar() {
   viewToolbar->addAction(magOne);
   viewToolbar->addAction(magPlus);
   viewToolbar->addAction(magMinus);
+  viewToolbar->addSeparator();
+  viewToolbar->addAction(showNetNames);
 
   workToolbar = new QToolBar(tr("Work"));
   this->addToolBar(workToolbar);
@@ -1617,6 +1645,9 @@ void QucsApp::setDefaultShortcut() {
 
   mgr.registerCommand("View.Grid", "View", "Show Grid", showGrid,
                       QKeySequence(Qt::ALT | Qt::Key_G));
+
+  mgr.registerCommand("View.NetNames", "View", "Show Net Names", showNetNames,
+                      QKeySequence(Qt::ALT | Qt::Key_N));
 
   mgr.registerCommand("View.Dock", "View", "Dock Window", viewBrowseDock,
                       QKeySequence());

@@ -23,6 +23,7 @@
 #include <QFileSystemModel>
 #include <QHash>
 #include <QMainWindow>
+#include <QPointer>
 #include <QSortFilterProxyModel>
 #include <QStack>
 #include <QString>
@@ -127,7 +128,7 @@ public:
   SearchDialog *SearchDia; // global in order to keep values
   TunerDialog *tunerDia;   // global in order to keep values
   SimMessage *sim;         // global in order to keep values
-  ExternSimDialog *a_tunerExternSimDlg = nullptr;
+  QPointer<ExternSimDialog> a_tunerExternSimDlg;
   bool m_tunerAbortForRerun = false;
 
   SchematicValidator a_validator; // Schematic validation
@@ -241,6 +242,8 @@ private slots:
   void slotSaveCdlNetlist();
   void slotCdlSettings();
   void slotAfterSpiceSimulation(ExternSimDialog *SimDlg);
+  void slotStopSimulation();
+  void slotUpdateSimulationControls();
   void slotBuildVAModule();
   /*void slotBuildXSPICEIfs(int mode = 0);
   void slotEDDtoIFS();
@@ -299,7 +302,7 @@ public:
       *projClose, *applSettings, *refreshSchPath, *editCut, *editCopy, *magAll,
       *magSel, *magOne, *magMinus, *filePrintFit, *tune, *symEdit, *intoH,
       *popH, *simulate, *save_netlist, *dpl_sch, *undo, *redo, *dcbias,
-      *saveCdlNetlist, *cdlSettings;
+      *saveCdlNetlist, *cdlSettings, *simulationStop;
 
   // Navigate tabs
   QAction *TabFirstAction;    /// Action for raising the first document tab
@@ -345,7 +348,6 @@ private:
   void printCurrentDocument(bool);
   bool saveFile(QucsDoc *Doc = 0);
   bool saveAs();
-  void openProject(const QString &);
   bool deleteProject(const QString &);
   void updatePortNumber(QucsDoc *, int);
   int fillComboBox(bool);
@@ -377,6 +379,7 @@ private:
   QWidget *getSchematicWidget(QucsDoc *Doc);
 
 public:
+  void openProject(const QString &);
   void readProjects();
   void
   updatePathList(void); // update the list of paths, pruning non-existing paths
@@ -454,7 +457,8 @@ public:
   QAction *insWire, *insLabel, *insGround, *insPort, *insEquation, *magPlus,
       *editRotate, *editMirror, *editMirrorY, *editPaste, *select, *editStretch,
       *editMove, *editActivate, *wire, *editDelete, *setMarker,
-      *setDiagramLimits, *resetDiagramLimits, *showGrid, *onGrid, *moveText,
+      *setDiagramLimits, *resetDiagramLimits, *showGrid, *showNetNames, *onGrid,
+      *moveText,
       *helpIndex, *helpGetStart, *callEditor, *callFilter, *callLine,
       *callActiveFilter, *showMsg, *showNet, *alignTop, *alignBottom,
       *alignLeft, *alignRight, *distrHor, *distrVert, *selectAll, *callMatch,
@@ -492,6 +496,7 @@ public slots:
   void slotSetDiagramLimits(bool);
   void slotResetDiagramLimits();
   void slotShowGrid();     // turn the grid on or off
+  void slotShowNetNames(bool); // show/hide netlist node names over the schematic
   void slotOnGrid(bool);   // set selected elements on grid
   void slotMoveText(bool); // move property text of components
   void slotZoomIn(bool);
@@ -577,6 +582,12 @@ private:
   /// @note This method is called from both @c slotAfterSimulation() and
   ///       @c slotAfterSpiceSimulation(), covering all simulation backends.
   void runPostSimCommands(Schematic* sch);
+
+  /// @brief Returns true while an external SPICE simulation is running.
+  bool spiceSimulationRunning() const;
+
+  // Last external SPICE simulation session (may still be running)
+  QPointer<ExternSimDialog> a_activeSpiceSimDlg;
 
   QString lastExportFilename;
 };
