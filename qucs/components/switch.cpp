@@ -111,8 +111,6 @@ QString Switch::netlist()
 
 QString Switch::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompat::SPICEDefault */)
 {
-  Q_UNUSED(dialect);
-
   QString s = spicecompat::check_refdes(Name,SpiceModel);
 
   QString port1 = spicecompat::normalize_node_name(Ports.at(0)->Connection->Name);
@@ -128,9 +126,13 @@ QString Switch::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompat
 
   if (getProperty("Type")->Value == "SPDT") {
     QString port3 = spicecompat::normalize_node_name(Ports.at(2)->Connection->Name);
+    // Xyce uses VSWITCH VON/VOFF vs SPICE's SW Vt/Vh,
+    // so we need to select the subckt model based on dialect.
+    // "VT" is a reserved keyword in Xyce, so use "vthresh" as parameter for all dialects
+    QString subckt = (dialect == spicecompat::SPICEXyce) ? "SPDT_XYCE" : "spdt";
     s = "X" + s;
-    s += QStringLiteral(" %1 %2 %3 control_net%4 0 spdt ").arg(port1, port2, port3, Name);
-    s += QStringLiteral(" vt=0.5 vh=0.05 ron =%1 roff =%2\n").arg(Ron, Roff);
+    s += QStringLiteral(" %1 %2 %3 control_net%4 0 %5 ").arg(port1, port2, port3, Name, subckt);
+    s += QStringLiteral(" vthresh=0.5 vh=0.05 ron=%1 roff=%2\n").arg(Ron, Roff);
   } else {
     s += QStringLiteral(" %1 %2 control_net%3 0 switch_model%3\n").arg(port1, port2, Name);
 
@@ -192,7 +194,12 @@ QString Switch::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompat
   s += ")\n";
 
   if (getProperty("Type")->Value == "SPST") {
-    s += QStringLiteral(".model switch_model%1 sw vt =0.5 ron =%2 roff =%3\n").arg(Name, Ron, Roff);
+    if (dialect == spicecompat::SPICEXyce) {
+      s += QStringLiteral(".MODEL switch_model%1 vswitch VON=0.5 RON=%2 ROFF=%3\n").arg(Name, Ron, Roff);
+    }
+    else {
+      s += QStringLiteral(".model switch_model%1 sw vt=0.5 ron=%2 roff=%3\n").arg(Name, Ron, Roff);
+    }
   }
   return s;
 }
