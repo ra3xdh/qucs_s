@@ -34,6 +34,7 @@
 #include "qt3_compat/q3scrollview.h"
 #include <QVector>
 #include <QStringList>
+#include <optional>
 
 class QTextStream;
 class QTextEdit;
@@ -84,6 +85,8 @@ enum class FrameSize : int {
     None              = 0,
 
     // DIN A formats
+    // A6 format was added later, so its index must be >8 to guarantee backward compatibility with older Qucs-S
+    // versions.
     A6_Landscape      = 9,
     A6_Portrait       = 10,
     A5_Landscape      = 1,
@@ -92,6 +95,12 @@ enum class FrameSize : int {
     A4_Portrait       = 4,
     A3_Landscape      = 5,
     A3_Portrait       = 6,
+    A2_Landscape      = 11,
+    A2_Portrait       = 12,
+    A1_Landscape      = 13,
+    A1_Portrait       = 14,
+    A0_Landscape      = 15,
+    A0_Portrait       = 16,
 
     // US Letter
     Letter_Landscape  = 7,
@@ -108,7 +117,7 @@ public:
 
   void setName(const QString&);
   void setChanged(bool, bool fillStack=false, char Op='*');
-  void print(QPrinter*, QPainter*, bool printAll, bool fitToPage, QMargins margins={});
+  void print(QPrinter*, QPainter*, bool printAll, bool fitToPage, QMargins margins={}) override;
 
   void paintSchToViewpainter(QPainter* painter, bool printAll);
 
@@ -220,6 +229,13 @@ public:
   bool    undo();
   bool    redo();
 
+  // Transient snapshot for cancelling an in-progress keyboard move (M /
+  // Shift+M). Kept outside the normal undo history; see schematic_file.cpp.
+  void beginCancellableMove();
+  bool cancellableMovePending() const;
+  void cancelCancellableMove();
+  void endCancellableMove();
+
   void scrollUp(int);
   void scrollDown(int);
   void scrollLeft(int);
@@ -313,6 +329,12 @@ private:
   QVector<QString *> a_undoAction;
   int a_undoSymbolIdx;
   QVector<QString *> a_undoSymbol;    // undo stack for circuit symbol
+
+  // a_undoActionIdx/a_undoSymbolIdx and a_symbolMode when a_moveSnapshot was
+  // taken, so cancellableMovePending() can detect an intervening commit.
+  std::optional<QString> a_moveSnapshot;
+  int a_moveSnapshotIdx         = 0;
+  bool a_moveSnapshotSymbolMode = false;
 
   bool isImageFilePath(const QString& path); // Detect if a file is an image
 
@@ -428,6 +450,7 @@ private:
   double renderModel(double scale, QRect newModelBounds, QPoint modelPlaneCoords, QPoint viewportCoords);
   void drawElements(QPainter* painter);
   void drawDcBiasPoints(QPainter* painter);
+  void drawNetNames(QPainter* painter);
   void drawPostPaintEvents(QPainter* painter);
   void paintFrame(QPainter* painter);
   void drawGrid(QPainter* painter);
@@ -514,6 +537,7 @@ public:
   void     oneLabel(Node*);
   int      placeNodeLabel(WireLabel*);
   Element* getWireLabel(Node*);
+  QString  netlistNameForNode(Node* node);
 
   Painting* selectedPainting(float, float);
 
@@ -547,6 +571,9 @@ public:
   bool getIsVerilog() const { return a_isVerilog; }
   bool giveNodeNames(QTextStream *, int&, QStringList&, QPlainTextEdit*, int);
 
+  /// @brief Get the type of simulation from the schematic
+  QString getSimType() const { return m_simType; }
+
 private:
   int  saveDocument();
 
@@ -554,6 +581,7 @@ private:
   void simpleInsertComponent(Component*);
   bool loadComponents(QTextStream*, std::list<Component*> *List=0);
   void simpleInsertWire(Wire*);
+  void reconcileNetStyle(Node* a, Node* b);
   bool loadWires(QTextStream*, std::list<Element*> *List=0);
   bool loadDiagrams(QTextStream*, std::list<Diagram*>*);
   bool loadPaintings(QTextStream*, std::list<Painting*>*);
@@ -581,6 +609,8 @@ private:
   bool a_isAnalog;
   bool a_isVerilog;
   bool a_creatingLib;
+
+  QString m_simType; // Simulation type. Needed for the Pac (constant AC power source) to determine with network to build with Qucsator-RF
 };
 
 #endif

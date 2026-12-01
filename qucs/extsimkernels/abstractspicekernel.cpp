@@ -32,7 +32,9 @@
 
 
 #include <QPlainTextEdit>
+#include <QtMath>
 #include <algorithm>
+#include <cmath>
 
 /*!
   \file abstractspicekernel.cpp
@@ -87,9 +89,15 @@ AbstractSpiceKernel::AbstractSpiceKernel(Schematic *schematic, QObject *parent) 
 }
 
 
-AbstractSpiceKernel::~AbstractSpiceKernel()
-{
-    killThemAll();
+AbstractSpiceKernel::~AbstractSpiceKernel() {
+  // Stop the simulator before its QProcess is destroyed. Disconnect it
+  // first: waiting emits its signals, and this kernel and its console may
+  // already be partially destroyed.
+  QObject::disconnect(a_simProcess, nullptr, this, nullptr);
+  if (a_simProcess->state() != QProcess::NotRunning) {
+    a_simProcess->kill();
+    a_simProcess->waitForFinished();
+  }
 }
 
 void AbstractSpiceKernel::killThemAll()
@@ -208,7 +216,7 @@ void AbstractSpiceKernel::startNetlist(QTextStream &stream, spicecompat::SpiceDi
                 else continue;
                 QString ic = pw->label()->initValue;
                 if (!ic.isEmpty()) {
-                    QString ic_str = QStringLiteral(".IC v(%1)=%2\n").arg(label).arg(ic);
+                    QString ic_str = QStringLiteral(".IC v(%1)=%2\n").arg(label, ic);
                     stream<<ic_str;
                 }
             }
@@ -221,7 +229,7 @@ void AbstractSpiceKernel::startNetlist(QTextStream &stream, spicecompat::SpiceDi
                 else continue;
                 QString ic = pw->label()->initValue;
                 if (!ic.isEmpty()) {
-                    QString ic_str = QStringLiteral(".IC v(%1)=%2\n").arg(label).arg(ic);
+                    QString ic_str = QStringLiteral(".IC v(%1)=%2\n").arg(label, ic);
                     stream<<ic_str;
                 }
             }
@@ -400,7 +408,7 @@ QSet<QString> AbstractSpiceKernel::getActiveLabelledNets(spicecompat::SpiceDiale
         if (pc->isProbe && pc->isActive == COMP_IS_ACTIVE) {
             activeNets.insert(pc->getProbeVariable(dialect));
         }
-        for (Port *pp : pc->Ports) {
+        for (Port *pp : std::as_const(pc->Ports)) {
             insertNodeLabels(activeNets, pp->Connection);
         }
     }
@@ -424,7 +432,7 @@ QSet<QString> AbstractSpiceKernel::getValidNets(spicecompat::SpiceDialect dialec
     // log every discarded net for easier debug
     if (!discardedNets.empty()) {
         qDebug() << "Netlisting: filtering" << discardedNets.size() << "net(s) attached to disabled components.";
-        for (const QString &name : discardedNets) {
+        for (const QString &name : std::as_const(discardedNets)) {
             qDebug() << "    " << name;
         }
     }
@@ -560,7 +568,7 @@ void AbstractSpiceKernel::parseHBOutput(QString ngspice_file, QList<QList<double
                     vars1.removeFirst();
                     vars1.removeFirst();
                     QStringList norm_vars;
-                    for (const QString& v : vars1) { // Normalize variables
+                    for (const QString& v : std::as_const(vars1)) { // Normalize variables
                         QString nv = v;
                         nv.remove(0,3).chop(1); // extract variable between "Re|Im(" and ")"
                         if (!norm_vars.contains(nv))
@@ -616,7 +624,7 @@ void AbstractSpiceKernel::parseFourierOutput(QString ngspice_file, QList<QList<d
             if (lin.contains("Fourier analysis for")) {
                 QStringList tokens = lin.split(sep,Qt::SkipEmptyParts);
                 QString var; // TODO chech
-                for (const QString& var1 : tokens) {
+                for (const QString& var1 : std::as_const(tokens)) {
                     if (var1.contains('(')&&var1.contains(')')) {
                         var = var1;
                         break;
@@ -730,7 +738,7 @@ void AbstractSpiceKernel::parsePZOutput(QString ngspice_file, QList<QList<double
 
         if (lines.count("PZ analysis")>1) ParSwp = true;
 
-        for (const QString& lin : lines) {  // Extract poles
+        for (const QString& lin : std::as_const(lines)) {  // Extract poles
             if (lin.contains(var + "(")) {
                 if (!var_list.contains(var)) {
                     var_list.append(var+"_number");
@@ -806,7 +814,7 @@ void AbstractSpiceKernel::parseDC_OPoutput(QString ngspice_file)
     if (ofile.open(QFile::ReadOnly)) {
         QTextStream ngsp_data(&ofile);
         QStringList lines = ngsp_data.readAll().split("\n");
-        for (const QString& lin : lines) {
+        for (const QString& lin : std::as_const(lines)) {
             if (lin.contains('=')) {
                 QString nod = lin.section('=',0,0).remove(' ');
                 double val = lin.section('=',1,1).toDouble();
@@ -891,6 +899,12 @@ void AbstractSpiceKernel::parseSTEPOutput(QString ngspice_file,
     bool header_parsed = false;
     int NumVars=0; // Number of dep. and indep.variables
     int NumPoints=0; // Number of simulation points
+
+    // Per-step storage for resampling (Xyce adaptive timestepper produces
+    // variable-length steps; we interpolate onto a common grid before merging)
+    QList< QList< QList<double> > > all_steps;
+    QList< QList<double> > current_step;
+
     while (!ngsp_data.atEnd()) {
         QRegularExpression sep("[ \t,]");
         QString lin = ngsp_data.readLine();
@@ -906,10 +920,6 @@ void AbstractSpiceKernel::parseSTEPOutput(QString ngspice_file,
             }
             if (lin.contains("No. Variables")) {  // get number of variables
                 NumVars=lin.section(sep,2,2,QString::SectionSkipEmpty).toInt();
-                continue;
-            }
-            if (lin.contains("No. Points:")) {  // get number of variables
-                NumPoints=lin.section(sep,2,2,QString::SectionSkipEmpty).toInt();
                 continue;
             }
             if (lin=="Variables:") {
@@ -932,6 +942,18 @@ void AbstractSpiceKernel::parseSTEPOutput(QString ngspice_file,
             }
         }
 
+        // Re-read NumPoints for every block, this allows teh program to know the length of each step.
+        // The previous step is saved when a new block starts.
+        if (lin.contains("No. Points:")) {
+            NumPoints = lin.section(sep,2,2,QString::SectionSkipEmpty).toInt();
+            if (!current_step.isEmpty()) {
+                all_steps.append(current_step);
+                current_step.clear();
+            }
+            start_values_sec = false;
+            continue;
+        }
+
         if (lin=="Values:") {
             start_values_sec = true;
             continue;
@@ -945,7 +967,9 @@ void AbstractSpiceKernel::parseSTEPOutput(QString ngspice_file,
             QDataStream dbl(content);
             dbl.setByteOrder(QDataStream::LittleEndian);
             dbl.device()->seek(bin_offset);
-            extractBinSamples(dbl,sim_points,NumPoints,NumVars,isComplex);
+            extractBinSamples(dbl, current_step, NumPoints, NumVars, isComplex);
+            all_steps.append(current_step);
+            current_step.clear();
             int pos = dbl.device()->pos();
             ngsp_data.seek(pos);
             isBinary = false;
@@ -954,10 +978,27 @@ void AbstractSpiceKernel::parseSTEPOutput(QString ngspice_file,
 
 
         if (start_values_sec) {
-            if (!extractASCIISamples(lin,ngsp_data,sim_points,NumVars,isComplex)) continue;
+            if (!extractASCIISamples(lin, ngsp_data, current_step, NumVars, isComplex)) continue;
         }
-
     }
+
+    if (!current_step.isEmpty()) {
+       all_steps.append(current_step);
+    }
+
+    if (all_steps.isEmpty()) return;
+
+    // For time-domain sweeps, resample onto a common grid to fix unequal step lengths.
+    // For other sweep types (AC, DC) merge steps as-is (equal lengths assumed).
+    if (!var_list.isEmpty() && var_list.first().toLower() == "time") {
+       resampleToCommonGrid(all_steps, sim_points, var_list.count());
+    } else {
+      for (const auto& step : std::as_const(all_steps)){
+        for (const auto& point : step) {
+         sim_points.append(point);
+        }
+     }
+   }
 }
 
 /*!
@@ -1267,7 +1308,7 @@ void AbstractSpiceKernel::convertToQucsData(const QString &qucs_dataset)
 {
     if (a_DC_OP_only) { // Don't touch existing datasets when only DC was simulated
         // It's need to show DC bias on schematic only
-        for (const QString& outputfile : a_output_files) {
+        for (const QString& outputfile : std::as_const(a_output_files)) {
             QString full_outfile = a_workdir+QDir::separator()+outputfile;
             if (outputfile.endsWith(".dc_op")) {
                 parseDC_OPoutput(full_outfile);
@@ -1286,7 +1327,7 @@ void AbstractSpiceKernel::convertToQucsData(const QString &qucs_dataset)
     QString sim,indep;
     QStringList indep_vars;
 
-    for (const QString& ngspice_output_filename : a_output_files) { // For every simulation convert results to Qucs dataset
+    for (const QString& ngspice_output_filename : std::as_const(a_output_files)) { // For every simulation convert results to Qucs dataset
         QList< QList<double> > sim_points;
         QStringList var_list, extra_vars;
         QString swp_var,swp_var2;
@@ -1421,7 +1462,7 @@ void AbstractSpiceKernel::convertToQucsData(const QString &qucs_dataset)
             }
 
             ds_stream<<QStringLiteral("<indep %1 %2>\n").arg(swp_var).arg(swp_var_val.count());
-            for (const QString& val : swp_var_val) {
+            for (const QString& val : std::as_const(swp_var_val)) {
                 ds_stream<<val<<"\n";
             }
             ds_stream<<"</indep>\n";
@@ -1429,11 +1470,102 @@ void AbstractSpiceKernel::convertToQucsData(const QString &qucs_dataset)
             else indep += " " + swp_var;
             if (hasDblParSweep) {
                 ds_stream<<QStringLiteral("<indep %1 %2>\n").arg(swp_var2).arg(swp_var2_val.count());
-                for (const QString& val : swp_var2_val) {
+                for (const QString& val : std::as_const(swp_var2_val)) {
                     ds_stream<<val<<"\n";
                 }
                 ds_stream<<"</indep>\n";
                 indep += " " + swp_var2;
+            }
+
+            // For HB with a single parameter sweep, additionally write one 1D
+            // <dep> variable per complex variable per FREQ bin so that a
+            // single harmonic can be plotted against the swept parameter,
+            // e.g. "xyce/V(PR1)_h1@xyce/P1:P" (see Graph::loadDatFile).
+            if (!hasDblParSweep && ngspice_output_filename.endsWith("HB.FD.prn")
+                && indep_cnt > 0 && swp_var_val.count() > 1) {
+                int nBins = indep_cnt;
+                int nSteps = swp_var_val.count();
+
+                // FREQ bin values from the first sweep step
+                QList<double> binF;
+                for (int b = 0; b < nBins; b++)
+                    binF.append(sim_points.at(b).at(0));
+
+                // Name the bins by harmonic index (h0, h1, ..., h-1) if all
+                // bins are integer multiples of f0, otherwise by frequency
+                double f0 = 0.0;
+                for (double f : binF)
+                    if (f > 0.0) { f0 = f; break; }
+                bool useHarmonicNames = (f0 > 0.0);
+                if (useHarmonicNames) {
+                    for (double f : binF) {
+                        if (qAbs(f - qRound(f / f0) * f0) > 0.49 * f0) {
+                            useHarmonicNames = false;
+                            break;
+                        }
+                    }
+                }
+                QStringList binSuffix;
+                for (double f : binF)
+                    binSuffix.append(useHarmonicNames
+                                     ? "h" + QString::number(qRound(f / f0))
+                                     : "f" + QString::number(f, 'g', 3).remove('+'));
+
+                // complex vars are the last K entries of var_list
+                int nComplex = 0;
+                for (int i = 1; i + 1 < var_list.count(); i++)
+                    if (var_list.at(i).startsWith("Re(")
+                        && var_list.at(i + 1).startsWith("Im("))
+                        nComplex++;
+                for (int p = 0; p < nComplex; p++) {
+                    int vi = var_list.count() - nComplex + p;
+                    const QString base = var_list.at(vi);
+                    QString magName, phName;
+                    if (base.startsWith("V(")) {
+                        magName = "VMag" + base.mid(1);
+                        phName = "VPh" + base.mid(1);
+                    } else if (base.startsWith("I(")) {
+                        magName = "IMag" + base.mid(1);
+                        phName = "IPh" + base.mid(1);
+                    }
+                    const bool haveMagPh = !magName.isEmpty();
+
+                    for (int b = 0; b < nBins; b++) {
+                        const QString suffix = binSuffix.at(b);
+                        QStringList reStr, magStr, phStr;
+                        for (int step = 0; step < nSteps; step++) {
+                            const auto sp = sim_points.at(step * nBins + b);
+                            const double re = sp.at(2 * (vi - 1) + 1);
+                            const double im = sp.at(2 * vi);
+                            reStr.append(QString::number(re, 'e', 12)
+                                         + (im < 0.0 ? "-j" : "+j")
+                                         + QString::number(qAbs(im), 'e', 12));
+                            if (haveMagPh) {
+                                magStr.append(
+                                    QString::number(qSqrt(re * re + im * im), 'e', 12));
+                                phStr.append(QString::number(
+                                    qRadiansToDegrees(std::atan2(im, re)), 'e', 12));
+                            }
+                        }
+                        ds_stream << "<dep " << base << '_' << suffix
+                                  << " " << swp_var << ">\n";
+                        for (const QString& s : reStr)
+                            ds_stream << s << '\n';
+                        ds_stream << "</dep>\n";
+                        if (haveMagPh) {
+                            ds_stream << "<dep " << magName << '_' << suffix
+                                      << " " << swp_var << ">\n";
+                            for (const QString& s : magStr)
+                                ds_stream << s << '\n';
+                            ds_stream << "</dep>\n";
+                            ds_stream << "<dep " << phName << '_' << suffix
+                                      << " " << swp_var << ">\n";
+                            for (const QString& s : phStr)
+                                ds_stream << s << '\n';
+                            ds_stream << "</dep>\n";
+                        }
+                    }
+                }
             }
         } else if (!indep.isEmpty()) {
             ds_stream<<QStringLiteral("<indep %1 %2>\n").arg(indep).arg(sim_points.count()); // output indep var: TODO: parameter sweep
@@ -1471,13 +1603,13 @@ void AbstractSpiceKernel::convertToQucsData(const QString &qucs_dataset)
                 }
                 if (var_list.contains(var2)) {
                   // it is digtial variable
-                  ds_stream<<QStringLiteral("<dep %1 %2>\n").arg(var).arg(var2);
+                  ds_stream<<QStringLiteral("<dep %1 %2>\n").arg(var, var2);
                 } else {
                   // it is scalar
                   if (hasParSweep) {
-                    ds_stream<<QStringLiteral("<dep %1 %2>\n").arg(var).arg(swp_var);
+                    ds_stream<<QStringLiteral("<dep %1 %2>\n").arg(var, swp_var);
                   } else {
-                    ds_stream<<QStringLiteral("<indep %1 %2>\n").arg(var).arg(var_length);
+                    ds_stream<<QStringLiteral("<indep %1 %2>\n").arg(var, var_length);
                     is_scalar = true;
                   }
                 }
@@ -1486,7 +1618,7 @@ void AbstractSpiceKernel::convertToQucsData(const QString &qucs_dataset)
                 extra_indep = true;
                 ds_stream<<QStringLiteral("<indep %1 %2>\n").arg(var).arg(var_length);
               } else {
-                ds_stream<<QStringLiteral("<dep %1 %2>\n").arg(var_list.at(i)).arg(indep);
+                ds_stream<<QStringLiteral("<dep %1 %2>\n").arg(var_list.at(i), indep);
               }
             }
 
@@ -1550,7 +1682,7 @@ void AbstractSpiceKernel::convertToQucsData(const QString &qucs_dataset)
  */
 void AbstractSpiceKernel::removeAllSimulatorOutputs()
 {
-    for (const QString& output_filename : a_output_files) {
+    for (const QString& output_filename : std::as_const(a_output_files)) {
         QString full_outfile = a_workdir+QDir::separator()+output_filename;
         QFile::remove(full_outfile);
     }
@@ -1649,7 +1781,6 @@ void AbstractSpiceKernel::slotFinished()
     //a_output.clear();
     a_output += a_simProcess->readAllStandardOutput();
     emit finished();
-    emit progress(100);
 }
 
 /*!
@@ -1723,6 +1854,8 @@ QString AbstractSpiceKernel::collectSpiceLibs(Schematic* sch)
   QStringList collected_spicelib;
   for(Component *pc : sch->a_DocComps) {
     if (pc->Model == "Sub") {
+      // skip if component is disabled
+      if (pc->isActive != COMP_IS_ACTIVE) continue;
       Schematic *sub = new Schematic(0, ((Subcircuit *)pc)->getSubcircuitFile());
       if(!sub->loadDocument())      // load document if possible
       {
@@ -1762,7 +1895,7 @@ QStringList AbstractSpiceKernel::collectSpiceLibraryFiles(Schematic *sch)
     } else {
       new_libs = pc->getSpiceLibraryFiles();
     }
-    for (const auto&lib: new_libs) {
+    for (const auto&lib: std::as_const(new_libs)) {
       if (!collected_spicelib.contains(lib)) {
         collected_spicelib.append(lib);
       }
@@ -1771,3 +1904,78 @@ QStringList AbstractSpiceKernel::collectSpiceLibraryFiles(Schematic *sch)
   return collected_spicelib;
 }
 
+void AbstractSpiceKernel::resampleToCommonGrid(
+    const QList< QList< QList<double> > > &steps,
+    QList< QList<double> > &sim_points,
+    int nVars)
+{
+  // Find minimum start time and the maximum stop time for
+  // all the iterations
+  double tStart = 0.0, tStop = 1e99;
+  for (const auto& step : steps) {
+    tStart = qMax(tStart, step.first().at(0));
+    tStop  = qMin(tStop,  step.last().at(0));
+  }
+
+  // Here the timestep for the new time vector is defined. The proper way
+  // to do this would be to access the "tstep" value of the transient simulation block
+  // but that information is not available here.
+  // In order to get the timestep from the first iteration, the time vector of the first
+  // iteration is used. Since the timestep is not uniform, the timestep must be taken from
+  // some statistic of the time vector. I think that that metric should be the median, because
+  // it the time vector contains a few points with too small or too coarse step, that would
+  // oversample or undersample the time vector.
+  QVector<double> dts;
+  for (int i = 1; i < steps[0].count(); i++) {
+    dts.append(steps[0][i][0] - steps[0][i-1][0]);
+  }
+  std::sort(dts.begin(), dts.end());
+  double tstep = dts[dts.size() / 2];
+  double mag   = std::pow(10.0, std::floor(std::log10(tstep)));
+  tstep = std::round(tstep / mag) * mag;
+
+  // Build uniform time grid
+  int nPts = static_cast<int>(std::round((tStop - tStart) / tstep)) + 1;
+  QVector<double> grid(nPts);
+  for (int i = 0; i < nPts; i++) {
+    grid[i] = tStart + i * tstep;
+  }
+
+  // Interpolate each step onto the common grid and append to sim_points
+  for (const auto& step : steps) {
+    // Extract the time vector of the current iteration
+    QVector<double> st(step.count());
+    for (int i = 0; i < step.count(); i++) {
+      st[i] = step[i][0]; // Time column
+    }
+
+    for (int ti = 0; ti < nPts; ti++) {
+      double t = grid[ti];
+      // Find the neighbours for time value on the original time vector
+      int lo = 0, hi = st.size() - 1;
+      while (hi - lo > 1) {
+        int mid = (lo + hi) / 2;
+        if (st[mid] <= t) {
+          lo = mid;
+        } else {
+          hi = mid;
+        }
+      }
+
+      // Interpolation fraction
+      double frac = 0.0;
+      if (st[hi] > st[lo]) {
+        frac = (t - st[lo]) / (st[hi] - st[lo]);
+      }
+
+      // Interpolate the value
+      QList<double> point;
+      point.append(t);
+      for (int c = 1; c < nVars; c++){
+        point.append(step[lo][c] + frac * (step[hi][c] - step[lo][c]));
+      }
+
+      sim_points.append(point); // Add the value to the final result
+    }
+  }
+}

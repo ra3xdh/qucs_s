@@ -61,6 +61,7 @@ struct tQucsSettings {
   QString SpiceLibDir;
   QString OctaveDir;  // m-files location
   QString ExamplesDir;
+  QString SvgGalleryDir;
   QString DocDir;
 
   unsigned int NodeWiring;
@@ -79,6 +80,8 @@ struct tQucsSettings {
   QDir AdmsXmlBinDir;  // dir of admsXml executable
   QDir AscoBinDir;     // dir of asco executable
   QString OpenVAFExecutable;
+  QString IverilogExecutable;
+  QString GhdlExecutable;
   QString NgspiceExecutable;  // Executables of external simulators
   QString XyceExecutable;
   QString XyceParExecutable;
@@ -108,6 +111,7 @@ struct tQucsSettings {
   bool hasDarkTheme;
   bool fullTraceName;
   bool alwaysPrefixDataset;
+  bool ShowNetNames; // show netlist node names over the schematic
 
   bool firstRun;
 };

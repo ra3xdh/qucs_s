@@ -91,6 +91,8 @@ Diagram::Diagram(int _cx, int _cy) {
     Type = isDiagram;
     isSelected = false;
     GridPen = QPen(Qt::lightGray, 0);
+    whiteBackground = false; // Transparent background
+   // legend is handled by legend class, default hidden
 }
 
 Diagram::~Diagram() {
@@ -112,25 +114,42 @@ void Diagram::paintDiagram(QPainter *painter) {
     painter->save();
 
     painter->translate(cx, cy);
+
+    if (whiteBackground) {
+      int bx1, by1, bx2, by2;
+      Bounding(bx1, by1, bx2, by2);
+
+      QRectF bgRect(bx1 - cx,
+                    by1 - cy - DIAGRAM_MARGIN_TOP,
+                    (bx2 - bx1) + DIAGRAM_MARGIN_RIGHT,
+                    (by2 - by1) + DIAGRAM_MARGIN_TOP);
+
+      painter->save();
+      painter->setPen(Qt::NoPen);
+      painter->setBrush(Qt::white);
+      painter->drawRect(bgRect);
+      painter->restore();
+    }
+
     painter->save();
 
-    for (qucs::Line* line : Lines) {
+    for (qucs::Line* line : std::as_const(Lines)) {
         painter->setPen(line->penHint());
         painter->drawLine(QLineF{line->x1, - line->y1, line->x2, - line->y2});
     }
 
-    for (qucs::Arc* arc : Arcs) {
+    for (qucs::Arc* arc : std::as_const(Arcs)) {
         painter->setPen(arc->penHint());
         painter->drawArc(QRectF{arc->x, - arc->y, arc->w, arc->h}, arc->angle, arc->arclen);
     }
 
     painter->scale(1.0, -1.0); // make Y-axis grow upwards
-    for (Graph *pg: Graphs) {
+    for (Graph *pg: std::as_const(Graphs)) {
         pg->paint(painter);
     }
     painter->restore();  // to translated(cx, cy) with no negative y-scale
 
-    for (Text *pt: Texts) {
+    for (Text *pt: std::as_const(Texts)) {
         painter->save();
 
         painter->setPen(pt->Color);
@@ -140,6 +159,12 @@ void Diagram::paintDiagram(QPainter *painter) {
 
         painter->restore();
     }
+    // paint legend on top
+    if (legend.isVisible() && !legend.hasCustomPosition()) {
+        bool is3D = (Name.left(6) == "Rect3D");
+        legend.calculateDefaultPosition(QRectF(0, -y2, x2, y2), Graphs, is3D);
+    }
+    legend.paint(painter, Graphs);
 
     if (isSelected) {
         QRectF bounds(0, -y2, x2, y2);
@@ -156,12 +181,13 @@ void Diagram::paintDiagram(QPainter *painter) {
 
 void Diagram::paintMarkers(QPainter *p, bool paintAll) {
     // draw markers last, so they are at the top of painting layers
-    for (Graph *pg: Graphs)
-        for (Marker *pm: pg->Markers)
+  for (Graph *pg: std::as_const(Graphs))
+      for (Marker *pm: std::as_const(pg->Markers))
             if (paintAll || (pm->Type & 1)) {
                 pm->paint(p);
             }
 }
+
 
 // ------------------------------------------------------------
 void Diagram::paintScheme(Schematic *p) {
@@ -183,7 +209,7 @@ void Diagram::createAxisLabels() {
     y = -y1;
     if (xAxis.Label.isEmpty()) {
         // write all x labels ----------------------------------------
-        for (Graph *pg: Graphs) {
+        for (Graph *pg: std::as_const(Graphs)) {
             DataX const *pD = pg->axis(0);
             if (!pD) continue;
             y -= LineSpacing;
@@ -217,7 +243,7 @@ void Diagram::createAxisLabels() {
     y = y2 >> 1;
 
     QStringList used_kernels, used_simulations;
-    for (const auto pg: Graphs) {
+    for (const auto pg: std::as_const(Graphs)) {
       if (!pg->Var.contains("/")) continue; // Qucsator data
         QString kernel_name = pg->Var.section('/', 0, 0);
         QString var_name = pg->Var;
@@ -236,7 +262,7 @@ void Diagram::createAxisLabels() {
         // strip simulator name and simulation name like ngspice/ac.
         // if all graphs are from the same simulator and simulation
 
-        for (Graph *pg: Graphs) {
+        for (Graph *pg: std::as_const(Graphs)) {
             if (pg->yAxisNo != 0) continue;
             if (pg->cPointsY) {
                 QString var_name = pg->Var;
@@ -282,7 +308,7 @@ void Diagram::createAxisLabels() {
     y = y2 >> 1;
     if (zAxis.Label.isEmpty()) {
         // draw right y-label for all graphs ------------------------------
-        for (Graph *pg: Graphs) {
+        for (Graph *pg: std::as_const(Graphs)) {
             if (pg->yAxisNo != 1) continue;
             if (pg->cPointsY) {
                 QString var_name = pg->Var;
@@ -366,7 +392,7 @@ bool Diagram::insideDiagram(float x, float y) const {
 Marker *Diagram::setMarker(int x, int y) {
     if (getSelected(x, y)) {
         // test all graphs of the diagram
-        for (Graph *pg: Graphs) {
+        for (Graph *pg: std::as_const(Graphs)) {
             int n = pg->getSelected(x - cx, cy - y); // sic!
             if (n >= 0) {
                 assert(pg->parentDiagram() == this);
@@ -556,12 +582,14 @@ void Diagram::calcData(Graph *g) {
             for (i = g->countY; i > 0; i--) {  // every branch of curves
                 px = g->axis(0)->Points;
                 calcCoordinateP(px, pz, py, p, pa);
+                p->setIndep(*px);
                 ++px;
                 pz += 2;
                 ++p;
                 for (z = g->axis(0)->count - 1; z > 0; z--) {  // every point
                     FIT_MEMORY_SIZE;  // need to enlarge memory block ?
                     calcCoordinateP(px, pz, py, p, pa);
+                    p->setIndep(*px);
                     ++px;
                     pz += 2;
                     ++p;
@@ -614,6 +642,16 @@ void Diagram::Bounding(int &_x1, int &_y1, int &_x2, int &_y2) {
     _y1 = cy - y2 - Bounding_y2;
     _x2 = cx + x2 + Bounding_x2;
     _y2 = cy - Bounding_y1;
+    if (legend.isVisible() && !legend.size().isEmpty()) {
+        int lx1 = cx + int(legend.position().x());
+        int ly1 = cy + int(legend.position().y());
+        int lx2 = lx1 + int(legend.size().width());
+        int ly2 = ly1 + int(legend.size().height());
+        if (lx1 < _x1) _x1 = lx1;
+        if (ly1 < _y1) _y1 = ly1;
+        if (lx2 > _x2) _x2 = lx2;
+        if (ly2 > _y2) _y2 = ly2;
+    }
 }
 
 // -------------------------------------------------------
@@ -723,7 +761,7 @@ void Diagram::loadGraphData(const QString &defaultDataSet) {
     yAxis.max = zAxis.max = xAxis.max = -DBL_MAX;
 
     int No = 0;
-    for (Graph *pg: Graphs) {
+    for (Graph *pg: std::as_const(Graphs)) {
         qDebug() << "load GraphData load" << defaultDataSet << pg->Var;
         if (pg->loadDatFile(defaultDataSet) != 1)   // load data, determine max/min values
             No++;
@@ -766,7 +804,7 @@ void Diagram::recalcGraphData() {
     yAxis.numGraphs = zAxis.numGraphs = 0;
 
     // get maximum and minimum values
-    for (Graph *pg: Graphs)
+    for (Graph *pg: std::as_const(Graphs))
         getAxisLimits(pg);
 
     if (xAxis.min > xAxis.max) {
@@ -793,7 +831,7 @@ void Diagram::recalcGraphData() {
 void Diagram::updateGraphData() {
     int valid = calcDiagram();   // do not calculate graph data if invalid
 
-    for (Graph *pg: Graphs) {
+    for (Graph *pg: std::as_const(Graphs)) {
         pg->clear();
         if ((valid & (pg->yAxisNo + 1)) != 0)
             calcData(pg);   // calculate screen coordinates
@@ -807,7 +845,7 @@ void Diagram::updateGraphData() {
 
     // Setting markers must be done last, because in 3D diagram "Mem"
     // is released in "createAxisLabels()".
-    for (Graph *pg: Graphs) {
+    for (Graph *pg: std::as_const(Graphs)) {
         pg->createMarkerText();
     }
 }
@@ -1230,6 +1268,8 @@ QString Diagram::save() {
     char c = '0';
     if (xAxis.GridOn) c |= 1;
     if (hideLines) c |= 2;
+    if (whiteBackground) c |= 4;
+    // Legend is saved separately below
     s += c;
     s += " " + GridPen.color().name() + " " + QString::number(GridPen.style());
 
@@ -1267,8 +1307,11 @@ QString Diagram::save() {
     // labels can contain spaces -> must be last items in the line
     s += " \"" + xAxis.Label + "\" \"" + yAxis.Label + "\" \"" + zAxis.Label + "\">\n";
 
-    for (Graph *pg: Graphs)
+    for (Graph *pg: std::as_const(Graphs))
         s += pg->save() + "\n";
+
+    // save legend state
+    legend.save(s);
 
     s += "  </" + Name + ">";
     return s;
@@ -1301,10 +1344,12 @@ bool Diagram::load(const QString &Line, QTextStream *stream) {
     if (!ok) return false;
 
     char c;
-    n = s.section(' ', 5, 5);    // GridOn
+    n = s.section(' ', 5, 5);    // GridOn / hideLines / whiteBackground
     c = n.at(0).toLatin1() - '0';
     xAxis.GridOn = yAxis.GridOn = (c & 1) != 0;
     hideLines = (c & 2) != 0;
+    whiteBackground = (c & 4) != 0;
+    // Legend is loaded separately below
 
     n = s.section(' ', 6, 6);    // color for GridPen
     QColor co = misc::ColorFromString(n);
@@ -1413,6 +1458,12 @@ bool Diagram::load(const QString &Line, QTextStream *stream) {
         if (s.isEmpty()) continue;
 
         if (s == ("</" + Name + ">")) return true;  // found end tag ?
+
+        if (s.startsWith("<legend")) {
+            legend.load(s);
+            continue;
+        }
+
         if (s.section(' ', 0, 0) == "<Mkr") {
 
             // .......................................................
@@ -1998,10 +2049,89 @@ QRect Diagram::boundingRect() const noexcept
     int y1_ = cy - y2 - Bounding_y2;
     int x2_ = cx + x2 + Bounding_x2;
     int y2_ = cy - Bounding_y1;
-    return QRect{QPoint{x1_, y1_}, QPoint{x2_, y2_}}.normalized();
+    QRect r = QRect{QPoint{x1_, y1_}, QPoint{x2_, y2_}}.normalized();
+    if (legend.isVisible() && !legend.size().isEmpty()) {
+        QRect legendRect(cx + int(legend.position().x()),
+                         cy + int(legend.position().y()),
+                         int(legend.size().width()),
+                         int(legend.size().height()));
+        r = r.united(legendRect);
+    }
+    return r;
 }
 
-//void Diagram::SetLimitsBySelectionRect(QRectF) {}
+QImage Diagram::toImage() const {
+  // Bonding returns the diagram full coordinates, including the margin
+  // for the axis ticks
+  int bx1, by1, bx2, by2;
+  const_cast<Diagram*>(this)->Bounding(bx1, by1, bx2, by2);
 
+  // Size of the diagram + some room margin (static value)
+  QImage img(bx2 - bx1 + DIAGRAM_MARGIN_RIGHT,
+             by2 - by1 + DIAGRAM_MARGIN_TOP,
+             QImage::Format_ARGB32);
+  img.fill(Qt::white);
 
-// vim:ts=8:sw=2:noet
+  // Temporarily disable selection during render
+  bool wasSelected = isSelected;
+  const_cast<Diagram*>(this)->isSelected = false;
+
+  QPainter painter(&img);
+  painter.translate(-bx1, -by1 + DIAGRAM_MARGIN_TOP);
+  const_cast<Diagram*>(this)->paint(&painter);
+
+  const_cast<Diagram*>(this)->isSelected = wasSelected;
+
+  return img;
+}
+
+// ------------------------------------------------------------
+bool Diagram::isLegendAt(const QPointF& point) const
+{
+    if (!legend.isVisible()) {
+        return false;
+    }
+    // 'point' is in schematic coordinates; convert to diagram-local coordinates
+    return legend.contains(QPointF(point.x() - cx, point.y() - cy));
+}
+
+// ------------------------------------------------------------
+void Diagram::moveLegendTo(const QPointF& pos)
+{
+    // Diagram-local coordinates: plot rectangle is [0, x2] x [-y2, 0]
+    // Allow flexible positioning around the diagram
+    QRectF allowedArea(-200, -y2 - 200, x2 + 400, y2 + 400);
+
+    QPointF newPos = pos;
+
+    // Soft constrain to allowed area
+    if (newPos.x() < allowedArea.left())
+        newPos.setX(allowedArea.left());
+    if (newPos.y() < allowedArea.top())
+        newPos.setY(allowedArea.top());
+    if (newPos.x() + legend.size().width() > allowedArea.right())
+        newPos.setX(allowedArea.right() - legend.size().width());
+    if (newPos.y() + legend.size().height() > allowedArea.bottom())
+        newPos.setY(allowedArea.bottom() - legend.size().height());
+
+    legend.setPosition(newPos);
+}
+
+// ------------------------------------------------------------
+void Diagram::setLegendVisible(bool visible)
+{
+    if (legend.isVisible() == visible) return;
+    legend.setVisible(visible);
+    if (visible && !legend.hasCustomPosition()) {
+        bool is3D = (Name.left(6) == "Rect3D");
+        QRectF plotRect(0, -y2, x2, y2);
+        legend.calculateDefaultPosition(plotRect, Graphs, is3D);
+    }
+}
+
+// ------------------------------------------------------------
+void Diagram::toggleLegend()
+{
+    setLegendVisible(!legend.isVisible());
+}
+

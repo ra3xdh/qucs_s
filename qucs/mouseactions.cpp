@@ -27,7 +27,7 @@
 #include "diagrams/markerdialog.h"
 #include "diagrams/tabdiagram.h"
 #include "diagrams/timingdiagram.h"
-#include "dialogs/labeldialog.h"
+#include "dialogs/netpropertiesdialog.h"
 #include "dialogs/textboxdialog.h"
 #include "dialogs/tuner.h"
 #include "extsimkernels/customsimdialog.h"
@@ -52,7 +52,6 @@
 #include <QMessageBox>
 #include <QMouseEvent>
 #include <QTextStream>
-#include <numeric>
 
 #include <climits>
 #include <cstdlib>
@@ -84,11 +83,12 @@ void showWireModeHint(QucsApp* app, const qucs_s::wire::Planner planner)
 MouseActions::MouseActions(QucsApp *App_)
 {
     App = App_;          // pointer to main app
-    if(selElem != nullptr){
-      selElem = nullptr;         // no component/diagram is selected
-    }
+    selElem = nullptr;         // no component/diagram is selected
     isMoveEqual = false; // mouse cursor move x and y the same way
     focusElement = nullptr;    //element being interacted with mouse
+    // Legend dragging state
+    m_draggingLegend = false;
+    m_draggedDiagram = nullptr;
 
     // ...............................................................
     // initialize menu appearing by right mouse button click on component
@@ -130,21 +130,45 @@ bool MouseActions::pasteElements(Schematic *Doc)
 // -----------------------------------------------------------
 void MouseActions::editLabel(Schematic *Doc, WireLabel *pl)
 {
-    LabelDialog *Dia = new LabelDialog(pl, Doc);
-    int Result = Dia->exec();
-    if (Result == 0)
-        return;
+    Conductor *owner = pl->owner();
 
-    QString Name = Dia->NodeName->text();
-    QString Value = Dia->InitValue->text();
+    QColor initialColor;
+    int initialWidth = 2;
+    if (owner->Type == isNode){
+      initialColor = ((Node*)owner)->color();  initialWidth = ((Node*)owner)->lineWidth();
+    } else if (owner->Type == isWire) {
+      initialColor = ((Wire*)owner)->color();  initialWidth = ((Wire*)owner)->lineWidth();
+    }
+
+    QString netlistName;
+    if (owner->Type == isNode) {
+        netlistName = Doc->netlistNameForNode((Node*)owner);
+    } else if (owner->Type == isWire) {
+        netlistName = Doc->netlistNameForNode(((Wire*)owner)->Port1);
+    }
+    NetPropertiesDialog *Dia = new NetPropertiesDialog(initialColor, initialWidth, pl->Name, pl->initValue, netlistName, Doc);
+    if (Dia->exec() != QDialog::Accepted) {
+      delete Dia;
+      return;
+    }
+
+    QString Name = Dia->resultName();
+    QString Value = Dia->resultInitValue();
+    QColor color = Dia->resultColor();
+    int lineWidth = Dia->resultLineWidth();
     delete Dia;
+
+    // Style always propagates across the whole net.
+    if (owner->Type == isNode) {
+      ((Node*)owner)->propagateStyle(color, lineWidth, *Doc->a_Nodes, *Doc->a_Wires);
+    } else if (owner->Type == isWire) {
+      ((Wire*)owner)->propagateStyle(color, lineWidth, *Doc->a_Nodes, *Doc->a_Wires);
+    }
+
 
     if (Name.isEmpty() && Value.isEmpty()) { // if nothing entered, delete label
         pl->owner()->dropLabel();               // delete name of wire
     } else {
-        if (Result == 1)
-            return; // nothing changed
-
         int old_x2 = pl->x2;
         pl->setName(Name); // set new name
         pl->initValue = Value;
@@ -340,7 +364,7 @@ void MouseActions::MMoveMoving(Schematic *Doc, QMouseEvent *Event)
 // Moves components by keeping the mouse button pressed.
 void MouseActions::MMoveMoving2(Schematic *Doc, QMouseEvent *Event)
 {
-    setPainter(Doc);
+   setPainter(Doc);
 
     // use grid _unless_ CTRL key is pressed
     bool onGrid = Event->modifiers().testFlag(Qt::ControlModifier) == 0;
@@ -428,6 +452,37 @@ void MouseActions::MMoveScrollBar(Schematic *Doc, QMouseEvent *Event)
     if (d->scrollTo(MAx2, x - MAx1, y - MAy1)) {
         Doc->setChanged(true, true, 'm'); // 'm' = only the first time
     }
+}
+
+// -----------------------------------------------------------
+void MouseActions::MMoveLegendDrag(Schematic *Doc, QMouseEvent *Event)
+{
+    if (!m_draggingLegend || !m_draggedDiagram) return;
+
+    auto inModel = Doc->contentsToModel(Event->pos());
+    QPointF newAbsPos = QPointF(inModel.x(), inModel.y()) - m_dragOffset;
+    QPointF newRelPos = newAbsPos - QPointF(m_draggedDiagram->cx, m_draggedDiagram->cy);
+    m_draggedDiagram->moveLegendTo(newRelPos);
+    Doc->viewport()->update();
+}
+
+// -----------------------------------------------------------
+void MouseActions::MReleaseLegendDrag(Schematic *Doc, QMouseEvent *)
+{
+    Doc->releaseKeyboard();
+    if (m_draggingLegend && m_draggedDiagram) {
+        m_draggedDiagram->getLegend()->setSelected(false);
+        m_draggedDiagram = nullptr;
+        Doc->setChanged(true, true);
+    }
+    m_draggingLegend = false;
+
+    QucsMain->MouseMoveAction = nullptr;
+    QucsMain->MousePressAction = &MouseActions::MPressSelect;
+    QucsMain->MouseReleaseAction = &MouseActions::MReleaseSelect;
+    QucsMain->MouseDoubleClickAction = &MouseActions::MDoubleClickSelect;
+
+    Doc->viewport()->update();
 }
 
 /**
@@ -663,9 +718,20 @@ void MouseActions::rightPressMenu(Schematic *Doc, QMouseEvent *Event, float fX, 
     while (true) {
         if (focusElement) {
             focusElement->isSelected = true;
-            QAction *editProp = new QAction(QObject::tr("Edit Properties"), QucsMain);
-            QObject::connect(editProp, SIGNAL(triggered(bool)), QucsMain, SLOT(slotEditElement()));
-            ComponentMenu->addAction(editProp);
+
+            if (focusElement->Type == isNode || focusElement->Type == isWire) {
+              // If this is a node or a wire, then open the properties
+              QAction *setProps = new QAction(QObject::tr("Set Net Properties..."), QucsMain);              Element *elem = focusElement;
+              QObject::connect(setProps, &QAction::triggered, [this, Doc, elem]() {
+                setNetProperties(Doc, elem);
+              });
+              ComponentMenu->addAction(setProps);
+            } else {
+              // Same behavior as before
+              QAction *editProp = new QAction(QObject::tr("Edit Properties"), QucsMain);
+              QObject::connect(editProp, SIGNAL(triggered(bool)), QucsMain, SLOT(slotEditElement()));
+              ComponentMenu->addAction(editProp);
+            }
 
             if ((focusElement->Type & isComponent) == 0)
                 break;
@@ -703,7 +769,17 @@ void MouseActions::rightPressMenu(Schematic *Doc, QMouseEvent *Event, float fX, 
                     (!diagram->xAxis.autoScale || !diagram->yAxis.autoScale || !diagram->zAxis.autoScale)) {
                     ComponentMenu->addAction(QucsMain->resetDiagramLimits);
                 }
-
+                // add legend toggle for Cartesian diagrams
+                if (diagram->Name == "Rect" || diagram->Name.left(6) == "Rect3D") {
+                    QAction* legendAction = ComponentMenu->addAction(QObject::tr("Show Legend"));
+                    legendAction->setCheckable(true);
+                    legendAction->setChecked(diagram->getLegend()->isVisible());
+                    QObject::connect(legendAction, &QAction::toggled, [diagram, Doc](bool checked) {
+                        diagram->setLegendVisible(checked);
+                        Doc->setChanged(true, true);
+                        Doc->viewport()->update();
+                    });
+                }
                 // TODO: This should probably be in qucs_init::initActions.
                 QAction *actExport = new QAction(QObject::tr("Export as image"), QucsMain);
                 QObject::connect(actExport,
@@ -711,6 +787,12 @@ void MouseActions::rightPressMenu(Schematic *Doc, QMouseEvent *Event, float fX, 
                                  QucsMain,
                                  SLOT(slotSaveDiagramToGraphicsFile()));
                 ComponentMenu->addAction(actExport);
+
+                QAction *actCopyImage = new QAction(QObject::tr("Copy as Image"), QucsMain);
+                QObject::connect(actCopyImage, &QAction::triggered, [diagram]() {
+                  QApplication::clipboard()->setImage(diagram->toImage());
+                });
+                ComponentMenu->addAction(actCopyImage);
             }
         }
         break;
@@ -790,13 +872,20 @@ void MouseActions::MPressLabel(Schematic *Doc, QMouseEvent *, float fX, float fY
             return;
     }
 
-    QString Name, Value;
+    QColor initialColor;
+    int initialWidth = 2;
     Element *pe = nullptr;
     // is wire line already labeled ?
-    if (pw)
-        pe = Doc->getWireLabel(pw->Port1);
-    else
-        pe = Doc->getWireLabel(pn);
+    if (pw) {
+      pe = Doc->getWireLabel(pw->Port1);
+      initialColor = pw->color();
+      initialWidth = pw->lineWidth();
+    } else {
+      pe = Doc->getWireLabel(pn);
+      initialColor = pn->color();
+      initialWidth = pn->lineWidth();
+    }
+
     if (pe) {
         if (pe->Type & isComponent) {
             QMessageBox::information(0,
@@ -807,13 +896,32 @@ void MouseActions::MPressLabel(Schematic *Doc, QMouseEvent *, float fX, float fY
         pl = ((Conductor *) pe)->label();
     }
 
-    LabelDialog *Dia = new LabelDialog(pl, Doc);
-    if (Dia->exec() == 0)
-        return;
+    QString netlistName;
+    if (pw) netlistName = Doc->netlistNameForNode(pw->Port1);
+    else if (pn) netlistName = Doc->netlistNameForNode(pn);
 
-    Name = Dia->NodeName->text();
-    Value = Dia->InitValue->text();
+    NetPropertiesDialog *Dia = new NetPropertiesDialog(initialColor, initialWidth,
+                                                       pl ? pl->Name : QString(),
+                                                       pl ? pl->initValue : QString(),
+                                                       netlistName,
+                                                       Doc);
+    if (Dia->exec() != QDialog::Accepted) {
+      delete Dia;
+      return;
+    }
+
+    QString Name = Dia->resultName();
+    QString Value = Dia->resultInitValue();
+    QColor color = Dia->resultColor();
+    int lineWidth = Dia->resultLineWidth();
     delete Dia;
+
+    // Propagate style
+    if (pw) {
+      pw->propagateStyle(color, lineWidth, *Doc->a_Nodes, *Doc->a_Wires);
+    } else {
+      pn->propagateStyle(color, lineWidth, *Doc->a_Nodes, *Doc->a_Wires);
+    }
 
     if (Name.isEmpty() && Value.isEmpty()) { // if nothing entered, delete name
         if (pe) {
@@ -848,6 +956,38 @@ void MouseActions::MPressLabel(Schematic *Doc, QMouseEvent *, float fX, float fY
 void MouseActions::MPressSelect(Schematic *Doc, QMouseEvent *Event, float fX, float fY)
 {
     const bool Ctrl = Event->modifiers().testFlag(Qt::ControlModifier);
+
+    // Check if clicked on a diagram's legend first
+    for (Diagram* diagram : *Doc->a_Diagrams) {
+        if (diagram->isLegendAt(QPointF(fX, fY))) {
+            Doc->deselectElements(nullptr);
+            for (Diagram* d : *Doc->a_Diagrams) {
+                d->getLegend()->setSelected(false);
+            }
+            m_draggingLegend = true;
+            m_draggedDiagram = diagram;
+            diagram->getLegend()->setSelected(true);
+            QPointF legendAbsPos(diagram->cx + diagram->getLegend()->position().x(),
+                                 diagram->cy + diagram->getLegend()->position().y());
+            m_dragOffset = QPointF(fX, fY) - legendAbsPos;
+
+            QucsMain->MouseMoveAction = &MouseActions::MMoveLegendDrag;
+            QucsMain->MouseReleaseAction = &MouseActions::MReleaseLegendDrag;
+            QucsMain->MousePressAction = nullptr;
+            QucsMain->MouseDoubleClickAction = nullptr;
+            Doc->grabKeyboard();
+            Doc->viewport()->update();
+            return;
+        }
+    }
+
+    // Deselect any selected legends when clicking elsewhere
+    for (Diagram* d : *Doc->a_Diagrams) {
+        if (d->getLegend()->isSelected()) {
+            d->getLegend()->setSelected(false);
+            Doc->viewport()->update();
+        }
+    }
 
     int No = 0;
     MAx1 = int(fX);
@@ -1438,6 +1578,7 @@ void MouseActions::MReleaseMoving(Schematic *Doc, QMouseEvent* event)
     if ( Doc->healAfterMousyMutation() || MAx3 != 0 || MAy3 != 0 ) {
         Doc->setChanged(true, true);
     }
+    Doc->endCancellableMove();
 
     Doc->viewport()->update();
     Doc->releaseKeyboard(); // allow keyboard inputs again
@@ -1478,6 +1619,7 @@ void MouseActions::MReleaseMoveFree(Schematic *Doc, QMouseEvent *Event)
     if (Doc->healAfterMousyMutation() || MAx3 != 0 || MAy3 != 0) {
         Doc->setChanged(true, true);
     }
+    Doc->endCancellableMove();
     Doc->viewport()->update();
 
     // Reset everything and go back to select mode
@@ -1527,8 +1669,8 @@ void MouseActions::MReleaseResizeDiagram(Schematic *Doc, QMouseEvent *Event)
 
     Diagram *pd = (Diagram *) focusElement;
     pd->updateGraphData();
-    for (Graph *pg : pd->Graphs)
-        for (Marker *pm : pg->Markers) {
+    for (Graph *pg : std::as_const(pd->Graphs))
+        for (Marker *pm : std::as_const(pg->Markers)) {
             pm->x1 += MAx3; // correct changes due to move of diagram corner
             pm->y1 += MAy3;
         }
@@ -1788,7 +1930,9 @@ void MouseActions::editElement(Schematic *Doc, QMouseEvent *Event)
             if (od->exec() != 1)
                 break; // dialog is WDestructiveClose
         } else {
-            ComponentDialog *cd = new ComponentDialog(c, Doc);
+            // Create the properties dialog. If the component doesn't have a custom implementation (X:createDialog() member)
+            // the control flow goes to Component::createDialog()
+            ComponentDialog *cd = c->createDialog(Doc);
             if (cd->exec() != 1)
                 break; // dialog is WDestructiveClose
 
@@ -2052,4 +2196,62 @@ QPoint MouseActions::updateMouseMove(Schematic* Doc, QMouseEvent* Event, bool on
     return delta;
 }
 
-// vim:ts=8:sw=2:noet
+
+void MouseActions::setNetProperties(Schematic *Doc, Element *elem)
+{
+  QColor initialColor;
+  int initialWidth = 2;
+  if (elem->Type == isNode) { initialColor = ((Node*)elem)->color(); initialWidth = ((Node*)elem)->lineWidth(); }
+  else if (elem->Type == isWire) { initialColor = ((Wire*)elem)->color(); initialWidth = ((Wire*)elem)->lineWidth(); }
+  else return;
+
+  // Net-wide label lookup. The label may live on any node/wire in this net, not necessarily on the element that was clicked.
+  Element *pe = (elem->Type == isWire) ? Doc->getWireLabel(((Wire*)elem)->Port1)
+                                       : Doc->getWireLabel((Node*)elem);
+
+  QString initialName, initialValue;
+  if (pe) {
+    WireLabel* lbl = ((Conductor*)pe)->label();
+    initialName = lbl->Name;
+    initialValue = lbl->initValue;
+  }
+
+  QString netlistName;
+  if (elem->Type == isWire) netlistName = Doc->netlistNameForNode(((Wire*)elem)->Port1);
+  else if (elem->Type == isNode) netlistName = Doc->netlistNameForNode((Node*)elem);
+
+  NetPropertiesDialog dlg(initialColor, initialWidth, initialName, initialValue, netlistName, Doc);
+  if (dlg.exec() != QDialog::Accepted) return;
+
+  if (elem->Type == isNode) {
+    ((Node*)elem)->propagateStyle(dlg.resultColor(), dlg.resultLineWidth(), *Doc->a_Nodes, *Doc->a_Wires);
+  } else {
+    ((Wire*)elem)->propagateStyle(dlg.resultColor(), dlg.resultLineWidth(), *Doc->a_Nodes, *Doc->a_Wires);
+  }
+
+  QString name = dlg.resultName(), value = dlg.resultInitValue();
+  if (name.isEmpty() && value.isEmpty()) {
+    if (pe) ((Conductor*)pe)->dropLabel();
+  } else if (pe) {
+    // Rename in place, wherever in the net the label actually lives.
+    ((Conductor*)pe)->label()->setName(name);
+    ((Conductor*)pe)->label()->initValue = value;
+  } else {
+    // Nothing labeled anywhere on this net yet — create on the clicked element.
+    if (elem->Type == isNode) {
+      Node* n = (Node*)elem;
+      int xl = n->x() + 30, yl = n->y() - 30;
+      Doc->setOnGrid(xl, yl);
+      n->setName(name, value, xl, yl);
+    } else {
+      Wire* w = (Wire*)elem;
+      QPoint mid = (w->P1() + w->P2()) / 2;
+      int xl = mid.x() + 30, yl = mid.y() - 30;
+      Doc->setOnGrid(xl, yl);
+      w->setName(name, value, mid.x(), mid.y(), xl, yl);
+    }
+  }
+
+  Doc->setChanged(true, true);
+  Doc->viewport()->update();
+}

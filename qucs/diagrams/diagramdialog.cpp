@@ -169,6 +169,7 @@ DiagramDialog::DiagramDialog(Diagram *d, QWidget *parent, Graph *currentGraph)
   precisionSpin = 0;
   precisionLabel = 0;
   ColorButt = 0;
+  GradientCheck = 0;
   hideInvisible = 0;
   rotationX = rotationY = rotationZ = 0;
 
@@ -226,14 +227,24 @@ DiagramDialog::DiagramDialog(Diagram *d, QWidget *parent, Graph *currentGraph)
             &DiagramDialog::slotSetPrecision);
 
   } else if (Diag->Name != "Truth") {
-    Label1 = new QLabel(tr("Color:"));
-    Box2Layout->addWidget(Label1);
+
+    Label1 = new QLabel(tr("")); // No longer used for the color, but it may be reused by other plot types.
+
+    ColorGroupBox = new QGroupBox(tr("Color"));
+    QHBoxLayout *ColorGroupLayout = new QHBoxLayout();
+    ColorGroupBox->setLayout(ColorGroupLayout);
+    Box2Layout->addWidget(ColorGroupBox);
+
     ColorButt = new QPushButton("   ");
-    Box2Layout->addWidget(ColorButt);
+    ColorGroupLayout->addWidget(ColorButt);
     ColorButt->setMinimumWidth(50);
     ColorButt->setEnabled(false);
-    connect(ColorButt, &QPushButton::clicked, this,
-            &DiagramDialog::slotSetColor);
+    connect(ColorButt, &QPushButton::clicked, this, &DiagramDialog::slotSetColor);
+
+    GradientCheck = new QCheckBox(tr("Gradient"));
+    ColorGroupLayout->addWidget(GradientCheck);
+    GradientCheck->setEnabled(false);
+    connect(GradientCheck, &QCheckBox::stateChanged, this, &DiagramDialog::slotToggleGradient);
 
     Box2Layout->setStretchFactor(new QWidget(Box2),
                                  5); // stretchable placeholder
@@ -497,13 +508,29 @@ DiagramDialog::DiagramDialog(Diagram *d, QWidget *parent, Graph *currentGraph)
       GridOn->setChecked(Diag->xAxis.GridOn);
       if (!Diag->xAxis.GridOn)
         slotSetGridBox(0);
-      connect(GridOn, &QCheckBox::stateChanged, this,
-              &DiagramDialog::slotSetGridBox);
+        // connect(GridOn, &QCheckBox::checkStateChanged, this, &DiagramDialog::slotSetGridBox); - Use this after moving macOS to Qt > 6.7
+      connect(GridOn, &QCheckBox::stateChanged, this, &DiagramDialog::slotSetGridBox); // Drop this after moving macOS to Qt > 6.7
     } else {
       GridOn = 0;
       GridColorButt = 0;
       GridStyleBox = 0;
       NotationBox = 0;
+    }
+
+    // Enable white background
+    WhiteBackground = new QCheckBox(tr("white background"), Tab2);
+    gp->addWidget(WhiteBackground, Row, 0);
+    Row++;
+    WhiteBackground->setChecked(Diag->whiteBackground);
+
+    // Enable legend
+    if (Diag->Name == "Rect" || Diag->Name.left(6) == "Rect3D") {
+      ShowLegend = new QCheckBox(tr("show legend"), Tab2);
+      gp->addWidget(ShowLegend, Row, 0);
+      Row++;
+      ShowLegend->setChecked(Diag->getLegend()->isVisible());
+    } else {
+      ShowLegend = nullptr;
     }
 
     NotationLabel = new QLabel(tr("Number notation: "), Tab2);
@@ -676,8 +703,8 @@ DiagramDialog::DiagramDialog(Diagram *d, QWidget *parent, Graph *currentGraph)
     manualX = new QCheckBox(tr("manual")); //, VBox1);
     VBox1Layout->addWidget(manualX);
     VBox1->setLayout(VBox1Layout);
-    connect(manualX, QOverload<int>::of(&QCheckBox::stateChanged), this,
-            &DiagramDialog::slotManualX);
+    // connect(manualX, &QCheckBox::checkStateChanged, this, &DiagramDialog::slotManualX); - Use this after moving macOS to Qt > 6.7
+    connect(manualX, &QCheckBox::stateChanged, this, &DiagramDialog::slotManualX); // Drop this after moving macOS to Qt > 6.7
 
     QWidget *VBox2 = new QWidget();
     axisXLayout->addWidget(VBox2);
@@ -719,8 +746,8 @@ DiagramDialog::DiagramDialog(Diagram *d, QWidget *parent, Graph *currentGraph)
     VBox5Layout->addStretch();
     manualY = new QCheckBox(tr("manual"));
     VBox5Layout->addWidget(manualY);
-    connect(manualY, QOverload<int>::of(&QCheckBox::stateChanged), this,
-            &DiagramDialog::slotManualY);
+    // connect(manualY, &QCheckBox::checkStateChanged, this, &DiagramDialog::slotManualY); - Use this after moving macOS to Qt > 6.7
+    connect(manualY, &QCheckBox::stateChanged, this, &DiagramDialog::slotManualY); // Drop this after moving macOS to Qt > 6.7
 
     VBox5->setLayout(VBox5Layout);
 
@@ -768,8 +795,8 @@ DiagramDialog::DiagramDialog(Diagram *d, QWidget *parent, Graph *currentGraph)
     VBox9Layout->addStretch();
     manualZ = new QCheckBox(tr("manual"));
     VBox9Layout->addWidget(manualZ);
-    connect(manualZ, QOverload<int>::of(&QCheckBox::stateChanged), this,
-            &DiagramDialog::slotManualZ);
+    // connect(manualZ, &QCheckBox::checkStateChanged, this, &DiagramDialog::slotManualZ); - Use this after moving macOS to Qt > 6.7
+    connect(manualZ, &QCheckBox::stateChanged, this, &DiagramDialog::slotManualZ); // Drop this after moving macOS to Qt > 6.7
 
     VBox9->setLayout(VBox9Layout);
 
@@ -917,7 +944,7 @@ DiagramDialog::DiagramDialog(Diagram *d, QWidget *parent, Graph *currentGraph)
   // ...........................................................
   // put all graphs into the ListBox
   Row = 0;
-  for (Graph *pg : Diag->Graphs) {
+  for (Graph *pg : std::as_const(Diag->Graphs)) {
     GraphList->setRowCount(Row + 1);
 
     // Populate the table row with graph properties
@@ -1165,9 +1192,7 @@ void DiagramDialog::slotTakeVar(QTableWidgetItem *Item) {
     g->Thick = thicknessSpin->value();
     QColor selectedColor(
         DefaultColors[GraphList->rowCount() % NumDefaultColors]);
-    QString stylesheet = QStringLiteral("QPushButton {background-color: %1};")
-                             .arg(selectedColor.name());
-    ColorButt->setStyleSheet(stylesheet);
+
     misc::setPickerColor(ColorButt, selectedColor);
     if (g->Var.right(3) == ".Vb")
       if (PropertyBox->count() >= GRAPHSTYLE_ARROW)
@@ -1182,7 +1207,13 @@ void DiagramDialog::slotTakeVar(QTableWidgetItem *Item) {
       g->yAxisNo = 1;
     }
     Label3->setEnabled(true);
-    ColorButt->setEnabled(true);
+
+    // Gradient
+    g->GradientEnabled = GradientCheck->isChecked();
+    ColorButt->setEnabled(!g->GradientEnabled);
+    GradientCheck->setEnabled(true);
+    ColorButt->setStyleSheet(colorButtStyleSheet(g->GradientEnabled, selectedColor));
+    ColorButt->setEnabled(!g->GradientEnabled);
   } else if (Diag->Name == "Tab") { // Changed from 'else' to 'else if'
     if (precisionSpin) {            // Add null check
       g->Precision = precisionSpin->value();
@@ -1260,9 +1291,6 @@ void DiagramDialog::SelectGraph(Graph *g) {
   if (Diag->Name != "Tab") {
     if (Diag->Name != "Truth") {
       thicknessSpin->setValue(g->Thick);
-      QString stylesheet = QStringLiteral("QPushButton {background-color: %1};")
-                               .arg(g->Color.name());
-      ColorButt->setStyleSheet(stylesheet);
       misc::setPickerColor(ColorButt, g->Color);
       PropertyBox->setCurrentIndex(g->Style);
       if (yAxisBox) {
@@ -1270,9 +1298,17 @@ void DiagramDialog::SelectGraph(Graph *g) {
         yAxisBox->setEnabled(true);
         Label4->setEnabled(true);
       }
-
       Label3->setEnabled(true);
-      ColorButt->setEnabled(true);
+
+      // Gradient
+      GradientCheck->blockSignals(true);
+      GradientCheck->setChecked(g->GradientEnabled);
+      GradientCheck->blockSignals(false);
+      GradientCheck->setEnabled(true);
+      ColorButt->setEnabled(!g->GradientEnabled);
+
+      ColorButt->setStyleSheet(colorButtStyleSheet(g->GradientEnabled, g->Color));
+      ColorButt->setEnabled(!g->GradientEnabled);
     }
   } else {
     precisionSpin->setValue(g->Precision);
@@ -1344,6 +1380,13 @@ void DiagramDialog::slotDeleteGraph() {
     }
     Label3->setEnabled(false);
     ColorButt->setEnabled(false);
+
+    // Gradient
+    GradientCheck->blockSignals(true);
+    GradientCheck->setChecked(false);
+    GradientCheck->blockSignals(false);
+    GradientCheck->setEnabled(false);
+
   } else {
     if (precisionSpin)
       precisionSpin->setValue(3);
@@ -1406,6 +1449,8 @@ void DiagramDialog::slotNewGraph() {
     } else if (Diag->Name == "Rect3D") {
       g->yAxisNo = 1;
     }
+
+    g->GradientEnabled = GradientCheck->isChecked();
   } else {
     g->Precision = precisionSpin->value();
     g->numMode = PropertyBox->currentIndex();
@@ -1494,6 +1539,19 @@ void DiagramDialog::slotApply() {
         Diag->yAxis.GridOn = GridOn->isChecked();
         changed = true;
       }
+    if (WhiteBackground) {
+      if (Diag->whiteBackground != WhiteBackground->isChecked()) {
+        Diag->whiteBackground = WhiteBackground->isChecked();
+        changed = true;
+      }
+    }
+    if (ShowLegend) {
+      bool wantLegend = ShowLegend->isChecked();
+      if (Diag->getLegend()->isVisible() != wantLegend) {
+        Diag->setLegendVisible(wantLegend);
+        changed = true;
+      }
+    }
     if (GridColorButt)
       if (Diag->GridPen.color() !=
           misc::getWidgetBackgroundColor(GridColorButt)) {
@@ -1842,7 +1900,7 @@ void DiagramDialog::slotSetGraphStyle(int style) {
  *
  */
 void DiagramDialog::copyDiagramGraphs() {
-  for (Graph *pg : Diag->Graphs)
+  for (Graph *pg : std::as_const(Diag->Graphs))
     Graphs.emplace_back(pg->sameNewOne());
 }
 
@@ -2205,7 +2263,24 @@ void DiagramDialog::updateGraphListItem(int row) {
       colorItem->setFlags(colorItem->flags() ^ Qt::ItemIsEditable);
       GraphList->setItem(row, 1, colorItem);
     }
-    colorItem->setBackground(QBrush(g->Color));
+    if (g->GradientEnabled) {
+      QPixmap swatch(48, 16);
+      swatch.fill(Qt::transparent);
+      QPainter swatchPainter(&swatch);
+      QLinearGradient grad(0, 0, swatch.width(), 0);
+      // Match interpolateColor() in graph.cpp: hue sweep 240° (blue) ->
+      // 0° (red), passing through cyan/green/yellow, not a flat RGB blend.
+      for (int i = 0; i <= 8; ++i) {
+        double t = i / 8.0;
+        int hue = static_cast<int>(std::lround(240.0 * (1.0 - t)));
+        grad.setColorAt(t, QColor::fromHsv(hue, 220, 220));
+      }
+      swatchPainter.fillRect(swatch.rect(), grad);
+      swatchPainter.end();
+      colorItem->setBackground(QBrush(swatch));
+    } else {
+      colorItem->setBackground(QBrush(g->Color));
+    }
 
     // Column 2: Style
     QString styleName;
@@ -2274,4 +2349,43 @@ void DiagramDialog::updateGraphListItem(int row) {
       axisItem->setText(axisName);
     }
   }
+}
+
+
+// Returns the stylesheet for the color-swatch button: either the plain
+// solid trace color, or a blue-to-red gradient preview when gradient
+// (sweep-value) coloring is enabled for the graph.
+QString DiagramDialog::colorButtStyleSheet(bool gradientEnabled, const QColor& solid) const {
+  if (gradientEnabled) {
+    // Match interpolateColor() in graph.cpp: hue sweep 240° (blue) ->
+    // 0° (red), passing through cyan/green/yellow, not a flat RGB blend.
+    QStringList stops;
+    for (int i = 0; i <= 8; ++i) {
+      double t = i / 8.0;
+      int hue = static_cast<int>(std::lround(240.0 * (1.0 - t)));
+      QColor c = QColor::fromHsv(hue, 220, 220);
+      stops << QStringLiteral("stop:%1 %2").arg(t).arg(c.name());
+    }
+    return QStringLiteral(
+           "QPushButton {background-color: qlineargradient("
+           "x1:0, y1:0, x2:1, y2:0, %1);}").arg(stops.join(", "));
+  }
+  return QStringLiteral("QPushButton {background-color: %1};").arg(solid.name());
+}
+
+void DiagramDialog::slotToggleGradient(int state) {
+  bool on = (state == Qt::Checked);
+  ColorButt->setEnabled(!on);
+
+  int i = GraphList->currentRow();
+  if (i < 0) return;
+  Graphs.at(i)->GradientEnabled = on;
+
+  ColorButt->setStyleSheet(colorButtStyleSheet(on, Graphs.at(i)->Color));
+  ColorButt->setEnabled(!on);
+
+  updateGraphListItem(i);
+
+  changed = true;
+  toTake = false;
 }

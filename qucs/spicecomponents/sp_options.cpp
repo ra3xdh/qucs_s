@@ -48,8 +48,8 @@ SpiceOptions::SpiceOptions()
   Model = "SpiceOptions";
   Name  = "SpiceOptions";
 
-  Props.append(new Property("XyceOptionPackage", "DEVICE", false,
-        QObject::tr("Xyce option package name")));
+  Props.append(new Property("XyceOptionPackage", "DEVICE", true,
+        QObject::tr("Xyce option package name"), Property::Type::Value, spicecompat::simXyce));
   Props.append(new Property("GMIN", "1e-12", true));
 }
 
@@ -80,14 +80,41 @@ QString SpiceOptions::getExpression(spicecompat::SpiceDialect dialect /* = spice
     if (dialect == spicecompat::SPICEXyce) {
         s += QStringLiteral(".OPTIONS %1 ").arg(Props.at(0)->Value);
         for (int i=1;i<Props.count();i++) {
-            s += QStringLiteral(" %1 = %2 ").arg(Props.at(i)->Name).arg(Props.at(i)->Value);
+            s += QStringLiteral(" %1 = %2 ").arg(Props.at(i)->Name, Props.at(i)->Value);
         }
         s += "\n";
     } else {
         for (int i=1;i<Props.count();i++) {
-            s += QStringLiteral(".OPTION %1 = %2\n").arg(Props.at(i)->Name).arg(Props.at(i)->Value);
+            s += QStringLiteral(".OPTION %1 = %2\n").arg(Props.at(i)->Name, Props.at(i)->Value);
         }
     }
     return s;
 }
 
+// Xyce Package options <pkgName, description>
+const QMap<QString, QString>& SpiceOptions::getXycePackageOptions() {
+    // Based on Xyce v7.10 Reference Guide
+    static const QMap<QString, QString> pkgInfo = {
+      {"DEVICE",          QObject::tr("Device Model")},
+      {"DIAGNOSTIC",      QObject::tr("Diagnostic Simulation Output")},
+      {"TIMEINT",         QObject::tr("Time Integration")},
+      {"NONLIN",          QObject::tr("Nonlinear Solver")},
+      {"NONLIN-TRAN",     QObject::tr("Transient Nonlinear Solver")},
+      {"NONLIN-HB",       QObject::tr("HB Nonlinear Solver")},
+      {"LOCA",            QObject::tr("Continuation/Bifurcation Tracking")},
+      {"LINSOL",          QObject::tr("Linear Solver")},
+      {"LINSOL-HB",       QObject::tr("HB Linear Solver")},
+      {"LINSOL-AC",       QObject::tr("AC Linear Solver")},
+      {"OUTPUT",          QObject::tr("Output")},
+      {"RESTART",         QObject::tr("Restart")},
+      {"SAMPLES",         QObject::tr("Sampling analysis and non-intrusive Polynomial Chaos (PCE)")},
+      {"EMBEDDEDSAMPLES", QObject::tr("EmbeddedSampling and non-intrusive Polynomial Chaos (PCE)")},
+      {"PCES",            QObject::tr("Fully intrusive Polynomial Chaos (PCE)")},
+      {"SENSITIVITY",     QObject::tr("Direct and Adjoint sensitivities")},
+      {"HBINT",           QObject::tr("Harmonic Balance (HB)")},
+      {"DIST",            QObject::tr("Distribution")},
+      {"MEASURE",         QObject::tr("Measure")},
+      {"PARSER",          QObject::tr("Parsing")}
+    };
+    return pkgInfo;
+}

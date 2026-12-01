@@ -18,16 +18,44 @@
 #include "misc.h"
 #include "diagram.h"
 
+#include <algorithm>
 #include <cstdlib>
 #include <iostream>
 #include <cmath>
 
 #include <QPainter>
 #include <QDebug>
-#include <QPainterPath>
+#include <QPolygonF>
 #include <QtAlgorithms>
 
 class Diagram;
+
+void setGraphPenStyle(QPen& pen, graphstyle_t style) {
+  pen.setJoinStyle(Qt::RoundJoin);
+  pen.setCapStyle(Qt::RoundCap);
+
+  const qreal width = pen.widthF() > 0.0 ? pen.widthF() : 1.0;
+  const auto setPattern = [&pen, width](qreal dashLength, qreal gapLength) {
+    // Dash lengths use pen-width units, and round caps extend each dash.
+    const qreal dash = std::max(qreal(0.1), (dashLength - width) / width);
+    const qreal gap = (gapLength + width) / width;
+    pen.setDashPattern({dash, gap});
+  };
+
+  switch (style) {
+    case GRAPHSTYLE_DASH:
+      setPattern(10.0, 6.0);
+      break;
+    case GRAPHSTYLE_DOT:
+      setPattern(2.0, 4.0);
+      break;
+    case GRAPHSTYLE_LONGDASH:
+      setPattern(24.0, 8.0);
+      break;
+    default:
+      pen.setStyle(Qt::SolidLine);
+  }
+}
 
 Graph::Graph(Diagram const* d, const QString& _Line) :
   Element(),
@@ -40,6 +68,11 @@ Graph::Graph(Diagram const* d, const QString& _Line) :
   countY = 0;    // no points in graph
   Thick  = numMode = 0;
   Color  = 0x0000ff;   // blue
+
+  /// Gradient settings initialization @{
+  GradientEnabled   = false;
+  /// @}
+
   Precision  = 3;
   isSelected = false;
   yAxisNo = 0;   // left y axis
@@ -99,7 +132,11 @@ void Graph::paintLines(QPainter* painter) {
       drawArrowSymbols(painter);
       break;
     default:
-      drawLines(painter);
+      if (GradientEnabled) {
+        drawGradientLines(painter);
+      } else {
+        drawLines(painter);
+      }
   }
 }
 
@@ -109,9 +146,11 @@ QString Graph::save()
   QString s = "\t<\""+Var+"\" "+Color.name()+
 	      " "+QString::number(Thick)+" "+QString::number(Precision)+
 	      " "+QString::number(numMode)+" "+QString::number(Style)+
-	      " "+QString::number(yAxisNo)+">";
+          " "+QString::number(yAxisNo)+
+          " "+QString::number(GradientEnabled?1:0)+
+          ">";
 
-  for (Marker *pm : Markers)
+  for (Marker *pm : std::as_const(Markers))
     s += "\n\t  "+pm->save();
 
   return s;
@@ -157,6 +196,13 @@ bool Graph::load(const QString& _s)
   yAxisNo = n.toInt(&ok);
   if(!ok) return false;
 
+  n = s.section(' ',7,7);
+  if (n.isEmpty()) {
+    // old files: no gradient info
+    return true;
+  }
+  GradientEnabled = (n.toInt() != 0);
+
   return true;
 }
 
@@ -176,7 +222,7 @@ int Graph::getSelected(int x, int y)
   if(pp == ScrPoints.end()) return -1;
 
   int A, z=0;
-  int dx, dx2, x1;
+  int dx, dx2=0, x1;
   int dy, dy2, y1;
 
   int countX = cPointsX.at(0)->count;
@@ -261,12 +307,12 @@ Graph* Graph::sameNewOne()
   pg->Color = Color;
   pg->Thick = Thick;
   pg->Style = Style;
-
+  pg->GradientEnabled   = GradientEnabled;
   pg->Precision = Precision;
   pg->numMode   = numMode;
   pg->yAxisNo   = yAxisNo;
 
-  for (Marker *pm : Markers)
+  for (Marker *pm : std::as_const(Markers))
     pg->Markers.append(pm->sameNewOne(pg));
 
   return pg;
@@ -391,7 +437,7 @@ double Graph::ScrPt::getDep() const
 void Graph::drawCircleSymbols(QPainter* painter) const {
   constexpr double radius = 4.0;
 
-  for (auto point : *this) {
+  for (const auto & point : *this) {
     if (!point.isPt()) {
       continue;
     }
@@ -403,7 +449,7 @@ void Graph::drawArrowSymbols(QPainter* painter) const {
   // Arrow head size constants
   constexpr double head_height = 7.0;
   constexpr double head_half_width = 4.0;
-  for (auto point : *this) {
+  for (const auto & point : *this) {
     if (point.isGraphEnd()) {
       break;
     }
@@ -423,7 +469,7 @@ void Graph::drawArrowSymbols(QPainter* painter) const {
 }
 
 void Graph::drawStarSymbols(QPainter* painter) const {
-  for (auto point : *this) {
+  for (const auto & point : *this) {
     if (!point.isPt()) {
       continue;
     }
@@ -442,21 +488,7 @@ void Graph::drawLines(QPainter* painter) const {
   painter->save();
 
   QPen pen = painter->pen();
-  pen.setJoinStyle(Qt::RoundJoin);
-  pen.setCapStyle(Qt::RoundCap);
-  switch(Style) {
-    case GRAPHSTYLE_DASH:
-      pen.setDashPattern({10.0, 6.0});  // stroke len, space len
-      break;
-    case GRAPHSTYLE_DOT:
-      pen.setDashPattern({2.0, 4.0});
-      break;
-    case GRAPHSTYLE_LONGDASH:
-      pen.setDashPattern({24.0, 8.0});
-      break;
-    default:
-      pen.setStyle(Qt::SolidLine);
-  }
+  setGraphPenStyle(pen, Style);
   painter->setPen(pen);
 
   if ( ! linesCalculated.isValid()
@@ -565,6 +597,14 @@ void Graph::drawLines(QPainter* painter) const {
     segment_start = segment_end;
   }
 
+  // If every data point mapped to the same screen coordinate (e.g. a
+  // constant S11 on a Smith chart), the line list will be empty even though
+  // there is data to show. This falls back to a star plot to show a single point.
+  if (lines.isEmpty()) {
+      painter->restore(); // restore the pen state saved at the top of drawLines
+      drawStarSymbols(painter);
+      return;
+  }
 
   // Cannot render the points greater than diagram size in pixels
   auto max_points = std::max(parentDiagram()->boundingRect().width(),
@@ -580,7 +620,7 @@ void Graph::drawLines(QPainter* painter) const {
 
     auto near = [](float x1, float x2) { return std::abs(x1-x2) < 0.25; };
 
-    for (const auto& l : lines) {
+    for (const auto& l : std::as_const(lines)) {
       bool try_join = count++ < final_count; // Do not extend last line
 
       if (try_join && !joining && near(l.x1(),l.x2())) {
@@ -616,8 +656,101 @@ void Graph::drawLines(QPainter* painter) const {
 
   }//finish lines calculation
 
-  painter->drawLines(lines);
+  // Keep the dash pattern continuous across connected graph segments.
+  QPolygonF polyline;
+  for (const auto& line : std::as_const(lines)) {
+    if (!polyline.isEmpty() && polyline.last() != line.p1()) {
+      painter->drawPolyline(polyline);
+      polyline.clear();
+    }
+    if (polyline.isEmpty()) {
+      polyline << line.p1();
+    }
+    polyline << line.p2();
+  }
+  painter->drawPolyline(polyline);
   painter->restore();
 }
 
-// vim:ts=8:sw=2:et
+/// @brief Maps a position to a color, sweeping from blue (low) to red (high)
+/// @param t Normalized position along the sweep [0, 1]
+/// @return Interpolated color
+static QColor interpolateColor(double t) {
+
+  // Ensure t is in range [0, 1]
+  t = std::clamp(t, 0.0, 1.0);
+
+  // Jet-style stops: blue, cyan, green, yellow, red
+  static const QColor stops[] = {
+      QColor(0,   0,   255),
+      QColor(0,   255, 255),
+      QColor(0,   255, 0),
+      QColor(255, 255, 0),
+      QColor(255, 0,   0),
+  };
+  constexpr int n = 5;
+
+  double scaled = t * (n - 1);
+  int    i0 = static_cast<int>(std::floor(scaled));
+  int    i1 = std::min(i0 + 1, n - 1);
+  double frac = scaled - i0;
+
+  const QColor& c0 = stops[i0];
+  const QColor& c1 = stops[i1];
+  return QColor(c0.red()   + frac * (c1.red()   - c0.red()),
+                c0.green() + frac * (c1.green() - c0.green()),
+                c0.blue()  + frac * (c1.blue()  - c0.blue()));
+}
+
+void Graph::drawGradientLines(QPainter* painter) const {
+  painter->save();
+
+  // Find the maximum and the minimum value of the independent variable
+  double fMin =  std::numeric_limits<double>::infinity();
+  double fMax = -std::numeric_limits<double>::infinity();
+  for (const auto& point : *this) {
+    if (!point.isPt()) continue;
+    fMin = std::min(fMin, point.getIndep());
+    fMax = std::max(fMax, point.getIndep());
+  }
+
+  // Guard against single point painting
+  double range = 1;
+  if (fMax > fMin){
+    range = fMax - fMin;
+  }
+
+
+  QPen pen = painter->pen();
+  pen.setJoinStyle(Qt::RoundJoin);
+  pen.setCapStyle(Qt::RoundCap);
+
+  bool drawing_started = false;
+  QPointF segStart; double segStartIndep = 0;
+
+  // Walk the points, drawing one segment at a time with different color, depending on its position
+  for (const auto& point : *this) {
+    if (point.isGraphEnd()) break;
+    if (point.isStrokeEnd()) { drawing_started = false; continue; }
+    if (!point.isPt()) continue;
+
+    if (!drawing_started) {
+      segStart = QPointF(point.getScrX(), point.getScrY());
+      segStartIndep = point.getIndep();
+      drawing_started = true;
+      continue;
+    }
+
+    QPointF segEnd(point.getScrX(), point.getScrY());
+    double  tMid = ((segStartIndep + point.getIndep()) * 0.5 - fMin) / range;
+
+    // Draw segment
+    pen.setColor(interpolateColor(tMid));
+    painter->setPen(pen);
+    painter->drawLine(segStart, segEnd);
+
+    segStart = segEnd;
+    segStartIndep = point.getIndep();
+  }
+  painter->restore();
+}

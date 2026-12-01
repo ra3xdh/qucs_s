@@ -16,8 +16,11 @@
  ***************************************************************************/
 
 #include <algorithm>
+#include <cstddef>
 #include <QString>
+#include <unordered_map>
 #include <unordered_set>
+#include <vector>
 
 #include "components/vafile.h"
 #include "components/verilogfile.h"
@@ -31,6 +34,8 @@
 #include "schematic.h"
 #include "settings.h"
 #include "textdoc.h"
+#include "components/component.h"
+#include "components/component.h"
 
 #include "misc.h"
 
@@ -320,7 +325,13 @@ bool Schematic::sizeOfFrame(int &xall, int &yall)
     case FrameSize::A6_Landscape: xall =  660; yall =  465; break; // DIN A6 landscape
     case FrameSize::A6_Portrait:  xall =  465; yall =  660; break; // DIN A6 portrait
     // A7 and above formats are too small and the title box doesn't fit in the frame
-    // A0, A1, and A2 are huge
+    // NOTE: A0, A1, and A2 are very large formats
+    case FrameSize::A2_Landscape: xall = 3315; yall = 2295; break; // DIN A2 landscape
+    case FrameSize::A2_Portrait:  xall = 2295; yall = 3315; break; // DIN A2 portrait
+    case FrameSize::A1_Landscape: xall = 5100; yall = 3315; break; // DIN A1 landscape
+    case FrameSize::A1_Portrait:  xall = 3315; yall = 5100; break; // DIN A1 portrait
+    case FrameSize::A0_Landscape: xall = 7650; yall = 5100; break; // DIN A0 landscape
+    case FrameSize::A0_Portrait:  xall = 5100; yall = 7650; break; // DIN A0 portrait
 
     // US letter format
     case FrameSize::Letter_Landscape: xall = 1414; yall = 1054; break; // Letter landscape
@@ -438,6 +449,9 @@ void Schematic::drawContents(QPainter *p, int, int, int, int)
     if (a_showBias > 0) {
         drawDcBiasPoints(p);
     }
+    if (QucsSettings.ShowNetNames && !a_symbolMode) {
+        drawNetNames(p);
+    }
 
     drawPostPaintEvents(p);
 }
@@ -481,6 +495,12 @@ void Schematic::drawDcBiasPoints(QPainter* painter) {
         if (pn->Name.isEmpty())
             continue;
 
+        // Skip render labels on voltage probe pins
+        // because probe pin labels duplicates node voltage
+        if (pn->components().size() ==  1) {
+          if (pn->components().front()->Model == "VProbe") continue;
+        }
+
         QString value = misc::formatValue(pn->Name, 4);
 
         x = pn->cx;
@@ -512,6 +532,149 @@ void Schematic::drawDcBiasPoints(QPainter* painter) {
     painter->restore();
 }
 
+// -----------------------------------------------------------
+// Compute, for every node, the name of the net it belongs to, exactly as the
+// netlist generator would (see giveNodeNames()). The names are computed
+// locally without touching Node::Name (which may hold DC bias voltages after
+// a simulation). It fills:
+//   names     - node -> net name (label, "gnd", or an auto-generated "_netN")
+//   unlabeled - the set of nodes that received an auto-generated name
+//   components - the wire-connected groups, so callers can draw once per net
+static void computeNetNames(Schematic* doc,
+                            std::unordered_map<Node*, QString>& names,
+                            std::unordered_set<Node*>& unlabeled,
+                            std::vector<std::vector<Node*>>* components)
+{
+    // 1) Explicit labels placed on nodes.
+    bool isAnalog = !doc->isDigitalCircuit();
+    std::list<Node*>& nodes = *doc->a_Nodes;
+    std::list<Wire*>& wires = *doc->a_Wires;
+    std::list<Component*>& comps = *doc->a_Components;
+
+    for (Node* n : nodes) {
+        if (n->hasLabel()) {
+            if (isAnalog) names[n] = n->label()->Name;
+            else names[n] = "net" + n->label()->Name;
+        }
+    }
+
+    // 2) Labels placed on wires name the wire's first port node.
+    for (Wire* w : wires) {
+        if (w->hasLabel() && w->Port1) {
+            if (isAnalog) names[w->Port1] = w->label()->Name;
+            else names[w->Port1] = "net" + w->label()->Name;
+        }
+    }
+
+    // 3) Ground nets get the reserved name "gnd".
+    for (Component* c : comps) {
+        if (c->isActive != COMP_IS_OPEN && c->Model == "GND" && !c->Ports.isEmpty()) {
+            Node* n = c->Ports.first()->Connection;
+            if (n) names[n] = "gnd";
+        }
+    }
+
+    // 4) Group wire-connected nodes into nets; an explicit name wins over an
+    //    auto-generated one.
+    std::unordered_set<Node*> visited;
+    std::vector<Node*> stack;
+    int auto_count = 0;
+    for (Node* start : nodes) {
+        if (visited.count(start)) continue;
+
+        std::vector<Node*> component;
+        stack.clear();
+        stack.push_back(start);
+        visited.insert(start);
+        while (!stack.empty()) {
+            Node* n = stack.back();
+            stack.pop_back();
+            component.push_back(n);
+            for (Wire* w : n->wires()) {
+                Node* other = (w->Port1 == n) ? w->Port2 : w->Port1;
+                if (other && !visited.count(other)) {
+                    visited.insert(other);
+                    stack.push_back(other);
+                }
+            }
+        }
+
+        QString name;
+        for (Node* n : component) {
+            auto it = names.find(n);
+            if (it != names.end() && !it->second.isEmpty()) {
+                name = it->second;
+                break;
+            }
+        }
+
+        // 5) A net without any user label gets the same auto-generated name the
+        //    netlist generator would assign ("_netN" for analog, "net_netN" for
+        //    digital). Only such nets are annotated by the overlay.
+        if (name.isEmpty()) {
+            name = (isAnalog ? "_net" : "net_net") +
+                   QString::number(auto_count++);
+            unlabeled.insert(component.begin(), component.end());
+        }
+
+        for (Node* n : component) names[n] = name;
+        if (components) components->push_back(std::move(component));
+    }
+}
+
+// Only the auto-named (otherwise invisible) nets are drawn, so already
+// labelled nets are not annotated twice.
+void Schematic::drawNetNames(QPainter* painter)
+{
+    std::unordered_map<Node*, QString> names;
+    std::unordered_set<Node*> unlabeled;
+    std::vector<std::vector<Node*>> components;
+    computeNetNames(this, names, unlabeled, &components);
+
+    painter->save();
+    const int xOffset = 10;
+    const int yOffset = 10;
+    for (const std::vector<Node*>& component : components) {
+        if (component.empty()) continue;
+        // Draw once per net, only if the net got an auto-generated name.
+        if (!unlabeled.count(component[0])) continue;
+        const QString& name = names[component[0]];
+        if (name.isEmpty()) continue;
+
+        // Place the chip at the net's centroid to avoid overlapping the wires.
+        long sx = 0, sy = 0;
+        for (Node* cn : component) { sx += cn->cx; sy += cn->cy; }
+        int x = static_cast<int>(sx / static_cast<long>(component.size()));
+        int y = static_cast<int>(sy / static_cast<long>(component.size())) - yOffset;
+        x += (component[0]->x1 & 0x10) ? xOffset : -xOffset;
+
+        QRect textRect = painter->fontMetrics().boundingRect(name);
+        int rectWidth = textRect.width() + 6;
+        int rectHeight = textRect.height() + 4;
+        int rectX = x - rectWidth / 2;
+        int rectY = y - rectHeight / 2;
+        painter->setBrush(QBrush(QColor(255, 245, 214)));
+        painter->setPen(QPen(QColor(178, 116, 0)));
+        painter->drawRoundedRect(QRectF(rectX, rectY, rectWidth, rectHeight), 15, 15, Qt::RelativeSize);
+        painter->setPen(QColor(160, 96, 0));
+        painter->drawText(x - textRect.width() / 2, y + textRect.height() / 4, name);
+    }
+    painter->restore();
+}
+
+// Return the netlist name of the net that the given node belongs to, using the
+// same rules as the netlist generator. Used by the net-properties dialog to
+// show which "_netN" name a wire will carry in the generated netlist.
+QString Schematic::netlistNameForNode(Node* node)
+{
+    if (!node) return QString();
+    std::unordered_map<Node*, QString> names;
+    std::unordered_set<Node*> unlabeled;
+    computeNetNames(this, names, unlabeled, nullptr);
+    auto it = names.find(node);
+    return it == names.end() ? QString() : it->second;
+}
+
 
 
 void Schematic::drawPostPaintEvents(QPainter* painter) {
@@ -521,7 +684,7 @@ void Schematic::drawPostPaintEvents(QPainter* painter) {
    * Paint actions can only be called from within the paint event, so they
    * are put into a QList (PostedPaintEvents) and processed here
    */
-    for (auto p : a_PostedPaintEvents) {
+    for (auto p : std::as_const(a_PostedPaintEvents)) {
         QPen pen(Qt::black);
         painter->setPen(Qt::black);
         switch (p.pe) {
@@ -599,7 +762,7 @@ void Schematic::contentsMouseMoveEvent(QMouseEvent *Event)
         // TODO: Currently only rectangular diagrams are supported.
         if (diagram->getSelected(xpos, ypos) && diagram->Name == "Rect") {
             bool hasY1, hasY2 = false;
-            for (auto graph: diagram->Graphs) {
+            for (auto graph: std::as_const(diagram->Graphs)) {
                 hasY1 |= graph->yAxisNo == 0;
                 hasY2 |= graph->yAxisNo == 1;
             }
@@ -840,12 +1003,12 @@ void Schematic::paintSchToViewpainter(QPainter* painter, bool printAll) {
         }
 
         // if graph or marker is selected, deselect during printing
-        for (Graph* pg : diagram->Graphs) {
+        for (Graph* pg : std::as_const(diagram->Graphs)) {
             if (pg->isSelected) {
                 pg->Type |= 1; // remember selection
             }
             pg->isSelected = false;
-            for (Marker* pm : pg->Markers) {
+            for (Marker* pm : std::as_const(pg->Markers)) {
                 if (pm->isSelected) {
                     pm->Type |= 1; // remember selection
                 }
@@ -855,12 +1018,12 @@ void Schematic::paintSchToViewpainter(QPainter* painter, bool printAll) {
         draw_preserve_selection(diagram, painter);
 
         // revert selection of graphs and markers
-        for (Graph* pg : diagram->Graphs) {
+        for (Graph* pg : std::as_const(diagram->Graphs)) {
             if (pg->Type & 1) {
                 pg->isSelected = true;
             }
             pg->Type &= -2;
-            for (Marker* pm : pg->Markers) {
+            for (Marker* pm : std::as_const(pg->Markers)) {
                 if (pm->Type & 1) {
                     pm->isSelected = true;
                 }
@@ -1136,8 +1299,8 @@ void Schematic::updateAllBoundingRect()
     for (auto* pd : *a_Diagrams) {
         internal::unite(totalBounds, pd->boundingRect());
 
-        for (auto* pg : pd->Graphs)
-            for (auto* pm : pg->Markers) {
+      for (auto* pg : std::as_const(pd->Graphs))
+            for (auto* pm : std::as_const(pg->Markers)) {
                 internal::unite(totalBounds, pm->boundingRect());
             }
     }
@@ -1200,8 +1363,8 @@ Schematic::Selection Schematic::currentSelection() const {
             internal::unite(totalBounds, pd->boundingRect());
         }
 
-        for (Graph* pg : pd->Graphs) {
-            for (Marker* pm : pg->Markers) {
+        for (Graph* pg : std::as_const(pd->Graphs)) {
+            for (Marker* pm : std::as_const(pg->Markers)) {
                 if (!pm->isSelected) continue;
                 selection.markers.push_back(pm);
                 internal::unite(totalBounds, pm->boundingRect());
@@ -1244,7 +1407,7 @@ Schematic::Selection Schematic::elementsToSelection(const std::list<Element*> &e
             if (auto* pc = dynamic_cast<Component*>(element)) {
                 addElement(pc, selection.components);
                 // add all port nodes to ownedNodes set
-                for (auto* port : pc->Ports) {
+                for (auto* port : std::as_const(pc->Ports)) {
                     ownedNodes.emplace(port->Connection);
                 }
             } else if (auto* pw = dynamic_cast<Wire*>(element)) {
@@ -1779,6 +1942,38 @@ bool Schematic::redo()
 }
 
 // ---------------------------------------------------
+// Captures the current document state so a keyboard move can be cancelled
+// later. Overwrites any previous (by now inactive) snapshot.
+void Schematic::beginCancellableMove() {
+  a_moveSnapshotSymbolMode = a_symbolMode;
+  a_moveSnapshotIdx        = a_symbolMode ? a_undoSymbolIdx : a_undoActionIdx;
+  a_moveSnapshot =
+      a_symbolMode ? createSymbolUndoString('*') : createUndoString('*');
+}
+
+// ---------------------------------------------------
+// Tells whether a_moveSnapshot still belongs to a keyboard move that is
+// genuinely still in progress, i.e. no undo entry has been committed since
+// beginCancellableMove() was called.
+bool Schematic::cancellableMovePending() const {
+  if (!a_moveSnapshot.has_value()) {
+    return false;
+  }
+  if (a_symbolMode != a_moveSnapshotSymbolMode) {
+    return false;
+  }
+  int currentIdx = a_symbolMode ? a_undoSymbolIdx : a_undoActionIdx;
+  return currentIdx == a_moveSnapshotIdx;
+}
+
+// ---------------------------------------------------
+// Discards the pending move snapshot without touching the schematic or the
+// undo stack. Called once a keyboard move has been committed normally.
+void Schematic::endCancellableMove() {
+  a_moveSnapshot.reset();
+}
+
+// ---------------------------------------------------
 void Schematic::switchPaintMode()
 {
     a_symbolMode = !a_symbolMode; // change mode
@@ -2032,12 +2227,30 @@ void Schematic::contentsDropEvent(QDropEvent *Event)
       return;
     }
 
-           // do not close untitled document to avoid segfault
+    // A project folder (<name>_prj) was dropped: open it as a project.
+    // Opening a project closes all documents, including this one, so the
+    // call is deferred until we have left this event handler.
+    for (const QUrl &url : std::as_const(urls)) {
+        if (!url.isLocalFile()) {
+          continue;
+        }
+      const QString dirPath = QDir::cleanPath(url.toLocalFile());
+      if (QFileInfo(dirPath).isDir() && dirPath.endsWith("_prj")) {
+        Event->acceptProposedAction();
+        QucsApp *app = a_App;
+        QMetaObject::invokeMethod(
+            app, [app, dirPath]() { app->openProject(dirPath); },
+            Qt::QueuedConnection);
+        return;
+      }
+    }
+
+    // do not close untitled document to avoid segfault
     QucsDoc *d = QucsMain->getDoc(0);
     bool changed = d->getDocChanged();
     d->setDocChanged(true);
 
-    for (const QUrl &url : urls) {
+    for (const QUrl &url : std::as_const(urls)) {
       QString filePath = QDir::toNativeSeparators(url.toLocalFile());
       QString lower = filePath.toLower();
 
@@ -2063,6 +2276,12 @@ void Schematic::contentsDropEvent(QDropEvent *Event)
         setChanged(true, true);
         continue; // allow dropping multiple images at once
       }
+
+      // Ignore folders that are not Qucs-S projects
+      if (QFileInfo(filePath).isDir()) {
+          continue;
+       }
+
       // For non-image files, fallback to original page opening behavior
       a_App->gotoPage(filePath);
     }
@@ -2206,4 +2425,9 @@ bool Schematic::checkDplAndDatNames()
         return false;
     }
     return false;
+}
+
+
+void Schematic::reconcileNetStyle(Node* a, Node* b) {
+  a->propagateStyle(a->color(), a->lineWidth(), *a_Nodes, *a_Wires);
 }

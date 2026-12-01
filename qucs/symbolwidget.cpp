@@ -22,6 +22,7 @@
 #include <QtGui>
 #include <QtWidgets>
 
+#include "arrow_head.h"
 #include "symbolwidget.h"
 #include "main.h"
 #include "qucslib_common.h"
@@ -139,6 +140,17 @@ void SymbolWidget::paintEvent(QPaintEvent*)
     Painter.drawLine(cx+pl->x1, cy+pl->y1, cx+pl->x2, cy+pl->y2);
   }
 
+  // paint all polylines
+  for(int i=0; i<Polylines.size(); i++) {
+    qucs::Polyline *pl = Polylines.at(i);
+    Painter.save();
+    Painter.translate(cx, cy);
+    Painter.setPen(pl->pen);
+    Painter.setBrush(pl->brush);
+    pl->draw(&Painter);
+    Painter.restore();
+  }
+
   // paint all arcs
   for(int i=0; i<Arcs.size(); i++) {
     qucs::Arc *pc = Arcs.at(i);
@@ -185,6 +197,7 @@ int SymbolWidget::createStandardSymbol(const QString& Lib_, const QString& Comp_
 {
   Arcs.clear();
   Lines.clear();
+  Polylines.clear();
   Rects.clear();
   Ellipses.clear();
   Texts.clear();
@@ -469,6 +482,7 @@ int SymbolWidget::setSymbol( QString& SymbolString,
 
   Arcs.clear();
   Lines.clear();
+  Polylines.clear();
   Rects.clear();
   Ellipses.clear();
   Texts.clear();
@@ -530,6 +544,7 @@ int SymbolWidget::loadSymFile(const QString &file)
 
   Arcs.clear();
   Lines.clear();
+  Polylines.clear();
   Rects.clear();
   Ellipses.clear();
   Texts.clear();
@@ -600,9 +615,15 @@ int SymbolWidget::analyseLine(const QString& Row)
   if(s == ".PortSym") {  // here: ports are open nodes
     if(!getCompLineIntegers(Row, &i1, &i2, &i3))  return -1;
     QString portName = Row.section(' ', 5).trimmed();
-    if (!portName.isEmpty()) {
-        PortNames.insert(i3, portName);
+    // Fill portName if not defined
+    if (portName.isEmpty()) portName = QString::number(i3);
+    // Port already exists at this index and will be overridden
+    if (PortNames.contains(i3)) {
+      qWarning() << QString("Port index %1 overridden, old port '%2' replaced by '%3'")
+      .arg(i3)
+          .arg(getPortName(i3),portName);
     }
+    PortNames.insert(i3, portName);
     Arcs.append(new struct qucs::Arc(i1-4, i2-4, 8, 8, 0, 16*360,
                                QPen(Qt::red,1)));
     if (showPinNumbers) {
@@ -656,9 +677,14 @@ int SymbolWidget::analyseLine(const QString& Row)
     if(!getCompLineIntegers(Row, &i1, &i2, &i3, &i4, &i5, &i6))  return -1;
     if(!getPen(Row, Pen, 7))  return -1;
 
-    double beta   = atan2(double(i6), double(i5));
-    double phi    = atan2(double(i4), double(i3));
-    double Length = sqrt(double(i6*i6 + i5*i5));
+    QString headStyleStr = Row.section(' ', 10, 10);
+    bool filled =
+        !headStyleStr.isEmpty() && headStyleStr.toInt() != 0;
+
+    double headHeight = i5;
+    double headWidth  = i6;
+    double dx = i3;
+    double dy = i4;
 
     i3 += i1;
     i4 += i2;
@@ -673,23 +699,40 @@ int SymbolWidget::analyseLine(const QString& Row)
 
     Lines.append(new qucs::Line(i1, i2, i3, i4, Pen));   // base line
 
-    double w = beta+phi;
-    i5 = i3-int(Length*cos(w));
-    i6 = i4-int(Length*sin(w));
-    Lines.append(new qucs::Line(i3, i4, i5, i6, Pen)); // arrow head
+    qucs_s::geom::ArrowHeadShape head = qucs_s::geom::computeArrowHeadShape(
+        i3, i4, dx, dy, headHeight, headWidth, filled);
+
+    i5 = i3-int(head.wingOffset1.x);
+    i6 = i4-int(head.wingOffset1.y);
+    if(!head.filled) {
+      Lines.append(new qucs::Line(i3, i4, i5, i6, Pen)); // arrow head
+    }
+    if(i5 < x1)  x1 = i5;  // keep track of component boundings
+    if(i5 > x2)  x2 = i5;
+    if(i6 < y1)  y1 = i6;
+    if(i6 > y2)  y2 = i6;
+    int wing1X = i5;
+    int wing1Y = i6;
+
+    i5 = i3-int(head.wingOffset2.x);
+    i6 = i4-int(head.wingOffset2.y);
+    if(!head.filled) {
+      Lines.append(new qucs::Line(i3, i4, i5, i6, Pen));
+    }
     if(i5 < x1)  x1 = i5;  // keep track of component boundings
     if(i5 > x2)  x2 = i5;
     if(i6 < y1)  y1 = i6;
     if(i6 > y2)  y2 = i6;
 
-    w = phi-beta;
-    i5 = i3-int(Length*cos(w));
-    i6 = i4-int(Length*sin(w));
-    Lines.append(new qucs::Line(i3, i4, i5, i6, Pen));
-    if(i5 < x1)  x1 = i5;  // keep track of component boundings
-    if(i5 > x2)  x2 = i5;
-    if(i6 < y1)  y1 = i6;
-    if(i6 > y2)  y2 = i6;
+    if(head.filled) {
+      std::vector<QPointF> headPoints{
+          QPoint(wing1X, wing1Y),
+          QPoint(i3, i4),
+          QPoint(i5, i6)
+      };
+      Polylines.append(new qucs::Polyline(
+          headPoints, Pen, QBrush(Pen.color())));
+    }
 
     return 1;
   }
@@ -812,4 +855,8 @@ void SymbolWidget::setPaintText(const QString &txt)
 
 QString SymbolWidget::getPortName(int n) {
     return PortNames.value(n, QString());
+}
+
+QList<int> SymbolWidget::getPortIndices() const {
+  return PortNames.keys();
 }

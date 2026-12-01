@@ -35,6 +35,8 @@
 #include "misc.h"
 #include "fillfromspicedialog.h"
 #include "selfromlibdialog.h"
+// For Xyce Options
+#include "spicecomponents/sp_options.h"
 
 #include <cmath>
 
@@ -52,7 +54,7 @@ QStringList getOptionsFromString(const QString& description)
   if (start != -1 && end != -1)
   {
     list = description.mid(start + 1, end - start - 1).split(',');
-    for(auto entry : list)
+    for(const auto &entry : std::as_const(list))
       options << entry.trimmed(); // QString::trimmed flagged by valgrind leak check
   }
 
@@ -90,7 +92,7 @@ public:
     setLayout(layout);
 
     if (func)
-      connect(mButton, &QPushButton::released, [=]() { if (dialog) (dialog->*func)(mEdit); });    
+      connect(mButton, &QPushButton::released, [this, dialog, func]() { if (dialog) (dialog->*func)(mEdit); });
   }
   ~CompoundWidget()
   {
@@ -187,7 +189,7 @@ class ParamLineEdit : public QLineEdit, public ParamWidget
       setValidator(validator);
       
       if (func)
-        connect(this, &QLineEdit::textEdited, [=]() { if (dialog) (dialog->*func)(mParam); });
+        connect(this, &QLineEdit::textEdited, [this, dialog, func]() { if (dialog) (dialog->*func)(mParam); });
     }
 
     void setEnabled(bool enabled) override
@@ -227,7 +229,7 @@ class ParamCombo : public QComboBox, public ParamWidget
       layout->addWidget(this, layout->rowCount() - 1, 1);
       
       if (func)
-        connect(this, &QComboBox::currentTextChanged, [=]() { if (dialog) (dialog->*func)(mParam); });
+        connect(this, &QComboBox::currentTextChanged, [this, dialog, func]() { if (dialog) (dialog->*func)(mParam); });
     }
 
     void setEnabled(bool enabled) override
@@ -374,6 +376,111 @@ ComponentDialog::ComponentDialog(Component* schematicComponent, Schematic* schem
   // Setup the dialog according to the component kind.
   if (isEquation || isPlainText)
   {
+    // SpiceOptions: add XyceOptionPackage combo above editor
+    if (component->Model == "SpiceOptions")
+    {
+      // Make a Xyce Option Package group
+      QGroupBox *xyceGroup = new QGroupBox(tr("Xyce Option Package"));
+      QVBoxLayout *xyceGroupLayout = new QVBoxLayout(xyceGroup);
+
+      // build xycePkgOption input
+      QHBoxLayout* xycePkgLayout = new QHBoxLayout;
+      xycePkgCombo = new QComboBox(this);
+      xycePkgCombo->setEditable(true);
+      xycePkgCombo->setToolTip(tr("Xyce option package (e.g., DEVICE, DIAGNOSTIC)"));
+
+      // add label for validation icon
+      QLabel *xycePkgIconLabel = new QLabel(this);
+      xycePkgIconLabel->setFixedSize(24, 24);
+
+      // Register all known XycePkgOptions
+      QMap<QString, QString> pkgInfo = SpiceOptions::getXycePackageOptions();
+      for (auto it = pkgInfo.begin(); it != pkgInfo.end(); ++it) {
+        xycePkgCombo->addItem(it.key());
+        int index = xycePkgCombo->findText(it.key());
+        xycePkgCombo->setItemData(index, it.value(), Qt::ToolTipRole);
+      }
+
+      // Set current value from component property if it exists.
+      Property* prop = component->getProperty("XyceOptionPackage");
+      if (prop) {
+        xycePkgCombo->setCurrentText(prop->Value.trimmed().toUpper());
+      }
+
+      // Disable when not using Xyce
+      bool isXyce = (QucsSettings.DefaultSimulator == spicecompat::simXyce);
+      xycePkgCombo->setEnabled(isXyce);
+      xycePkgIconLabel->setVisible(isXyce);
+      if (!isXyce) {
+        xycePkgCombo->setToolTip(tr("Only available when using Xyce as simulator"));
+      }
+
+      // add the different layout/widgets
+      xycePkgLayout->addWidget(xycePkgCombo, 1);
+      xycePkgLayout->addWidget(xycePkgIconLabel);
+      xyceGroupLayout->addLayout(xycePkgLayout);
+      static_cast<QVBoxLayout*>(layout())->addWidget(xyceGroup, 0);
+
+      // input validation lambda
+      // colorize green border and show checkmark icon if using known package,
+      // otherwise show a yellow border and warning icon if user input and unknown
+      auto validateXycePkgCombo = [this, xycePkgIconLabel]() {
+        // NOTE: getXycePackageOptions is static
+        const auto& pkgOptions = SpiceOptions::getXycePackageOptions();
+        QString text = xycePkgCombo->currentText();
+        QString normalized = text.trimmed().toUpper();
+        bool isValid = pkgOptions.contains(normalized);
+
+        QString borderColor;
+        int borderSize       = QucsSettings.hasDarkTheme ? 2 : 3;
+
+        // set tooltip and pick color
+        if (isValid) {
+          xycePkgCombo->setToolTip(pkgOptions.value(normalized));
+          // green color if valid
+          borderColor = QucsSettings.hasDarkTheme ? "#28a745" : "#198754";
+        } else {
+          xycePkgCombo->setToolTip(
+            tr("'%1' is not a recognized Xyce option package.\n"
+               "Xyce will silently skip invalid options.")
+              .arg(normalized)
+          );
+          // Yellow-ish color if invalid
+          borderColor = QucsSettings.hasDarkTheme ? "#ffc107" : "#eab308";
+        }
+
+        // set border style
+        xycePkgCombo->setStyleSheet(
+          QStringLiteral("QComboBox { border: %1px solid %2; }")
+            .arg(borderSize)
+            .arg(borderColor)
+        );
+
+        // set icon
+        QIcon icon = QApplication::style()->standardIcon(
+          isValid ? QStyle::SP_DialogApplyButton : QStyle::SP_MessageBoxWarning
+        );
+        xycePkgIconLabel->setPixmap(icon.pixmap(24, 24));
+        // update icon to have the same tooltip as the combo-box
+        xycePkgIconLabel->setToolTip(xycePkgCombo->toolTip());
+
+        // set the normalized input
+        if (text != normalized) {
+          xycePkgCombo->blockSignals(true);
+          xycePkgCombo->setEditText(normalized);
+          xycePkgCombo->blockSignals(false);
+        }
+      };
+
+      // Validate input
+      connect(xycePkgCombo, &QComboBox::editTextChanged, this, validateXycePkgCombo);
+
+      // initialize input validation if using Xyce
+      if (isXyce) {
+        validateXycePkgCombo();
+      }
+    }
+
     // Create the equation editor.
     QGroupBox* editorGroup = new QGroupBox(tr("Equation Editor"));
     static_cast<QVBoxLayout*>(layout())->addWidget(editorGroup, 2);
@@ -411,6 +518,15 @@ ComponentDialog::ComponentDialog(Component* schematicComponent, Schematic* schem
       checkLayout->addWidget(cmdHoldCheck);
       checkLayout->addStretch();
       editorLayout->addLayout(checkLayout);
+
+
+      QHBoxLayout* terminalLayout = new QHBoxLayout;
+      terminalLayout->addWidget(new QLabel(tr("Terminal emulator:"), this));
+      cmdTerminalEdit = new QLineEdit(this);
+      cmdTerminalEdit->setPlaceholderText(tr("Leave empty for auto-detection"));
+      terminalLayout->addWidget(cmdTerminalEdit);
+      editorLayout->addLayout(terminalLayout);
+
     } else if (!paramsHiddenBySim["Export"].contains(component->Model)) {
       QHBoxLayout* exportLayout = new QHBoxLayout;
       eqnExportCheck = new QCheckBox(tr("Put result in dataset"), this);
@@ -449,7 +565,7 @@ ComponentDialog::ComponentDialog(Component* schematicComponent, Schematic* schem
       sweepTypeEnabledParams["lin"] = QStringList{"Sim", "Type", "Param", "Start", "Stop", "Step", "Points"};    
       sweepTypeEnabledParams["log"] = QStringList{"Sim", "Type", "Param", "Start", "Stop", "Step", "Points"};
       sweepTypeEnabledParams["list"] = QStringList{"Sim", "Type", "Param", "Values"};
-      sweepTypeSpecialLabels[qMakePair(QString("log"),QString("Step"))] = {"Points per decade"};
+      sweepTypeSpecialLabels[qMakePair(QString("log"),QString("Step"))] = "Points per decade";
 
       // Setup the widgets as per the stored type.
       sweepParamWidget["Sim"]->setOptions(getSimulationList(false));
@@ -521,7 +637,7 @@ ComponentDialog::ComponentDialog(Component* schematicComponent, Schematic* schem
 
     // Try to move the cursor to the editable cell if any cell is clicked.
     connect(propertyTable, &QTableWidget::cellClicked, 
-                [=](int row, int column) { (void)column; propertyTable->setCurrentCell(row, 1); } );
+                [this](int row, int column) { (void)column; propertyTable->setCurrentCell(row, 1); } );
   }
 
   // Add the dialog button widgets.
@@ -597,7 +713,7 @@ void ComponentDialog::updateSweepProperty(const QString& property)
 
   if (property == "All")
   {
-    for (auto property : component->Props)
+    for (auto property : std::as_const(component->Props))
     {
       // qDebug() << "Property name " << property->Name;
       if (sweepParamWidget.contains(property->Name))
@@ -697,8 +813,16 @@ void ComponentDialog::updatePropertyTable(const Component* updateComponent)
 
       // Check description for combo box options and create a combo box if found.
       QStringList options = getOptionsFromString(property->Description);
-      if (!options.isEmpty())
-      {
+
+      // Monte Carlo (.MC): the "Sim" property selects an existing .AC/.SP
+      // target, excluding targets already used by another active .MC or a .SW.
+      if (updateComponent->Model == ".MC" && property->Name == "Sim") {
+        QComboBox* mcSimCombo = new QComboBox();
+        mcSimCombo->addItems(getSimulationList(false));
+        mcSimCombo->setCurrentText(property->Value);
+        propertyTable->setCellWidget(row, 1, mcSimCombo);
+        propertyTable->setItem(row, 1, new QTableWidgetItem(ComboBoxCell));
+      } else if (!options.isEmpty()) {
         QComboBox* optionsCombo = new QComboBox();
         optionsCombo->addItems(options);
         optionsCombo->setCurrentText(property->Value);
@@ -749,7 +873,7 @@ void ComponentDialog::updateEqnEditor()
   // Save plain text components (e.g. systemcommand component)
   if (isPlainText)
   {
-    for (auto prop : qAsConst(component->Props)) {
+    for (auto prop : std::as_const(component->Props)) {
       if (prop->Name == "cmd"){
         eqnEditor->setPlainText(prop->Value);
       }
@@ -759,13 +883,16 @@ void ComponentDialog::updateEqnEditor()
       if (prop->Name == "hold" && cmdHoldCheck) {
         cmdHoldCheck->setCheckState(prop->Value == "yes" ? Qt::Checked : Qt::Unchecked);
       }
+      if (prop->Name == "terminal" && cmdTerminalEdit) {
+        cmdTerminalEdit->setText(prop->Value);
+      }
     }
     return;
   }
 
   QString eqnList;
 
-  for (auto property : component->Props)
+  for (auto property : std::as_const(component->Props))
   {
     if (eqnSimCombo && property->Name == "Simulation")
       eqnSimCombo->setCurrentText(property->Value);
@@ -773,6 +900,8 @@ void ComponentDialog::updateEqnEditor()
     else if (eqnExportCheck && property->Name == "Export")
       eqnExportCheck->setCheckState(property->Value == "yes" ? Qt::Checked : Qt::Unchecked);
 
+    else if (xycePkgCombo && property->Name == "XyceOptionPackage")
+      xycePkgCombo->setCurrentText(property->Value.trimmed().toUpper());
     else
       eqnList.append(property->Name + " = " + property->Value + "\n");
   }
@@ -791,7 +920,7 @@ void ComponentDialog::writeEquation()
     // The command text is stored as-is — no parsing or transformation is applied,
     // preserving multi-line scripts, comments, and blank lines exactly as the user typed them.
 
-    for (auto prop : qAsConst(component->Props)) {
+    for (auto prop : std::as_const(component->Props)) {
       if (prop->Name == "cmd") {
         prop->Value = eqnEditor->document()->toPlainText().trimmed();
       }
@@ -801,6 +930,9 @@ void ComponentDialog::writeEquation()
       if (prop->Name == "hold" && cmdHoldCheck){
         prop->Value = cmdHoldCheck->checkState() == Qt::Checked ? "yes" : "no";
       }
+      if (prop->Name == "terminal" && cmdTerminalEdit) {
+        prop->Value = cmdTerminalEdit->text().trimmed();
+      }
     }
     return;
   }
@@ -808,6 +940,21 @@ void ComponentDialog::writeEquation()
   // Clear all old properties and free their memory.
   qDeleteAll(component->Props.begin(), component->Props.end());
   component->Props.clear();
+
+  // SpiceOptions: save XyceOptionPackage from current combo state.
+  if (xycePkgCombo)
+  {
+    QString pkgName = xycePkgCombo->currentText().trimmed().toUpper();
+    // NOTE: Since the property is freed above, we need to recreate it here
+    Property *p = Property::Builder()
+      .name("XyceOptionPackage")
+      .value(pkgName)
+      .desc(tr("Xyce option package"))
+      .visible()
+      .simulator(spicecompat::simXyce)
+      .buildNew();
+    component->Props.append(p);
+  }
   
   // Note: the description needs to be written as "Simulation name" because this is used when saving the file.
   if (eqnSimCombo)
@@ -816,7 +963,7 @@ void ComponentDialog::writeEquation()
   QString text = eqnEditor->document()->toPlainText();
   QStringList lines = text.split('\n', Qt::SkipEmptyParts);
   
-  for (const QString& line : qAsConst(lines))
+  for (const QString& line : std::as_const(lines))
   {
     QString LHS = line.section('=',0,0).trimmed();
     QString RHS = line.section('=',1).trimmed();
@@ -866,7 +1013,7 @@ void ComponentDialog::slotApplyButton()
       // Note: Order is very important here. The component expects parameters in a 
       // specific order depending on which sweep parameters are valid for the component
       // type.
-      for (auto param : sweepProperties) 
+      for (const auto &param : std::as_const(sweepProperties))
       {
         /* TODO: ***HACK*** to be fixed */
         QString temp = param;
@@ -883,7 +1030,7 @@ void ComponentDialog::slotApplyButton()
     }
 
     row = 0;
-    for (Property* property : component->Props)
+    for (Property* property : std::as_const(component->Props))
     {
       if ((property->simulators & QucsSettings.DefaultSimulator) != QucsSettings.DefaultSimulator) {
         continue;
@@ -1095,6 +1242,7 @@ QStringList ComponentDialog::getSimulationList(bool includeGeneric)
         if (c->Model == ".PZ") continue;
         if (c->Model == ".SENS") continue;
         if (c->Model == ".SENS_AC") continue;
+        if (c->Model == ".MC") continue;
         if (c->Model == ".SW" && !c->Props.at(0)->Value.toUpper().startsWith("DC") ) continue;
         sim_lst.append(c->Name);
     }
@@ -1127,7 +1275,7 @@ void ComponentDialog::slotFillFromSpice()
   // Make a copy of the componenty type and properties.
   Component tempComponent;
   tempComponent.SpiceModelcards = component->SpiceModelcards;
-  for (auto property : component->Props)
+  for (auto property : std::as_const(component->Props))
     tempComponent.Props.append(new Property(property->Name, property->Value, property->display, property->Description));
 
   // Populate the temporary component from the spice model.
@@ -1140,7 +1288,7 @@ void ComponentDialog::slotFillFromSpice()
   }
 
   // Cleanup.
-  for (auto property : tempComponent.Props)
+  for (auto property : std::as_const(tempComponent.Props))
     delete property; 
 
   delete dlg;
@@ -1210,4 +1358,12 @@ void ShellHighlighter::highlightBlock(const QString& text)
       setFormat(match.capturedStart(), match.capturedLength(), rule.format);
     }
   }
+}
+
+/// @brief Default implementation of the createDialog virtual function
+/// @details If the component does not have a custom dialog implemented, control reaches this
+/// function and a new ComponentDialog object is created
+ComponentDialog* Component::createDialog(Schematic* s)
+{
+  return new ComponentDialog(this, s);
 }

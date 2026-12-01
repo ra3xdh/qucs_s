@@ -68,7 +68,6 @@
 #include "dialogs/qucssettingsdialog.h"
 #include "dialogs/searchdialog.h"
 #include "dialogs/sweepdialog.h"
-#include "dialogs/labeldialog.h"
 #include "dialogs/matchdialog.h"
 #include "dialogs/simmessage.h"
 #include "dialogs/exportdialog.h"
@@ -147,6 +146,7 @@ QucsApp::QucsApp(bool netlist2Console) :
   // instance of small text search dialog
   SearchDia = new SearchDialog(this);
   TuningMode = false;
+  sim = nullptr;
 
   // creates a document called "untitled"
   Schematic *d = new Schematic(this, "");
@@ -647,7 +647,7 @@ bool QucsApp::populateLibTreeFromDir(const QString &LibDirPath, QList<QTreeWidge
     QDir LibDir(LibDirPath);
     QStringList LibFiles = LibDir.entryList(QStringList("*.lib"), QDir::Files, QDir::Name);
     QStringList blacklist = getBlacklistedLibraries(QucsSettings.LibDir);
-    for (const QString& ss: blacklist) { // exclude blacklisted files
+    for (const QString& ss: std::as_const(blacklist)) { // exclude blacklisted files
         LibFiles.removeAll(ss);
     }
     // create top level library items, base on the library names
@@ -767,7 +767,7 @@ int QucsApp::fillComboBox(bool setAll) {
         CompChoose->insertItem(CompChoose->count(), QObject::tr("paintings"));
     } else {
         QStringList cats = Category::getCategories();
-        for (const QString &it: cats) {
+        for (const QString &it: std::as_const(cats)) {
             CompChoose->insertItem(CompChoose->count(), it);
         }
         idx = CompChoose->findText(currentText);
@@ -843,6 +843,19 @@ void QucsApp::slotChangeSimulator(int index) {
 
     if (QucsSettings.DefaultSimulator == simu) {
       return;
+    }
+
+    // The running session reads DefaultSimulator when it finishes
+    if (spiceSimulationRunning()) {
+        // Restore before the message box: it runs a nested event loop
+        const int current = simulatorsCombobox->findData(QucsSettings.DefaultSimulator);
+        if (current >= 0) {
+            simulatorsCombobox->setCurrentIndex(current);
+        }
+        QMessageBox::warning(this, tr("Simulate schematic"),
+                             tr("A simulation is already running. Please wait "
+                                "until it has finished."));
+        return;
     }
 
     QucsSettings.DefaultSimulator = simu;
@@ -1002,7 +1015,7 @@ void QucsApp::slotSearchComponent(const QString &searchText)
 
     QStringList cats = Category::getCategories ();
     int catIdx = 0;
-    for (const QString& it : cats) {
+    for (const QString& it : std::as_const(cats)) {
       // this will go also over the "verilog-a user devices" category, if present
       //   but since modules there have no 'info' function it won't handle them
       Comps = Category::getModules(it);
@@ -1325,13 +1338,17 @@ void QucsApp::slotCMenuRename()
   QString file(QucsSettings.QucsWorkDir.filePath(filename));
   QFileInfo fileinfo(file);
 
-  if (findDoc(file)) {
-    QMessageBox::critical(this, tr("Error"),
-        tr("Cannot rename an open file!"));
+  int index=0;
+  QucsDoc* Doc = findDoc(file, &index);
+
+  if (Doc){
+    // The document is already open in the tab, so use the rename on tab feature
+    DocumentTab->startRename(index);
     return;
   }
 
-  QString suffix = fileinfo.suffix();
+  // The file is not open
+
   QString base = fileinfo.completeBaseName();
   if(base.isEmpty()) {
     base = filename;
@@ -1340,18 +1357,46 @@ void QucsApp::slotCMenuRename()
   bool ok;
   QString s = QInputDialog::getText(this, tr("Rename file"), tr("Enter new filename:"), QLineEdit::Normal, base, &ok);
 
-  if(ok && !s.isEmpty()) {
-    if (!s.endsWith(suffix)) {
-      s += QStringLiteral(".") + suffix;
-    }
-    QDir dir(QucsSettings.QucsWorkDir.path());
-    if(!dir.rename(filename, s)) {
-      QMessageBox::critical(this, tr("Error"), tr("Cannot rename file: %1").arg(filename));
-      return;
-    }
+  if (!ok || s.isEmpty())
+    return;
 
+  if (!renameFileOnDisk(file, s).isEmpty()) {
     slotUpdateTreeview();
   }
+}
+
+QString QucsApp::renameFileOnDisk(const QString &oldPath, const QString &newBase)
+{
+  QFileInfo info(oldPath);
+  QString suffix = info.suffix();
+  QString base = info.completeBaseName();
+  if (base.isEmpty())
+    base = info.fileName();
+
+         // Allow callers to pass a name that already includes the extension.
+  QString requestedBase = newBase;
+  if (!suffix.isEmpty() && requestedBase.endsWith("." + suffix)) {
+    requestedBase.chop(suffix.length() + 1);
+  }
+
+  if (requestedBase.isEmpty() || requestedBase == base)
+    return QString(); // no change / cancel
+
+  QString newName = suffix.isEmpty() ? requestedBase : requestedBase + "." + suffix;
+  QDir dir = info.dir();
+  QString newPath = dir.filePath(newName);
+
+  if (QFile::exists(newPath)) {
+    QMessageBox::critical(this, tr("Error"),
+                          tr("A file named '%1' already exists!").arg(newName));
+    return QString();
+  }
+  if (!dir.rename(info.fileName(), newName)) {
+    QMessageBox::critical(this, tr("Error"),
+                          tr("Cannot rename file: %1").arg(info.fileName()));
+    return QString();
+  }
+  return newPath;
 }
 
 void QucsApp::slotCMenuDelete()
@@ -1361,7 +1406,7 @@ void QucsApp::slotCMenuDelete()
 
          // We only want column 0 items (file names)
   QSet<QString> filesToDelete; // Use QSet to avoid duplicates
-  for (const QModelIndex &index : selected) {
+  for (const QModelIndex &index : std::as_const(selected)) {
     if (index.column() == 0 && index.parent().isValid()) {
       QString filename = index.sibling(index.row(), 0).data().toString();
       filesToDelete.insert(filename);
@@ -1823,6 +1868,13 @@ bool QucsApp::saveFile(QucsDoc *Doc)
     updatePortNumber(Doc, Result);
   }
   slotUpdateTreeview();
+
+  // Schematic check
+  if (_settings::Get().item<bool>("ValidateOnSave")){
+    QWidget *w = DocumentTab->currentWidget();
+    runSchematicChecks(w, false);
+  }
+
   return true;
 }
 
@@ -1886,7 +1938,7 @@ bool QucsApp::saveAs()
               << tr("Any File")+" (*)";
       Filter = Filters.join("");
       bool found = false;
-      for (const auto &ss: Filters) {
+      for (const auto &ss: std::as_const(Filters)) {
         if (ss.contains(file_ext)) {
           found = true;
           selfilter = ss;
@@ -2592,6 +2644,7 @@ void QucsApp::slotTune(bool checked)
         MouseReleaseAction = nullptr; //While Tune is active release is not needed. This puts Press Action back to normal select
 
         tunerDia->show();
+        tunerDia->move(this->geometry().topLeft());
     }
     else
     {
@@ -2673,6 +2726,13 @@ void QucsApp::slotSimulate(QWidget *w)
       }
   }
 
+  // Validate the schematic against that backend's known limitations before running the simulation.
+  // Schematic validation is skipped in "Tuning mode". It also needs to be enabled in the Settings panel.
+  if (!TuningMode && _settings::Get().item<bool>("EnableSchematicValidation")) {
+    if (runSchematicChecks(w, true))
+      return;
+  }
+
   if (QucsSettings.DefaultSimulator!=spicecompat::simQucsator && !isDigital) {
       slotSimulateWithSpice();
       return;
@@ -2736,6 +2796,7 @@ void QucsApp::slotSimulate(QWidget *w)
     this, SLOT(slotChangePage(QString&, QString&)));
 
   if (TuningMode == true) {
+      this->sim = sim; // store for potential abort
       connect(sim, SIGNAL(progressBarChanged(int)), tunerDia, SLOT(slotUpdateProgressBar(int)));
   } else { //It doesn't make sense to connect the slot outside the tuning mode
       sim->show();
@@ -2757,7 +2818,8 @@ void QucsApp::slotAfterSimulation(int Status, SimMessage *sim)
 
   if(Status != 0) { // errors ocurred ?
       if (TuningMode) {
-          sim->show();
+          if (!m_tunerAbortForRerun) sim->show();
+          m_tunerAbortForRerun = false;
           tunerDia->SimulationEnded();
       }
       return;
@@ -2832,6 +2894,13 @@ void QucsApp::slotAfterSimulation(int Status, SimMessage *sim)
 // ------------------------------------------------------------------------
 void QucsApp::slotDCbias()
 {
+  if (QucsSettings.DefaultSimulator != spicecompat::simQucsator &&
+      spiceSimulationRunning()) {
+    QMessageBox::warning(this, tr("Simulate schematic"),
+                         tr("A simulation is already running. Please wait "
+                            "until it has finished."));
+    return;
+  }
   getDoc()->setShowBias(0);
   slotSimulate();
 }
@@ -2939,7 +3008,7 @@ void QucsApp::slotOpenContent(const QModelIndex &idx)
     QSet<QString> openedFiles; // To avoid opening duplicates
 
      // We only want column 0 items (file names)
-    for (const QModelIndex &index : selected) {
+    for (const QModelIndex &index : std::as_const(selected)) {
       if (index.column() == 0 && index.parent().isValid()) {
         QString filename = index.sibling(index.row(), 0).data().toString();
         QString note = index.sibling(index.row(), 1).data().toString();
@@ -3669,17 +3738,65 @@ void QucsApp::slotSaveSchematicToGraphicsFile(bool diagram)
 
 void QucsApp::slotSimSettings()
 {
+    // Changing the simulator paths may change DefaultSimulator
+    if (spiceSimulationRunning()) {
+        QMessageBox::warning(this, tr("Simulate schematic"),
+                             tr("A simulation is already running. Please wait "
+                                "until it has finished."));
+        return;
+    }
     SimSettingsDialog *SetDlg = new SimSettingsDialog(this);
     SetDlg->exec();
     delete SetDlg;
     fillSimulatorsComboBox();
 }
 
+void QucsApp::slotAbortTuningSimulation()
+{
+    m_tunerAbortForRerun = true;
+    switch (QucsSettings.DefaultSimulator) {
+    case spicecompat::simQucsator:
+        if (sim) sim->AbortSim();
+        break;
+    default: // ngspice, xyce, spiceOpus
+        if (a_tunerExternSimDlg) a_tunerExternSimDlg->slotStop();
+        break;
+    }
+}
+
+bool QucsApp::spiceSimulationRunning() const {
+  return a_activeSpiceSimDlg && a_activeSpiceSimDlg->isRunning();
+}
+
+void QucsApp::slotStopSimulation() {
+  if (spiceSimulationRunning()) {
+    a_activeSpiceSimDlg->stopSimulation();
+  }
+}
+
+void QucsApp::slotUpdateSimulationControls() {
+  simulationStop->setEnabled(spiceSimulationRunning());
+}
+
 void QucsApp::slotSimulateWithSpice()
 {
+    // Only one external SPICE simulation at a time: they share work files
+    if (spiceSimulationRunning()) {
+        QMessageBox::warning(this, tr("Simulate schematic"),
+                             tr("A simulation is already running. Please wait "
+                                "until it has finished."));
+        if (TuningMode) {
+            tunerDia->SimulationEnded();
+        }
+        return;
+    }
+
     if (!isTextDocument(DocumentTab->currentWidget()))
     {
         Schematic* schematic(dynamic_cast<Schematic*>(DocumentTab->currentWidget()));
+        // Keep the active document: in tuning mode it may be a data display
+        // page, which is where the results must be shown afterwards.
+        Schematic* origin = schematic;
         if (TuningMode)
         {
             QFileInfo Info(schematic->getDocName());
@@ -3707,19 +3824,32 @@ void QucsApp::slotSimulateWithSpice()
             slotFileSaveAs();
             schematic->setShowBias(biasState);
         }
+        // Only the last session is kept. deleteLater(): the previous session
+        // may still be emitting simulated() (tuner rerun).
+        if (a_activeSpiceSimDlg && !a_activeSpiceSimDlg->isRunning()) {
+            a_activeSpiceSimDlg->deleteLater();
+        }
         ExternSimDialog *SimDlg = new ExternSimDialog(schematic, false);
+        SimDlg->setOriginDocument(origin);
+        a_activeSpiceSimDlg = SimDlg;
+        // Before the dock is shown: the session is not a window
+        messageDock->setSimulationSession(SimDlg);
         connect(SimDlg, SIGNAL(simulated(ExternSimDialog*)), this, SLOT(slotAfterSpiceSimulation(ExternSimDialog*)));
         connect(SimDlg, SIGNAL(warnings()), this, SLOT(slotShowWarnings()));
         connect(SimDlg, SIGNAL(success()), this, SLOT(slotResetWarnings()));
+        connect(SimDlg, SIGNAL(runningChanged(bool)), this, SLOT(slotUpdateSimulationControls()));
 
         if (TuningMode || schematic->getShowBias() == 0)
         {
+            a_tunerExternSimDlg = SimDlg; // store for potential abort
             SimDlg->slotStart();
         }
         else
         {
-            SimDlg->exec();
+            messageDock->showSimulationLog();
         }
+        // F2 starts the session in its constructor, before the connection
+        slotUpdateSimulationControls();
         /*disconnect(SimDlg, SIGNAL(simulated()), this, SLOT(slotAfterSpiceSimulation()));
         disconnect(SimDlg, SIGNAL(warnings()), this, SLOT(slotShowWarnings()));
         disconnect(SimDlg, SIGNAL(success()), this, SLOT(slotResetWarnings()));*/
@@ -3735,6 +3865,113 @@ void QucsApp::slotSimulateWithSpice()
                 tr("Simulation of text document is not possible!"));
     }
 }
+
+bool QucsApp::runSchematicChecks(QWidget *w, bool isPreSimulation)
+{
+  Schematic *sch = qobject_cast<Schematic*>(w);
+  if (!sch) {
+    // Nothing to check unless the document is an schematic
+    return false;
+  }
+
+  if (sch->getSymbolMode()) {
+    // There is no symbol checks; skip
+    return false;
+  }
+
+  // Get the backend simulator
+  QString backend = simulatorsCombobox->currentText().toLower();
+
+  if (isPreSimulation && TuningMode) {
+    // Skip validation in tuning mode
+    return false;
+  }
+
+  const QString settingKey = isPreSimulation ? "EnableSchematicValidation" : "ValidateOnSave";
+  if (!_settings::Get().item<bool>(settingKey))
+    return false;
+
+  a_validator.setSimulationBackend(backend);
+  a_validator.setSchematic(sch);
+  QVector<ValidationIssue> issues;
+  if (isPreSimulation) {
+    // run every check
+    issues = a_validator.validate();
+  } else {
+    // run schematic checks only
+    issues = a_validator.saveValidate();
+  }
+  if (issues.isEmpty())
+    return false;
+
+  QDialog dlg(this);
+  dlg.setWindowTitle(isPreSimulation ? tr("Issues found") : tr("Schematic issues found"));
+  QVBoxLayout *layout = new QVBoxLayout(&dlg);
+  QLabel *header = new QLabel(tr("The schematic contains %1 issue(s)").arg(issues.size()), &dlg);
+  header->setWordWrap(true);
+  layout->addWidget(header);
+
+  QTextEdit *textArea = new QTextEdit(&dlg);
+  textArea->setReadOnly(true);
+  QString html;
+  for (int i = 0; i < issues.size(); ++i) {
+    const ValidationIssue &issue = issues[i];
+    // Severity formatting
+    QColor severityColor;
+    QString severity;
+    switch (issue.severity){
+    case 1: // Critical
+      severityColor = Qt::red;
+      severity = QString("Critical");
+      break;
+    case 2: // Warning
+      severityColor = Qt::darkYellow;
+      severity = QString("Warning");
+      break;
+    case 3: // Minor
+      severityColor = Qt::blue;
+      severity = QString("Minor");
+      break;
+    }
+    html += QString("<p><b>%1 #%2 - %3 [<span style='color:%4'>%5</span>]</b>"
+                    "<br><i>%6</i><br><b>Suggested fix</b>: %7</p>")
+                .arg(tr("Issue"))
+                .arg(i + 1)
+                .arg(issue.title.toHtmlEscaped(), severityColor.name(),
+                     severity, issue.message.toHtmlEscaped(),
+                     issue.suggestedFix.toHtmlEscaped());
+  }
+  textArea->setHtml(html);
+  layout->addWidget(textArea);
+
+  QDialogButtonBox *buttons = new QDialogButtonBox(&dlg);
+  if (isPreSimulation) {
+    // Go back to the schematic and fix the issues
+    QPushButton *fixButton = buttons->addButton(tr("Ok"), QDialogButtonBox::AcceptRole);
+    fixButton->setToolTip(tr("Go back to the schematic and fix the issues"));
+    connect(fixButton, &QPushButton::clicked, &dlg, &QDialog::reject);
+
+    // Simulate anyway
+    QPushButton *proceedButton = buttons->addButton(tr("Simulate Anyway"), QDialogButtonBox::RejectRole);
+    proceedButton->setToolTip(tr("Run the simulation"));
+    connect(proceedButton, &QPushButton::clicked, &dlg, &QDialog::accept);
+  } else {
+    // The file is saved
+    QPushButton *okButton = buttons->addButton(tr("OK"), QDialogButtonBox::AcceptRole);
+    connect(okButton, &QPushButton::clicked, &dlg, &QDialog::accept);
+  }
+  layout->addWidget(buttons);
+
+  dlg.resize(480, 280);
+  int result = dlg.exec();
+
+  if (!isPreSimulation) {
+    return false;
+  }
+
+  return result != QDialog::Accepted; // true = block simulation
+}
+
 
 void QucsApp::slotSaveNetlist()
 {
@@ -3824,16 +4061,22 @@ void QucsApp::slotSaveCdlNetlist()
 
 void QucsApp::slotAfterSpiceSimulation(ExternSimDialog *SimDlg)
 {
-    Schematic *sch = (Schematic*)DocumentTab->currentWidget();
+    // May be null if the origin document was closed during the simulation
+    Schematic* sch = SimDlg->originDocument();
     disconnect(SimDlg,SIGNAL(simulated(ExternSimDialog *)),
                this,SLOT(slotAfterSpiceSimulation(ExternSimDialog *)));
     disconnect(SimDlg,SIGNAL(warnings()),this,SLOT(slotShowWarnings()));
     disconnect(SimDlg,SIGNAL(success()),this,SLOT(slotResetWarnings()));
     if (TuningMode && SimDlg->hasError()) {
-        SimDlg->show();
+        if (!m_tunerAbortForRerun) {
+            messageDock->showSimulationLog();
+        }
+        m_tunerAbortForRerun = false;
+        a_tunerExternSimDlg = nullptr;
+        tunerDia->SimulationEnded();
         return;
     }
-    if (SimDlg->wasSimulated()) {
+    if (sch != nullptr && SimDlg->wasSimulated()) {
         if(sch->getSimOpenDpl()) {
             if (sch->getShowBias() < 1) {
                 if (!TuningMode) {
@@ -3851,17 +4094,20 @@ void QucsApp::slotAfterSpiceSimulation(ExternSimDialog *SimDlg)
         }
     }
 
-    sch->reloadGraphs();
-    sch->viewport()->update();
-    if(sch->getSimRunScript()) {
-      // run script
-      octave->startOctave();
-      octave->runOctaveScript(sch->getScript());
+    if (sch != nullptr) {
+        sch->reloadGraphs();
+        sch->viewport()->update();
+        if (sch->getSimRunScript()) {
+          // run script
+          octave->startOctave();
+          octave->runOctaveScript(sch->getScript());
+        }
     }
     if (TuningMode) {
+        m_tunerAbortForRerun = false;
+        a_tunerExternSimDlg = nullptr;
         tunerDia->SimulationEnded();
     }
-    if (sch->getShowBias()>0 || QucsMain->TuningMode) SimDlg->close();
 
     // Run post-simulation system commands
     runPostSimCommands(sch);
@@ -4007,6 +4253,8 @@ void QucsApp::runPostSimCommands(Schematic* sch)
     QString console = c->Props.count() > 1 ? c->Props.at(1)->Value.trimmed() : "no";
     // Keep the terminal open after execution
     QString hold    = c->Props.count() > 2 ? c->Props.at(2)->Value.trimmed() : "no";
+    // Terminal emulator
+    QString terminal = c->Props.count() > 3 ? c->Props.at(3)->Value.trimmed() : "";
     if (cmd.isEmpty()) {
       continue;
     }
@@ -4018,7 +4266,7 @@ void QucsApp::runPostSimCommands(Schematic* sch)
     // Join multi-line commands into a single shell statement, skipping comments and blank lines
     QStringList lines = cmd.split('\n', Qt::SkipEmptyParts);
     QStringList filteredLines;
-    for (const QString& line : qAsConst(lines)) {
+    for (const QString& line : std::as_const(lines)) {
       QString trimmed = line.trimmed();
       if (trimmed.isEmpty() || trimmed.startsWith('#'))
         continue;
@@ -4045,9 +4293,14 @@ void QucsApp::runPostSimCommands(Schematic* sch)
             QProcess::startDetached("osascript", {"-e", script});
       #else
       // Linux: try common terminal emulators in order of preference
-      QStringList terms = {"konsole", "gnome-terminal", "xfce4-terminal", "lxterminal", "xterm"};
+      QStringList terms;
+      if (!terminal.isEmpty()){
+        terms.append(terminal);
+      } else {
+        terms = {"konsole", "gnome-terminal", "xfce4-terminal", "lxterminal", "xterm", "qterminal", "ptyxis"};
+      }
       bool launched = false;
-      for (const QString& term : terms) {
+      for (const QString& term : std::as_const(terms)) {
         QString exe = QStandardPaths::findExecutable(term);
         if (exe.isEmpty()) {
           continue;
@@ -4068,9 +4321,17 @@ void QucsApp::runPostSimCommands(Schematic* sch)
         }
       }
       if (!launched) {
-        QMessageBox::warning(nullptr, tr("System Command"),
-                             tr("Could not find a terminal emulator. Tried: xterm, konsole, gnome-terminal.\n"
-                                "Install one or run without console mode."));
+        if (!terminal.isEmpty()){
+          // User-defined terminal emulator. If it reaches this point, it didn't work
+          QMessageBox::warning(nullptr, tr("System Command"),
+                               tr("Could not launch the specified terminal emulator '%1'.\n"
+                                  "Check the 'terminal' property or leave it empty for auto-detection.").arg(terminal));
+        } else {
+          // Mo terminal specified
+          QMessageBox::warning(nullptr, tr("System Command"),
+                               tr("Could not find a terminal emulator. Tried: xterm, konsole, gnome-terminal, qterminal.\n"
+                                  "Install one or run without console mode."));
+        }
       }
 #endif
     } else {
@@ -4081,6 +4342,40 @@ void QucsApp::runPostSimCommands(Schematic* sch)
 #endif
     }
   }
+}
+
+bool QucsApp::renameDocumentTab(int index, const QString &newBase)
+{
+  QucsDoc *Doc = getDoc(index);
+  if (!Doc) return false;
+
+  // Check if the document has unsaved changes
+  if (Doc->getDocChanged()) {
+    QMessageBox::StandardButton answer = QMessageBox::warning(this, tr("Renaming Qucs-S document"),
+                         tr("The document contains unsaved changes!\n") +
+                             tr("Do you want to save and rename?"), QMessageBox::Yes | QMessageBox::No, QMessageBox::Yes);
+
+    if (answer != QMessageBox::Yes){
+      // The user doesn't want to save and rename -> Cancel
+      return false;
+    }
+
+    // Save the document.
+    Doc->save();
+  }
+
+  QString newPath = renameFileOnDisk(Doc->getDocName(), newBase);
+  if (newPath.isEmpty())
+    return false;
+
+  Doc->setName(newPath);
+  DocumentTab->setTabText(index, misc::properFileName(newPath));
+  DocumentTab->setTabToolTip(index, newPath);
+  if (index == DocumentTab->currentIndex())
+    slotChangeView();
+  slotUpdateTreeview();
+  updateRecentFilesList(newPath);
+  return true;
 }
 
 QVariant QucsFileSystemModel::data( const QModelIndex& index, int role ) const
@@ -4142,6 +4437,7 @@ ContextMenuTabWidget::ContextMenuTabWidget(QucsApp *parent) : QTabWidget(parent)
   App = parent;
   setContextMenuPolicy(Qt::CustomContextMenu);
   connect(this, SIGNAL(customContextMenuRequested(const QPoint&)), this, SLOT(showContextMenu(const QPoint&)));
+  connect(tabBar(), SIGNAL(tabBarDoubleClicked(int)), this, SLOT(startRename(int)));
 }
 
 void ContextMenuTabWidget::showContextMenu(const QPoint& point)
@@ -4171,6 +4467,8 @@ void ContextMenuTabWidget::showContextMenu(const QPoint& point)
     menu.addSeparator();
     APPEND_MENU(ActionCxMenuCopyPath, slotCxMenuCopyPath, "Copy full path")
     APPEND_MENU(ActionCxMenuOpenFolder, slotCxMenuOpenFolder, "Open containing folder")
+    APPEND_MENU(ActionCxMenuRename, slotCxMenuRename, "Rename")
+
 #undef APPEND_MENU
 
     menu.exec(tabBar()->mapToGlobal(point));
@@ -4225,4 +4523,73 @@ void ContextMenuTabWidget::slotCxMenuOpenFolder()
     QFileInfo Info(dName);
     QDesktopServices::openUrl(QUrl::fromLocalFile(Info.canonicalPath()));
   }
+}
+
+
+void ContextMenuTabWidget::startRename(int index)
+{
+  if (index < 0) return;
+
+  QucsDoc *Doc = App->getDoc(index);
+  if (!Doc || Doc->getDocName().isEmpty()) {
+    QMessageBox::information(this, tr("Info"),
+                             tr("Please save the document first before renaming it."));
+    return;
+  }
+
+  editIndex = index;
+
+  if (!tabEditor) {
+    tabEditor = new QLineEdit(tabBar());
+    tabEditor->setFrame(false);
+    connect(tabEditor, SIGNAL(editingFinished()), this, SLOT(commitRename()));
+    tabEditor->installEventFilter(this);
+  }
+
+  QFileInfo info(Doc->getDocName());
+  tabEditor->setGeometry(tabBar()->tabRect(index).adjusted(2, 2, -2, -2));
+  tabEditor->setText(info.completeBaseName());  // edit the base name only
+  tabEditor->show();
+  tabEditor->raise();
+  tabEditor->selectAll();
+  tabEditor->setFocus();
+}
+
+void ContextMenuTabWidget::commitRename()
+{
+  if (!tabEditor || editIndex < 0) return;
+
+  int idx = editIndex;
+  editIndex = -1;                 // guard against re-entrancy from hide()->focusOut
+  QString newBase = tabEditor->text();
+  tabEditor->hide();
+
+  App->renameDocumentTab(idx, newBase);   // does the actual file/Doc rename
+}
+
+void ContextMenuTabWidget::cancelRename()
+{
+  editIndex = -1;
+  if (tabEditor) tabEditor->hide();
+}
+
+bool ContextMenuTabWidget::eventFilter(QObject *obj, QEvent *ev)
+{
+  if (obj == tabEditor && (ev->type() == QEvent::KeyPress || ev->type() == QEvent::ShortcutOverride)) {
+    QKeyEvent *ke = static_cast<QKeyEvent*>(ev);
+    if (ke->key() == Qt::Key_Escape) {
+      if (ev->type() == QEvent::ShortcutOverride) {
+          ev->accept();
+          return true;
+      }
+      cancelRename();
+      return true;
+    }
+  }
+  return QTabWidget::eventFilter(obj, ev);
+}
+
+void ContextMenuTabWidget::slotCxMenuRename()
+{
+  startRename(contextTabIndex);
 }

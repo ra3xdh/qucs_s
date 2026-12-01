@@ -23,9 +23,12 @@
 #include <QFileSystemModel>
 #include <QHash>
 #include <QMainWindow>
+#include <QPointer>
 #include <QSortFilterProxyModel>
 #include <QStack>
 #include <QString>
+
+#include "schematicvalidator.h"  // Schematic validation before simulation
 
 #ifdef HAVE_CONFIG_H
 #include "config.h"
@@ -103,6 +106,15 @@ public:
   bool closeAllLeft(int);
   bool closeAllRight(int);
   bool gotoPage(const QString &, bool reloadPage = false); // to load a document
+
+
+  /// @brief Renames the document displayed in the tab at @p index.
+  /// @param index   Index of the tab whose document should be renamed.
+  /// @param newBase New base filename (without extension).
+  /// @return true on success, false if skipped or failed.
+  bool renameDocumentTab(int index, const QString &newBase);
+
+
   QucsDoc *getDoc(int No = -1);
   QucsDoc *findDoc(QString, int *Pos = 0);
   QString fileType(const QString &);
@@ -116,6 +128,10 @@ public:
   SearchDialog *SearchDia; // global in order to keep values
   TunerDialog *tunerDia;   // global in order to keep values
   SimMessage *sim;         // global in order to keep values
+  QPointer<ExternSimDialog> a_tunerExternSimDlg;
+  bool m_tunerAbortForRerun = false;
+
+  SchematicValidator a_validator; // Schematic validation
 
   // current mouse methods
   void (MouseActions::*MouseMoveAction)(Schematic *, QMouseEvent *);
@@ -192,6 +208,15 @@ public slots:
 
   void slotSimulate(QWidget *w = nullptr);
   void slotSimulateWithSpice();
+
+  /// @brief Validate the schematic before simulation.
+  /// @param w Schematic object
+  /// @param isPresimulation Flag to indicate if the "Simulate anyway" button must be added
+  /// @return 'True' No issues detected.
+  ///         'False' There are issues to solve before simulation
+  bool runSchematicChecks(QWidget *w, bool isPreSimulation);
+
+  void slotAbortTuningSimulation();
   void slotTune(bool checked);
 
 private slots:
@@ -217,6 +242,8 @@ private slots:
   void slotSaveCdlNetlist();
   void slotCdlSettings();
   void slotAfterSpiceSimulation(ExternSimDialog *SimDlg);
+  void slotStopSimulation();
+  void slotUpdateSimulationControls();
   void slotBuildVAModule();
   /*void slotBuildXSPICEIfs(int mode = 0);
   void slotEDDtoIFS();
@@ -275,7 +302,7 @@ public:
       *projClose, *applSettings, *refreshSchPath, *editCut, *editCopy, *magAll,
       *magSel, *magOne, *magMinus, *filePrintFit, *tune, *symEdit, *intoH,
       *popH, *simulate, *save_netlist, *dpl_sch, *undo, *redo, *dcbias,
-      *saveCdlNetlist, *cdlSettings;
+      *saveCdlNetlist, *cdlSettings, *simulationStop;
 
   // Navigate tabs
   QAction *TabFirstAction;    /// Action for raising the first document tab
@@ -321,7 +348,6 @@ private:
   void printCurrentDocument(bool);
   bool saveFile(QucsDoc *Doc = 0);
   bool saveAs();
-  void openProject(const QString &);
   bool deleteProject(const QString &);
   void updatePortNumber(QucsDoc *, int);
   int fillComboBox(bool);
@@ -331,6 +357,15 @@ private:
   void changeSchematicSymbolMode(Schematic *);
   static bool recurRemove(const QString &);
   void closeFile(int);
+
+  /// @brief Rename a file
+  /// @param oldPath Full path to the existing file to be renamed.
+  /// @param newBase Desired new base name (with or without extension).
+  /// @return The new full file path on success, or an empty QString if
+  /// the rename was a no-op, cancelled, or failed.
+  /// @details The file extension is preserved. This is called from QucsApp::renameDocumentTab
+  /// and QucsApp::slotCMenuRename
+  QString renameFileOnDisk(const QString &oldPath, const QString &newBase);
 
   void updateRecentFilesList(QString s);
   void updateRecentProjectsList(QString pathToProj);
@@ -344,6 +379,7 @@ private:
   QWidget *getSchematicWidget(QucsDoc *Doc);
 
 public:
+  void openProject(const QString &);
   void readProjects();
   void
   updatePathList(void); // update the list of paths, pruning non-existing paths
@@ -421,7 +457,8 @@ public:
   QAction *insWire, *insLabel, *insGround, *insPort, *insEquation, *magPlus,
       *editRotate, *editMirror, *editMirrorY, *editPaste, *select, *editStretch,
       *editMove, *editActivate, *wire, *editDelete, *setMarker,
-      *setDiagramLimits, *resetDiagramLimits, *showGrid, *onGrid, *moveText,
+      *setDiagramLimits, *resetDiagramLimits, *showGrid, *showNetNames, *onGrid,
+      *moveText,
       *helpIndex, *helpGetStart, *callEditor, *callFilter, *callLine,
       *callActiveFilter, *showMsg, *showNet, *alignTop, *alignBottom,
       *alignLeft, *alignRight, *distrHor, *distrVert, *selectAll, *callMatch,
@@ -459,6 +496,7 @@ public slots:
   void slotSetDiagramLimits(bool);
   void slotResetDiagramLimits();
   void slotShowGrid();     // turn the grid on or off
+  void slotShowNetNames(bool); // show/hide netlist node names over the schematic
   void slotOnGrid(bool);   // set selected elements on grid
   void slotMoveText(bool); // move property text of components
   void slotZoomIn(bool);
@@ -545,6 +583,12 @@ private:
   ///       @c slotAfterSpiceSimulation(), covering all simulation backends.
   void runPostSimCommands(Schematic* sch);
 
+  /// @brief Returns true while an external SPICE simulation is running.
+  bool spiceSimulationRunning() const;
+
+  // Last external SPICE simulation session (may still be running)
+  QPointer<ExternSimDialog> a_activeSpiceSimDlg;
+
   QString lastExportFilename;
 };
 
@@ -581,10 +625,37 @@ public:
 public slots:
   void showContextMenu(const QPoint &point);
 
+  /// @brief Begins inline editing of the tab label at @p index.
+  /// @details This needs to be public in order to rename open files from the project panel
+  /// @see commitRename() cancelRename
+  void startRename(int index);
+
+protected:
+  bool eventFilter(QObject *obj, QEvent *ev) override;
+
 private:
   int contextTabIndex; // index of tab where context menu was opened
   QucsApp *App;        // the main application - parent widget
+
+  /// @brief Variables for renaming the tab
+  /// @{
+  QLineEdit *tabEditor = nullptr; ///< Inline editor overlaid on a tab during rename.
+  int editIndex = -1;             ///< Index of the tab currently being renamed.
+  /// @}
+
 private slots:
+  /// @brief Variables and functions for renaming the tab
+  /// @{
+  /// @brief Slot for the tab context menu's "Rename" entry.
+  void slotCxMenuRename();
+
+  /// @brief Commits the in-place tab rename currently in progress.
+  void commitRename();
+
+  /// @brief Aborts the in-place tab rename currently in progress.
+  void cancelRename();
+  /// @}
+
   void slotCxMenuClose();
   void slotCxMenuCloseOthers();
   void slotCxMenuCloseAll();

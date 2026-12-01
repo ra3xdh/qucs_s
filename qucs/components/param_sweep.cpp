@@ -92,8 +92,8 @@ QString Param_Sweep::getNgspiceBeforeSim(QString sim, int lvl)
 
     s = "option interp\n";
     s += QStringLiteral("let number_%1 = 0\n").arg(step_var);
-    if (lvl==0) s += QStringLiteral("echo \"STEP %1.%2\" > spice4qucs.%3.cir.res\n").arg(sim).arg(step_var).arg(sim);
-    else s += QStringLiteral("echo \"STEP %1.%2\" > spice4qucs.%3.cir.res%4\n").arg(sim).arg(step_var).arg(sim).arg(lvl);
+    if (lvl==0) s += QStringLiteral("echo \"STEP %1.%2\" > spice4qucs.%3.cir.res\n").arg(sim, step_var, sim);
+    else s += QStringLiteral("echo \"STEP %1.%2\" > spice4qucs.%3.cir.res%4\n").arg(sim, step_var, sim).arg(lvl);
 
     s += QStringLiteral("foreach  %1_act ").arg(step_var);
 
@@ -151,13 +151,13 @@ QString Param_Sweep::getNgspiceBeforeSim(QString sim, int lvl)
         if (step_var == "temp" || step_var == "temper") temper_sweep = true;
 
         if (temper_sweep) { // Sweep temperature
-          s += QStringLiteral("option temp = $%1_act%2").arg(step_var).arg(nline_char);
+          s += QStringLiteral("option temp = $%1_act%2").arg(step_var, nline_char);
         } else if (compfound) { // Sweep device
-          s += QStringLiteral("alter %1 = $%2_act%3").arg(par).arg(step_var).arg(nline_char);
+          s += QStringLiteral("alter %1 = $%2_act%3").arg(par, step_var, nline_char);
         } else if (par.startsWith("@")) { // Sweep model
-          s += QStringLiteral("altermod %1 = $%2_act%3").arg(par).arg(step_var).arg(nline_char);
+          s += QStringLiteral("altermod %1 = $%2_act%3").arg(par, step_var, nline_char);
         } else { // Sweep .PARAM variable
-          s += QStringLiteral("alterparam %1 = $%2_act%3reset%3").arg(par).arg(step_var).arg(nline_char);
+          s += QStringLiteral("alterparam %1 = $%2_act%3reset%3").arg(par, step_var, nline_char);
         }
     }
     return s;
@@ -175,8 +175,8 @@ QString Param_Sweep::getNgspiceAfterSim(QString sim, int lvl)
 
     s = "set appendwrite\n";
 
-    if (lvl==0) s += QStringLiteral("echo \"$&number_%1  $%2_act\" >> spice4qucs.%3.cir.res\n").arg(par).arg(par).arg(sim);
-    else s += QStringLiteral("echo \"$&number_%1\" $%1_act >> spice4qucs.%2.cir.res%3\n").arg(par).arg(sim).arg(lvl);
+    if (lvl==0) s += QStringLiteral("echo \"$&number_%1  $%2_act\" >> spice4qucs.%3.cir.res\n").arg(par, par, sim);
+    else s += QStringLiteral("echo \"$&number_%1\" $%1_act >> spice4qucs.%2.cir.res%3\n").arg(par, sim).arg(lvl);
     s += QStringLiteral("let number_%1 = number_%1 + 1\n").arg(par);
 
     s += "end\n";
@@ -194,7 +194,7 @@ QString Param_Sweep::getCounterVar()
 
 QString Param_Sweep::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompat::SPICEDefault */)
 {
-    double start,stop,step,fac,points;
+    double start=0,stop=0,step=0,fac,points;
     QString unit;
     QString s;
 
@@ -204,7 +204,7 @@ QString Param_Sweep::spice_netlist(spicecompat::SpiceDialect dialect /* = spicec
             QString list = getProperty("Values")->Value;
             list.remove('[').remove(']');
             list = list.split(';').join(" ");
-            s = QStringLiteral(".STEP %1 LIST %2\n").arg(var).arg(list);
+            s = QStringLiteral(".STEP %1 LIST %2\n").arg(var, list);
             return s.toLower();
         }
     }
@@ -231,3 +231,59 @@ QString Param_Sweep::spice_netlist(spicecompat::SpiceDialect dialect /* = spicec
     return s.toLower();
 }
 
+
+// In linear and log sweeps, check if Start/Stop values have "dBm" units.
+// QucsatorRF converts dBm to watts before passing values to the equation
+// evaluator, so a linear dBm sweep becomes linear in watts, so the linear
+// sweep in dBm is list.
+// This function was introduced after the qucsator's AC Power source was replaced
+// by a AC Voltage source + a Z0 resistor in PR #1669 (to match Xyce and ngspice behaviour
+// and fix problems with TR and HB simulations)
+QString Param_Sweep::netlist()
+{
+  const QString type  = getProperty("Type")->Value;
+  const QString param = getProperty("Param")->Value;
+
+  if (type == "lin" || type == "log") {
+    QString startUnit, stopUnit, pointsUnit;
+    double start, stop, points, fac;
+
+    misc::str2num(getProperty("Start")->Value,  start,  startUnit,  fac);
+    start *= fac;
+    misc::str2num(getProperty("Stop")->Value,   stop,   stopUnit,   fac);
+    stop *= fac;
+    misc::str2num(getProperty("Points")->Value, points, pointsUnit, fac);
+    points *= fac;
+
+    // Detect dBm units
+    if (startUnit.trimmed().toLower() == "dbm" ||
+        stopUnit.trimmed().toLower()  == "dbm") {
+
+      // Convert each dBm point to watts: P_W = 10^(P_dBm/10) / 1000
+      QStringList wattsValues;
+      const double step = (stop - start) / (points - 1);
+      for (int i = 0; i < (int)points; ++i) {
+        double p_dbm = start + i * step;
+        double p_w   = std::pow(10.0, p_dbm / 10.0) / 1000.0;
+        wattsValues << QString::number(p_w, 'g', 12);
+      }
+
+      // Emit as a precorrected list in Watts that map a linear sweep in dBm
+      return QStringLiteral(".SW:%1 Sim=\"%2\" Type=\"list\" Param=\"%3\" Values=\"[%4]\"\n")
+          .arg(Name,
+               getProperty("Sim")->Value,
+               param,
+               wattsValues.join(";"));
+    }
+  }
+
+  // Default behavior: keep the sweep as-is for non-dBm sweeps
+  QString s = Model + ":" + Name;
+  for (Property *p : std::as_const(Props)) {
+    if (p->Name == "Symbol") {
+      continue;
+    }
+    s += " " + p->Name + "=\"" + p->Value + "\"";
+  }
+  return s + '\n';
+}

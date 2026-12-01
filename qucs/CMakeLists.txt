@@ -149,6 +149,7 @@ SET(QUCS_SRCS
   imagewriter.cpp printerwriter.cpp projectView.cpp
   symbolwidget.cpp wire_planner.cpp
   qucsshortcutmanager.cpp
+  schematicvalidator.cpp
 )
 
 SET(QUCS_HDRS
@@ -166,6 +167,7 @@ octave_window.h
 qucs.h
 qucsdoc.h
 qucsshortcutmanager.h
+schematicvalidator.h
 schematic.h
 settings.h
 syntax.h
@@ -340,9 +342,9 @@ INSTALL( FILES ${QUCS_NAME}.1 DESTINATION share/man/man1 )
 
 # Install wrapper scripts
 IF(WIN32)
-  SET(SCRIPTS qucs_run_hdl.bat qucs_run_verilog.bat qucs_mkdigilib.bat)
+  SET(SCRIPTS qucs_mkdigilib.bat)
 ELSE()
-  SET(SCRIPTS qucs_run_hdl qucs_run_verilog qucs_mkdigilib)
+  SET(SCRIPTS qucs_mkdigilib)
 ENDIF()
 INSTALL( FILES ${SCRIPTS} PERMISSIONS OWNER_EXECUTE OWNER_WRITE OWNER_READ
     GROUP_EXECUTE GROUP_READ WORLD_EXECUTE WORLD_READ DESTINATION bin/ )
