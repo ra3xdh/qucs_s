@@ -38,6 +38,7 @@
 // For Xyce Options
 #include "spicecomponents/sp_options.h"
 
+#include <QStyledItemDelegate>
 #include <cmath>
 
 #define L(TEXT) QStringLiteral(TEXT) 
@@ -71,6 +72,25 @@ double str2num(const QString& string)
   misc::str2num(string, number, unit, factor);
   return number * factor;
 }
+
+// -------------------------------------------------------------------------
+// Delegate for the property value column. Text cells there always have a
+// persistent QLineEdit editor on top, so the view must not paint the item
+// text underneath it. Otherwise, with styles that draw the line edit with a
+// translucent background (e.g. the "windows11" style in dark mode), both
+// texts show through and the value looks doubled.
+class PropertyValueDelegate : public QStyledItemDelegate
+{
+public:
+  using QStyledItemDelegate::QStyledItemDelegate;
+
+protected:
+  void initStyleOption(QStyleOptionViewItem* option, const QModelIndex& index) const override
+  {
+    QStyledItemDelegate::initStyleOption(option, index);
+    option->text.clear();
+  }
+};
 
 // -------------------------------------------------------------------------
 // Table cell widget to hold both text and a button that allows editing
@@ -631,6 +651,7 @@ ComponentDialog::ComponentDialog(Component* schematicComponent, Schematic* schem
     propertyTable->setColumnWidth(1, 150);
     propertyTable->setColumnWidth(2, 50);
     propertyTable->setSelectionMode(QAbstractItemView::SingleSelection);
+    propertyTable->setItemDelegateForColumn(1, new PropertyValueDelegate(propertyTable));
     propertyTableLayout->addWidget(propertyTable, 2);
 
     updatePropertyTable(component);
