@@ -82,6 +82,17 @@ else()
 	message("RxCalc submodule not found. Please update submodules")
 endif()
 
+if(EXISTS ${CMAKE_SOURCE_DIR}/RFdudeSmithChartV2/CMakeLists.txt)
+    # Skip RFdude Smith Chart if Qt version is lower than 6.5
+    if(QT_VERSION VERSION_GREATER_EQUAL "6.5")
+        add_subdirectory(RFdudeSmithChartV2)
+    else()
+        message(WARNING "Qt ${QT_VERSION} < 6.5: skipping RFdude Smith chart")
+    endif()
+else()
+	message("Smith Chart submodule not found. Please update submodules")
+endif()
+
 
 IF (UPDATE_TRANSLATIONS)
   file(GLOB_RECURSE FILES_TO_TRANSLATE "*.cpp" "*.h" "*.ui")
