@@ -50,8 +50,6 @@ private:
     QPointF m_position; // Local coordinates relative to (cx, cy)
     QSizeF m_size;
 
-    // strip simulator prefix from variable name
-    static QString cleanVarName(const QString& varName);
 };
 
 #endif

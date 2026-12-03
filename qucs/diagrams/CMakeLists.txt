@@ -38,3 +38,9 @@ markerdialog.h
 qt6_wrap_cpp( DIAGRAMS_MOC_SRCS ${DIAGRAMS_MOC_HDRS} )
 
 ADD_LIBRARY(diagrams STATIC ${DIAGRAMS_HDRS} ${DIAGRAMS_SRCS} ${DIAGRAMS_MOC_SRCS})
+
+add_test(NAME SweepCurveColors
+  COMMAND ${CMAKE_COMMAND}
+    "-DQUCS=$<TARGET_FILE:${QUCS_NAME}>"
+    "-DTEST_DIR=${CMAKE_CURRENT_BINARY_DIR}/sweep-curve-colors"
+    -P "${CMAKE_CURRENT_SOURCE_DIR}/test_sweep_colors.cmake")
