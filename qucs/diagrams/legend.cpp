@@ -15,15 +15,60 @@ Legend::Legend()
 {
 }
 
-QString Legend::cleanVarName(const QString& varName)
-{
-    QString name = varName;
-    int slashPos = name.indexOf('/');
-    if (slashPos >= 0) {
-        name = name.mid(slashPos + 1);
-    }
-    return name;
+static QString cleanVarName(const QString& varName) {
+  QString name = varName;
+  int slashPos = name.indexOf('/');
+  if (slashPos >= 0) {
+    name = name.mid(slashPos + 1);
+  }
+  return name;
 }
+
+namespace {
+struct LegendEntry {
+  const Graph* graph;
+  QString name;
+  QColor color;
+};
+
+QList<LegendEntry> legendEntries(const QList<Graph*>& graphs) {
+  QList<LegendEntry> entries;
+  for (const Graph* graph : graphs) {
+    if (!graph || graph->Var.isEmpty()) {
+      continue;
+    }
+    const QString name = cleanVarName(graph->Var);
+    if (graph->colorMode != Graph::ColorMode::Sweep || graph->countY < 2) {
+      entries.append({graph, name, graph->Color});
+      continue;
+    }
+
+    // Keep the legend inside a reasonable height even for very large sweeps.
+    constexpr int maxSamples = 7;
+    const int samples        = std::min(maxSamples, graph->countY);
+    for (int i = 0; i < samples; ++i) {
+      const int branch =
+          static_cast<qint64>(i) * (graph->countY - 1) / (samples - 1);
+      int index = branch;
+      QStringList values;
+      for (unsigned dim = 1; dim < graph->numAxes(); ++dim) {
+        const DataX* axis = graph->axis(dim);
+        if (axis->count > 0 && axis->Points) {
+          values << axis->Var + " = " +
+                        QString::number(axis->Points[index % axis->count]);
+          index /= axis->count;
+        }
+      }
+      QString label = name + " (" + values.join(", ") + ")";
+      if (i == 0 && graph->countY > samples) {
+        label += QObject::tr(" [%1 curves]").arg(graph->countY);
+      }
+      entries.append({graph, label, graph->sweepColor(branch)});
+    }
+  }
+  return entries;
+}
+} // namespace
 
 void Legend::calculateSize(const QList<Graph*>& graphs)
 {
@@ -35,16 +80,14 @@ void Legend::calculateSize(const QList<Graph*>& graphs)
     
     int maxTextWidth = 0;
     int count = 0;
-    
-    for (Graph* g : graphs) {
-        if (!g || g->Var.isEmpty()) continue;
-        
-        QString name = cleanVarName(g->Var);
-        int w = metrics.boundingRect(name).width();
-        if (w > maxTextWidth) maxTextWidth = w;
-        count++;
+
+    for (const auto& entry : legendEntries(graphs)) {
+      int w = metrics.boundingRect(entry.name).width();
+      if (w > maxTextWidth)
+        maxTextWidth = w;
+      count++;
     }
-    
+
     if (count == 0) {
         m_size = QSizeF(0, 0);
         return;
@@ -97,13 +140,11 @@ void Legend::paint(QPainter* painter, const QList<Graph*>& graphs)
     int sampleGap = 8;
     
     int y = int(m_position.y()) + padding;
-    
-    for (Graph* g : graphs) {
-        if (!g || g->Var.isEmpty()) continue;
-        
-        QString name = cleanVarName(g->Var);
 
-        QPen pen(g->Color, g->Thick > 0 ? g->Thick : 1, Qt::SolidLine);
+    for (const auto& entry : legendEntries(graphs)) {
+        const Graph* g = entry.graph;
+        const QString& name = entry.name;
+        QPen pen(entry.color, g->Thick > 0 ? g->Thick : 1, Qt::SolidLine);
 
         if (g->Style == GRAPHSTYLE_DASH) {
             pen.setDashPattern({10.0, 6.0});
