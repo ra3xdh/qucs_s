@@ -169,7 +169,7 @@ DiagramDialog::DiagramDialog(Diagram *d, QWidget *parent, Graph *currentGraph)
   precisionSpin = 0;
   precisionLabel = 0;
   ColorButt = 0;
-  GradientCheck = 0;
+  colorModeBox   = 0;
   hideInvisible = 0;
   rotationX = rotationY = rotationZ = 0;
 
@@ -241,10 +241,16 @@ DiagramDialog::DiagramDialog(Diagram *d, QWidget *parent, Graph *currentGraph)
     ColorButt->setEnabled(false);
     connect(ColorButt, &QPushButton::clicked, this, &DiagramDialog::slotSetColor);
 
-    GradientCheck = new QCheckBox(tr("Gradient"));
-    ColorGroupLayout->addWidget(GradientCheck);
-    GradientCheck->setEnabled(false);
-    connect(GradientCheck, &QCheckBox::stateChanged, this, &DiagramDialog::slotToggleGradient);
+    colorModeBox = new QComboBox;
+    colorModeBox->addItems({tr("Solid color"), tr("Gradient along curve")});
+    if (Diag->supportsSweepColors()) {
+      colorModeBox->addItem(tr("Color by sweep curve"));
+      colorModeBox->setToolTip(tr("Sweep curves are colored from blue (first) to red (last)."));
+    }
+    ColorGroupLayout->addWidget(colorModeBox);
+    colorModeBox->setEnabled(false);
+    connect(colorModeBox, &QComboBox::currentIndexChanged, this,
+            &DiagramDialog::slotSetColorMode);
 
     Box2Layout->setStretchFactor(new QWidget(Box2),
                                  5); // stretchable placeholder
@@ -1209,11 +1215,11 @@ void DiagramDialog::slotTakeVar(QTableWidgetItem *Item) {
     Label3->setEnabled(true);
 
     // Gradient
-    g->GradientEnabled = GradientCheck->isChecked();
-    ColorButt->setEnabled(!g->GradientEnabled);
-    GradientCheck->setEnabled(true);
-    ColorButt->setStyleSheet(colorButtStyleSheet(g->GradientEnabled, selectedColor));
-    ColorButt->setEnabled(!g->GradientEnabled);
+    g->colorMode = static_cast<Graph::ColorMode>(colorModeBox->currentIndex());
+    ColorButt->setEnabled(g->colorMode == Graph::ColorMode::Solid);
+    colorModeBox->setEnabled(true);
+    ColorButt->setStyleSheet(colorButtStyleSheet(
+        g->colorMode != Graph::ColorMode::Solid, selectedColor));
   } else if (Diag->Name == "Tab") { // Changed from 'else' to 'else if'
     if (precisionSpin) {            // Add null check
       g->Precision = precisionSpin->value();
@@ -1301,14 +1307,14 @@ void DiagramDialog::SelectGraph(Graph *g) {
       Label3->setEnabled(true);
 
       // Gradient
-      GradientCheck->blockSignals(true);
-      GradientCheck->setChecked(g->GradientEnabled);
-      GradientCheck->blockSignals(false);
-      GradientCheck->setEnabled(true);
-      ColorButt->setEnabled(!g->GradientEnabled);
+      colorModeBox->blockSignals(true);
+      colorModeBox->setCurrentIndex(static_cast<int>(g->colorMode));
+      colorModeBox->blockSignals(false);
+      colorModeBox->setEnabled(true);
+      ColorButt->setEnabled(g->colorMode == Graph::ColorMode::Solid);
 
-      ColorButt->setStyleSheet(colorButtStyleSheet(g->GradientEnabled, g->Color));
-      ColorButt->setEnabled(!g->GradientEnabled);
+      ColorButt->setStyleSheet(colorButtStyleSheet(
+          g->colorMode != Graph::ColorMode::Solid, g->Color));
     }
   } else {
     precisionSpin->setValue(g->Precision);
@@ -1382,10 +1388,10 @@ void DiagramDialog::slotDeleteGraph() {
     ColorButt->setEnabled(false);
 
     // Gradient
-    GradientCheck->blockSignals(true);
-    GradientCheck->setChecked(false);
-    GradientCheck->blockSignals(false);
-    GradientCheck->setEnabled(false);
+    colorModeBox->blockSignals(true);
+    colorModeBox->setCurrentIndex(0);
+    colorModeBox->blockSignals(false);
+    colorModeBox->setEnabled(false);
 
   } else {
     if (precisionSpin)
@@ -1450,7 +1456,7 @@ void DiagramDialog::slotNewGraph() {
       g->yAxisNo = 1;
     }
 
-    g->GradientEnabled = GradientCheck->isChecked();
+    g->colorMode = static_cast<Graph::ColorMode>(colorModeBox->currentIndex());
   } else {
     g->Precision = precisionSpin->value();
     g->numMode = PropertyBox->currentIndex();
@@ -2263,7 +2269,7 @@ void DiagramDialog::updateGraphListItem(int row) {
       colorItem->setFlags(colorItem->flags() ^ Qt::ItemIsEditable);
       GraphList->setItem(row, 1, colorItem);
     }
-    if (g->GradientEnabled) {
+    if (g->colorMode != Graph::ColorMode::Solid) {
       QPixmap swatch(48, 16);
       swatch.fill(Qt::transparent);
       QPainter swatchPainter(&swatch);
@@ -2373,16 +2379,16 @@ QString DiagramDialog::colorButtStyleSheet(bool gradientEnabled, const QColor& s
   return QStringLiteral("QPushButton {background-color: %1};").arg(solid.name());
 }
 
-void DiagramDialog::slotToggleGradient(int state) {
-  bool on = (state == Qt::Checked);
+void DiagramDialog::slotSetColorMode(int index) {
+  const auto mode = static_cast<Graph::ColorMode>(index);
+  const bool on   = mode != Graph::ColorMode::Solid;
   ColorButt->setEnabled(!on);
 
   int i = GraphList->currentRow();
   if (i < 0) return;
-  Graphs.at(i)->GradientEnabled = on;
+  Graphs.at(i)->colorMode = mode;
 
   ColorButt->setStyleSheet(colorButtStyleSheet(on, Graphs.at(i)->Color));
-  ColorButt->setEnabled(!on);
 
   updateGraphListItem(i);
 

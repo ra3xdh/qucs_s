@@ -125,6 +125,9 @@ public:
   virtual void paint(QPainter* p);
   virtual void paintDiagram(QPainter* painter);
   void paintMarkers(QPainter* p, bool paintAll = true);
+  bool supportsSweepColors() const {
+    return Name != "Rect3D" && Name != "Time" && Name != "Tab" && Name != "Truth";
+  }
 // legend access
   Legend* getLegend() { return &legend; }
   const Legend* getLegend() const { return &legend; }

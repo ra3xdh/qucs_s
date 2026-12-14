@@ -70,7 +70,7 @@ private slots:
   void slotCancel();
   void slotSetColor();
   void slotSetGridColor();
-  void slotToggleGradient(int);
+  void slotSetColorMode(int);
   void slotResetToTake(const QString&);
   void slotSetNumMode(int);
   void slotSetGridBox(int);
@@ -176,7 +176,7 @@ private:
   QLabel      *thicknessLabel, *precisionLabel;
   QComboBox   *PropertyBox, *GridStyleBox, *yAxisBox, *NotationBox;
   QPushButton *ColorButt, *GridColorButt;
-  QCheckBox   *GradientCheck;
+  QComboBox* colorModeBox;
   QGroupBox   *ColorGroupBox;
   QSlider     *SliderRotX, *SliderRotY, *SliderRotZ;
   Cross3D     *DiagCross;

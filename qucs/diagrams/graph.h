@@ -161,7 +161,9 @@ public:
   int     Thick;
 
   graphstyle_t Style;
-  bool    GradientEnabled;     // Enable color gradient traces
+  enum class ColorMode { Solid, Gradient, Sweep };
+  ColorMode colorMode = ColorMode::Solid;
+  QColor sweepColor(int branch) const;
 
   QList<Marker *> Markers;
 
@@ -170,15 +172,20 @@ public:
   int  numMode;     // real/imag or polar (deg/rad)
 
 private: // painting
-  void drawStarSymbols(QPainter* painter) const;
+  void drawStarSymbols(QPainter* painter, const_iterator first,
+                       const_iterator last) const;
   void drawLines(QPainter* painter) const;
 
   /// @brief Draw color gradient traces
   /// @details The color of the trace varies according to the independent variable.
   /// The pen changes at each line connecting two points.
+  void drawSweepCurves(QPainter* painter) const;
   void drawGradientLines(QPainter* painter) const;
-  void drawCircleSymbols(QPainter* painter) const;
-  void drawArrowSymbols(QPainter* painter) const;
+  void drawCircleSymbols(QPainter* painter, const_iterator first,
+                         const_iterator last) const;
+  void drawArrowSymbols(QPainter* painter, const_iterator first,
+                        const_iterator last) const;
+
 public: // marker related
   void createMarkerText() const;
   std::pair<double,double> findSample(std::vector<double>&) const;

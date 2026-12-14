@@ -69,10 +69,6 @@ Graph::Graph(Diagram const* d, const QString& _Line) :
   Thick  = numMode = 0;
   Color  = 0x0000ff;   // blue
 
-  /// Gradient settings initialization @{
-  GradientEnabled   = false;
-  /// @}
-
   Precision  = 3;
   isSelected = false;
   yAxisNo = 0;   // left y axis
@@ -121,18 +117,22 @@ void Graph::paint(QPainter* painter) {
 }
 
 void Graph::paintLines(QPainter* painter) {
+  if (colorMode == ColorMode::Sweep && countY > 1 && !isSelected) {
+    drawSweepCurves(painter);
+    return;
+  }
   switch(Style) {
     case GRAPHSTYLE_STAR:
-      drawStarSymbols(painter);
+      drawStarSymbols(painter, begin(), end());
       break;
     case GRAPHSTYLE_CIRCLE:
-      drawCircleSymbols(painter);
+      drawCircleSymbols(painter, begin(), end());
       break;
     case GRAPHSTYLE_ARROW:
-      drawArrowSymbols(painter);
+      drawArrowSymbols(painter, begin(), end());
       break;
     default:
-      if (GradientEnabled) {
+      if (colorMode == ColorMode::Gradient) {
         drawGradientLines(painter);
       } else {
         drawLines(painter);
@@ -143,12 +143,11 @@ void Graph::paintLines(QPainter* painter) {
 // ---------------------------------------------------------------------
 QString Graph::save()
 {
-  QString s = "\t<\""+Var+"\" "+Color.name()+
-	      " "+QString::number(Thick)+" "+QString::number(Precision)+
-	      " "+QString::number(numMode)+" "+QString::number(Style)+
-          " "+QString::number(yAxisNo)+
-          " "+QString::number(GradientEnabled?1:0)+
-          ">";
+  QString s = "\t<\"" + Var + "\" " + Color.name() + " " +
+              QString::number(Thick) + " " + QString::number(Precision) + " " +
+              QString::number(numMode) + " " + QString::number(Style) + " " +
+              QString::number(yAxisNo) + " " +
+              QString::number(static_cast<int>(colorMode)) + ">";
 
   for (Marker *pm : std::as_const(Markers))
     s += "\n\t  "+pm->save();
@@ -191,6 +190,7 @@ bool Graph::load(const QString& _s)
   Style = toGraphStyle(st);
   if(Style==GRAPHSTYLE_INVALID) return false;
 
+  colorMode = ColorMode::Solid;
   n  = s.section(' ',6,6);    // yAxisNo
   if(n.isEmpty()) return true;   // backward compatible
   yAxisNo = n.toInt(&ok);
@@ -201,7 +201,14 @@ bool Graph::load(const QString& _s)
     // old files: no gradient info
     return true;
   }
-  GradientEnabled = (n.toInt() != 0);
+  const int mode = n.toInt();
+  if (mode == static_cast<int>(ColorMode::Sweep)) {
+    if (parentDiagram()->supportsSweepColors()) {
+      colorMode = ColorMode::Sweep;
+    }
+  } else if (mode != 0) {
+    colorMode = ColorMode::Gradient;
+  }
 
   return true;
 }
@@ -307,7 +314,7 @@ Graph* Graph::sameNewOne()
   pg->Color = Color;
   pg->Thick = Thick;
   pg->Style = Style;
-  pg->GradientEnabled   = GradientEnabled;
+  pg->colorMode = colorMode;
   pg->Precision = Precision;
   pg->numMode   = numMode;
   pg->yAxisNo   = yAxisNo;
@@ -434,10 +441,12 @@ double Graph::ScrPt::getDep() const
   return dep;
 }
 
-void Graph::drawCircleSymbols(QPainter* painter) const {
+void Graph::drawCircleSymbols(QPainter* painter, const_iterator first,
+                              const_iterator last) const {
   constexpr double radius = 4.0;
 
-  for (const auto & point : *this) {
+  for (auto it = first; it != last; ++it) {
+    const auto& point = *it;
     if (!point.isPt()) {
       continue;
     }
@@ -445,11 +454,13 @@ void Graph::drawCircleSymbols(QPainter* painter) const {
   }
 }
 
-void Graph::drawArrowSymbols(QPainter* painter) const {
+void Graph::drawArrowSymbols(QPainter* painter, const_iterator first,
+                             const_iterator last) const {
   // Arrow head size constants
   constexpr double head_height = 7.0;
   constexpr double head_half_width = 4.0;
-  for (const auto & point : *this) {
+  for (auto it = first; it != last; ++it) {
+    const auto& point = *it;
     if (point.isGraphEnd()) {
       break;
     }
@@ -468,8 +479,10 @@ void Graph::drawArrowSymbols(QPainter* painter) const {
   }
 }
 
-void Graph::drawStarSymbols(QPainter* painter) const {
-  for (const auto & point : *this) {
+void Graph::drawStarSymbols(QPainter* painter, const_iterator first,
+                            const_iterator last) const {
+  for (auto it = first; it != last; ++it) {
+    const auto& point = *it;
     if (!point.isPt()) {
       continue;
     }
@@ -602,7 +615,7 @@ void Graph::drawLines(QPainter* painter) const {
   // there is data to show. This falls back to a star plot to show a single point.
   if (lines.isEmpty()) {
       painter->restore(); // restore the pen state saved at the top of drawLines
-      drawStarSymbols(painter);
+      drawStarSymbols(painter, begin(), end());
       return;
   }
 
@@ -700,6 +713,60 @@ static QColor interpolateColor(double t) {
   return QColor(c0.red()   + frac * (c1.red()   - c0.red()),
                 c0.green() + frac * (c1.green() - c0.green()),
                 c0.blue()  + frac * (c1.blue()  - c0.blue()));
+}
+
+QColor Graph::sweepColor(int branch) const {
+  return countY > 1
+             ? interpolateColor(static_cast<double>(branch) / (countY - 1))
+             : Color;
+}
+
+void Graph::drawSweepCurves(QPainter* painter) const {
+  QPen pen = painter->pen();
+  setGraphPenStyle(pen, Style);
+  int branch = 0;
+  auto first = begin();
+  for (auto last = first; last != end(); ++last) {
+    if (!last->isStrokeEnd()) {
+      continue;
+    }
+    if (first != last) {
+      pen.setColor(sweepColor(branch));
+      painter->setPen(pen);
+      switch (Style) {
+      case GRAPHSTYLE_STAR:
+        drawStarSymbols(painter, first, last);
+        break;
+      case GRAPHSTYLE_CIRCLE:
+        drawCircleSymbols(painter, first, last);
+        break;
+      case GRAPHSTYLE_ARROW:
+        drawArrowSymbols(painter, first, last);
+        break;
+      default: {
+        QPolygonF stroke;
+        for (auto it = first; it != last; ++it) {
+          if (it->isPt()) {
+            stroke.append(QPointF(it->getScrX(), it->getScrY()));
+          }
+        }
+        if (stroke.size() == 1) {
+          drawStarSymbols(painter, first, last);
+        } else {
+          painter->drawPolyline(stroke);
+        }
+        break;
+      }
+      }
+    }
+    if (last->isGraphEnd()) {
+      break;
+    }
+    if (last->isBranchEnd()) {
+      ++branch;
+    }
+    first = last + 1;
+  }
 }
 
 void Graph::drawGradientLines(QPainter* painter) const {
