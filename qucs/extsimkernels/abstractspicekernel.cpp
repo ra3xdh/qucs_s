@@ -1609,7 +1609,7 @@ void AbstractSpiceKernel::convertToQucsData(const QString &qucs_dataset)
                   if (hasParSweep) {
                     ds_stream<<QStringLiteral("<dep %1 %2>\n").arg(var, swp_var);
                   } else {
-                    ds_stream<<QStringLiteral("<indep %1 %2>\n").arg(var, var_length);
+                    ds_stream<<QStringLiteral("<indep %1 %2>\n").arg(var).arg(var_length);
                     is_scalar = true;
                   }
                 }
