@@ -830,7 +830,7 @@ VCVS:SRC1 _net3 _net1 gnd gnd G="2" T="0"
 .PARAM fc2=1.064*fc
 .PARAM Q=0.58
 .PARAM C=1e-6
-.PARAM wc=2*6.2831853*fc2
+.PARAM wc=6.2831853*fc2
 .PARAM L=1/(wc*wc*C)
 .PARAM R=1/Q*sqrt(L/C)
 R1 _net03 0 {R}
