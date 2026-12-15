@@ -195,7 +195,7 @@ jobs:
       - name: 'Install Dependencies'
         shell: bash
         run: |
-          brew install gperf dos2unix bison flex graphicsmagick imagemagick
+          brew install gperf dos2unix bison flex
           echo 'export PATH="$(brew --prefix bison)/bin:$PATH"' >> /Users/runner/.bashrc
           export LDFLAGS="-L$(brew --prefix bison)/lib"
           source ~/.bashrc
