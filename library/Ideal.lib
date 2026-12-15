@@ -11,7 +11,7 @@ VCVS:SRC2 _net3 _net2 gnd gnd G="1" T="0"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_VSum 0 _net0 _net3 _net1 
+.SUBCKT Ideal_VSum 0 _net0 _net3 _net1
 ESRC1 _net1 _net2 _net0 0 1
 ESRC2 _net2 0 _net3 0 1
 .ENDS
@@ -43,7 +43,7 @@ VCVS:SRC2 _net3 _net2 gnd gnd G="-1" T="0"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_VSub 0 _net0 _net3 _net1 
+.SUBCKT Ideal_VSub 0 _net0 _net3 _net1
 ESRC1 _net1 _net2 _net0 0 1
 ESRC2 _net2 0 _net3 0 -1
 .ENDS
@@ -82,7 +82,7 @@ EDD:D1 _net0 gnd _net1 gnd gnd _net2 I1="D1.I1" Q1="D1.Q1" I2="D1.I2" Q2="D1.Q2"
   <Spice>
 .SUBCKT Ideal_Mul 0 _net0 _net1 _net2
 HSRC1 _net2 0  VSRC1 1
-VSRC1 0 _net3 DC 0 
+VSRC1 0 _net3 DC 0
 BD1I0 _net0 0 I=0
 BD1I1 _net1 0 I=0
 BD1I2 _net3 0 I=V(_net0)*V(_net1)
@@ -119,12 +119,12 @@ EDD:D1 _net0 gnd _net1 gnd gnd _net2 I1="D1.I1" Q1="D1.Q1" I2="D1.I2" Q2="D1.Q2"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_Div 0 _net0 _net1 _net2 
+.SUBCKT Ideal_Div 0 _net0 _net1 _net2
 BD1I0 _net0 0 I=0
 BD1I1 _net1 0 I=0
 BD1I2 _net3 0 I=V(_net0)/(V(_net1)+1E-160)
 HSRC1 _net2 0  VSRC1 1
-VSRC1 0 _net3 DC 0 
+VSRC1 0 _net3 DC 0
 .ENDS
   </Spice>
   <Symbol>
@@ -157,9 +157,9 @@ EDD:D1 _net2 gnd gnd _net0 I1="D1.I1" Q1="D1.Q1" I2="D1.I2" Q2="D1.Q2"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_Sqrt 0 _net0 _net1 
+.SUBCKT Ideal_Sqrt 0 _net0 _net1
 HSRC1 _net1 0  VSRC1 1
-VSRC1 0 _net2 DC 0 
+VSRC1 0 _net2 DC 0
 BD1I0 _net0 0 I=0
 BD1I1 _net2 0 I=(V(_net0)<=0)?0:sqrt(V(_net0)+1E-323)
 .ENDS
@@ -167,14 +167,14 @@ BD1I1 _net2 0 I=(V(_net0)<=0)?0:sqrt(V(_net0)+1E-323)
   <Symbol>
     <.ID -20 24 SQRT>
     <.PortSym -30 0 1 0>
-    <.PortSym 30 0 2 180>    
+    <.PortSym 30 0 2 180>
     <Rectangle -20 -20 40 40 #000080 2 1 #c0c0c0 1 0>
-    <Line -30 0 10 0 #000080 2 1> 
+    <Line -30 0 10 0 #000080 2 1>
     <Line 20 0 10 0 #000080 2 1>
     <Line -15 0 5 0 #000080 3 1>
     <Line -10 0 5 10 #000080 3 1>
     <Line -5 10 5 -20 #000080 3 1>
-    <Line 0 -10 15 0 #000080 3 1>    
+    <Line 0 -10 15 0 #000080 3 1>
   </Symbol>
 </Component>
 
@@ -183,7 +183,7 @@ BD1I1 _net2 0 I=(V(_net0)<=0)?0:sqrt(V(_net0)+1E-323)
 Voltage Integrator
   </Description>
   <Spice>
-.SUBCKT Ideal_Int 0 _net0 _net2 Kint=1 V0=0 
+.SUBCKT Ideal_Int 0 _net0 _net2 Kint=1 V0=0
 .PARAM C=1/Kint
 ESRC2 _net2 0 _net1 0 -1
 GSRC1 _net1 0 _net0 0 1
@@ -225,11 +225,11 @@ C:C1 _net3 _net2 C="C" V="0"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_Diff 0 _net0 _net1 Kd=1 
+.SUBCKT Ideal_Diff 0 _net0 _net1 Kd=1
 ESRC1 _net2 0 _net0 0 1
 C1 _net3 _net2  {Kd}  IC=0
 HSRC2 _net1 0  VSRC2 1
-VSRC2 _net3 0 DC 0 
+VSRC2 _net3 0 DC 0
 .ENDS
   </Spice>
   <Symbol>
@@ -260,11 +260,11 @@ EDD:D1 _net2 gnd gnd _net0 I1="D1.I1" Q1="D1.Q1" I2="D1.I2" Q2="D1.Q2"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_Abs 0 _Vin _net1 
+.SUBCKT Ideal_Abs 0 _Vin _net1
 HSRC2 _net1 0  VSRC2 1
-VSRC2 _net0 0 DC 0 
-B2 0 _net0  I = abs(V(_Vin)) 
-B1 _Vin 0  I = 0 
+VSRC2 _net0 0 DC 0
+B2 0 _net0  I = abs(V(_Vin))
+B1 _Vin 0  I = 0
 .ENDS
   </Spice>
   <Symbol>
@@ -290,11 +290,11 @@ VCVS:SRC1 _net0 _net1 gnd gnd G="1" T="Tdel"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT ideal_vdelay 0 _net1 _net0 Tdel=0 
+.SUBCKT ideal_vdelay 0 _net1 _net0 Tdel=0
 R1 0 _net1  1E15
 ESRC1 _net3 0 _net1 0 1
 R2 0 _net2  1
-T1 _net3 0 _net2 0 Z0=1 Td={TDEL} F=0 NL=0 IC=0, 0, 0, 0 
+T1 _net3 0 _net2 0 Z0=1 Td={TDEL} F=0 NL=0 IC=0, 0, 0, 0
 ESRC2 _net0 0 _net2 0 1
 .ENDS
   </Spice>
@@ -302,13 +302,13 @@ ESRC2 _net0 0 _net2 0 1
     <.ID -20 24 DLY "1=Tdel=0=Delay">
     <.PortSym -30 0 1 0>
     <.PortSym 30 0 2 180>
-    <Rectangle -20 -20 40 40 #000080 2 1 #c0c0c0 1 0>  
+    <Rectangle -20 -20 40 40 #000080 2 1 #c0c0c0 1 0>
     <Line -30 0 10 0 #000080 2 1>
-    <Line 30 0 -10 0 #000080 2 1>  
+    <Line 30 0 -10 0 #000080 2 1>
     <Line -8 -11 21 0 #000080 3 1>
     <Line 0 -11 0 14 #000080 3 1>
     <EArc -15 -11 16 13 1532 1348 #000080 3 1>
-    <EArc 0 -5 13 16 2972 1348 #000080 3 1>    
+    <EArc 0 -5 13 16 2972 1348 #000080 3 1>
   </Symbol>
 </Component>
 
@@ -365,19 +365,19 @@ BQuantB2 0  _net0  I = (V(_Vin)<VMIN)?VMIN:((V(_Vin)>VMAX)?VMAX:floor(V(_Vin)/((
 .ENDS
   </Spice>
   <Symbol>
-    <.ID -19 21 QNT "1=VMIN=0=Minimum voltage (V)" "1=VMAX=1=Maximum voltage (V)" "1=STEPS=16=Number of quantizing steps between VMIN and VMAX">   
+    <.ID -19 21 QNT "1=VMIN=0=Minimum voltage (V)" "1=VMAX=1=Maximum voltage (V)" "1=STEPS=16=Number of quantizing steps between VMIN and VMAX">
     <.PortSym -30 0 1 0>
     <.PortSym 30 0 2 180>
     <Rectangle -20 -20 40 40 #000080 2 1 #c0c0c0 1 0>
     <Line -30 0 10 0 #000080 2 1>
-    <Line 20 0 10 0 #000080 2 1>   
+    <Line 20 0 10 0 #000080 2 1>
     <Line -6 9 -6 0 #000080 3 1>
     <Line 0 3 -6 0 #000080 3 1>
     <Line 6 -3 -6 0 #000080 3 1>
     <Line 12 -9 -6 0 #000080 3 1>
     <Line -6 3 0 6 #000080 3 1>
     <Line 0 -3 0 6 #000080 3 1>
-    <Line 6 -9 0 6 #000080 3 1>  
+    <Line 6 -9 0 6 #000080 3 1>
   </Symbol>
 </Component>
 
@@ -401,7 +401,7 @@ EDD:D1 _net3 gnd gnd _net4 I1="D1.I1" Q1="D1.Q1" I2="D1.I2" Q2="D1.Q2"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_OpAmp 0 in_p in_m out GBP=1e6 AOLDC=106 RO=75 VLIMP=14 VLIMN=-14 
+.SUBCKT Ideal_OpAmp 0 in_p in_m out GBP=1e6 AOLDC=106 RO=75 VLIMP=14 VLIMN=-14
 .PARAM OLG = 10**(AOLDC/20)
 .PARAM fg = GBP/OLG
 .PARAM C1 = 1e-3/sqrt(6.2831853*fg)
@@ -410,9 +410,9 @@ ESRC1 _net0 0 in_p in_m {OLG}
 R2 out _net1 {RO}
 R1 nC _net0 {R1}
 C1 nC 0 {C1}
-B1 _net1 0 V = V(nC)*u(VLIMP-V(nC))*u(V(nC)-VLIMN)+VLIMP*u(V(nC)-VLIMP)+VLIMN*u(VLIMN-V(nC)) 
-.ENDS         
-  </Spice>  
+B1 _net1 0 V = V(nC)*u(VLIMP-V(nC))*u(V(nC)-VLIMN)+VLIMP*u(V(nC)-VLIMP)+VLIMN*u(VLIMN-V(nC))
+.ENDS
+  </Spice>
   <Symbol>
     <.ID -20 23 OP "0=GBP=1E6=Gain bandwidth product (Hz)" "0=AOLDC=106=Differential open loop gain at DC (dB)" "0=RO=75=Output resistance (Ohm)" "0=VLIMP=14=Positive output voltage limit (V)" "0=VLIMN=-14=Negative output voltage limit (V)">
     <.PortSym -30 -10 1 0>
@@ -426,7 +426,7 @@ B1 _net1 0 V = V(nC)*u(VLIMP-V(nC))*u(V(nC)-VLIMN)+VLIMP*u(V(nC)-VLIMP)+VLIMN*u(
     <Line -20 20 40 -20 #000080 2 1>
     <Line -17 -10 6 0 #000080 2 1>
     <Line -14 -13 0 6 #000080 2 1>
-    <Line -17 10 6 0 #000080 2 1>    
+    <Line -17 10 6 0 #000080 2 1>
   </Symbol>
 </Component>
 
@@ -445,9 +445,9 @@ EDD:D1 _net2 gnd gnd _net0 I1="D1.I1" Q1="D1.Q1" I2="D1.I2" Q2="D1.Q2"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_Limiter 0 _net2 _net1 VLIMP=14 VLIMN=-14 
+.SUBCKT Ideal_Limiter 0 _net2 _net1 VLIMP=14 VLIMN=-14
 HSRC1 _net1 0  VSRC1 1
-VSRC1 _net0 0 DC 0 
+VSRC1 _net0 0 DC 0
 BD1I0 _net2 0 I=0
 BD1I1 0 _net0 I=(V(_net2)<VLIMP)?((V(_net2)>VLIMN)?V(_net2):VLIMN):VLIMP
 .ENDS
@@ -458,10 +458,10 @@ BD1I1 0 _net0 I=(V(_net2)<VLIMP)?((V(_net2)>VLIMN)?V(_net2):VLIMN):VLIMP
     <.PortSym 30 0 2 180>
     <Rectangle -20 -20 40 40 #000080 2 1 #c0c0c0 1 0>
     <Line -30 0 10 0 #000080 2 1>
-    <Line 20 0 10 0 #000080 2 1>   
+    <Line 20 0 10 0 #000080 2 1>
     <Line -10 10 20 -20 #000080 3 1>
     <Line 10 -10 6 0 #000080 3 1>
-    <Line -16 10 6 0 #000080 3 1> 
+    <Line -16 10 6 0 #000080 3 1>
   </Symbol>
 </Component>
 
@@ -480,10 +480,10 @@ EDD:D1 _net2 gnd gnd _net0 I1="D1.I1" Q1="D1.Q1" I2="D1.I2" Q2="D1.Q2"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_HardLimiter 0 _net2 _net1 VLIMP=14 VLIMN=-14 
+.SUBCKT Ideal_HardLimiter 0 _net2 _net1 VLIMP=14 VLIMN=-14
 HSRC1 _net1 0  VSRC1 1
-VSRC1 _net0 0 DC 0 
-B2 0 _net0  I = (V(_net2)<0)?VLIMN:VLIMP 
+VSRC1 _net0 0 DC 0
+B2 0 _net0  I = (V(_net2)<0)?VLIMN:VLIMP
 B1 _net2  0  I = 0
 .ENDS
   </Spice>
@@ -493,9 +493,9 @@ B1 _net2  0  I = 0
     <.PortSym 30 0 2 180>
     <Rectangle -20 -20 40 40 #000080 2 1 #c0c0c0 1 0>
     <Line -30 0 10 0 #000080 2 1>
-    <Line 20 0 10 0 #000080 2 1>   
+    <Line 20 0 10 0 #000080 2 1>
     <Line 0 -10 16 0 #000080 3 1>
-    <Line -16 10 16 0 #000080 3 1>  
+    <Line -16 10 16 0 #000080 3 1>
     <Line 0 10 0 -20 #000080 3 1>
   </Symbol>
 </Component>
@@ -514,7 +514,7 @@ R:R1 gnd _net1 R="R1" Temp="26.85" Tc1="0.0" Tc2="0.0" Tnom="26.85"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_LP1 0 _net0 _net2 fc=1E3 V0=0 
+.SUBCKT Ideal_LP1 0 _net0 _net2 fc=1E3 V0=0
 .PARAM R=1k
 .PARAM C=1E-3/(2*3.1415926539*fc)
 .PARAM V0=0
@@ -538,7 +538,7 @@ C1 0 _net1  {C}  IC=V0
     <EArc -14 -10 15 14 3049 2382 #000080 2 1>
     <EArc 0 -5 14 13 169 2382 #000080 2 1>
     <EArc 0 7 14 13 169 2382 #000080 2 1>
-    <EArc -14 2 15 14 3049 2382 #000080 2 1>  
+    <EArc -14 2 15 14 3049 2382 #000080 2 1>
   </Symbol>
 </Component>
 
@@ -557,7 +557,7 @@ C:C1 gnd _net3 C="C" V="VDC"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_LP2 0 _net0 _net4 fc=1E3 a1=1.4142 b1=1 V0=0 
+.SUBCKT Ideal_LP2 0 _net0 _net4 fc=1E3 a1=1.4142 b1=1 V0=0
 .PARAM R=1
 .PARAM wc=2*3.1415926539*fc
 .PARAM C=a1/(wc*R)
@@ -567,7 +567,7 @@ ESRC2 _net4 0 _net3 0 1
 R2 _net3 0 1E15
 R1 _net3 _net2 {R}
 C1 0 _net3 {C} IC=V0
-L1 _net1 _net2 {L} 
+L1 _net1 _net2 {L}
 .ENDS
   </Spice>
   <Symbol>
@@ -602,7 +602,7 @@ Eqn:Eqn1 C="1E-3/(2*pi*fc)" Export="yes"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_HP1 0 _net0 _net3 fc=1E3 
+.SUBCKT Ideal_HP1 0 _net0 _net3 fc=1E3
 .PARAM R=1k
 .PARAM C=1E-3/(2*3.1415926539*fc)
 .PARAM V0=0
@@ -624,9 +624,9 @@ R1 0 _net2 {R}
     <EArc 0 -5 14 13 169 2382 #000080 2 1>
     <EArc -14 2 15 14 3049 2382 #000080 2 1>
     <EArc 0 7 14 13 169 2382 #000080 2 1>
-    <Line 3 14 -6 -6 #000080 2 1>  
+    <Line 3 14 -6 -6 #000080 2 1>
     <Line -30 0 10 0 #000080 2 1>
-    <Line 20 0 10 0 #000080 2 1>  
+    <Line 20 0 10 0 #000080 2 1>
   </Symbol>
 </Component>
 
@@ -645,7 +645,7 @@ C:C1 _net2 _net1 C="C" V="0"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_HP2 0 _net0 _net4 fc=1E3 a1=1.4142 b1=1 
+.SUBCKT Ideal_HP2 0 _net0 _net4 fc=1E3 a1=1.4142 b1=1
 .PARAM R=1e3
 .PARAM V0=0
 .PARAM wc=2*3.1415926539*fc
@@ -654,7 +654,7 @@ C:C1 _net2 _net1 C="C" V="0"
 ESRC2 _net4 0 _net3 0 1
 ESRC1 _net1 0 _net0 0 1
 C1 _net2 _net1 {C} IC=V0
-L1 0 _net3 {L} 
+L1 0 _net3 {L}
 R1 _net2 _net3 {R}
 .ENDS
   </Spice>
@@ -664,7 +664,7 @@ R1 _net2 _net3 {R}
     <.PortSym 30 0 2 180>
     <Rectangle -20 -20 40 40 #000080 2 1 #c0c0c0 1 0>
     <Line -30 0 10 0 #000080 2 1>
-    <Line 20 0 10 0 #000080 2 1> 
+    <Line 20 0 10 0 #000080 2 1>
     <EArc -14 -22 15 14 3049 2382 #000080 2 1>
     <EArc 0 -17 14 13 169 2382 #000080 2 1>
     <Line 3 3 -6 -6 #000080 2 1>
@@ -736,7 +736,7 @@ C:C1 _net4 _net2 C="C" V="0"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_Notch2 0 _net0 _net3 fc=1E3 Q=1 
+.SUBCKT Ideal_Notch2 0 _net0 _net3 fc=1E3 Q=1
 .PARAM C=1e-6
 .PARAM wc=2*3.1415926539*fc
 .PARAM L=1/(wc*wc*C)
@@ -761,7 +761,7 @@ C1 _net2 _net4 {C} IC=0
     <EArc -14 -10 15 14 3049 2382 #000080 2 1>
     <EArc 0 -5 14 13 169 2382 #000080 2 1>
     <EArc 0 7 14 13 169 2382 #000080 2 1>
-    <EArc -14 2 15 14 3049 2382 #000080 2 1> 
+    <EArc -14 2 15 14 3049 2382 #000080 2 1>
   </Symbol>
 </Component>
 
@@ -778,9 +778,10 @@ Eqn:Eqn1 fc2="fc/0.6436" Export="yes"
 .Def:End
   </Model>
   <Spice>
-.SUBCKT Ideal_APF1 0 _net3 _net2 fc=1E3 
+.SUBCKT Ideal_AP1 0 _net3 _net2 fc=1E3
 .PARAM R=1k
-.PARAM C=1E-3/(6.2831853*fc2)
+.PARAM pi = 4*atan(1)
+.PARAM C=1E-3/(2*pi*fc2)
 .PARAM V0=0
 .PARAM fc2=fc/0.6436
 ESRC2 _net0 0 _net01 0 -1
@@ -826,11 +827,12 @@ VCVS:SRC1 _net3 _net1 gnd gnd G="2" T="0"
   </Model>
   <ModelIncludes "BP2.sch.lst" "VSub.sch.lst">
   <Spice>
-.SUBCKT Ideal_APF2 0 _net0 _net2 fc=1E3 
+.SUBCKT Ideal_AP2 0 _net0 _net2 fc=1E3
 .PARAM fc2=1.064*fc
 .PARAM Q=0.58
 .PARAM C=1e-6
-.PARAM wc=2*6.2831853*fc2
+.PARAM pi=4*atan(1)
+.PARAM wc=2*pi*fc2
 .PARAM L=1/(wc*wc*C)
 .PARAM R=1/Q*sqrt(L/C)
 R1 _net03 0 {R}
