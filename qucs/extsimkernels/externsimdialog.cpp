@@ -168,7 +168,7 @@ void ExternSimDialog::slotProcessOutput()
         break;
     }
 
-    if (logContainsError(out)) {
+    if (spicecompat::logContainsError(out, QucsSettings.DefaultSimulator)) {
         addLogEntry(tr("There were simulation errors. Please check log."),
                     this->style()->standardIcon(QStyle::SP_MessageBoxCritical));
         a_hasError = true;
@@ -383,33 +383,6 @@ void ExternSimDialog::addLogEntry(const QString &text, const QIcon &icon)
     a_statusText->setText(text);
     a_statusLog.append(text);
     a_statusText->setToolTip(a_statusLog.join('\n'));
-}
-
-bool ExternSimDialog::logContainsError(const QString &out)
-{
-    bool found = false;
-    QStringList err_patterns;
-    switch (QucsSettings.DefaultSimulator) {
-    case spicecompat::simNgspice:
-        err_patterns<<"Error:"<<"ERROR"<<"Error "
-                    <<"Syntax error:"<<"Expression err:"
-                    <<"errors:"<<"simulation(s) aborted"
-                    <<"simulation aborted"<<"analysis aborted";
-        break;
-    case spicecompat::simXyce:
-        err_patterns<<"Error:"<<"ERROR"<<"MSG_ERROR"
-                    <<"error:"<<"MSG_FATAL";
-        break;
-    default: err_patterns<<"error";
-        break;
-    }
-    for(const auto &err_str: std::as_const(err_patterns)) {
-        if (out.contains(err_str)) {
-            found = true;
-            break;
-        }
-    }
-    return found;
 }
 
 bool ExternSimDialog::logContainsWarning(const QString &out)
