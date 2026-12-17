@@ -404,15 +404,18 @@ int runNgspice(QString schematicFileName, QString dataset)
     QScopedPointer<Ngspice> ngspice(new Ngspice(schematic.get()));
     ngspice->slotSimulate();
     bool ok = ngspice->waitEndOfSimulation();
-    if (!ok)
-    {
-        fprintf(stderr, "Ngspice timed out or start error!\n");
-        return -1;
+    if (!ok) {
+      fprintf(stderr, "Ngspice start error!\n%s\n",
+              ngspice->getOutput().toUtf8().constData());
+      return -1;
     }
-    else
-    {
-        ngspice->convertToQucsData(dataset);
+    if (spicecompat::logContainsError(ngspice->getOutput(),
+                                      spicecompat::simNgspice)) {
+      fprintf(stderr, "Ngspice reported errors!\n%s\n",
+              ngspice->getOutput().toUtf8().constData());
+      return -1;
     }
+    ngspice->convertToQucsData(dataset);
 
     return 0;
 }
@@ -431,15 +434,18 @@ int runXyce(QString schematicFileName, QString dataset)
     QScopedPointer<Xyce> xyce(new Xyce(schematic.get()));
     xyce->slotSimulate();
     bool ok = xyce->waitEndOfSimulation();
-    if (!ok)
-    {
-        fprintf(stderr, "Xyce timed out or start error!\n");
-        return -1;
+    if (!ok) {
+      fprintf(stderr, "Xyce start error!\n%s\n",
+              xyce->getOutput().toUtf8().constData());
+      return -1;
     }
-    else
-    {
-        xyce->convertToQucsData(dataset);
+    if (spicecompat::logContainsError(xyce->getOutput(),
+                                      spicecompat::simXyce)) {
+      fprintf(stderr, "Xyce reported errors!\n%s\n",
+              xyce->getOutput().toUtf8().constData());
+      return -1;
     }
+    xyce->convertToQucsData(dataset);
 
     return 0;
 }

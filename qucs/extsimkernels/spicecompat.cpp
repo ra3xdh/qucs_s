@@ -411,6 +411,36 @@ QString spicecompat::getDefaultSimulatorName(int simulator)
     return result;
 }
 
+/*!
+ * \brief spicecompat::logContainsError Check whether the output of a SPICE
+ *        simulator reports an error.
+ * \param log Standard output of the simulator process
+ * \param simulator One of the spicecompat::Simulator values
+ */
+bool spicecompat::logContainsError(const QString& log, int simulator) {
+  QStringList err_patterns;
+  switch (simulator) {
+  case spicecompat::simNgspice:
+    err_patterns << "Error:" << "ERROR" << "Error "
+                 << "Syntax error:" << "Expression err:"
+                 << "errors:" << "simulation(s) aborted"
+                 << "simulation aborted" << "analysis aborted";
+    break;
+  case spicecompat::simXyce:
+    err_patterns << "Error:" << "ERROR" << "MSG_ERROR"
+                 << "error:" << "MSG_FATAL";
+    break;
+  default:
+    err_patterns << "error";
+    break;
+  }
+  for (const auto& err_str : std::as_const(err_patterns)) {
+    if (log.contains(err_str)) {
+      return true;
+    }
+  }
+  return false;
+}
 
 QString spicecompat::getSpiceLibPath(const QString &lib)
 {

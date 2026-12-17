@@ -1846,7 +1846,7 @@ void AbstractSpiceKernel::SaveNetlist(QString)
 
 bool AbstractSpiceKernel::waitEndOfSimulation()
 {
-    return a_simProcess->waitForFinished(10000);
+    return a_simProcess->waitForFinished(-1);
 }
 
 QString AbstractSpiceKernel::collectSpiceLibs(Schematic* sch)
