@@ -56,8 +56,9 @@ JA_core::JA_core()
   Props.append(new Property("D5", "1.0", false,"Dimension 5"));
   Props.append(new Property("D6", "1.0", false,"Dimension 6"));
   Props.append(new Property("BHprobes", "false", false,"[true,false]"));
-  Props.append(new Property("Model", "Jiles-Atherton", true,"[Jiles-Atherton,Ideal]"));
+  Props.append(new Property("Model", "Jiles-Atherton", true,"[Jiles-Atherton,Ideal,Saturated]"));
   Props.append(new Property("mu", "1000", false,"Magnetic permeability"));
+  Props.append(new Property("Bm", "0.3", false,"Saturation flux density (T)"));
 
   createSymbol();
 
@@ -135,6 +136,8 @@ QString JA_core::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompa
   QString AREA = spicecompat::normalize_value(getProperty("AREA")->Value);
   QString PATH = spicecompat::normalize_value(getProperty("PATH")->Value);
   QString GAP = spicecompat::normalize_value(getProperty("GAP")->Value);
+  QString mu = spicecompat::normalize_value(getProperty("mu")->Value);
+  QString Bm = spicecompat::normalize_value(getProperty("Bm")->Value);
 
   if (modelname == "Jiles-Atherton") {
     s += QString(" %1 %2 ja_core ").arg(h_node, b_node);
@@ -148,9 +151,10 @@ QString JA_core::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompa
              .arg(A, K, MS, C, alpha, AREA, PATH, GAP);
   } else if (modelname == "Ideal") {
     s += QString(" %1 %2 ideal_core ").arg(h_node, b_node);
-    QString mu = spicecompat::normalize_value(getProperty("mu")->Value);
-
     s += QString("mu=%1 AREA=%2 PATH=%3\n").arg(mu, AREA, PATH);
+  } else if (modelname == "Saturated") {
+    s += QString(" %1 %2 ideal_core_sat ").arg(h_node, b_node);
+    s += QString("mu=%1 Bm=%2 AREA=%3 PATH=%4\n").arg(mu, Bm, AREA, PATH);
   }
 
 

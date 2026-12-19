@@ -23,7 +23,7 @@ MagCoreDialog::MagCoreDialog(Component *pc, Schematic *sch) : QDialog(sch) {
   vl1->addWidget(new QLabel(tr("Core model")),row,0,1,2);
   cbxModelType = new QComboBox;
   QStringList model_types;
-  model_types<<"Jiles-Atherton"<<"Ideal";
+  model_types<<"Jiles-Atherton"<<"Ideal"<<"Saturated";
   cbxModelType->addItems(model_types);
   cbxModelType->setCurrentText(comp->getProperty("Model")->Value);
   row++;
@@ -89,6 +89,16 @@ MagCoreDialog::MagCoreDialog(Component *pc, Schematic *sch) : QDialog(sch) {
   cbShowMu = new QCheckBox(tr("Show"));
   cbShowMu->setChecked(comp->getProperty("mu")->display);
   vl1->addWidget(cbShowMu,row,2,1,1);
+
+  row++;
+  vl1->addWidget(new QLabel(tr("Saturation flux density (T)")),row,0,1,2);
+  edtBm = new QLineEdit;
+  edtBm->setText(comp->getProperty("Bm")->Value);
+  row++;
+  vl1->addWidget(edtBm,row,0,1,2);
+  cbShowBm = new QCheckBox(tr("Show"));
+  cbShowBm->setChecked(comp->getProperty("Bm")->display);
+  vl1->addWidget(cbShowBm,row,2,1,1);
 
   row++;
   vl1->addWidget(new QLabel(tr("Magnetic path length (m)")),row,0,1,2);
@@ -355,6 +365,7 @@ void MagCoreDialog::slotApply()
   comp->getProperty("D5")->Value = edtD5->text().trimmed();
   comp->getProperty("D6")->Value = edtD6->text().trimmed();
   comp->getProperty("mu")->Value = edtMu->text().trimmed();
+  comp->getProperty("Bm")->Value = edtBm->text().trimmed();
   comp->getProperty("Model")->Value = cbxModelType->currentText();
 
   comp->getProperty("A")->display = cbShowA->isChecked();
@@ -366,6 +377,7 @@ void MagCoreDialog::slotApply()
   comp->getProperty("AREA")->display = cbShowArea->isChecked();
   comp->getProperty("GAP")->display = cbShowGap->isChecked();
   comp->getProperty("mu")->display = cbShowMu->isChecked();
+  comp->getProperty("Bm")->display = cbShowBm->isChecked();
 
   if (cbHBProbes->isChecked()) {
     comp->getProperty("BHprobes")->Value = "true";
@@ -549,7 +561,21 @@ void MagCoreDialog::slotSelFromLibrary()
 void MagCoreDialog::slotSetModelType()
 {
   auto model = cbxModelType->currentText();
-  if (model == "Ideal") {
+  if (model == "Jiles-Atherton") {
+    edtA->setEnabled(true);
+    cbShowA->setChecked(true);
+    edtK->setEnabled(true);
+    edtAlpha->setEnabled(true);
+    cbShowAlpha->setChecked(true);
+    edtMs->setEnabled(true);
+    cbShowMs->setChecked(true);
+    edtC->setEnabled(true);
+    cbShowC->setChecked(true);
+    edtMu->setEnabled(false);
+    cbShowMu->setChecked(false);
+    edtBm->setEnabled(false);
+    cbShowBm->setChecked(false);
+  } else {
     edtA->setEnabled(false);
     cbShowA->setChecked(false);
     edtK->setEnabled(false);
@@ -562,17 +588,12 @@ void MagCoreDialog::slotSetModelType()
     cbShowC->setChecked(false);
     edtMu->setEnabled(true);
     cbShowMu->setChecked(true);
-  } else if (model == "Jiles-Atherton") {
-    edtA->setEnabled(true);
-    cbShowA->setChecked(true);
-    edtK->setEnabled(true);
-    edtAlpha->setEnabled(true);
-    cbShowAlpha->setChecked(true);
-    edtMs->setEnabled(true);
-    cbShowMs->setChecked(true);
-    edtC->setEnabled(true);
-    cbShowC->setChecked(true);
-    edtMu->setEnabled(false);
-    cbShowMu->setChecked(false);
+    if (model == "Saturated") {
+      edtBm->setEnabled(true);
+      cbShowBm->setChecked(true);
+    } else if (model == "Ideal") {
+      edtBm->setEnabled(false);
+      cbShowBm->setChecked(false);
+    }
   }
 }

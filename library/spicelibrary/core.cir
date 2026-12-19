@@ -5,11 +5,11 @@
 .PARAM mu0 = 16*atan(1)*1e-7
 B1 IN1  IN2  I = V(B)*AREA
 B2 M  0  V = 1/(1+C)*V(Mi)+C/(1+C)*V(Ma)
-R1 Mi 0  1E12 tc1=0.0 tc2=0.0
-R3 0 B  1K tc1=0.0 tc2=0.0
-R4 0 M  1K tc1=0.0 tc2=0.0
-R5 0 N03  1M tc1=0.0 tc2=0.0
-R7 IN2 IN1  1E12 tc1=0.0 tc2=0.0
+R1 Mi 0  1E12
+R3 0 B  1K
+R4 0 M  1K
+R5 0 N03  1M
+R7 IN2 IN1  1E12
 C3 N03 H  1M
 B9 dMiHC  0  V = V(dMiH)>0?v(dMiH):0
 C1 0 Mi  1M
@@ -31,7 +31,27 @@ R9 0 _net1  1M
 .SUBCKT ideal_core INP_H OUT_B  mu=1000 AREA=1.0 PATH=1.0
 .PARAM mu0 = 16*atan(1)*1e-7
 B1 IN1  IN2  I = mu0*mu*V(H)*AREA
-R7 IN2 IN1  1E12 tc1=0.0 tc2=0.0
+R7 IN2 IN1  1E12
+B8 H  0  V = (V(IN1)-V(IN2))/PATH
+R1 H 0 1e6
+HSRC1 OUT_B 0  VSRC1 1
+VSRC1 IN2 _net0 DC 0
+HSRC2 IN1 0  VSRC2 1
+VSRC2 INP_H _net1 DC 0
+R8 0 _net0  1M
+R9 0 _net1  1M
+.ENDS
+
+* Ideal core model without hysteresis but with saturation
+* using B = f(H) dependency approximated by Langevin function
+* Parameters mu -- relative permeability
+*            Bm -- saturation flux density
+.SUBCKT ideal_core_sat INP_H OUT_B  mu=1000 Bm=0.3 AREA=1.0 PATH=1.0
+.PARAM mu0 = 16*atan(1)*1e-7
+.PARAM Ms = Bm*1e6
+.PARAM A = Ms/(3*mu)
+B1 IN1  IN2  I = ((abs(V(H)/A)<0.1)?V(H)/(3*A):1/(1e-6+tanh(V(H)/A))-A/(1e-6+V(H)))*mu0*Ms*AREA
+R7 IN2 IN1  1E12
 B8 H  0  V = (V(IN1)-V(IN2))/PATH
 R1 H 0 1e6
 HSRC1 OUT_B 0  VSRC1 1

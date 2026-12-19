@@ -31,7 +31,7 @@ private:
   QPushButton *btnOK, *btnApply, *btnCancel;
   QPushButton *btnSelFromLib;
   QCheckBox *cbShowA, *cbShowK, *cbShowC, *cbShowAlpha, *cbShowMs,
-      *cbShowArea, *cbShowPath, *cbShowGap, *cbShowMu;
+      *cbShowArea, *cbShowPath, *cbShowGap, *cbShowMu, *cbShowBm;
 
   QSvgWidget *coreImg;
 
