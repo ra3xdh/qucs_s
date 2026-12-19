@@ -459,9 +459,9 @@ bool Xyce::waitEndOfSimulation()
 {
     bool ok = false;
     while (!a_netlistQueue.isEmpty()) {
-        ok = a_simProcess->waitForFinished(10000);
+        ok = a_simProcess->waitForFinished(-1);
     }
-    ok = a_simProcess->waitForFinished(10000);
+    ok = a_simProcess->waitForFinished(-1);
     return ok;
 }
 

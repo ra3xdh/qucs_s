@@ -24,6 +24,7 @@ namespace spicecompat {
      QString convert_sweep_type(const QString& sweep);
      bool check_nodename(QString &node);
      QString getDefaultSimulatorName(int simulator);
+     bool logContainsError(const QString &log, int simulator);
      QString getSpiceLibPath(const QString &lib);
 
      enum Simulator : int {
