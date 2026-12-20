@@ -28,42 +28,42 @@
     <message>
         <location line="-14"/>
         <source>project maintainer, simulator interface and GUI design</source>
-        <translation type="unfinished"></translation>
+        <translation>mantenedor do projeto, interface com o simulador e design da GUI</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>component models, documentation</source>
-        <translation type="unfinished"></translation>
+        <translation>modelos de componentes, documentação</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Xyce integration</source>
-        <translation type="unfinished"></translation>
+        <translation>Integração com o Xyce</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Testing, examples</source>
-        <translation type="unfinished"></translation>
+        <translation>Testes, exemplos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Qt6 support, general improvements</source>
-        <translation type="unfinished"></translation>
+        <translation>Suporte ao Qt6, melhorias gerais</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Digital simulation, general improvements</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação digital, melhorias gerais</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>CI setup, build system, MacOS support</source>
-        <translation type="unfinished"></translation>
+        <translation>Configuração de CI, sistema de build, suporte ao MacOS</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>testing, general bugfixes</source>
-        <translation type="unfinished"></translation>
+        <translation>testes, correções gerais de bugs</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -88,43 +88,43 @@
     <message>
         <location line="+1"/>
         <source>filter synthesis (qucs-activefilter), SPICE integration (NGSPICE, Xyce)</source>
-        <translation type="unfinished"></translation>
+        <translation>síntese de filtros (qucs-activefilter), integração com SPICE (NGSPICE, Xyce)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>testing, general fixes</source>
-        <translation type="unfinished"></translation>
+        <translation>testes, correções gerais</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>refactoring, modularity</source>
-        <translation type="unfinished"></translation>
+        <translation>refatoração, modularidade</translation>
     </message>
     <message>
         <location line="-14"/>
         <location line="+15"/>
         <source>RF design tools</source>
-        <translation type="unfinished"></translation>
+        <translation>Ferramentas de projeto de RF</translation>
     </message>
     <message>
         <location line="-16"/>
         <source>Schematic rendering engine, refactoring</source>
-        <translation type="unfinished"></translation>
+        <translation>Motor de renderização de esquemáticos, refatoração</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Documentation</source>
-        <translation type="unfinished"></translation>
+        <translation>Documentação</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Refactoring, general improvements</source>
-        <translation type="unfinished"></translation>
+        <translation>Refatoração, melhorias gerais</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>founder of the project, GUI programmer</source>
-        <translation type="unfinished"></translation>
+        <translation>fundador do projeto, programador da GUI</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -139,43 +139,43 @@
     <message>
         <location line="+1"/>
         <source>tester and applyer of Stefan&apos;s patches, author of documentation</source>
-        <translation type="unfinished"></translation>
+        <translation>testador e aplicador dos patches do Stefan, autor da documentação</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>coplanar line and filter synthesis code, documentation contributor</source>
-        <translation type="unfinished"></translation>
+        <translation>código de linha coplanar e de síntese de filtros, colaborador da documentação</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>some filter synthesis code and attenuator synthesis</source>
-        <translation type="unfinished"></translation>
+        <translation>parte do código de síntese de filtros e síntese de atenuadores</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+5"/>
         <source>GUI programmer, Qt4 porter</source>
-        <translation type="unfinished"></translation>
+        <translation>Programador da GUI, migração para o Qt4</translation>
     </message>
     <message>
         <location line="-4"/>
         <source>programmer of the Verilog-AMS interface</source>
-        <translation type="unfinished"></translation>
+        <translation>programador da interface Verilog-AMS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>equation solver contributions, exponential sources, author of documentation</source>
-        <translation type="unfinished"></translation>
+        <translation>contribuições ao solucionador de equações, fontes exponenciais, autor da documentação</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>temperature model for rectangular waveguide</source>
-        <translation type="unfinished"></translation>
+        <translation>modelo de temperatura para guia de onda retangular</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GUI programmer</source>
-        <translation type="unfinished"></translation>
+        <translation>Programador da GUI</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -270,7 +270,7 @@
     <message>
         <location line="+1"/>
         <source>Chinese by</source>
-        <translation type="unfinished"></translation>
+        <translation>Chinês por</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -285,22 +285,22 @@
     <message>
         <location line="+1"/>
         <source>Bugtracker page</source>
-        <translation type="unfinished"></translation>
+        <translation>Página de relato de bugs</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Forum</source>
-        <translation type="unfinished"></translation>
+        <translation>Fórum</translation>
     </message>
     <message>
         <location line="+53"/>
         <source>Qucs-S project team:</source>
-        <translation type="unfinished"></translation>
+        <translation>Equipe do projeto Qucs-S:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Based on Qucs project developed by:</source>
-        <translation type="unfinished"></translation>
+        <translation>Baseado no projeto Qucs desenvolvido por:</translation>
     </message>
     <message>
         <source>Components reference manual</source>
@@ -375,17 +375,17 @@
     <message>
         <location filename="../qucs/extsimkernels/abstractspicekernel.cpp" line="+1389"/>
         <source>Simulate</source>
-        <translation type="unfinished">Simular</translation>
+        <translation>Simular</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Failed to create dataset file </source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao criar o arquivo do conjunto de dados </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Check write permission of the directory </source>
-        <translation type="unfinished"></translation>
+        <translation>Verifique a permissão de escrita do diretório </translation>
     </message>
 </context>
 <context>
@@ -476,12 +476,12 @@
     <message>
         <location filename="../qucs/dialogs/settingsdialog.cpp" line="+360"/>
         <source>Select</source>
-        <translation type="unfinished">Selecionar</translation>
+        <translation>Selecionar</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
 </context>
 <context>
@@ -590,12 +590,12 @@
     <message>
         <location line="+39"/>
         <source>Equation Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>Editor de Equações</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Put result in dataset</source>
-        <translation type="unfinished"></translation>
+        <translation>Colocar resultado no conjunto de dados</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -673,47 +673,47 @@
     <message>
         <location line="-55"/>
         <source>Simulation</source>
-        <translation type="unfinished">Simulação</translation>
+        <translation>Simulação</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Sweep Parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>Parâmetro de Varredura</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Type</source>
-        <translation type="unfinished">Tipo</translation>
+        <translation>Tipo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Values</source>
-        <translation type="unfinished"></translation>
+        <translation>Valores</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Start</source>
-        <translation type="unfinished"></translation>
+        <translation>Início</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stop</source>
-        <translation type="unfinished"></translation>
+        <translation>Fim</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Step</source>
-        <translation type="unfinished"></translation>
+        <translation>Passo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Number</source>
-        <translation type="unfinished"></translation>
+        <translation>Número</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Populate parameters from SPICE file...</source>
-        <translation type="unfinished"></translation>
+        <translation>Preencher parâmetros a partir de arquivo SPICE...</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -723,7 +723,7 @@
     <message>
         <location line="+0"/>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar</translation>
     </message>
     <message>
         <source>display</source>
@@ -824,57 +824,57 @@
         <location filename="../qucs/extsimkernels/customsimdialog.cpp" line="+52"/>
         <location line="+46"/>
         <source>Edit SPICE code</source>
-        <translation type="unfinished"></translation>
+        <translation>Editar código SPICE</translation>
     </message>
     <message>
         <location line="-45"/>
         <source>Component: </source>
-        <translation type="unfinished"></translation>
+        <translation>Componente: </translation>
     </message>
     <message>
         <location line="-12"/>
         <source>display in schematic</source>
-        <translation type="unfinished">mostrar no esquemático</translation>
+        <translation>mostrar no esquemático</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Variables to plot (semicolon separated)</source>
-        <translation type="unfinished"></translation>
+        <translation>Variáveis para plotar (separadas por ponto e vírgula)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Extra outputs (semicolon separated; raw-SPICE or XYCE-STD or scalars print format)</source>
-        <translation type="unfinished"></translation>
+        <translation>Saídas extras (separadas por ponto e vírgula; formato raw-SPICE, XYCE-STD ou impressão de escalares)</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Apply</source>
-        <translation type="unfinished">Aplicar</translation>
+        <translation>Aplicar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Find all variables</source>
-        <translation type="unfinished"></translation>
+        <translation>Localizar todas as variáveis</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Find all outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Localizar todas as saídas</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>SPICE code editor</source>
-        <translation type="unfinished"></translation>
+        <translation>Editor de código SPICE</translation>
     </message>
 </context>
 <context>
@@ -926,7 +926,7 @@
     <message>
         <location line="+5"/>
         <source>Plot Vs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Plotar vs.</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -1019,7 +1019,7 @@
     <message>
         <location line="+18"/>
         <source>Data from simulator:</source>
-        <translation type="unfinished"></translation>
+        <translation>Dados do simulador:</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -1100,22 +1100,22 @@
     <message>
         <location line="+16"/>
         <source>Number notation: </source>
-        <translation type="unfinished"></translation>
+        <translation>Notação numérica: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>scientific notation</source>
-        <translation type="unfinished"></translation>
+        <translation>notação científica</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>engineering notation</source>
-        <translation type="unfinished"></translation>
+        <translation>notação de engenharia</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>logarithmic X Axis Grid</source>
-        <translation type="unfinished"></translation>
+        <translation>grade logarítmica no eixo X</translation>
     </message>
     <message>
         <source>logarithmical X Axis Grid</source>
@@ -1135,7 +1135,7 @@
         <location line="-11"/>
         <location line="+11"/>
         <source>logarithmic</source>
-        <translation type="unfinished">logarítmico</translation>
+        <translation>logarítmico</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -1298,12 +1298,12 @@
     <message>
         <location filename="../qucs/dialogs/displaydialog.cpp" line="+39"/>
         <source>SPICE</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Qucs</source>
-        <translation type="unfinished"></translation>
+        <translation>Qucs</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -1351,7 +1351,7 @@
     <message>
         <location line="-7"/>
         <source>Width in pixels</source>
-        <translation type="unfinished"></translation>
+        <translation>Largura em pixels</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -1371,7 +1371,7 @@
     <message>
         <location line="+0"/>
         <source>Grayscale</source>
-        <translation type="unfinished"></translation>
+        <translation>Escala de cinza</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1396,7 +1396,7 @@
     <message>
         <location line="+31"/>
         <source>Export Schematic to Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Exportar Esquemático para Imagem</translation>
     </message>
     <message>
         <location line="+173"/>
@@ -1413,79 +1413,80 @@
     <message>
         <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="+31"/>
         <source>Stop</source>
-        <translation type="unfinished"></translation>
+        <translation>Parar</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+274"/>
         <source>Save netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar netlist</translation>
     </message>
     <message>
         <location line="-273"/>
         <source>Exit</source>
-        <translation type="unfinished">Sair</translation>
+        <translation>Sair</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Simulation console</source>
-        <translation type="unfinished"></translation>
+        <translation>Console de simulação</translation>
     </message>
     <message>
         <location line="-19"/>
         <source>Simulate with external simulator</source>
-        <translation type="unfinished"></translation>
+        <translation>Simular com simulador externo</translation>
     </message>
     <message>
         <location line="+143"/>
         <source>There were simulation errors. Please check log.</source>
-        <translation type="unfinished"></translation>
+        <translation>Houve erros na simulação. Verifique o log.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>There were simulation warnings. Please check log.</source>
-        <translation type="unfinished"></translation>
+        <translation>Houve avisos na simulação. Verifique o log.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Simulation finished. Now place diagram on schematic to plot the result.</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação concluída. Agora coloque um diagrama no esquemático para plotar o resultado.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Simulation successful. Now place diagram on schematic to plot the result.</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação bem-sucedida. Agora coloque um diagrama no esquemático para plotar o resultado.</translation>
     </message>
     <message>
         <location line="+39"/>
         <source> started...
 </source>
-        <translation type="unfinished"></translation>
+        <translation> iniciado...
+</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Simulation started on: </source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação iniciada em: </translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Failed to start simulator!</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao iniciar o simulador!</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Simulator crashed!</source>
-        <translation type="unfinished"></translation>
+        <translation>O simulador travou!</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Simulator error!</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro do simulador!</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> error...</source>
-        <translation type="unfinished"></translation>
+        <translation> erro...</translation>
     </message>
 </context>
 <context>
@@ -1888,7 +1889,7 @@ Filter synthesis program
     <message>
         <location filename="../qucs-filter/helpdialog.cpp" line="+38"/>
         <source>QucsFilter is a filter synthesis program. To create a filter, simply enter all parameters and press the big button at the bottom of the main window. Immediately, the schematic of the filter is calculated and put into the clipboard. Now go to Qucs, open an empty schematic and press CTRL-V (paste from clipboard). The filter schematic can now be inserted and  simulated. Have lots of fun!</source>
-        <translation type="unfinished"></translation>
+        <translation>O QucsFilter é um programa de síntese de filtros. Para criar um filtro, basta inserir todos os parâmetros e pressionar o botão grande na parte inferior da janela principal. O esquemático do filtro é calculado na hora e colocado na área de transferência. Agora vá ao Qucs, abra um esquemático vazio e pressione CTRL-V (colar da área de transferência). O esquemático do filtro pode então ser inserido e simulado. Divirta-se!</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -1927,7 +1928,7 @@ Filter synthesis program
     <message>
         <location filename="../qucs-activefilter/helpdialog.cpp" line="-31"/>
         <source>QucsActiveFilter is a active filter synthesis program. Butterworth, Chebyshev, Inverse Chebyshev, Cauer, Bessel and User defined transfer function are supported.To create a filter, simply enter all parameters and press the big button at the bottom of the main window. Immediately, the schematic of the filter is calculated and put into the clipboard. Now go to Qucs, open an empty schematic and press CTRL-V (paste from clipboard). The filter schematic can now be inserted and  simulated. Have lots of fun!</source>
-        <translation type="unfinished"></translation>
+        <translation>O QucsActiveFilter é um programa de síntese de filtros ativos. São suportadas as funções de transferência Butterworth, Chebyshev, Chebyshev inversa, Cauer, Bessel e definida pelo usuário. Para criar um filtro, basta inserir todos os parâmetros e pressionar o botão grande na parte inferior da janela principal. O esquemático do filtro é calculado na hora e colocado na área de transferência. Agora vá ao Qucs, abra um esquemático vazio e pressione CTRL-V (colar da área de transferência). O esquemático do filtro pode então ser inserido e simulado. Divirta-se!</translation>
     </message>
 </context>
 <context>
@@ -2109,37 +2110,37 @@ Filter synthesis program
     <message>
         <location line="-26"/>
         <source>Input Format:</source>
-        <translation type="unfinished"></translation>
+        <translation>Formato de entrada:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>SPICE netlist</source>
-        <translation type="unfinished">SPICE netlist</translation>
+        <translation>SPICE netlist</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>VCD dataset</source>
-        <translation type="unfinished"></translation>
+        <translation>Conjunto de dados VCD</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Citi</source>
-        <translation type="unfinished"></translation>
+        <translation>Citi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>ZVR</source>
-        <translation type="unfinished"></translation>
+        <translation>ZVR</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>MDL</source>
-        <translation type="unfinished"></translation>
+        <translation>MDL</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Output Format:</source>
-        <translation type="unfinished"></translation>
+        <translation>Formato de saída:</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2160,7 +2161,7 @@ Filter synthesis program
     <message>
         <location line="+11"/>
         <source>Library Name:</source>
-        <translation type="unfinished">Nome da Biblioteca:</translation>
+        <translation>Nome da Biblioteca:</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2241,12 +2242,12 @@ Filter synthesis program
     <message>
         <location line="+261"/>
         <source>Error</source>
-        <translation type="unfinished">Erro</translation>
+        <translation>Erro</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot open file: </source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível abrir o arquivo: </translation>
     </message>
     <message>
         <location line="-299"/>
@@ -2257,7 +2258,7 @@ Filter synthesis program
     <message>
         <location line="+8"/>
         <source>Qucsator netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Netlist do Qucsator</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -2349,14 +2350,16 @@ Filter synthesis program
     <message>
         <location line="+16"/>
         <source>SPICE checker</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificador SPICE</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Node name &quot;%1&quot; is Nutmeg reserved keyword!
 Please select another node name!
 Node name will not be changed.</source>
-        <translation type="unfinished"></translation>
+        <translation>O nome de nó &quot;%1&quot; é uma palavra reservada do Nutmeg!
+Escolha outro nome de nó!
+O nome do nó não será alterado.</translation>
     </message>
 </context>
 <context>
@@ -2385,7 +2388,7 @@ Node name will not be changed.</source>
     <message>
         <location line="+6"/>
         <source>Analog models only</source>
-        <translation type="unfinished"></translation>
+        <translation>Somente modelos analógicos</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -2475,7 +2478,7 @@ Node name will not be changed.</source>
     <message>
         <location line="+15"/>
         <source>A library with this name already exists! Rewrite?</source>
-        <translation type="unfinished"></translation>
+        <translation>Já existe uma biblioteca com este nome! Sobrescrever?</translation>
     </message>
     <message>
         <source>A system library with this name already exists!</source>
@@ -2527,7 +2530,8 @@ Node name will not be changed.</source>
         <location line="+10"/>
         <source>Creating SPICE netlist.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Criando netlist SPICE.
+</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -2726,27 +2730,27 @@ Node name will not be changed.</source>
     <message>
         <location line="+3"/>
         <source>X-axis position:</source>
-        <translation type="unfinished"></translation>
+        <translation>Posição no eixo X:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Off</source>
-        <translation type="unfinished"></translation>
+        <translation>Desligado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Square</source>
-        <translation type="unfinished"></translation>
+        <translation>Quadrado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Triangle</source>
-        <translation type="unfinished"></translation>
+        <translation>Triângulo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Marker Indicator</source>
-        <translation type="unfinished"></translation>
+        <translation>Indicador do marcador</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -2816,132 +2820,132 @@ Node name will not be changed.</source>
     <message>
         <location line="-201"/>
         <source>Implementation</source>
-        <translation type="unfinished"></translation>
+        <translation>Implementação</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Microstrip Substrate</source>
-        <translation type="unfinished"></translation>
+        <translation>Substrato microstrip</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Relative Permitivity</source>
-        <translation type="unfinished"></translation>
+        <translation>Permissividade relativa</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Substrate height</source>
-        <translation type="unfinished"></translation>
+        <translation>Altura do substrato</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Metal thickness</source>
-        <translation type="unfinished"></translation>
+        <translation>Espessura do metal</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Minimum width</source>
-        <translation type="unfinished"></translation>
+        <translation>Largura mínima</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Maximum width</source>
-        <translation type="unfinished"></translation>
+        <translation>Largura máxima</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>tanD</source>
-        <translation type="unfinished"></translation>
+        <translation>tanD</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Resistivity</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistividade</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Method</source>
-        <translation type="unfinished"></translation>
+        <translation>Método</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>L-section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção L</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Single stub</source>
-        <translation type="unfinished"></translation>
+        <translation>Stub simples</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Double stub</source>
-        <translation type="unfinished"></translation>
+        <translation>Stub duplo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Multistage </source>
-        <translation type="unfinished"></translation>
+        <translation>Múltiplos estágios </translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Open stub</source>
-        <translation type="unfinished"></translation>
+        <translation>Stub aberto</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Short circuit stub</source>
-        <translation type="unfinished"></translation>
+        <translation>Stub em curto</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Number of sections</source>
-        <translation type="unfinished"></translation>
+        <translation>Número de seções</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Weighting</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponderação</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Binomial</source>
-        <translation type="unfinished"></translation>
+        <translation>Binomial</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chebyshev</source>
-        <translation type="unfinished">Chebyshev</translation>
+        <translation>Chebyshev</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Maximum ripple</source>
-        <translation type="unfinished"></translation>
+        <translation>Ripple máximo</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Use balanced stubs</source>
-        <translation type="unfinished"></translation>
+        <translation>Usar stubs balanceados</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Calculate two-port matching</source>
-        <translation type="unfinished"></translation>
+        <translation>Calcular casamento de duas portas</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Add S-Parameter simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar simulação de parâmetros S</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Synthesize microstrip lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Sintetizar linhas microstrip</translation>
     </message>
     <message>
         <location line="+53"/>
         <source>Real/Imag</source>
-        <translation type="unfinished"></translation>
+        <translation>Real/Imag</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2993,7 +2997,7 @@ Node name will not be changed.</source>
     <message>
         <location line="+1"/>
         <source>Impedance (Ohms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Impedância (Ohms)</translation>
     </message>
     <message>
         <location line="+267"/>
@@ -3005,12 +3009,19 @@ K = %1
 It is not possible to synthesize a matching network.
 
 Consider adding resistive losses and/or feedback to reach unconditional stability (K &gt; 1 and |%2| &lt; 1)</source>
-        <translation type="unfinished"></translation>
+        <translation>O dispositivo não é incondicionalmente estável:
+
+K = %1
+|%2| = %3
+
+Não é possível sintetizar uma rede de casamento.
+
+Considere adicionar perdas resistivas e/ou realimentação para obter estabilidade incondicional (K &gt; 1 e |%2| &lt; 1)</translation>
     </message>
     <message>
         <location line="+549"/>
         <source>It is not possible to match this load using the double stub method</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível casar esta carga com o método de stub duplo</translation>
     </message>
     <message>
         <source>Impedance (ohms)</source>
@@ -3046,7 +3057,7 @@ porém é %1 !</translation>
     <message>
         <location line="+2"/>
         <source>admsXml Dock</source>
-        <translation type="unfinished"></translation>
+        <translation>Painel do admsXml</translation>
     </message>
 </context>
 <context>
@@ -3129,7 +3140,7 @@ Programa de computação de código de cores de resistor
     <message>
         <location filename="../qucs/extsimkernels/ngspice.cpp" line="+620"/>
         <source>Problem with SaveNetlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Problema com SaveNetlist</translation>
     </message>
 </context>
 <context>
@@ -3141,7 +3152,7 @@ Programa de computação de código de cores de resistor
     <message>
         <location filename="../qucs/octave_window.cpp" line="+122"/>
         <source>ERROR: Failed to execute &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>ERRO: Falha ao executar &quot;%1&quot;</translation>
     </message>
 </context>
 <context>
@@ -3303,49 +3314,49 @@ Programa de computação de código de cores de resistor
         <location line="+186"/>
         <location line="+362"/>
         <source>E3 series</source>
-        <translation type="unfinished"></translation>
+        <translation>Série E3</translation>
     </message>
     <message>
         <location line="-547"/>
         <location line="+187"/>
         <location line="+362"/>
         <source>E6 series</source>
-        <translation type="unfinished"></translation>
+        <translation>Série E6</translation>
     </message>
     <message>
         <location line="-548"/>
         <location line="+188"/>
         <location line="+362"/>
         <source>E12 series</source>
-        <translation type="unfinished"></translation>
+        <translation>Série E12</translation>
     </message>
     <message>
         <location line="-549"/>
         <location line="+189"/>
         <location line="+362"/>
         <source>E24 series</source>
-        <translation type="unfinished"></translation>
+        <translation>Série E24</translation>
     </message>
     <message>
         <location line="-550"/>
         <location line="+190"/>
         <location line="+362"/>
         <source>E48 series</source>
-        <translation type="unfinished"></translation>
+        <translation>Série E48</translation>
     </message>
     <message>
         <location line="-551"/>
         <location line="+191"/>
         <location line="+362"/>
         <source>E96 series</source>
-        <translation type="unfinished"></translation>
+        <translation>Série E96</translation>
     </message>
     <message>
         <location line="-552"/>
         <location line="+192"/>
         <location line="+362"/>
         <source>E192 series</source>
-        <translation type="unfinished"></translation>
+        <translation>Série E192</translation>
     </message>
     <message>
         <location line="-550"/>
@@ -3748,12 +3759,12 @@ Programa de computação de código de cores de resistor
     <message>
         <location line="+1"/>
         <source>Symbols</source>
-        <translation type="unfinished"></translation>
+        <translation>Símbolos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>SPICE</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -3778,13 +3789,13 @@ Programa de computação de código de cores de resistor
         <location filename="../qucs/spicecomponents/sp_sens_ac.cpp" line="+24"/>
         <location line="+31"/>
         <source>AC sensitivity simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação de sensibilidade CA</translation>
     </message>
     <message>
         <location line="-22"/>
         <location filename="../qucs/spicecomponents/sp_sens.cpp" line="+33"/>
         <source>Output variable</source>
-        <translation type="unfinished"></translation>
+        <translation>Variável de saída</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3868,13 +3879,13 @@ Programa de computação de código de cores de resistor
     <message>
         <location line="+4"/>
         <source>offset voltage (SPICE only)</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de offset (somente SPICE)</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/ampere_ac.cpp" line="+6"/>
         <source>delay time (SPICE only)</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de atraso (somente SPICE)</translation>
     </message>
     <message>
         <location filename="../qucs/components/am_modulator.cpp" line="+2"/>
@@ -3899,7 +3910,7 @@ Programa de computação de código de cores de resistor
     <message>
         <location line="+8"/>
         <source>offset current (SPICE only)</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de offset (somente SPICE)</translation>
     </message>
     <message>
         <location filename="../qucs/components/volt_ac.cpp" line="-4"/>
@@ -4261,45 +4272,45 @@ Programa de computação de código de cores de resistor
         <location line="+30"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>high current corner for forward beta</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de canto do beta direto em alta corrente</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>high current corner for reverse beta</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de canto do beta reverso em alta corrente</translation>
     </message>
     <message>
         <location line="-31"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>forward early voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão Early direta</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>reverse early voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão Early reversa</translation>
     </message>
     <message>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-emitter leakage saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de saturação de fuga base-emissor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>base-emitter leakage emission coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de emissão de fuga base-emissor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>base-collector leakage saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de saturação de fuga base-coletor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>base-collector leakage emission coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de emissão de fuga base-coletor</translation>
     </message>
     <message>
         <location filename="../qucs/components/phototransistor.cpp" line="-14"/>
@@ -4348,51 +4359,51 @@ Programa de computação de código de cores de resistor
         <location line="-3"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-emitter junction built-in potential</source>
-        <translation type="unfinished"></translation>
+        <translation>potencial de barreira da junção base-emissor</translation>
     </message>
     <message>
         <location line="-2"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-emitter junction exponential factor</source>
-        <translation type="unfinished"></translation>
+        <translation>fator exponencial da junção base-emissor</translation>
     </message>
     <message>
         <location line="+13"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-collector zero-bias depletion capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância de depleção base-coletor com polarização zero</translation>
     </message>
     <message>
         <location line="-3"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-collector junction built-in potential</source>
-        <translation type="unfinished"></translation>
+        <translation>potencial de barreira da junção base-coletor</translation>
     </message>
     <message>
         <location line="-2"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-collector junction exponential factor</source>
-        <translation type="unfinished"></translation>
+        <translation>fator exponencial da junção base-coletor</translation>
     </message>
     <message>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>fraction of Cjc that goes to internal base pin</source>
-        <translation type="unfinished"></translation>
+        <translation>fração de Cjc ligada ao pino interno da base</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>zero-bias collector-substrate capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância coletor-substrato com polarização zero</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>substrate junction built-in potential</source>
-        <translation type="unfinished"></translation>
+        <translation>potencial de barreira da junção do substrato</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>substrate junction exponential factor</source>
-        <translation type="unfinished"></translation>
+        <translation>fator exponencial da junção do substrato</translation>
     </message>
     <message>
         <location filename="../qucs/components/photodiode.cpp" line="-3"/>
@@ -4400,34 +4411,34 @@ Programa de computação de código de cores de resistor
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <location filename="../qucs/components/MESFET.cpp" line="-3"/>
         <source>forward-bias depletion capacitance coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente da capacitância de depleção em polarização direta</translation>
     </message>
     <message>
         <location filename="../qucs/components/phototransistor.cpp" line="+11"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>ideal forward transit time</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de trânsito direto ideal</translation>
     </message>
     <message>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>coefficient of bias-dependence for Tf</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de dependência de Tf com a polarização</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>voltage dependence of Tf on base-collector voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>dependência de Tf com a tensão base-coletor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>high-current effect on Tf</source>
-        <translation type="unfinished"></translation>
+        <translation>efeito de alta corrente sobre Tf</translation>
     </message>
     <message>
         <location filename="../qucs/components/phototransistor.cpp" line="-3"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>ideal reverse transit time</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de trânsito reverso ideal</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -4439,7 +4450,7 @@ Programa de computação de código de cores de resistor
         <location filename="../qucs/components/bjtsub.cpp" line="+4"/>
         <location filename="../qucs/components/MESFET.cpp" line="+78"/>
         <source>flicker noise coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de ruído flicker</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4450,7 +4461,7 @@ Programa de computação de código de cores de resistor
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <location filename="../qucs/components/MESFET.cpp" line="-2"/>
         <source>flicker noise exponent</source>
-        <translation type="unfinished"></translation>
+        <translation>expoente de ruído flicker</translation>
     </message>
     <message>
         <location filename="../qucs/components/photodiode.cpp" line="+2"/>
@@ -4459,32 +4470,32 @@ Programa de computação de código de cores de resistor
         <location filename="../qucs/components/diode.cpp" line="+2"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>flicker noise frequency exponent</source>
-        <translation type="unfinished"></translation>
+        <translation>expoente de frequência do ruído flicker</translation>
     </message>
     <message>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>burst noise coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de ruído burst</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>burst noise exponent</source>
-        <translation type="unfinished"></translation>
+        <translation>expoente de ruído burst</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>burst noise corner frequency in Hertz</source>
-        <translation type="unfinished"></translation>
+        <translation>frequência de canto do ruído burst em Hertz</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>excess phase in degrees</source>
-        <translation type="unfinished"></translation>
+        <translation>excesso de fase em graus</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>temperature exponent for forward- and reverse beta</source>
-        <translation type="unfinished"></translation>
+        <translation>expoente de temperatura dos betas direto e reverso</translation>
     </message>
     <message>
         <location filename="../qucs/components/photodiode.cpp" line="-23"/>
@@ -4492,25 +4503,25 @@ Programa de computação de código de cores de resistor
         <location filename="../qucs/components/diode.cpp" line="+8"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>saturation current temperature exponent</source>
-        <translation type="unfinished"></translation>
+        <translation>expoente de temperatura da corrente de saturação</translation>
     </message>
     <message>
         <location filename="../qucs/components/diode.cpp" line="+2"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>energy bandgap in eV</source>
-        <translation type="unfinished"></translation>
+        <translation>energia da banda proibida em eV</translation>
     </message>
     <message>
         <location filename="../qucs/components/jfet.cpp" line="+6"/>
         <location filename="../qucs/components/diode.cpp" line="+14"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>temperature at which parameters were extracted</source>
-        <translation type="unfinished"></translation>
+        <translation>temperatura na qual os parâmetros foram extraídos</translation>
     </message>
     <message>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>default area for bipolar transistor</source>
-        <translation type="unfinished"></translation>
+        <translation>área padrão do transistor bipolar</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -4520,32 +4531,32 @@ Programa de computação de código de cores de resistor
     <message>
         <location filename="../qucs/components/bondwire.cpp" line="-36"/>
         <source>bond wire</source>
-        <translation type="unfinished"></translation>
+        <translation>bond wire</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>length of the wire</source>
-        <translation type="unfinished"></translation>
+        <translation>comprimento do fio</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>diameter of the wire</source>
-        <translation type="unfinished"></translation>
+        <translation>diâmetro do fio</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>height above ground plane</source>
-        <translation type="unfinished"></translation>
+        <translation>altura acima do plano de terra</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>specific resistance of the metal</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência específica do metal</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>relative permeability of the metal</source>
-        <translation type="unfinished"></translation>
+        <translation>permeabilidade relativa do metal</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -4630,7 +4641,7 @@ Programa de computação de código de cores de resistor
         <location filename="../qucs/components/ccvs.cpp" line="+1"/>
         <location filename="../qucs/components/cccs.cpp" line="+1"/>
         <source>delay time (Qucsator only)</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de atraso (somente Qucsator)</translation>
     </message>
     <message>
         <location filename="../qucs/components/vfile.cpp" line="+1"/>
@@ -4840,7 +4851,13 @@ Unknown component!
 Do you want to load schematic anyway?
 Unknown components will be replaced 
 by dummy subcircuit placeholders.</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro de formato:
+Componente desconhecido!
+%1
+
+Deseja carregar o esquemático mesmo assim?
+Os componentes desconhecidos serão substituídos
+por subcircuitos fictícios no lugar deles.</translation>
     </message>
     <message>
         <source>Format Error:
@@ -4949,27 +4966,27 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/cpwgap.cpp" line="-46"/>
         <source>coplanar gap</source>
-        <translation type="unfinished"></translation>
+        <translation>lacuna coplanar</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>width of gap between the two lines</source>
-        <translation type="unfinished"></translation>
+        <translation>largura da lacuna entre as duas linhas</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Coplanar Gap</source>
-        <translation type="unfinished"></translation>
+        <translation>Lacuna Coplanar</translation>
     </message>
     <message>
         <location filename="../qucs/components/cpwopen.cpp" line="-49"/>
         <source>coplanar open</source>
-        <translation type="unfinished"></translation>
+        <translation>coplanar aberto</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>width of gap at end of line</source>
-        <translation type="unfinished"></translation>
+        <translation>largura da lacuna no fim da linha</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -5066,7 +5083,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/d_flipflop.cpp" line="-2"/>
         <source>D flip flop with asynchronous reset</source>
-        <translation type="unfinished"></translation>
+        <translation>flip-flop D com reset assíncrono</translation>
     </message>
     <message>
         <location line="+91"/>
@@ -5106,7 +5123,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/dc_sim.cpp" line="+2"/>
         <source>put operating points into dataset</source>
-        <translation type="unfinished"></translation>
+        <translation>colocar os pontos de operação no conjunto de dados</translation>
     </message>
     <message>
         <location filename="../qucs/components/tr_sim.cpp" line="-6"/>
@@ -5124,14 +5141,14 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+3"/>
         <source>preferred convergence algorithm</source>
-        <translation type="unfinished"></translation>
+        <translation>algoritmo de convergência preferido</translation>
     </message>
     <message>
         <location filename="../qucs/components/tr_sim.cpp" line="+16"/>
         <location filename="../qucs/components/etr_sim.cpp" line="+16"/>
         <location filename="../qucs/components/dc_sim.cpp" line="+3"/>
         <source>method for solving the circuit matrix</source>
-        <translation type="unfinished"></translation>
+        <translation>método para resolver a matriz do circuito</translation>
     </message>
     <message>
         <location filename="../qucs/components/dcblock.cpp" line="-26"/>
@@ -5156,7 +5173,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/dff_SR.cpp" line="-8"/>
         <source>D flip flop with set and reset verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>flip-flop D com set e reset, dispositivo verilog</translation>
     </message>
     <message>
         <location filename="../qucs/components/tff_SR.cpp" line="-5"/>
@@ -5164,7 +5181,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/gatedDlatch.cpp" line="-5"/>
         <location filename="../qucs/components/dff_SR.cpp" line="+3"/>
         <source>cross coupled gate transfer function high scaling factor</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de escala alto da função de transferência das portas com acoplamento cruzado</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5172,7 +5189,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/gatedDlatch.cpp" line="+2"/>
         <location filename="../qucs/components/dff_SR.cpp" line="+2"/>
         <source>cross coupled gate transfer function low scaling factor</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de escala baixo da função de transferência das portas com acoplamento cruzado</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5180,12 +5197,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/gatedDlatch.cpp" line="+2"/>
         <location filename="../qucs/components/dff_SR.cpp" line="+2"/>
         <source>cross coupled gate delay</source>
-        <translation type="unfinished"></translation>
+        <translation>atraso das portas com acoplamento cruzado</translation>
     </message>
     <message>
         <location filename="../qucs/components/dff_SR.cpp" line="+22"/>
         <source>D-FlipFlop w/ SR</source>
-        <translation type="unfinished"></translation>
+        <translation>D-FlipFlop c/ SR</translation>
     </message>
     <message>
         <location filename="../qucs/components/diac.cpp" line="-37"/>
@@ -5328,55 +5345,55 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/diode.cpp" line="+2"/>
         <source>high-injection knee current (0=infinity)</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de joelho de alta injeção (0=infinito)</translation>
     </message>
     <message>
         <location filename="../qucs/components/photodiode.cpp" line="-21"/>
         <location filename="../qucs/components/diode.cpp" line="+8"/>
         <source>reverse breakdown voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de ruptura reversa</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../qucs/components/diode.cpp" line="+2"/>
         <source>current at reverse breakdown voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente na tensão de ruptura reversa</translation>
     </message>
     <message>
         <location filename="../qucs/components/diode.cpp" line="+8"/>
         <source>Bv linear temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura linear de Bv</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Rs linear temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura linear de Rs</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Tt linear temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura linear de Tt</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Tt quadratic temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura quadrático de Tt</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>M linear temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura linear de M</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>M quadratic temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura quadrático de M</translation>
     </message>
     <message>
         <location filename="../qucs/components/tunneldiode.cpp" line="+7"/>
         <location filename="../qucs/components/diode.cpp" line="+4"/>
         <source>default area for diode</source>
-        <translation type="unfinished"></translation>
+        <translation>área padrão do diodo</translation>
     </message>
     <message>
         <location filename="../qucs/components/diode.cpp" line="+89"/>
@@ -5386,7 +5403,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/DLS_1ton.cpp" line="-6"/>
         <source>data voltage level shifter (digital to analogue) verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>deslocador de nível de tensão de dados (digital para analógico), dispositivo verilog</translation>
     </message>
     <message>
         <location filename="../qucs/components/DLS_nto1.cpp" line="-4"/>
@@ -5403,12 +5420,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/DLS_1ton.cpp" line="+20"/>
         <source>D2A Level Shifter</source>
-        <translation type="unfinished"></translation>
+        <translation>Deslocador de Nível D2A</translation>
     </message>
     <message>
         <location filename="../qucs/components/DLS_nto1.cpp" line="-6"/>
         <source>data voltage level shifter (analogue to digital) verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>deslocador de nível de tensão de dados (analógico para digital), dispositivo verilog</translation>
     </message>
     <message>
         <location filename="../qucs/components/phototransistor.cpp" line="-61"/>
@@ -5450,12 +5467,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/DLS_nto1.cpp" line="+22"/>
         <source>A2D Level Shifter</source>
-        <translation type="unfinished"></translation>
+        <translation>Deslocador de Nível A2D</translation>
     </message>
     <message>
         <location filename="../qucs/components/dmux2to4.cpp" line="-6"/>
         <source>2to4 demultiplexer verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>demultiplexador 2 para 4, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -5465,17 +5482,17 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/dmux3to8.cpp" line="-6"/>
         <source>3to8 demultiplexer verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>demultiplexador 3 para 8, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>3to8 Demux</source>
-        <translation type="unfinished">4to16 Demux {3t?} {8 ?}</translation>
+        <translation>3to8 Demux</translation>
     </message>
     <message>
         <location filename="../qucs/components/dmux4to16.cpp" line="-6"/>
         <source>4to16 demultiplexer verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>demultiplexador 4 para 16, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -5554,153 +5571,153 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/hic2_full.cpp" line="-63"/>
         <source>HICUM Level 2 v2.22 verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>HICUM Nível 2 v2.22, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>GICCR constant</source>
-        <translation type="unfinished"></translation>
+        <translation>constante GICCR</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>A^2s</source>
-        <translation type="unfinished"></translation>
+        <translation>A^2s</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Zero-bias hole charge</source>
-        <translation type="unfinished"></translation>
+        <translation>Carga de lacunas com polarização zero</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+59"/>
         <source>Coul</source>
-        <translation type="unfinished"></translation>
+        <translation>Coul</translation>
     </message>
     <message>
         <location line="-57"/>
         <source>High-current correction for 2D and 3D effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Correção de alta corrente para efeitos 2D e 3D</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Emitter minority charge weighting factor in HBTs</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de ponderação da carga minoritária do emissor em HBTs</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Collector minority charge weighting factor in HBTs</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de ponderação da carga minoritária do coletor em HBTs</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>B-E depletion charge weighting factor in HBTs</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de ponderação da carga de depleção B-E em HBTs</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>B-C depletion charge weighting factor in HBTs</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de ponderação da carga de depleção B-C em HBTs</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Internal B-E saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente de saturação B-E interna</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Internal B-E current ideality factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de idealidade da corrente B-E interna</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Internal B-E recombination saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente de saturação de recombinação B-E interna</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Internal B-E recombination current ideality factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de idealidade da corrente de recombinação B-E interna</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Peripheral B-E saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente de saturação B-E periférica</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Peripheral B-E current ideality factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de idealidade da corrente B-E periférica</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Peripheral B-E recombination saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente de saturação de recombinação B-E periférica</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Peripheral B-E recombination current ideality factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de idealidade da corrente de recombinação B-E periférica</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Non-ideality factor for III-V HBTs</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de não idealidade para HBTs III-V</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Base current recombination time constant at B-C barrier for high forward injection</source>
-        <translation type="unfinished"></translation>
+        <translation>Constante de tempo de recombinação da corrente de base na barreira B-C em alta injeção direta</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Internal B-C saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente de saturação B-C interna</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Internal B-C current ideality factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de idealidade da corrente B-C interna</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>External B-C saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente de saturação B-C externa</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>External B-C current ideality factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de idealidade da corrente B-C externa</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>B-E tunneling saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente de saturação de tunelamento B-E</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Exponent factor for tunneling current</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator exponencial da corrente de tunelamento</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Specifies the base node connection for the tunneling current</source>
-        <translation type="unfinished"></translation>
+        <translation>Especifica a conexão do nó de base para a corrente de tunelamento</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Avalanche current factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator da corrente de avalanche</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Exponent factor for avalanche current</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator exponencial da corrente de avalanche</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Relative TC for FAVL</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de temperatura relativo de FAVL</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5715,457 +5732,457 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="-201"/>
         <source>Relative TC for QAVL</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de temperatura relativo de QAVL</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Zero bias internal base resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistência de base interna com polarização zero</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>External base series resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistência série externa da base</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Factor for geometry dependence of emitter current crowding</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de dependência geométrica da aglomeração de corrente no emissor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Correction factor for modulation by B-E and B-C space charge layer</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de correção da modulação pelas camadas de carga espacial B-E e B-C</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ratio of HF shunt to total internal capacitance (lateral NQS effect)</source>
-        <translation type="unfinished"></translation>
+        <translation>Razão entre a capacitância shunt de HF e a capacitância interna total (efeito NQS lateral)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ration of internal to total minority charge</source>
-        <translation type="unfinished"></translation>
+        <translation>Razão entre a carga minoritária interna e a total</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Emitter series resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistência série do emissor</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>External collector series resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistência série externa do coletor</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Substrate transistor transfer saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente de saturação de transferência do transistor de substrato</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Forward ideality factor of substrate transfer current</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de idealidade direto da corrente de transferência do substrato</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>C-S diode saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente de saturação do diodo C-S</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Ideality factor of C-S diode current</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de idealidade da corrente do diodo C-S</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Transit time for forward operation of substrate transistor</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de trânsito na operação direta do transistor de substrato</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Substrate series resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistência série do substrato</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Substrate shunt capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitância shunt do substrato</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Internal B-E zero-bias depletion capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitância de depleção B-E interna com polarização zero</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Internal B-E built-in potential</source>
-        <translation type="unfinished"></translation>
+        <translation>Potencial de barreira B-E interno</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Internal B-E grading coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de gradiente B-E interno</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ratio of maximum to zero-bias value of internal B-E capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Razão entre o valor máximo e o valor com polarização zero da capacitância B-E interna</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Peripheral B-E zero-bias depletion capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitância de depleção B-E periférica com polarização zero</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Peripheral B-E built-in potential</source>
-        <translation type="unfinished"></translation>
+        <translation>Potencial de barreira B-E periférico</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Peripheral B-E grading coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de gradiente B-E periférico</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ratio of maximum to zero-bias value of peripheral B-E capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Razão entre o valor máximo e o valor com polarização zero da capacitância B-E periférica</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Internal B-C zero-bias depletion capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitância de depleção B-C interna com polarização zero</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Internal B-C built-in potential</source>
-        <translation type="unfinished"></translation>
+        <translation>Potencial de barreira B-C interno</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Internal B-C grading coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de gradiente B-C interno</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Internal B-C punch-through voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão de punch-through B-C interna</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>External B-C zero-bias depletion capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitância de depleção B-C externa com polarização zero</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>External B-C built-in potential</source>
-        <translation type="unfinished"></translation>
+        <translation>Potencial de barreira B-C externo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>External B-C grading coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de gradiente B-C externo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>External B-C punch-through voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão de punch-through B-C externa</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Partitioning factor of parasitic B-C cap</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de partição da capacitância parasita B-C</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Partitioning factor of parasitic B-E cap</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de partição da capacitância parasita B-E</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>C-S zero-bias depletion capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitância de depleção C-S com polarização zero</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>C-S built-in potential</source>
-        <translation type="unfinished"></translation>
+        <translation>Potencial de barreira C-S</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>C-S grading coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de gradiente C-S</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>C-S punch-through voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão de punch-through C-S</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Low current forward transit time at VBC=0V</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de trânsito direto em baixa corrente com VBC=0V</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Time constant for base and B-C space charge layer width modulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Constante de tempo da modulação da largura da base e da camada de carga espacial B-C</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Time constant for modelling carrier jam at low VCE</source>
-        <translation type="unfinished"></translation>
+        <translation>Constante de tempo para modelar o acúmulo de portadores com VCE baixo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Neutral emitter storage time</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de armazenamento do emissor neutro</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Exponent factor for current dependence of neutral emitter storage time</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator exponencial da dependência com a corrente do tempo de armazenamento do emissor neutro</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Saturation time constant at high current densities</source>
-        <translation type="unfinished"></translation>
+        <translation>Constante de tempo de saturação em altas densidades de corrente</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Smoothing factor for current dependence of base and collector transit time</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de suavização da dependência com a corrente do tempo de trânsito da base e do coletor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Partitioning factor for base and collector portion</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de partição entre as parcelas da base e do coletor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Internal collector resistance at low electric field</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistência interna do coletor em campo elétrico baixo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Voltage separating ohmic and saturation velocity regime</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão que separa o regime ôhmico do regime de velocidade de saturação</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Internal C-E saturation voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão de saturação C-E interna</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Collector punch-through voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão de punch-through do coletor</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Storage time for inverse operation</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de armazenamento na operação inversa</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Total parasitic B-E capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitância parasita B-E total</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Total parasitic B-C capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitância parasita B-C total</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Factor for additional delay time of minority charge</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator do tempo de atraso adicional da carga minoritária</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Factor for additional delay time of transfer current</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator do tempo de atraso adicional da corrente de transferência</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Flag for turning on and off of vertical NQS effect</source>
-        <translation type="unfinished"></translation>
+        <translation>Flag para ligar e desligar o efeito NQS vertical</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Flicker noise coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de ruído flicker</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Flicker noise exponent factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator exponencial do ruído flicker</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Flag for determining where to tag the flicker noise source</source>
-        <translation type="unfinished"></translation>
+        <translation>Flag que determina onde conectar a fonte de ruído flicker</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Scaling factor for collector minority charge in direction of emitter width</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de escala da carga minoritária do coletor na direção da largura do emissor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Scaling factor for collector minority charge in direction of emitter length</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de escala da carga minoritária do coletor na direção do comprimento do emissor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Bandgap voltage extrapolated to 0 K</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão de banda proibida extrapolada para 0 K</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>First order relative TC of parameter T0</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de temperatura relativo de primeira ordem do parâmetro T0</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Second order relative TC of parameter T0</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de temperatura relativo de segunda ordem do parâmetro T0</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Temperature exponent for RCI0</source>
-        <translation type="unfinished"></translation>
+        <translation>Expoente de temperatura de RCI0</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Relative TC of saturation drift velocity</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de temperatura relativo da velocidade de deriva de saturação</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Relative TC of VCES</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de temperatura relativo de VCES</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Temperature exponent of internal base resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>Expoente de temperatura da resistência de base interna</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Temperature exponent of external base resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>Expoente de temperatura da resistência de base externa</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Temperature exponent of external collector resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>Expoente de temperatura da resistência de coletor externa</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Temperature exponent of emitter resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>Expoente de temperatura da resistência de emissor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Temperature exponent of mobility in substrate transistor transit time</source>
-        <translation type="unfinished"></translation>
+        <translation>Expoente de temperatura da mobilidade no tempo de trânsito do transistor de substrato</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Effective emitter bandgap voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão de banda proibida efetiva do emissor</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Effective collector bandgap voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão de banda proibida efetiva do coletor</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Effective substrate bandgap voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão de banda proibida efetiva do substrato</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Coefficient K1 in T-dependent band-gap equation</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente K1 na equação da banda proibida dependente de T</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Coefficient K2 in T-dependent band-gap equation</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente K2 na equação da banda proibida dependente de T</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Exponent coefficient in transfer current temperature dependence</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente exponencial na dependência da corrente de transferência com a temperatura</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Exponent coefficient in B-E junction current temperature dependence</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente exponencial na dependência da corrente da junção B-E com a temperatura</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Relative TC of forward current gain for V2.1 model</source>
-        <translation type="unfinished"></translation>
+        <translation>Coeficiente de temperatura relativo do ganho de corrente direto para o modelo V2.1</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Flag for turning on and off self-heating effect</source>
-        <translation type="unfinished"></translation>
+        <translation>Flag para ligar e desligar o efeito de autoaquecimento</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Thermal resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistência térmica</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>K/W</source>
-        <translation type="unfinished"></translation>
+        <translation>K/W</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Thermal capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitância térmica</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>J/W</source>
-        <translation type="unfinished"></translation>
+        <translation>J/W</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Flag for compatibility with v2.1 model (0=v2.1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Flag de compatibilidade com o modelo v2.1 (0=v2.1)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Temperature at which parameters are specified</source>
-        <translation type="unfinished"></translation>
+        <translation>Temperatura na qual os parâmetros são especificados</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>C</source>
-        <translation type="unfinished"></translation>
+        <translation>C</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Temperature change w.r.t. chip temperature for particular transistor</source>
-        <translation type="unfinished"></translation>
+        <translation>Variação de temperatura em relação à temperatura do chip para este transistor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>K</source>
-        <translation type="unfinished"></translation>
+        <translation>K</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>HICUM L2 v2.22</source>
-        <translation type="unfinished"></translation>
+        <translation>HICUM L2 v2.22</translation>
     </message>
     <message>
         <source>Ohm/square</source>
@@ -6251,7 +6268,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/photodiode.cpp" line="+4"/>
         <source>diode relative area</source>
-        <translation type="unfinished"></translation>
+        <translation>área relativa do diodo</translation>
     </message>
     <message>
         <location filename="../qucs/components/potentiometer.cpp" line="+5"/>
@@ -6261,7 +6278,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/log_amp.cpp" line="+34"/>
         <location filename="../qucs/components/MESFET.cpp" line="+60"/>
         <source>parameter measurement temperature</source>
-        <translation type="unfinished"></translation>
+        <translation>temperatura de medição dos parâmetros</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6284,34 +6301,34 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/eqndefined.cpp" line="+32"/>
         <source>equation defined device</source>
-        <translation type="unfinished"></translation>
+        <translation>dispositivo definido por equações</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>type of equations</source>
-        <translation type="unfinished"></translation>
+        <translation>tipo de equações</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>number of branches</source>
-        <translation type="unfinished"></translation>
+        <translation>número de ramos</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+234"/>
         <source>current equation</source>
-        <translation type="unfinished"></translation>
+        <translation>equação de corrente</translation>
     </message>
     <message>
         <location line="-232"/>
         <location line="+234"/>
         <source>charge equation</source>
-        <translation type="unfinished"></translation>
+        <translation>equação de carga</translation>
     </message>
     <message>
         <location line="-216"/>
         <source>Equation Defined Device</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo Definido por Equações</translation>
     </message>
     <message>
         <location filename="../qucs/components/equation.cpp" line="+29"/>
@@ -6333,12 +6350,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+36"/>
         <source>Qucsator equation</source>
-        <translation type="unfinished"></translation>
+        <translation>Equação do Qucsator</translation>
     </message>
     <message>
         <location filename="../qucs/components/etr_sim.cpp" line="-32"/>
         <source>externally driven transient simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>simulação transiente controlada externamente</translation>
     </message>
     <message>
         <location filename="../qucs/components/tr_sim.cpp" line="-25"/>
@@ -6368,82 +6385,82 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location line="+12"/>
         <location filename="../qucs/components/etr_sim.cpp" line="+12"/>
         <source>relative tolerance of local truncation error</source>
-        <translation type="unfinished"></translation>
+        <translation>tolerância relativa do erro de truncamento local</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <source>absolute tolerance of local truncation error</source>
-        <translation type="unfinished"></translation>
+        <translation>tolerância absoluta do erro de truncamento local</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <source>overestimation of local truncation error</source>
-        <translation type="unfinished"></translation>
+        <translation>superestimação do erro de truncamento local</translation>
     </message>
     <message>
         <location line="+5"/>
         <location filename="../qucs/components/etr_sim.cpp" line="+5"/>
         <source>relax time step raster</source>
-        <translation type="unfinished"></translation>
+        <translation>relaxar a grade de passos de tempo</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="+45"/>
         <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <source>perform an initial DC analysis</source>
-        <translation type="unfinished"></translation>
+        <translation>realizar uma análise CC inicial</translation>
     </message>
     <message>
         <location filename="../qucs/components/tr_sim.cpp" line="+4"/>
         <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <source>maximum step size in seconds</source>
-        <translation type="unfinished"></translation>
+        <translation>tamanho máximo do passo em segundos</translation>
     </message>
     <message>
         <location filename="../qucs/components/etr_sim.cpp" line="+14"/>
         <source>External transient simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação transiente externa</translation>
     </message>
     <message>
         <location filename="../qucs/components/fa1b.cpp" line="-6"/>
         <source>1bit full adder verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>somador completo de 1 bit, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>1Bit FullAdder</source>
-        <translation type="unfinished"></translation>
+        <translation>Somador Completo 1Bit</translation>
     </message>
     <message>
         <location filename="../qucs/components/fa2b.cpp" line="-6"/>
         <source>2bit full adder verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>somador completo de 2 bits, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>2Bit FullAdder</source>
-        <translation type="unfinished"></translation>
+        <translation>Somador Completo 2Bit</translation>
     </message>
     <message>
         <location filename="../qucs/components/gatedDlatch.cpp" line="-7"/>
         <source>gated D latch verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>latch D com habilitação, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Gated D-Latch</source>
-        <translation type="unfinished"></translation>
+        <translation>D-Latch com Habilitação</translation>
     </message>
     <message>
         <location filename="../qucs/components/greytobinary4bit.cpp" line="-3"/>
         <source>4bit Gray to binary converter verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>conversor 4bit Gray para binário, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>4Bit Gray2Bin</source>
-        <translation type="unfinished"></translation>
+        <translation>4Bit Gray2Bin</translation>
     </message>
     <message>
         <location filename="../qucs/components/ground.cpp" line="+24"/>
@@ -6473,12 +6490,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/ha1b.cpp" line="-6"/>
         <source>1bit half adder verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>meio somador de 1 bit, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>1Bit HalfAdder</source>
-        <translation type="unfinished"></translation>
+        <translation>Meio Somador 1Bit</translation>
     </message>
     <message>
         <location filename="../qucs/components/hb_sim.cpp" line="-21"/>
@@ -6498,17 +6515,17 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/hpribin4bit.cpp" line="-3"/>
         <source>4bit highest priority encoder (binary form) verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>codificador de maior prioridade 4bit (forma binária), dispositivo verilog</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>4Bit HPRI-Bin</source>
-        <translation type="unfinished"></translation>
+        <translation>4Bit HPRI-Bin</translation>
     </message>
     <message>
         <location filename="../qucs/components/hybrid.cpp" line="-40"/>
         <source>hybrid (unsymmetrical 3dB coupler)</source>
-        <translation type="unfinished"></translation>
+        <translation>híbrida (acoplador de 3dB assimétrico)</translation>
     </message>
     <message>
         <location filename="../qucs/components/phaseshifter.cpp" line="-2"/>
@@ -6519,54 +6536,54 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/hybrid.cpp" line="+13"/>
         <source>Hybrid</source>
-        <translation type="unfinished"></translation>
+        <translation>Híbrida</translation>
     </message>
     <message>
         <location filename="../qucs/components/iexp.cpp" line="+28"/>
         <source>exponential current source</source>
-        <translation type="unfinished"></translation>
+        <translation>fonte de corrente exponencial</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>current before rising edge</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente antes da borda de subida</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>maximum current of the pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente máxima do pulso</translation>
     </message>
     <message>
         <location filename="../qucs/components/vexp.cpp" line="+60"/>
         <location filename="../qucs/components/iexp.cpp" line="+2"/>
         <source>start time of the exponentially rising edge</source>
-        <translation type="unfinished"></translation>
+        <translation>instante inicial da borda de subida exponencial</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/iexp.cpp" line="+2"/>
         <source>start of exponential decay</source>
-        <translation type="unfinished"></translation>
+        <translation>início do decaimento exponencial</translation>
     </message>
     <message>
         <location filename="../qucs/components/iexp.cpp" line="+2"/>
         <source>time constant of the rising edge</source>
-        <translation type="unfinished"></translation>
+        <translation>constante de tempo da borda de subida</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>time constant of the falling edge</source>
-        <translation type="unfinished"></translation>
+        <translation>constante de tempo da borda de descida</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Exponential Current Pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>Pulso de Corrente Exponencial</translation>
     </message>
     <message>
         <location filename="../qucs/components/ifile.cpp" line="-36"/>
         <source>file based current source</source>
-        <translation type="unfinished"></translation>
+        <translation>fonte de corrente baseada em arquivo</translation>
     </message>
     <message>
         <location filename="../qucs/components/vfile.cpp" line="-6"/>
@@ -6646,13 +6663,13 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/vpulse.cpp" line="+61"/>
         <location filename="../qucs/components/ipulse.cpp" line="+2"/>
         <source>start time of the pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>instante inicial do pulso</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/ipulse.cpp" line="+2"/>
         <source>ending time of the pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>instante final do pulso</translation>
     </message>
     <message>
         <location filename="../qucs/components/vrect.cpp" line="+62"/>
@@ -6660,7 +6677,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/irect.cpp" line="+70"/>
         <location filename="../qucs/components/ipulse.cpp" line="+2"/>
         <source>rise time of the leading edge</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de subida da borda inicial</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -6668,7 +6685,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/irect.cpp" line="+2"/>
         <location filename="../qucs/components/ipulse.cpp" line="+2"/>
         <source>fall time of the trailing edge</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de descida da borda final</translation>
     </message>
     <message>
         <location filename="../qucs/components/ipulse.cpp" line="+16"/>
@@ -6706,7 +6723,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/irect.cpp" line="+49"/>
         <source>Rectangle Current</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente Retangular</translation>
     </message>
     <message>
         <location filename="../qucs/components/isolator.cpp" line="-31"/>
@@ -6757,52 +6774,52 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>gate-junction recombination current parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>parâmetro de corrente de recombinação da junção de gate</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Isr emission coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de emissão de Isr</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>zero-bias gate-source junction capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância da junção gate-fonte com polarização zero</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>zero-bias gate-drain junction capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância da junção gate-dreno com polarização zero</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>gate-junction potential</source>
-        <translation type="unfinished"></translation>
+        <translation>potencial da junção de gate</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>forward-bias junction capacitance coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente da capacitância de junção em polarização direta</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>gate P-N grading coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de gradiente da junção P-N do gate</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Vt0 temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura de Vt0</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Beta exponential temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura exponencial de Beta</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>default area for JFET</source>
-        <translation type="unfinished"></translation>
+        <translation>área padrão do JFET</translation>
     </message>
     <message>
         <location line="+76"/>
@@ -6817,22 +6834,22 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/jk_flipflop.cpp" line="-2"/>
         <source>JK flip flop with asynchronous set and reset</source>
-        <translation type="unfinished"></translation>
+        <translation>flip-flop JK com set e reset assíncronos</translation>
     </message>
     <message>
         <location line="+121"/>
         <source>JK-FlipFlop</source>
-        <translation type="unfinished"></translation>
+        <translation>JK-FlipFlop</translation>
     </message>
     <message>
         <location filename="../qucs/components/jkff_SR.cpp" line="-7"/>
         <source>jk flip flop with set and reset verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>flip-flop JK com set e reset, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>JK-FlipFlop w/ SR</source>
-        <translation type="unfinished"></translation>
+        <translation>JK-FlipFlop c/ SR</translation>
     </message>
     <message>
         <location filename="../qucs/components/libcomp.cpp" line="+34"/>
@@ -6842,27 +6859,27 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+9"/>
         <source>name of qucs library file</source>
-        <translation type="unfinished"></translation>
+        <translation>nome do arquivo de biblioteca do qucs</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>name of component in library</source>
-        <translation type="unfinished"></translation>
+        <translation>nome do componente na biblioteca</translation>
     </message>
     <message>
         <location filename="../qucs/components/log_amp.cpp" line="-48"/>
         <source>Logarithmic Amplifier verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>amplificador logarítmico, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>scale factor</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de escala</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>scale factor error</source>
-        <translation type="unfinished"></translation>
+        <translation>erro do fator de escala</translation>
     </message>
     <message>
         <location filename="../qucs/components/potentiometer.cpp" line="-12"/>
@@ -6876,38 +6893,38 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/log_amp.cpp" line="-9"/>
         <source>input I1 bias current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de polarização da entrada I1</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>input reference bias current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de polarização da entrada de referência</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>number of decades</source>
-        <translation type="unfinished"></translation>
+        <translation>número de décadas</translation>
     </message>
     <message>
         <location filename="../qucs/components/potentiometer.cpp" line="-4"/>
         <location filename="../qucs/components/log_amp.cpp" line="+2"/>
         <source>conformity error</source>
-        <translation type="unfinished"></translation>
+        <translation>erro de conformidade</translation>
     </message>
     <message>
         <location filename="../qucs/components/log_amp.cpp" line="+3"/>
         <source>output offset error</source>
-        <translation type="unfinished"></translation>
+        <translation>erro de offset da saída</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>amplifier input resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência de entrada do amplificador</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>amplifier 3dB frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>frequência de 3dB do amplificador</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6922,7 +6939,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+3"/>
         <source>conformity error temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura do erro de conformidade</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6936,7 +6953,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="-4"/>
         <source>offset temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura do offset</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6946,12 +6963,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>scale factor error temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura do erro do fator de escala</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>input I1 bias current temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura da corrente de polarização da entrada I1</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6962,12 +6979,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="-1"/>
         <source>input reference bias current temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura da corrente de polarização da entrada de referência</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Logarithmic Amplifier</source>
-        <translation type="unfinished"></translation>
+        <translation>Amplificador Logarítmico</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -6983,127 +7000,127 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/logic_0.cpp" line="-4"/>
         <source>logic 0 verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>nível lógico 0, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>logic 0 voltage level</source>
-        <translation type="unfinished"></translation>
+        <translation>nível de tensão do 0 lógico</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Logic 0</source>
-        <translation type="unfinished"></translation>
+        <translation>0 Lógico</translation>
     </message>
     <message>
         <location filename="../qucs/components/logic_1.cpp" line="-4"/>
         <source>logic 1 verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>nível lógico 1, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>logic 1 voltage level</source>
-        <translation type="unfinished"></translation>
+        <translation>nível de tensão do 1 lógico</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Logic 1</source>
-        <translation type="unfinished"></translation>
+        <translation>1 Lógico</translation>
     </message>
     <message>
         <location filename="../qucs/components/logical_and.cpp" line="+22"/>
         <source>logical AND</source>
-        <translation type="unfinished"></translation>
+        <translation>AND lógico</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>n-port AND</source>
-        <translation type="unfinished"></translation>
+        <translation>AND de n entradas</translation>
     </message>
     <message>
         <location filename="../qucs/components/logical_buf.cpp" line="-4"/>
         <source>logical buffer</source>
-        <translation type="unfinished"></translation>
+        <translation>buffer lógico</translation>
     </message>
     <message>
         <location line="+105"/>
         <source>Buffer</source>
-        <translation type="unfinished"></translation>
+        <translation>Buffer</translation>
     </message>
     <message>
         <location filename="../qucs/components/logical_inv.cpp" line="-4"/>
         <source>logical inverter</source>
-        <translation type="unfinished"></translation>
+        <translation>inversor lógico</translation>
     </message>
     <message>
         <location line="+122"/>
         <source>Inverter</source>
-        <translation type="unfinished"></translation>
+        <translation>Inversor</translation>
     </message>
     <message>
         <location filename="../qucs/components/logical_nand.cpp" line="+22"/>
         <source>logical NAND</source>
-        <translation type="unfinished"></translation>
+        <translation>NAND lógico</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>n-port NAND</source>
-        <translation type="unfinished"></translation>
+        <translation>NAND de n entradas</translation>
     </message>
     <message>
         <location filename="../qucs/components/logical_nor.cpp" line="+22"/>
         <source>logical NOR</source>
-        <translation type="unfinished"></translation>
+        <translation>NOR lógico</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>n-port NOR</source>
-        <translation type="unfinished"></translation>
+        <translation>NOR de n entradas</translation>
     </message>
     <message>
         <location filename="../qucs/components/logical_or.cpp" line="+22"/>
         <source>logical OR</source>
-        <translation type="unfinished"></translation>
+        <translation>OR lógico</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>n-port OR</source>
-        <translation type="unfinished"></translation>
+        <translation>OR de n entradas</translation>
     </message>
     <message>
         <location filename="../qucs/components/logical_xnor.cpp" line="+22"/>
         <source>logical XNOR</source>
-        <translation type="unfinished"></translation>
+        <translation>XNOR lógico</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>n-port XNOR</source>
-        <translation type="unfinished"></translation>
+        <translation>XNOR de n entradas</translation>
     </message>
     <message>
         <location filename="../qucs/components/logical_xor.cpp" line="+22"/>
         <source>logical XOR</source>
-        <translation type="unfinished"></translation>
+        <translation>XOR lógico</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>n-port XOR</source>
-        <translation type="unfinished"></translation>
+        <translation>XOR de n entradas</translation>
     </message>
     <message>
         <location filename="../qucs/components/MESFET.cpp" line="-40"/>
         <source>MESFET verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>MESFET, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>model selector</source>
-        <translation type="unfinished"></translation>
+        <translation>seletor de modelo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>pinch-off voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de pinch-off</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7113,27 +7130,27 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>saturation voltage parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>parâmetro de tensão de saturação</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>channel length modulation parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>parâmetro de modulação do comprimento do canal</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>doping profile parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>parâmetro do perfil de dopagem</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>power law exponent parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>parâmetro do expoente da lei de potência</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>power feedback parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>parâmetro de realimentação de potência</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -7143,78 +7160,78 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>maximum junction voltage limit before capacitance limiting</source>
-        <translation type="unfinished"></translation>
+        <translation>limite máximo da tensão de junção antes da limitação da capacitância</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>capacitance saturation transition voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de transição de saturação da capacitância</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>capacitance threshold transition voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de transição de limiar da capacitância</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>dc drain pull coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de drain pull em cc</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>subthreshold conductance parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>parâmetro de condutância sublimiar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>diode saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de saturação do diodo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>diode emission coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de emissão do diodo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>built-in gate potential</source>
-        <translation type="unfinished"></translation>
+        <translation>potencial de barreira do gate</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>gate-drain junction reverse bias breakdown voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de ruptura da junção gate-dreno em polarização reversa</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>diode saturation current temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura da corrente de saturação do diodo</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>transit time under gate</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de trânsito sob o gate</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>channel resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência do canal</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>area factor</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de área</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>gate reverse breakdown current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de ruptura reversa do gate</translation>
     </message>
     <message>
         <location filename="../qucs/components/photodiode.cpp" line="-10"/>
         <location filename="../qucs/components/MESFET.cpp" line="-57"/>
         <source>energy gap</source>
-        <translation type="unfinished"></translation>
+        <translation>energia da banda proibida</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -7225,79 +7242,79 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/MESFET.cpp" line="+4"/>
         <source>zero bias gate-drain junction capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância da junção gate-dreno com polarização zero</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>zero bias gate-source junction capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância da junção gate-fonte com polarização zero</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>zero bias drain-source junction capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância da junção dreno-fonte com polarização zero</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Beta temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura de Beta</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Alpha temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura de Alpha</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Gamma temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura de Gamma</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Subthreshold slope gate parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>parâmetro de gate da inclinação sublimiar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>subthreshold drain pull parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>parâmetro de drain pull sublimiar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>gate-source current equation selector</source>
-        <translation type="unfinished"></translation>
+        <translation>seletor da equação de corrente gate-fonte</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>gate-drain current equation selector</source>
-        <translation type="unfinished"></translation>
+        <translation>seletor da equação de corrente gate-dreno</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>gate-source charge equation selector</source>
-        <translation type="unfinished"></translation>
+        <translation>seletor da equação de carga gate-fonte</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>gate-drain charge equation selector</source>
-        <translation type="unfinished"></translation>
+        <translation>seletor da equação de carga gate-dreno</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>drain-source charge equation selector</source>
-        <translation type="unfinished"></translation>
+        <translation>seletor da equação de carga dreno-fonte</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Vto temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura de Vto</translation>
     </message>
     <message>
         <location filename="../qucs/components/triac.cpp" line="+2"/>
         <location filename="../qucs/components/thyristor.cpp" line="+2"/>
         <location filename="../qucs/components/MESFET.cpp" line="+2"/>
         <source>gate resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência de gate</translation>
     </message>
     <message>
         <location filename="../qucs/components/MESFET.cpp" line="+1"/>
@@ -7311,17 +7328,17 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="-22"/>
         <source>drain resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência de dreno</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>source resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência de fonte</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>gate resistance temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura da resistência de gate</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -7333,27 +7350,27 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="-4"/>
         <source>drain resistance temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura da resistência de dreno</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>source resistance temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura da resistência de fonte</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>forward bias slope resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência incremental em polarização direta</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>breakdown slope resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência incremental na ruptura</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>shot noise coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de ruído shot</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -7363,97 +7380,97 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/mod_amp.cpp" line="+16"/>
         <source>Modular Operational Amplifier verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>amplificador operacional modular, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Gain bandwidth product (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Produto ganho-largura de banda (Hz)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Open-loop differential gain at DC (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ganho diferencial em malha aberta em CC (dB)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Second pole frequency (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Frequência do segundo polo (Hz)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Output resistance (Ohm)</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistência de saída (Ohm)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Differential input capacitance (F)</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitância de entrada diferencial (F)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Differential input resistance (Ohm)</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistência de entrada diferencial (Ohm)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Input offset current (A)</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente de offset de entrada (A)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Input bias current (A)</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente de polarização de entrada (A)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Input offset voltage (V)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão de offset de entrada (V)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Common-mode rejection ratio at DC (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Razão de rejeição de modo comum em CC (dB)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Common-mode zero corner frequency (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Frequência de canto do zero de modo comum (Hz)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Positive slew rate (V/s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Slew rate positivo (V/s)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Negative slew rate (V/s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Slew rate negativo (V/s)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Positive output voltage limit (V)</source>
-        <translation type="unfinished"></translation>
+        <translation>Limite positivo da tensão de saída (V)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Negative output voltage limit (V)</source>
-        <translation type="unfinished"></translation>
+        <translation>Limite negativo da tensão de saída (V)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Maximum DC output current (A)</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente máxima de saída em CC (A)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Current limit scale factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de escala do limite de corrente</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Modular OpAmp</source>
-        <translation type="unfinished"></translation>
+        <translation>AmpOp Modular</translation>
     </message>
     <message>
         <location filename="../qucs/components/mosfet.cpp" line="+27"/>
@@ -7481,17 +7498,17 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="-227"/>
         <source>zero-bias threshold voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de limiar com polarização zero</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>transconductance coefficient in A/V^2</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de transcondutância em A/V^2</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>bulk threshold in sqrt(V)</source>
-        <translation type="unfinished"></translation>
+        <translation>limiar do substrato em sqrt(V)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -7501,7 +7518,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>channel-length modulation parameter in 1/V</source>
-        <translation type="unfinished"></translation>
+        <translation>parâmetro de modulação do comprimento do canal em 1/V</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -7521,12 +7538,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>bulk junction saturation current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de saturação da junção do substrato</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>bulk junction emission coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de emissão da junção do substrato</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -7541,132 +7558,132 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>lateral diffusion length</source>
-        <translation type="unfinished"></translation>
+        <translation>comprimento de difusão lateral</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>oxide thickness</source>
-        <translation type="unfinished"></translation>
+        <translation>espessura do óxido</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>gate-source overlap capacitance per meter of channel width in F/m</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância de sobreposição gate-fonte por metro de largura do canal em F/m</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>gate-drain overlap capacitance per meter of channel width in F/m</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância de sobreposição gate-dreno por metro de largura do canal em F/m</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>gate-bulk overlap capacitance per meter of channel length in F/m</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância de sobreposição gate-substrato por metro de comprimento do canal em F/m</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>zero-bias bulk-drain junction capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância da junção substrato-dreno com polarização zero</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>zero-bias bulk-source junction capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância da junção substrato-fonte com polarização zero</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>bulk junction potential</source>
-        <translation type="unfinished"></translation>
+        <translation>potencial da junção do substrato</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>bulk junction bottom grading coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de gradiente do fundo da junção do substrato</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>bulk junction forward-bias depletion capacitance coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente da capacitância de depleção em polarização direta da junção do substrato</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>zero-bias bulk junction periphery capacitance per meter of junction perimeter in F/m</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância periférica da junção do substrato com polarização zero por metro de perímetro da junção em F/m</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>bulk junction periphery grading coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de gradiente periférico da junção do substrato</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>bulk transit time</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de trânsito do substrato</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>substrate bulk doping density in 1/cm^3</source>
-        <translation type="unfinished"></translation>
+        <translation>densidade de dopagem do substrato em 1/cm^3</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>surface state density in 1/cm^2</source>
-        <translation type="unfinished"></translation>
+        <translation>densidade de estados de superfície em 1/cm^2</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>gate material type: 0 = alumina; -1 = same as bulk; 1 = opposite to bulk</source>
-        <translation type="unfinished"></translation>
+        <translation>tipo de material do gate: 0 = alumina; -1 = igual ao substrato; 1 = oposto ao substrato</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>surface mobility in cm^2/Vs</source>
-        <translation type="unfinished"></translation>
+        <translation>mobilidade superficial em cm^2/Vs</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>drain and source diffusion sheet resistance in Ohms/square</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência de folha das difusões de dreno e fonte em Ohms/quadrado</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>number of equivalent drain squares</source>
-        <translation type="unfinished"></translation>
+        <translation>número de quadrados equivalentes do dreno</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>number of equivalent source squares</source>
-        <translation type="unfinished"></translation>
+        <translation>número de quadrados equivalentes da fonte</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>zero-bias bulk junction bottom capacitance per square meter of junction area in F/m^2</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância do fundo da junção do substrato com polarização zero por metro quadrado de área da junção em F/m^2</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>bulk junction saturation current per square meter of junction area in A/m^2</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de saturação da junção do substrato por metro quadrado de área da junção em A/m^2</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>drain diffusion area in m^2</source>
-        <translation type="unfinished"></translation>
+        <translation>área de difusão do dreno em m^2</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>source diffusion area in m^2</source>
-        <translation type="unfinished"></translation>
+        <translation>área de difusão da fonte em m^2</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>drain junction perimeter</source>
-        <translation type="unfinished"></translation>
+        <translation>perímetro da junção do dreno</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>source junction perimeter</source>
-        <translation type="unfinished"></translation>
+        <translation>perímetro da junção da fonte</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -7674,17 +7691,17 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/diode.cpp" line="-85"/>
         <location filename="../qucs/components/bjtsub.cpp" line="-7"/>
         <source>Use global SPICE temperature</source>
-        <translation type="unfinished"></translation>
+        <translation>Usar a temperatura global do SPICE</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>MOS field-effect transistor with substrate</source>
-        <translation type="unfinished"></translation>
+        <translation>transistor MOS de efeito de campo com substrato</translation>
     </message>
     <message>
         <location filename="../qucs/components/mscorner.cpp" line="-26"/>
         <source>microstrip corner</source>
-        <translation type="unfinished"></translation>
+        <translation>canto microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/msmbend.cpp" line="+2"/>
@@ -7695,24 +7712,24 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/mscorner.cpp" line="+14"/>
         <source>Microstrip Corner</source>
-        <translation type="unfinished"></translation>
+        <translation>Canto Microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/mscoupled.cpp" line="-39"/>
         <source>coupled microstrip line</source>
-        <translation type="unfinished"></translation>
+        <translation>linha microstrip acoplada</translation>
     </message>
     <message>
         <location filename="../qucs/components/mslange.cpp" line="+2"/>
         <location filename="../qucs/components/mscoupled.cpp" line="+41"/>
         <source>spacing between the lines</source>
-        <translation type="unfinished"></translation>
+        <translation>espaçamento entre as linhas</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/mscoupled.cpp" line="+2"/>
         <source>microstrip model</source>
-        <translation type="unfinished"></translation>
+        <translation>modelo microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/mstee.cpp" line="+7"/>
@@ -7724,17 +7741,17 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/mscross.cpp" line="+9"/>
         <location filename="../qucs/components/mscoupled.cpp" line="+2"/>
         <source>microstrip dispersion model</source>
-        <translation type="unfinished"></translation>
+        <translation>modelo de dispersão microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/mscoupled.cpp" line="+17"/>
         <source>Coupled Microstrip Line</source>
-        <translation type="unfinished"></translation>
+        <translation>Linha Microstrip Acoplada</translation>
     </message>
     <message>
         <location filename="../qucs/components/mscross.cpp" line="-20"/>
         <source>microstrip cross</source>
-        <translation type="unfinished"></translation>
+        <translation>cruzamento microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/mstee.cpp" line="-5"/>
@@ -7755,23 +7772,23 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/msgap.cpp" line="-3"/>
         <location filename="../qucs/components/mscross.cpp" line="+2"/>
         <source>quasi-static microstrip model</source>
-        <translation type="unfinished"></translation>
+        <translation>modelo microstrip quase estático</translation>
     </message>
     <message>
         <location line="+8"/>
         <location filename="../qucs/components/mscross.cpp" line="+6"/>
         <source>show port numbers in symbol or not</source>
-        <translation type="unfinished"></translation>
+        <translation>mostrar ou não os números das portas no símbolo</translation>
     </message>
     <message>
         <location filename="../qucs/components/mscross.cpp" line="+17"/>
         <source>Microstrip Cross</source>
-        <translation type="unfinished"></translation>
+        <translation>Cruzamento Microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/msgap.cpp" line="-37"/>
         <source>microstrip gap</source>
-        <translation type="unfinished"></translation>
+        <translation>lacuna microstrip</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -7786,27 +7803,27 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>spacing between the microstrip ends</source>
-        <translation type="unfinished"></translation>
+        <translation>espaçamento entre as extremidades da microstrip</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Microstrip Gap</source>
-        <translation type="unfinished"></translation>
+        <translation>Lacuna Microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/mslange.cpp" line="-37"/>
         <source>microstrip lange coupler</source>
-        <translation type="unfinished"></translation>
+        <translation>acoplador Lange microstrip</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>Microstrip Lange Coupler</source>
-        <translation type="unfinished"></translation>
+        <translation>Acoplador Lange Microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/msline.cpp" line="-28"/>
         <source>microstrip line</source>
-        <translation type="unfinished"></translation>
+        <translation>linha microstrip</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -7816,79 +7833,79 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/msmbend.cpp" line="-29"/>
         <source>microstrip mitered bend</source>
-        <translation type="unfinished"></translation>
+        <translation>curva chanfrada microstrip</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Microstrip Mitered Bend</source>
-        <translation type="unfinished"></translation>
+        <translation>Curva Chanfrada Microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/msopen.cpp" line="-25"/>
         <source>microstrip open</source>
-        <translation type="unfinished"></translation>
+        <translation>microstrip aberta</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>microstrip open end model</source>
-        <translation type="unfinished"></translation>
+        <translation>modelo da extremidade aberta microstrip</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Microstrip Open</source>
-        <translation type="unfinished"></translation>
+        <translation>Microstrip Aberta</translation>
     </message>
     <message>
         <location filename="../qucs/components/msrstub.cpp" line="-21"/>
         <source>microstrip radial stub</source>
-        <translation type="unfinished"></translation>
+        <translation>stub radial microstrip</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>inner radius</source>
-        <translation type="unfinished"></translation>
+        <translation>raio interno</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>outer radius</source>
-        <translation type="unfinished"></translation>
+        <translation>raio externo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>feeding line width</source>
-        <translation type="unfinished"></translation>
+        <translation>largura da linha de alimentação</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>stub angle</source>
-        <translation type="unfinished"></translation>
+        <translation>ângulo do stub</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Effective dimension</source>
-        <translation type="unfinished"></translation>
+        <translation>Dimensão efetiva</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Model</source>
-        <translation type="unfinished">Modelo</translation>
+        <translation>Modelo</translation>
     </message>
     <message>
         <location filename="../qucs/components/potentiometer.cpp" line="-9"/>
         <location line="+7"/>
         <location filename="../qucs/components/msrstub.cpp" line="-4"/>
         <source>degrees</source>
-        <translation type="unfinished"></translation>
+        <translation>graus</translation>
     </message>
     <message>
         <location filename="../qucs/components/msrstub.cpp" line="+18"/>
         <source>Microstrip Radial Stub</source>
-        <translation type="unfinished"></translation>
+        <translation>Stub Radial Microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/msstep.cpp" line="-34"/>
         <source>microstrip impedance step</source>
-        <translation type="unfinished"></translation>
+        <translation>degrau de impedância microstrip</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -7903,85 +7920,85 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+20"/>
         <source>Microstrip Step</source>
-        <translation type="unfinished"></translation>
+        <translation>Degrau Microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/mstee.cpp" line="-30"/>
         <source>microstrip tee</source>
-        <translation type="unfinished"></translation>
+        <translation>tê microstrip</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>temperature in degree Celsius</source>
-        <translation type="unfinished"></translation>
+        <translation>temperatura em graus Celsius</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Microstrip Tee</source>
-        <translation type="unfinished"></translation>
+        <translation>Tê Microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/msvia.cpp" line="-22"/>
         <source>microstrip via</source>
-        <translation type="unfinished"></translation>
+        <translation>via microstrip</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>diameter of round via conductor</source>
-        <translation type="unfinished"></translation>
+        <translation>diâmetro do condutor da via circular</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Microstrip Via</source>
-        <translation type="unfinished"></translation>
+        <translation>Via Microstrip</translation>
     </message>
     <message>
         <location filename="../qucs/components/mutual.cpp" line="+25"/>
         <source>two mutual inductors</source>
-        <translation type="unfinished"></translation>
+        <translation>dois indutores mútuos</translation>
     </message>
     <message>
         <location filename="../qucs/components/mutual2.cpp" line="+86"/>
         <location filename="../qucs/components/mutual.cpp" line="+37"/>
         <source>inductance of coil 1</source>
-        <translation type="unfinished"></translation>
+        <translation>indutância da bobina 1</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/mutual.cpp" line="+2"/>
         <source>inductance of coil 2</source>
-        <translation type="unfinished"></translation>
+        <translation>indutância da bobina 2</translation>
     </message>
     <message>
         <location line="+4"/>
         <location filename="../qucs/components/mutual.cpp" line="+2"/>
         <source>coupling factor between coil 1 and 2</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de acoplamento entre as bobinas 1 e 2</translation>
     </message>
     <message>
         <location filename="../qucs/components/mutual.cpp" line="+14"/>
         <source>Mutual Inductors</source>
-        <translation type="unfinished"></translation>
+        <translation>Indutores Mútuos</translation>
     </message>
     <message>
         <location filename="../qucs/components/mutual2.cpp" line="-65"/>
         <source>three mutual inductors</source>
-        <translation type="unfinished"></translation>
+        <translation>três indutores mútuos</translation>
     </message>
     <message>
         <location line="+63"/>
         <source>inductance of coil 3</source>
-        <translation type="unfinished"></translation>
+        <translation>indutância da bobina 3</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>coupling factor between coil 1 and 3</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de acoplamento entre as bobinas 1 e 3</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>coupling factor between coil 2 and 3</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de acoplamento entre as bobinas 2 e 3</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -8019,42 +8036,42 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/mux2to1.cpp" line="-6"/>
         <source>2to1 multiplexer verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>multiplexador 2 para 1, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>2to1 Mux</source>
-        <translation type="unfinished"></translation>
+        <translation>2to1 Mux</translation>
     </message>
     <message>
         <location filename="../qucs/components/mux4to1.cpp" line="-6"/>
         <source>4to1 multiplexer verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>multiplexador 4 para 1, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>4to1 Mux</source>
-        <translation type="unfinished"></translation>
+        <translation>4to1 Mux</translation>
     </message>
     <message>
         <location filename="../qucs/components/mux8to1.cpp" line="-6"/>
         <source>8to1 multiplexer verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>multiplexador 8 para 1, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>8to1 Mux</source>
-        <translation type="unfinished"></translation>
+        <translation>8to1 Mux</translation>
     </message>
     <message>
         <location filename="../qucs/components/nigbt.cpp" line="-46"/>
         <source>NIGBT verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>NIGBT, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>gate-drain overlap area</source>
-        <translation type="unfinished"></translation>
+        <translation>área de sobreposição gate-dreno</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8065,37 +8082,37 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="-1"/>
         <source>area of the device</source>
-        <translation type="unfinished"></translation>
+        <translation>área do dispositivo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>MOS transconductance</source>
-        <translation type="unfinished"></translation>
+        <translation>transcondutância MOS</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>ambipolar recombination lifetime</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de vida de recombinação ambipolar</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>metallurgical base width</source>
-        <translation type="unfinished"></translation>
+        <translation>largura metalúrgica da base</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>avalanche uniformity factor</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de uniformidade da avalanche</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>avalanche multiplication exponent</source>
-        <translation type="unfinished"></translation>
+        <translation>expoente de multiplicação por avalanche</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>gate-source capacitance per unit area</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância gate-fonte por unidade de área</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8106,12 +8123,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="-1"/>
         <source>gate-drain oxide capacitance per unit area</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância de óxido gate-dreno por unidade de área</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>emitter saturation current density</source>
-        <translation type="unfinished"></translation>
+        <translation>densidade de corrente de saturação do emissor</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8121,12 +8138,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>triode region factor</source>
-        <translation type="unfinished"></translation>
+        <translation>fator da região de triodo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>electron mobility</source>
-        <translation type="unfinished"></translation>
+        <translation>mobilidade dos elétrons</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8137,12 +8154,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="-1"/>
         <source>hole mobility</source>
-        <translation type="unfinished"></translation>
+        <translation>mobilidade das lacunas</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>base doping</source>
-        <translation type="unfinished"></translation>
+        <translation>dopagem da base</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8152,122 +8169,122 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>transverse field factor</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de campo transversal</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>gate-drain overlap depletion threshold</source>
-        <translation type="unfinished"></translation>
+        <translation>limiar de depleção da sobreposição gate-dreno</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>NIGBT</source>
-        <translation type="unfinished"></translation>
+        <translation>NIGBT</translation>
     </message>
     <message>
         <location filename="../qucs/components/noise_vv.cpp" line="-51"/>
         <location filename="../qucs/components/noise_iv.cpp" line="-57"/>
         <location filename="../qucs/components/noise_ii.cpp" line="-63"/>
         <source>correlated current sources</source>
-        <translation type="unfinished"></translation>
+        <translation>fontes de corrente correlacionadas</translation>
     </message>
     <message>
         <location filename="../qucs/components/noise_iv.cpp" line="+47"/>
         <location filename="../qucs/components/noise_ii.cpp" line="+53"/>
         <source>current power spectral density of source 1</source>
-        <translation type="unfinished"></translation>
+        <translation>densidade espectral de potência de corrente da fonte 1</translation>
     </message>
     <message>
         <location filename="../qucs/components/noise_ii.cpp" line="+2"/>
         <source>current power spectral density of source 2</source>
-        <translation type="unfinished"></translation>
+        <translation>densidade espectral de potência de corrente da fonte 2</translation>
     </message>
     <message>
         <location filename="../qucs/components/noise_vv.cpp" line="+45"/>
         <location filename="../qucs/components/noise_iv.cpp" line="+4"/>
         <location filename="../qucs/components/noise_ii.cpp" line="+2"/>
         <source>normalized correlation coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de correlação normalizado</translation>
     </message>
     <message>
         <location line="+20"/>
         <location filename="../qucs/components/noise_iv.cpp" line="+20"/>
         <location filename="../qucs/components/noise_ii.cpp" line="+20"/>
         <source>Correlated Noise Sources</source>
-        <translation type="unfinished"></translation>
+        <translation>Fontes de Ruído Correlacionadas</translation>
     </message>
     <message>
         <location line="-22"/>
         <location filename="../qucs/components/noise_iv.cpp" line="-22"/>
         <source>voltage power spectral density of source 2</source>
-        <translation type="unfinished"></translation>
+        <translation>densidade espectral de potência de tensão da fonte 2</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>voltage power spectral density of source 1</source>
-        <translation type="unfinished"></translation>
+        <translation>densidade espectral de potência de tensão da fonte 1</translation>
     </message>
     <message>
         <location filename="../qucs/components/opamp.cpp" line="-28"/>
         <source>operational amplifier</source>
-        <translation type="unfinished"></translation>
+        <translation>amplificador operacional</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>absolute value of maximum and minimum output voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>valor absoluto das tensões de saída máxima e mínima</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>OpAmp</source>
-        <translation type="unfinished"></translation>
+        <translation>AmpOp</translation>
     </message>
     <message>
         <location filename="../qucs/components/opt_sim.cpp" line="+30"/>
         <source>Optimization</source>
-        <translation type="unfinished"></translation>
+        <translation>Otimização</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>optimization</source>
-        <translation type="unfinished"></translation>
+        <translation>otimização</translation>
     </message>
     <message>
         <location filename="../qucs/components/pad2bit.cpp" line="+16"/>
         <source>2bit pattern generator verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>gerador de padrão de 2 bits, dispositivo verilog</translation>
     </message>
     <message>
         <location filename="../qucs/components/pad4bit.cpp" line="+19"/>
         <location filename="../qucs/components/pad3bit.cpp" line="+19"/>
         <location filename="../qucs/components/pad2bit.cpp" line="+3"/>
         <source>pad output value</source>
-        <translation type="unfinished"></translation>
+        <translation>valor de saída do gerador de padrão</translation>
     </message>
     <message>
         <location filename="../qucs/components/pad2bit.cpp" line="+20"/>
         <source>2Bit Pattern</source>
-        <translation type="unfinished"></translation>
+        <translation>Padrão 2Bit</translation>
     </message>
     <message>
         <location filename="../qucs/components/pad3bit.cpp" line="-3"/>
         <source>3bit pattern generator verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>gerador de padrão de 3 bits, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>3Bit Pattern</source>
-        <translation type="unfinished"></translation>
+        <translation>Padrão 3Bit</translation>
     </message>
     <message>
         <location filename="../qucs/components/pad4bit.cpp" line="-3"/>
         <source>4bit pattern generator verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>gerador de padrão de 4 bits, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>4Bit Pattern</source>
-        <translation type="unfinished"></translation>
+        <translation>Padrão 4Bit</translation>
     </message>
     <message>
         <location filename="../qucs/components/param_sweep.cpp" line="-21"/>
@@ -8278,7 +8295,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="-24"/>
         <source>simulation to perform parameter sweep on</source>
-        <translation type="unfinished"></translation>
+        <translation>simulação na qual fazer a varredura de parâmetro</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_sens.cpp" line="+2"/>
@@ -8301,7 +8318,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>Simulation step</source>
-        <translation type="unfinished"></translation>
+        <translation>Passo da simulação</translation>
     </message>
     <message>
         <location filename="../qucs/components/phaseshifter.cpp" line="-25"/>
@@ -8316,27 +8333,27 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/photodiode.cpp" line="-39"/>
         <source>Photodiode verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>fotodiodo, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>photodiode emission coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de emissão do fotodiodo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>series lead resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência série dos terminais</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>diode dark current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de escuro do diodo</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>responsivity</source>
-        <translation type="unfinished"></translation>
+        <translation>responsividade</translation>
     </message>
     <message>
         <location filename="../qucs/components/phototransistor.cpp" line="+30"/>
@@ -8347,62 +8364,62 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/photodiode.cpp" line="+2"/>
         <source>shunt resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência shunt</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>quantum efficiency</source>
-        <translation type="unfinished"></translation>
+        <translation>eficiência quântica</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>light wavelength</source>
-        <translation type="unfinished"></translation>
+        <translation>comprimento de onda da luz</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>nm</source>
-        <translation type="unfinished"></translation>
+        <translation>nm</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>responsivity calculator selector</source>
-        <translation type="unfinished"></translation>
+        <translation>seletor do cálculo de responsividade</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Photodiode</source>
-        <translation type="unfinished"></translation>
+        <translation>Fotodiodo</translation>
     </message>
     <message>
         <location filename="../qucs/components/phototransistor.cpp" line="-65"/>
         <source>Phototransistor verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>fototransistor, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>dark current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de escuro</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>collector series resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência série do coletor</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>emitter series resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência série do emissor</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>base series resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência série da base</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>responsivity at relative selectivity=100%</source>
-        <translation type="unfinished"></translation>
+        <translation>responsividade com seletividade relativa=100%</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8411,17 +8428,17 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location line="+2"/>
         <location line="+2"/>
         <source>relative selectivity polynomial coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente do polinômio de seletividade relativa</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Phototransistor</source>
-        <translation type="unfinished"></translation>
+        <translation>Fototransistor</translation>
     </message>
     <message>
         <location filename="../qucs/components/pm_modulator.cpp" line="-38"/>
         <source>ac voltage source with phase modulator</source>
-        <translation type="unfinished"></translation>
+        <translation>fonte de tensão ca com modulador de fase</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -8431,23 +8448,23 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/spicecomponents/vsffm.cpp" line="+28"/>
         <source>SPICE V(SFFM):</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE V(SFFM):</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>offset volage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de offset</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>carrier amplitude</source>
-        <translation type="unfinished"></translation>
+        <translation>amplitude da portadora</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/isffm.cpp" line="+62"/>
         <source>carrier signal frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>frequência do sinal da portadora</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -8460,62 +8477,62 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/isffm.cpp" line="+2"/>
         <source>modulating signal frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>frequência do sinal modulante</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>V(SFFM)</source>
-        <translation type="unfinished"></translation>
+        <translation>V(SFFM)</translation>
     </message>
     <message>
         <location filename="../qucs/components/pm_modulator.cpp" line="+14"/>
         <source>PM modulated Source</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte modulada PM</translation>
     </message>
     <message>
         <location filename="../qucs/components/potentiometer.cpp" line="-15"/>
         <source>Potentiometer verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>potenciômetro, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>nominal device resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência nominal do dispositivo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>shaft/wiper arm rotation</source>
-        <translation type="unfinished"></translation>
+        <translation>rotação do eixo/cursor</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>resistive law taper coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente da curva (taper) da lei resistiva</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>device type selector</source>
-        <translation type="unfinished"></translation>
+        <translation>seletor do tipo de dispositivo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>maximum shaft/wiper rotation</source>
-        <translation type="unfinished"></translation>
+        <translation>rotação máxima do eixo/cursor</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>linearity error</source>
-        <translation type="unfinished"></translation>
+        <translation>erro de linearidade</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>wiper arm contact resistance</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência de contato do cursor</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>resistance temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura da resistência</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8525,7 +8542,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+25"/>
         <source>Potentiometer</source>
-        <translation type="unfinished"></translation>
+        <translation>Potenciômetro</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -8535,47 +8552,47 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/spicecomponents/LTL_SPICE.cpp" line="+25"/>
         <source>SPICE T:</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE T:</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Characteristic impedance</source>
-        <translation type="unfinished"></translation>
+        <translation>Impedância característica</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transmission delay</source>
-        <translation type="unfinished"></translation>
+        <translation>Atraso de transmissão</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Frequency</source>
-        <translation type="unfinished">Frequência</translation>
+        <translation>Frequência</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Normalised length at given frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprimento normalizado na frequência dada</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Initial voltage at end 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão inicial na extremidade 1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Initial current at end 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente inicial na extremidade 1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Initial voltage at end 2</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão inicial na extremidade 2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Initial current at end 2</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrente inicial na extremidade 2</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -8592,47 +8609,47 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="-31"/>
         <source>widest side</source>
-        <translation type="unfinished"></translation>
+        <translation>lado mais largo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>shortest side</source>
-        <translation type="unfinished"></translation>
+        <translation>lado mais curto</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>material parameter for temperature model</source>
-        <translation type="unfinished"></translation>
+        <translation>parâmetro do material para o modelo de temperatura</translation>
     </message>
     <message>
         <location filename="../qucs/components/relais.cpp" line="-50"/>
         <source>relay</source>
-        <translation type="unfinished"></translation>
+        <translation>relé</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>threshold voltage in Volts</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de limiar em Volts</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>hysteresis voltage in Volts</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de histerese em Volts</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>resistance of &quot;on&quot; state in Ohms</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência no estado &quot;ligado&quot; em Ohms</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>resistance of &quot;off&quot; state in Ohms</source>
-        <translation type="unfinished"></translation>
+        <translation>resistência no estado &quot;desligado&quot; em Ohms</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>Relay</source>
-        <translation type="unfinished"></translation>
+        <translation>Relé</translation>
     </message>
     <message>
         <location filename="../qucs/components/resistor.cpp" line="-15"/>
@@ -8647,17 +8664,17 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+4"/>
         <source>first order temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura de primeira ordem</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>second order temperature coefficient</source>
-        <translation type="unfinished"></translation>
+        <translation>coeficiente de temperatura de segunda ordem</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>temperature at which parameters were extracted (Qucsator only)</source>
-        <translation type="unfinished"></translation>
+        <translation>temperatura na qual os parâmetros foram extraídos (somente Qucsator)</translation>
     </message>
     <message>
         <location line="+106"/>
@@ -8672,26 +8689,26 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/rfedd.cpp" line="+26"/>
         <source>equation defined RF device</source>
-        <translation type="unfinished"></translation>
+        <translation>dispositivo de RF definido por equações</translation>
     </message>
     <message>
         <location filename="../qucs/components/rfedd2p.cpp" line="+36"/>
         <location filename="../qucs/components/rfedd.cpp" line="+8"/>
         <source>type of parameters</source>
-        <translation type="unfinished"></translation>
+        <translation>tipo de parâmetros</translation>
     </message>
     <message>
         <location filename="../qucs/components/sparamfile.cpp" line="+7"/>
         <location filename="../qucs/components/rfedd.cpp" line="+2"/>
         <source>number of ports</source>
-        <translation type="unfinished"></translation>
+        <translation>número de portas</translation>
     </message>
     <message>
         <location line="-5"/>
         <location filename="../qucs/components/rfedd2p.cpp" line="+2"/>
         <location filename="../qucs/components/rfedd.cpp" line="+2"/>
         <source>representation during DC analysis</source>
-        <translation type="unfinished"></translation>
+        <translation>representação durante a análise CC</translation>
     </message>
     <message>
         <location filename="../qucs/components/rfedd2p.cpp" line="+5"/>
@@ -8706,42 +8723,42 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location line="+5"/>
         <location line="+9"/>
         <source>parameter equation</source>
-        <translation type="unfinished"></translation>
+        <translation>equação do parâmetro</translation>
     </message>
     <message>
         <location filename="../qucs/components/rfedd.cpp" line="-79"/>
         <source>Equation Defined RF Device</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo de RF Definido por Equações</translation>
     </message>
     <message>
         <location line="+92"/>
         <source>RF</source>
-        <translation type="unfinished"></translation>
+        <translation>RF</translation>
     </message>
     <message>
         <location filename="../qucs/components/rfedd2p.cpp" line="-21"/>
         <source>equation defined 2-port RF device</source>
-        <translation type="unfinished"></translation>
+        <translation>dispositivo de RF de 2 portas definido por equações</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Equation Defined 2-port RF Device</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo de RF de 2 Portas Definido por Equações</translation>
     </message>
     <message>
         <location filename="../qucs/components/rlcg.cpp" line="-42"/>
         <source>RLCG transmission line</source>
-        <translation type="unfinished"></translation>
+        <translation>linha de transmissão RLCG</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>RLCG</source>
-        <translation type="unfinished"></translation>
+        <translation>RLCG</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>resistive load</source>
-        <translation type="unfinished"></translation>
+        <translation>carga resistiva</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -8751,7 +8768,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>inductive load</source>
-        <translation type="unfinished"></translation>
+        <translation>carga indutiva</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -8761,12 +8778,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>capacitive load</source>
-        <translation type="unfinished"></translation>
+        <translation>carga capacitiva</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>conductive load</source>
-        <translation type="unfinished"></translation>
+        <translation>carga condutiva</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -8776,17 +8793,17 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+18"/>
         <source>RLCG Transmission Line</source>
-        <translation type="unfinished"></translation>
+        <translation>Linha de Transmissão RLCG</translation>
     </message>
     <message>
         <location filename="../qucs/components/rs_flipflop.cpp" line="-2"/>
         <source>RS flip flop</source>
-        <translation type="unfinished"></translation>
+        <translation>flip-flop RS</translation>
     </message>
     <message>
         <location line="+84"/>
         <source>RS-FlipFlop</source>
-        <translation type="unfinished"></translation>
+        <translation>RS-FlipFlop</translation>
     </message>
     <message>
         <location filename="../qucs/components/source_ac.cpp" line="-37"/>
@@ -8801,12 +8818,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>(available) ac power in dBm</source>
-        <translation type="unfinished"></translation>
+        <translation>potência ca (disponível) em dBm</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>enable transient model as sine source [true,false]</source>
-        <translation type="unfinished"></translation>
+        <translation>habilitar o modelo transiente como fonte senoidal [true,false]</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -8836,12 +8853,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>put characteristic values into dataset</source>
-        <translation type="unfinished"></translation>
+        <translation>colocar os valores característicos no conjunto de dados</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>save subcircuit characteristic values into dataset</source>
-        <translation type="unfinished"></translation>
+        <translation>salvar os valores característicos do subcircuito no conjunto de dados</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -8861,22 +8878,22 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>data type</source>
-        <translation type="unfinished"></translation>
+        <translation>tipo de dados</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>n-port S parameter file</source>
-        <translation type="unfinished"></translation>
+        <translation>arquivo de parâmetros S de n portas</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>1-port S parameter file</source>
-        <translation type="unfinished"></translation>
+        <translation>arquivo de parâmetros S de 1 porta</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>2-port S parameter file</source>
-        <translation type="unfinished"></translation>
+        <translation>arquivo de parâmetros S de 2 portas</translation>
     </message>
     <message>
         <location line="+75"/>
@@ -8886,7 +8903,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/spicefile.cpp" line="+44"/>
         <source>SPICE netlist file</source>
-        <translation type="unfinished"></translation>
+        <translation>arquivo de netlist SPICE</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -8896,12 +8913,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+36"/>
         <source>sim</source>
-        <translation type="unfinished"></translation>
+        <translation>sim</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>spice</source>
-        <translation type="unfinished"></translation>
+        <translation>spice</translation>
     </message>
     <message>
         <location filename="../qucs/schematic_file.cpp" line="+443"/>
@@ -8938,7 +8955,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+9"/>
         <source>ERROR: Cannot save preprocessed SPICE file &quot;%1&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>ERRO: Não é possível salvar o arquivo SPICE pré-processado &quot;%1&quot;.</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -8948,7 +8965,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+57"/>
         <source>COMP ERROR: Cannot start QucsConv!</source>
-        <translation type="unfinished"></translation>
+        <translation>ERRO DE COMP: Não é possível iniciar o QucsConv!</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -9058,7 +9075,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/indq.cpp" line="+75"/>
         <location filename="../qucs/components/capq.cpp" line="+74"/>
         <source>simulation temperature in degree Celsius (Qucsator only)</source>
-        <translation type="unfinished"></translation>
+        <translation>temperatura de simulação em graus Celsius (somente Qucsator)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -9068,7 +9085,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>Resistance transition shape (Qucsator only)</source>
-        <translation type="unfinished"></translation>
+        <translation>Forma da transição da resistência (somente Qucsator)</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -9083,42 +9100,42 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+64"/>
         <source>voltage transformation ratio of coil 1</source>
-        <translation type="unfinished"></translation>
+        <translation>relação de transformação de tensão da bobina 1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>voltage transformation ratio of coil 2</source>
-        <translation type="unfinished"></translation>
+        <translation>relação de transformação de tensão da bobina 2</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>symmetric Transformer</source>
-        <translation type="unfinished"></translation>
+        <translation>transformador simétrico</translation>
     </message>
     <message>
         <location filename="../qucs/components/tff_SR.cpp" line="-7"/>
         <source>T flip flop with set and reset verilog device</source>
-        <translation type="unfinished"></translation>
+        <translation>flip-flop T com set e reset, dispositivo verilog</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>T-FlipFlop w/ SR</source>
-        <translation type="unfinished"></translation>
+        <translation>T-FlipFlop c/ SR</translation>
     </message>
     <message>
         <location filename="../qucs/components/thyristor.cpp" line="-37"/>
         <source>silicon controlled rectifier (SCR)</source>
-        <translation type="unfinished"></translation>
+        <translation>retificador controlado de silício (SCR)</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>breakover voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de ruptura</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>gate trigger current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de disparo do gate</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -9141,7 +9158,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/tline.cpp" line="+4"/>
         <location filename="../qucs/components/taperedline.cpp" line="-2"/>
         <source>attenuation factor per length in 1/m</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de atenuação por comprimento em 1/m</translation>
     </message>
     <message>
         <location filename="../qucs/components/tline.cpp" line="+16"/>
@@ -9151,12 +9168,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/tline_4port.cpp" line="-35"/>
         <source>ideal 4-terminal transmission line</source>
-        <translation type="unfinished"></translation>
+        <translation>linha de transmissão ideal de 4 terminais</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>4-Terminal Transmission Line</source>
-        <translation type="unfinished"></translation>
+        <translation>Linha de Transmissão de 4 Terminais</translation>
     </message>
     <message>
         <location filename="../qucs/components/tr_sim.cpp" line="-48"/>
@@ -9166,12 +9183,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="-21"/>
         <source>Transient .SENS analysis with Xyce</source>
-        <translation type="unfinished"></translation>
+        <translation>Análise .SENS transiente com o Xyce</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Analysis mode </source>
-        <translation type="unfinished"></translation>
+        <translation>Modo de análise </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -9188,12 +9205,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>simulation time step</source>
-        <translation type="unfinished"></translation>
+        <translation>passo de tempo da simulação</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Transient sensitivity analysis</source>
-        <translation type="unfinished"></translation>
+        <translation>Análise de sensibilidade transiente</translation>
     </message>
     <message>
         <location filename="../qucs/components/tr_sim.cpp" line="+2"/>
@@ -9203,7 +9220,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+32"/>
         <source>perform initial DC (set &quot;no&quot; to activate UIC)</source>
-        <translation type="unfinished"></translation>
+        <translation>realizar CC inicial (defina &quot;no&quot; para ativar UIC)</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -9228,12 +9245,12 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/triac.cpp" line="-41"/>
         <source>triac (bidirectional thyristor)</source>
-        <translation type="unfinished"></translation>
+        <translation>triac (tiristor bidirecional)</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>(bidirectional) gate trigger current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de disparo do gate (bidirecional)</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -9243,102 +9260,102 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/tunneldiode.cpp" line="-36"/>
         <source>resonance tunnel diode</source>
-        <translation type="unfinished"></translation>
+        <translation>diodo de tunelamento ressonante</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>peak current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de pico</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>valley current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de vale</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>valley voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de vale</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>resonance energy in Ws</source>
-        <translation type="unfinished"></translation>
+        <translation>energia de ressonância em Ws</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Fermi energy in Ws</source>
-        <translation type="unfinished"></translation>
+        <translation>energia de Fermi em Ws</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>resonance width in Ws</source>
-        <translation type="unfinished"></translation>
+        <translation>largura da ressonância em Ws</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>maximum of transmission</source>
-        <translation type="unfinished"></translation>
+        <translation>máximo da transmissão</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>fitting factor for electron density</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de ajuste da densidade de elétrons</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>fitting factor for voltage drop</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de ajuste da queda de tensão</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>fitting factor for diode current</source>
-        <translation type="unfinished"></translation>
+        <translation>fator de ajuste da corrente do diodo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>zero-bias depletion capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>capacitância de depleção com polarização zero</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>life-time of electrons</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de vida dos elétrons</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Tunnel Diode</source>
-        <translation type="unfinished"></translation>
+        <translation>Diodo Túnel</translation>
     </message>
     <message>
         <location filename="../qucs/components/twistedpair.cpp" line="-50"/>
         <source>twisted pair transmission line</source>
-        <translation type="unfinished"></translation>
+        <translation>linha de transmissão de par trançado</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>diameter of conductor</source>
-        <translation type="unfinished"></translation>
+        <translation>diâmetro do condutor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>diameter of wire (conductor and insulator)</source>
-        <translation type="unfinished"></translation>
+        <translation>diâmetro do fio (condutor e isolante)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>physical length of the line</source>
-        <translation type="unfinished"></translation>
+        <translation>comprimento físico da linha</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>twists per length in 1/m</source>
-        <translation type="unfinished"></translation>
+        <translation>torções por comprimento em 1/m</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>dielectric constant of insulator</source>
-        <translation type="unfinished"></translation>
+        <translation>constante dielétrica do isolante</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -9349,7 +9366,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
         <location filename="../qucs/components/vacomponent.cpp" line="-23"/>
         <location line="+24"/>
         <source>Symbol file not found: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivo de símbolo não encontrado: %1</translation>
     </message>
     <message>
         <location filename="../qucs/components/vccs.cpp" line="-41"/>
@@ -9359,7 +9376,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+40"/>
         <source>forward transconductance</source>
-        <translation type="unfinished"></translation>
+        <translation>transcondutância direta</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -9374,17 +9391,17 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/vcresistor.cpp" line="+25"/>
         <source>voltage controlled resistor</source>
-        <translation type="unfinished"></translation>
+        <translation>resistor controlado por tensão</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>resistance gain</source>
-        <translation type="unfinished"></translation>
+        <translation>ganho de resistência</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Voltage Controlled Resistor</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistor Controlado por Tensão</translation>
     </message>
     <message>
         <location filename="../qucs/components/vcvs.cpp" line="+57"/>
@@ -9428,22 +9445,22 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+27"/>
         <source>voltage before rising edge</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão antes da borda de subida</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>maximum voltage of the pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão máxima do pulso</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>rise time of the rising edge</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de subida da borda de subida</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>fall time of the falling edge</source>
-        <translation type="unfinished"></translation>
+        <translation>tempo de descida da borda de descida</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -9453,23 +9470,23 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/vfile.cpp" line="-37"/>
         <source>file based voltage source</source>
-        <translation type="unfinished"></translation>
+        <translation>fonte de tensão baseada em arquivo</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>File Based Voltage Source</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte de Tensão Baseada em Arquivo</translation>
     </message>
     <message>
         <location filename="../qucs/components/vhdlfile.cpp" line="-202"/>
         <location line="+24"/>
         <source>VHDL file</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivo VHDL</translation>
     </message>
     <message>
         <location line="-21"/>
         <source>Name of VHDL file</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome do arquivo VHDL</translation>
     </message>
     <message>
         <location line="+110"/>
@@ -9490,7 +9507,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/spicecomponents/volt_ac_SPICE.cpp" line="+24"/>
         <source>AC voltage source (SPICE)</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte de tensão CA (SPICE)</translation>
     </message>
     <message>
         <location line="+44"/>
@@ -9516,7 +9533,7 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location line="+25"/>
         <source>voltage power spectral density in V^2/Hz</source>
-        <translation type="unfinished"></translation>
+        <translation>densidade espectral de potência de tensão em V^2/Hz</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -9536,17 +9553,17 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/vpulse.cpp" line="-38"/>
         <source>ideal voltage pulse source</source>
-        <translation type="unfinished"></translation>
+        <translation>fonte de pulso de tensão ideal</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>voltage before and after the pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão antes e depois do pulso</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>voltage of the pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão do pulso</translation>
     </message>
     <message>
         <location line="+59"/>
@@ -9556,22 +9573,22 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/components/vrect.cpp" line="-40"/>
         <source>ideal rectangle voltage source</source>
-        <translation type="unfinished"></translation>
+        <translation>fonte de tensão retangular ideal</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>voltage of high signal</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão do sinal alto</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>voltage of low signal (SPICE only)</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão do sinal baixo (somente SPICE)</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Rectangle Voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Tensão Retangular</translation>
     </message>
     <message>
         <location filename="../qucs/diagrams/curvediagram.cpp" line="+258"/>
@@ -9683,13 +9700,13 @@ Formato da linha &apos;componente&apos; errado!</translation>
     <message>
         <location filename="../qucs/imagewriter.cpp" line="+141"/>
         <source>Overwrite</source>
-        <translation type="unfinished">Sobreescrever</translation>
+        <translation>Sobrescrever</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File &quot;%1&quot; already exists.
 Overwrite ?</source>
-        <translation type="unfinished">Arquivo &quot;%1&quot; já existe!
+        <translation>O arquivo &quot;%1&quot; já existe.
 Sobrescrever?</translation>
     </message>
     <message>
@@ -9702,18 +9719,18 @@ Sobrescrever?</translation>
     <message>
         <location line="-17"/>
         <source>Inkscape start error!</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro ao iniciar o Inkscape!</translation>
     </message>
     <message>
         <location filename="../qucs/qucs.cpp" line="+3450"/>
         <source>Successfully exported</source>
-        <translation type="unfinished"></translation>
+        <translation>Exportado com sucesso</translation>
     </message>
     <message>
         <location filename="../qucs/imagewriter.cpp" line="+13"/>
         <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="+67"/>
         <source>Disk write error!</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro de escrita no disco!</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9734,7 +9751,7 @@ Use gráficos PNG, JPEG ou SVG!</translation>
         <location filename="../qucs/qucs.cpp" line="-2552"/>
         <location filename="../qucs/module.cpp" line="+128"/>
         <source>verilog-a user devices</source>
-        <translation type="unfinished"></translation>
+        <translation>dispositivos verilog-a do usuário</translation>
     </message>
     <message>
         <location filename="../qucs/module.cpp" line="+68"/>
@@ -9755,7 +9772,7 @@ Use gráficos PNG, JPEG ou SVG!</translation>
     <message>
         <location line="+2"/>
         <source>RF components</source>
-        <translation type="unfinished"></translation>
+        <translation>componentes de RF</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -9773,7 +9790,7 @@ Use gráficos PNG, JPEG ou SVG!</translation>
         <location line="+2"/>
         <location line="+2"/>
         <source>microelectronics</source>
-        <translation type="unfinished"></translation>
+        <translation>microeletrônica</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -9800,34 +9817,34 @@ Use gráficos PNG, JPEG ou SVG!</translation>
     <message>
         <location line="+4"/>
         <source>equations</source>
-        <translation type="unfinished"></translation>
+        <translation>equações</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SPICE components</source>
-        <translation type="unfinished"></translation>
+        <translation>componentes SPICE</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>SPICE netlist sections</source>
-        <translation type="unfinished"></translation>
+        <translation>seções da netlist SPICE</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>SPICE simulations</source>
-        <translation type="unfinished"></translation>
+        <translation>simulações SPICE</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>XSPICE devices</source>
-        <translation type="unfinished"></translation>
+        <translation>dispositivos XSPICE</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+2"/>
         <location line="+2"/>
         <source>Qucs legacy devices</source>
-        <translation type="unfinished"></translation>
+        <translation>dispositivos legados do Qucs</translation>
     </message>
     <message>
         <location filename="../qucs/qucs.cpp" line="+1776"/>
@@ -9848,7 +9865,7 @@ Use gráficos PNG, JPEG ou SVG!</translation>
     <message>
         <location filename="../qucs/module.cpp" line="+2"/>
         <source>external sim components</source>
-        <translation type="unfinished"></translation>
+        <translation>componentes de simulação externa</translation>
     </message>
     <message>
         <location filename="../qucs/mouseactions.cpp" line="-142"/>
@@ -9985,28 +10002,28 @@ Campo desconhecido!</translation>
     <message>
         <location line="+17"/>
         <source>Cannot save C++ file &quot;%1&quot;!</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível salvar o arquivo C++ &quot;%1&quot;!</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Cannot open Verilog-A file &quot;%1&quot;!</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível abrir o arquivo Verilog-A &quot;%1&quot;!</translation>
     </message>
     <message>
         <location line="+38"/>
         <location line="+120"/>
         <source>Cannot save JSON props file &quot;%1&quot;!</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível salvar o arquivo JSON de propriedades &quot;%1&quot;!</translation>
     </message>
     <message>
         <location line="-83"/>
         <source>No valid osdi file. Re-compile verilog-a file first!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum arquivo osdi válido. Recompile primeiro o arquivo verilog-a!</translation>
     </message>
     <message>
         <location line="+129"/>
         <source>Cannot save JSON symbol file &quot;%1&quot;!</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível salvar o arquivo JSON de símbolo &quot;%1&quot;!</translation>
     </message>
     <message>
         <location line="+80"/>
@@ -10137,7 +10154,7 @@ Formato de linha &apos;descrição&apos; errado!</translation>
     <message>
         <location line="+2"/>
         <source>Try to open it anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tentar abrir mesmo assim?</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -10169,7 +10186,7 @@ Campo desconhecido!</translation>
     <message>
         <location line="+23"/>
         <source>ERROR: &quot;%1&quot;: Cannot load library component &quot;%2&quot; from &quot;%3&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>ERRO: &quot;%1&quot;: Não é possível carregar o componente de biblioteca &quot;%2&quot; de &quot;%3&quot;</translation>
     </message>
     <message>
         <location line="+214"/>
@@ -10179,7 +10196,7 @@ Campo desconhecido!</translation>
     <message>
         <location line="+217"/>
         <source>WARNING: Equations in &quot;%1&quot; are &apos;time&apos; typed.</source>
-        <translation type="unfinished"></translation>
+        <translation>AVISO: As equações em &quot;%1&quot; são do tipo &apos;time&apos;.</translation>
     </message>
     <message>
         <location line="+111"/>
@@ -10199,27 +10216,27 @@ Campo desconhecido!</translation>
     <message>
         <location filename="../qucs-activefilter/filter.cpp" line="+237"/>
         <source>Part list</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista de componentes</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Filter order = %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ordem do filtro = %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Zeros list Pk=Re+j*Im</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista de zeros Pk=Re+j*Im</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>LPF prototype poles list Pk=Re+j*Im</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista de polos do protótipo passa-baixas Pk=Re+j*Im</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Poles list Pk=Re+j*Im</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista de polos Pk=Re+j*Im</translation>
     </message>
     <message>
         <source>
@@ -10240,7 +10257,10 @@ Editor muito simples para Qucs</translation>
 To get acceptable results it is recommended to use
 a substrate with lower permittivity and larger height.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>A alta impedância é %1 ohms e a baixa impedância é %2 ohms.
+Para obter resultados aceitáveis, recomenda-se usar
+um substrato com permissividade menor e altura maior.
+</translation>
     </message>
     <message>
         <source>Cannot save settings !</source>
@@ -10254,128 +10274,132 @@ a substrate with lower permittivity and larger height.
         <location filename="../qucs-filter/quarterwave_filter.cpp" line="+1"/>
         <source>Quarter wave filters do not allow low-pass nor high-pass masks
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Filtros de quarto de onda não permitem máscaras passa-baixas nem passa-altas
+</translation>
     </message>
     <message>
         <location filename="../qucs-transcalc/qucstrans.cpp" line="+1"/>
         <source>Cannot save GUI settings in
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível salvar as configurações da GUI em
+</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/xyce_script.cpp" line="+23"/>
         <location line="+28"/>
         <source>XYCE script</source>
-        <translation type="unfinished"></translation>
+        <translation>Script XYCE</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/xspicegeneric.cpp" line="+31"/>
         <location line="+26"/>
         <source>XSPICE generic device</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo genérico XSPICE</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>PortsList</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista de portas</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>.MODEL definition reference</source>
-        <translation type="unfinished"></translation>
+        <translation>Referência da definição .MODEL</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>XSPICE</source>
-        <translation type="unfinished"></translation>
+        <translation>XSPICE</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/xsp_codemodel.cpp" line="+26"/>
         <source>XSPICE CodeModel: cfunc.mod and ifspec.ifs files pair
 </source>
-        <translation type="unfinished"></translation>
+        <translation>CodeModel XSPICE: par de arquivos cfunc.mod e ifspec.ifs
+</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+6"/>
         <location line="+27"/>
         <source>XSPICE CodeModel</source>
-        <translation type="unfinished"></translation>
+        <translation>CodeModel XSPICE</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/xsp_cmlib.cpp" line="+27"/>
         <source>XSPICE precompiled CodeModel library
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Biblioteca de CodeModel XSPICE pré-compilada
+</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+6"/>
         <source>Precompiled CM-library</source>
-        <translation type="unfinished"></translation>
+        <translation>Biblioteca CM pré-compilada</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>XSPICE precompiled CM-library</source>
-        <translation type="unfinished"></translation>
+        <translation>Biblioteca CM XSPICE pré-compilada</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/vTRRANDOM.cpp" line="+28"/>
         <source>SPICE V(TRRANDOM):</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE V(TRRANDOM):</translation>
     </message>
     <message>
         <location line="+35"/>
         <source> Distribution selector (1 to 4)</source>
-        <translation type="unfinished"></translation>
+        <translation> Seletor de distribuição (1 a 4)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Duration of each random voltage value</source>
-        <translation type="unfinished"></translation>
+        <translation>Duração de cada valor aleatório de tensão</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Time delay before random voltages output ( for time &lt; Td  Vout  =  0 V)</source>
-        <translation type="unfinished"></translation>
+        <translation>Atraso antes da saída das tensões aleatórias ( para tempo &lt; Td  Vout  =  0 V)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Changes with  different values of Type.</source>
-        <translation type="unfinished"></translation>
+        <translation>Varia com os diferentes valores de Type.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Changes with different values of Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Varia com os diferentes valores de Type</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>V(TRRANDOM)</source>
-        <translation type="unfinished"></translation>
+        <translation>V(TRRANDOM)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="+28"/>
         <source>SPICE V(TRNOISE): </source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE V(TRNOISE): </translation>
     </message>
     <message>
         <location line="+29"/>
         <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+60"/>
         <source> Rms noise amplitude Gaussian)</source>
-        <translation type="unfinished"></translation>
+        <translation> Amplitude rms do ruído (gaussiano)</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+2"/>
         <source>Time step</source>
-        <translation type="unfinished"></translation>
+        <translation>Passo de tempo</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+2"/>
         <source>1/f exponent (0  &lt; alpha &lt; 2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Expoente 1/f (0  &lt; alpha &lt; 2)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -10383,715 +10407,754 @@ a substrate with lower permittivity and larger height.
         <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+2"/>
         <location line="+2"/>
         <source>Amplitude (1/f)</source>
-        <translation type="unfinished"></translation>
+        <translation>Amplitude (1/f)</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+2"/>
         <source>Trap capture time</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de captura da armadilha</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+2"/>
         <source>Trap emission time</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de emissão da armadilha</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>V(TRNOISE)</source>
-        <translation type="unfinished"></translation>
+        <translation>V(TRNOISE)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/vPWL.cpp" line="+28"/>
         <source>SPICE V(PWL):
 Multiple line ngspice or Xyce V specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use. </source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE V(PWL):
+É possível especificar V do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas. </translation>
     </message>
     <message>
         <location line="+51"/>
         <source>V(PWL)</source>
-        <translation type="unfinished"></translation>
+        <translation>V(PWL)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="+28"/>
         <source>SPICE V(AM): ngspice only.</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE V(AM): somente ngspice.</translation>
     </message>
     <message>
         <location line="+28"/>
         <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="+55"/>
         <source>voltage amplitude</source>
-        <translation type="unfinished"></translation>
+        <translation>amplitude de tensão</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="+2"/>
         <source>offset voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>tensão de offset</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="+2"/>
         <source>modulation frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>frequência de modulação</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="+2"/>
         <source>carrier frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>frequência da portadora</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="+2"/>
         <source>signal delay</source>
-        <translation type="unfinished"></translation>
+        <translation>atraso do sinal</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>V(AM)</source>
-        <translation type="unfinished"></translation>
+        <translation>V(AM)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/src_eqndef.cpp" line="+8"/>
         <source>SPICE B (V type):
 Multiple line ngspice or Xyce B specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.  </source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE B (tipo V):
+É possível especificar B do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.  </translation>
     </message>
     <message>
         <location line="+50"/>
         <source>B source (V)</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte B (V)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/spicelibcomp.cpp" line="+36"/>
         <source>SPICE library device. You can attach symbol patterns to it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo de biblioteca SPICE. Você pode associar padrões de símbolo a ele.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>SpiceLibrary file</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivo SpiceLibrary</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Subcircuit entry (.SUBCKT) name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome da entrada de subcircuito (.SUBCKT)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Extra parameters list</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista de parâmetros extras</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pins assignment</source>
-        <translation type="unfinished"></translation>
+        <translation>Atribuição de pinos</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>SPICE library device</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo de biblioteca SPICE</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/spicegeneric.cpp" line="+29"/>
         <location line="+29"/>
         <source>SPICE generic device</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo genérico SPICE</translation>
     </message>
     <message>
         <location line="-25"/>
         <source>Number of pins</source>
-        <translation type="unfinished"></translation>
+        <translation>Número de pinos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>SPICE device letter</source>
-        <translation type="unfinished"></translation>
+        <translation>Letra do dispositivo SPICE</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>.MODEL definition reference (optional)</source>
-        <translation type="unfinished"></translation>
+        <translation>Referência da definição .MODEL (opcional)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Parameter string (optional)</source>
-        <translation type="unfinished"></translation>
+        <translation>String de parâmetros (opcional)</translation>
     </message>
     <message>
         <location line="+57"/>
         <source>SPICE</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_spiceinit.cpp" line="+24"/>
         <source>.spiceinit file</source>
-        <translation type="unfinished"></translation>
+        <translation>arquivo .spiceinit</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+6"/>
         <source>.spiceinit</source>
-        <translation type="unfinished"></translation>
+        <translation>.spiceinit</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>.spiceinit contents</source>
-        <translation type="unfinished"></translation>
+        <translation>conteúdo do .spiceinit</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_spectrum.cpp" line="+25"/>
         <location line="+28"/>
         <source>Spectrum analysis</source>
-        <translation type="unfinished"></translation>
+        <translation>Análise de espectro</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_sens_xyce.cpp" line="+24"/>
         <source>DC .SENS simulation with Xyce</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação .SENS CC com o Xyce</translation>
     </message>
     <message>
         <location line="+9"/>
         <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="-26"/>
         <source>Output expressions</source>
-        <translation type="unfinished"></translation>
+        <translation>Expressões de saída</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="+2"/>
         <source>Reference parameter for .SENS analysis</source>
-        <translation type="unfinished"></translation>
+        <translation>Parâmetro de referência para a análise .SENS</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Parameter for DC sweep</source>
-        <translation type="unfinished"></translation>
+        <translation>Parâmetro para a varredura CC</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>start value for DC sweep</source>
-        <translation type="unfinished"></translation>
+        <translation>valor inicial da varredura CC</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>stop value for DC sweep</source>
-        <translation type="unfinished"></translation>
+        <translation>valor final da varredura CC</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Simulation step for DC sweep</source>
-        <translation type="unfinished"></translation>
+        <translation>Passo da simulação para a varredura CC</translation>
     </message>
     <message>
         <location line="+14"/>
         <location filename="../qucs/spicecomponents/sp_sens.cpp" line="-17"/>
         <location line="+31"/>
         <source>DC sensitivity simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação de sensibilidade CC</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_pz.cpp" line="+24"/>
         <location line="+30"/>
         <source>Pole-Zero simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação de polos e zeros</translation>
     </message>
     <message>
         <location line="-21"/>
         <source>Two input nodes list (space separated)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista com os dois nós de entrada (separados por espaço)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Two output nodes list (space separated)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista com os dois nós de saída (separados por espaço)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Transfer function type (current/voltage)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tipo de função de transferência (corrente/tensão)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Analysis mode (Pole-Zero, Poles only, Zeros only)</source>
-        <translation type="unfinished"></translation>
+        <translation>Modo de análise (Polos e zeros, Somente polos, Somente zeros)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_parameter.cpp" line="+27"/>
         <source>.PARAM section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .PARAM</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+6"/>
         <source>.PARAM</source>
-        <translation type="unfinished"></translation>
+        <translation>.PARAM</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>.PARAM Section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .PARAM</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_options.cpp" line="+27"/>
         <source>.OPTIONS section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .OPTIONS</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+6"/>
         <source>.OPTIONS</source>
-        <translation type="unfinished"></translation>
+        <translation>.OPTIONS</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Xyce option package name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome do pacote de opções do Xyce</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>.OPTIONS Section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .OPTIONS</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_nutmeg.cpp" line="+28"/>
         <source>Nutmeg equation</source>
-        <translation type="unfinished"></translation>
+        <translation>Equação Nutmeg</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+6"/>
         <source>Nutmeg</source>
-        <translation type="unfinished"></translation>
+        <translation>Nutmeg</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Nutmeg Equation</source>
-        <translation type="unfinished"></translation>
+        <translation>Equação Nutmeg</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_noise.cpp" line="-15"/>
         <location line="+34"/>
         <source>Noise simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação de ruído</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>Node at which the total output is desired</source>
-        <translation type="unfinished"></translation>
+        <translation>Nó no qual se deseja a saída total</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Independent source to which input noise is referred.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte independente à qual o ruído de entrada é referido.</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_nodeset.cpp" line="+27"/>
         <source>.NODESET section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .NODESET</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+6"/>
         <source>.NODESET</source>
-        <translation type="unfinished"></translation>
+        <translation>.NODESET</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>.NODESET Section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .NODESET</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_model.cpp" line="+27"/>
         <source>.MODEL section
 Multiple line ngspice or Xyce .MODEL allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .MODEL
+É possível escrever .MODEL do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+9"/>
         <location line="+6"/>
         <source>.MODEL</source>
-        <translation type="unfinished"></translation>
+        <translation>.MODEL</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>.MODEL Section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .MODEL</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_lib.cpp" line="+27"/>
         <source>.LIB directive
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Diretiva .LIB
+</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+6"/>
         <source>.LIB</source>
-        <translation type="unfinished"></translation>
+        <translation>.LIB</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>.Lib directive</source>
-        <translation type="unfinished"></translation>
+        <translation>Diretiva .Lib</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_include.cpp" line="+28"/>
         <source>.INCLUDE statement
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Instrução .INCLUDE
+</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+6"/>
         <source>.INCLUDE</source>
-        <translation type="unfinished"></translation>
+        <translation>.INCLUDE</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>.INCLUDE statement</source>
-        <translation type="unfinished"></translation>
+        <translation>Instrução .INCLUDE</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_ic.cpp" line="+27"/>
         <source>.IC section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .IC</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+6"/>
         <source>.IC</source>
-        <translation type="unfinished"></translation>
+        <translation>.IC</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>.IC Section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .IC</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_globalpar.cpp" line="+27"/>
         <source>.GLOBAL_PARAM section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .GLOBAL_PARAM</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>.GLOBAL_PARAM</source>
-        <translation type="unfinished"></translation>
+        <translation>.GLOBAL_PARAM</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>.GLOBAL PARAM</source>
-        <translation type="unfinished"></translation>
+        <translation>.GLOBAL PARAM</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>.GLOBAL_PARAM Section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .GLOBAL_PARAM</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_func.cpp" line="+27"/>
         <source>.FUNC new function definition</source>
-        <translation type="unfinished"></translation>
+        <translation>Definição de nova função .FUNC</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+6"/>
         <source>.FUNC</source>
-        <translation type="unfinished"></translation>
+        <translation>.FUNC</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>.FUNC new function</source>
-        <translation type="unfinished"></translation>
+        <translation>Nova função .FUNC</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_fourier.cpp" line="+24"/>
         <location line="+26"/>
         <source>Fourier simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação de Fourier</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_disto.cpp" line="-15"/>
         <location line="+32"/>
         <source>Distortion simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação de distorção</translation>
     </message>
     <message>
         <location line="-15"/>
         <source>Second frequency parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>Segundo parâmetro de frequência</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_customsim.cpp" line="+23"/>
         <location line="+39"/>
         <source>Nutmeg script</source>
-        <translation type="unfinished"></translation>
+        <translation>Script Nutmeg</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/isffm.cpp" line="-38"/>
         <source>SPICE I(SFFM):</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE I(SFFM):</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>offset current</source>
-        <translation type="unfinished"></translation>
+        <translation>corrente de offset</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>carrier current amplitude</source>
-        <translation type="unfinished"></translation>
+        <translation>amplitude da corrente da portadora</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>I(SFFM)</source>
-        <translation type="unfinished"></translation>
+        <translation>I(SFFM)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/incl_script.cpp" line="+27"/>
         <source>Include script before simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Incluir script antes da simulação</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+6"/>
         <source>.INCLUDE SCRIPT</source>
-        <translation type="unfinished"></translation>
+        <translation>.INCLUDE SCRIPT</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Include script</source>
-        <translation type="unfinished"></translation>
+        <translation>Incluir script</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="-44"/>
         <source>SPICE I(TRNOISE):</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE I(TRNOISE):</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>I(TRNOISE)</source>
-        <translation type="unfinished"></translation>
+        <translation>I(TRNOISE)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/iPWL.cpp" line="+28"/>
         <source>SPICE I(PWL):
 Multiple line ngspice or Xyce I specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use. </source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE I(PWL):
+É possível especificar I do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas. </translation>
     </message>
     <message>
         <location line="+51"/>
         <source>I(PWL)</source>
-        <translation type="unfinished"></translation>
+        <translation>I(PWL)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="-35"/>
         <source>SPICE I(AM): ngspice only.</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE I(AM): somente ngspice.</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>I(AM)</source>
-        <translation type="unfinished"></translation>
+        <translation>I(AM)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/gNL.cpp" line="+26"/>
         <source>SPICE G (VOL, VALUE, TABLE, POLY):
 Multiple line ngspice non-linear G specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE G (VOL, VALUE, TABLE, POLY):
+É possível especificar G não linear do ngspice em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>G</source>
-        <translation type="unfinished"></translation>
+        <translation>G</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/eNL.cpp" line="+26"/>
         <source>SPICE E (CUR, VALUE, TABLE, POLY):
 Multiple line ngspice non-linear E specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE E (CUR, VALUE, TABLE, POLY):
+É possível especificar E não linear do ngspice em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>E</source>
-        <translation type="unfinished"></translation>
+        <translation>E</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/core.cpp" line="+26"/>
         <source>XSPICE core block:
 seven line XSPICE specification. </source>
-        <translation type="unfinished"></translation>
+        <translation>Bloco core XSPICE:
+especificação XSPICE de sete linhas. </translation>
     </message>
     <message>
         <location line="+54"/>
         <source>core</source>
-        <translation type="unfinished"></translation>
+        <translation>core</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/XAPWL.cpp" line="+26"/>
         <source>PWL controlled voltage source:
 Seven line XSPICE specification. </source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte de tensão controlada PWL:
+Especificação XSPICE de sete linhas. </translation>
     </message>
     <message>
         <location line="+46"/>
         <source>XAPWL</source>
-        <translation type="unfinished"></translation>
+        <translation>XAPWL</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/UDRCTL_SPICE.cpp" line="+28"/>
         <source>SPICE U(URC):
 Multiple line ngspice or Xyce U specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE U(URC):
+É possível especificar U do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>U(URC)</source>
-        <translation type="unfinished"></translation>
+        <translation>U(URC)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/SDTF.cpp" line="+26"/>
         <source>S domain transfer function block:
 Seven line XSPICE specification. </source>
-        <translation type="unfinished"></translation>
+        <translation>Bloco de função de transferência no domínio S:
+Especificação XSPICE de sete linhas. </translation>
     </message>
     <message>
         <location line="+48"/>
         <source>SDTF</source>
-        <translation type="unfinished"></translation>
+        <translation>SDTF</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/S4Q_W.cpp" line="+28"/>
         <source>SPICE W:
 Multiple line ngspice or Xyce W specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.  </source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE W:
+É possível especificar W do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.  </translation>
     </message>
     <message>
         <location line="+49"/>
         <source> W(CSW)</source>
-        <translation type="unfinished"></translation>
+        <translation> W(CSW)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/S4Q_V.cpp" line="+28"/>
         <source>SPICE V:
 Multiple line ngspice or Xyce V specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.  </source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE V:
+É possível especificar V do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.  </translation>
     </message>
     <message>
         <location line="+44"/>
         <source>V Source</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte V</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/S4Q_S.cpp" line="+28"/>
         <source>SPICE S:
 Multiple line ngspice or Xyce S specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.  </source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE S:
+É possível especificar S do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.  </translation>
     </message>
     <message>
         <location line="+56"/>
         <source> S(SW)</source>
-        <translation type="unfinished"></translation>
+        <translation> S(SW)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/S4Q_Ieqndef.cpp" line="+25"/>
         <source>SPICE B (I type):
 Multiple line ngspice or Xyce B specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.  </source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE B (tipo I):
+É possível especificar B do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.  </translation>
     </message>
     <message>
         <location line="+52"/>
         <source>B source (I)</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte B (I)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/S4Q_I.cpp" line="+28"/>
         <source>SPICE I:
 Multiple line ngspice or Xyce I specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.  </source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE I:
+É possível especificar I do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.  </translation>
     </message>
     <message>
         <location line="+44"/>
         <source>I Source</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte I</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/R_SPICE.cpp" line="+27"/>
         <source>SPICE R:
 Multiple line ngspice or Xyce R specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.  </source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE R:
+É possível especificar R do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.  </translation>
     </message>
     <message>
         <location line="+63"/>
         <source> R Resistor</source>
-        <translation type="unfinished"></translation>
+        <translation> R Resistor</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>R Resistor 3 pin</source>
-        <translation type="unfinished"></translation>
+        <translation>R Resistor 3 pinos</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/PNP_SPICE.cpp" line="+28"/>
         <source>Q(PNP) BJT:
 Multiple line ngspice or Xyce Q model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>Q(PNP) BJT:
+É possível especificar o modelo Q do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Q(PNP) BJT</source>
-        <translation type="unfinished"></translation>
+        <translation>Q(PNP) BJT</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/PMOS_SPICE.cpp" line="+28"/>
         <source>M(PMOS) MOS:
 Multiple line ngspice or Xyce M model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>M(PMOS) MOS:
+É possível especificar o modelo M do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>M(PMOS)</source>
-        <translation type="unfinished"></translation>
+        <translation>M(PMOS)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/PMF_MESFET_SPICE.cpp" line="+28"/>
         <source>Z(PMF) MESFET:
 Multiple line ngspice or Xyce Z model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>Z(PMF) MESFET:
+É possível especificar o modelo Z do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Z(PMF)</source>
-        <translation type="unfinished"></translation>
+        <translation>Z(PMF)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/PJF_SPICE.cpp" line="+28"/>
         <source>J(PJF) JFET:
 Multiple line ngspice or Xyce J model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>J(PJF) JFET:
+É possível especificar o modelo J do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>J(PJF) JFET</source>
-        <translation type="unfinished"></translation>
+        <translation>J(PJF) JFET</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/NPN_SPICE.cpp" line="+28"/>
@@ -11099,478 +11162,498 @@ Leave continuation lines blank when NOT in use.</source>
         <source>Q(NPN) BJT:
 Multiple line ngspice or Xyce Q model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>Q(NPN) BJT:
+É possível especificar o modelo Q do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+57"/>
         <location filename="../qucs/spicecomponents/BJT_SPICE.cpp" line="+88"/>
         <source>Q(NPN) BJT</source>
-        <translation type="unfinished"></translation>
+        <translation>Q(NPN) BJT</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/NMOS_SPICE.cpp" line="+28"/>
         <source>M(NMOS) MOS:
 Multiple line ngspice or Xyce M model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>M(NMOS) MOS:
+É possível especificar o modelo M do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>M(NMOS)</source>
-        <translation type="unfinished"></translation>
+        <translation>M(NMOS)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/NJF_SPICE.cpp" line="+28"/>
         <source>J(NJF) JFET:
 Multiple line ngspice or Xyce J model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>J(NJF) JFET:
+É possível especificar o modelo J do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>J(NJF) JFET</source>
-        <translation type="unfinished"></translation>
+        <translation>J(NJF) JFET</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/MOS_SPICE.cpp" line="+28"/>
         <source>Unified (M,X,3-,4-pin) MOS:
 Multiple line ngspice or Xyce M model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>MOS unificado (M, X, 3 ou 4 pinos):
+É possível especificar o modelo M do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>unified MOSFET (3-4 pin)</source>
-        <translation type="unfinished"></translation>
+        <translation>MOSFET unificado (3-4 pinos)</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>M(NMOS 3 pin)</source>
-        <translation type="unfinished"></translation>
+        <translation>M(NMOS 3 pinos)</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>M(PMOS 3 pin)</source>
-        <translation type="unfinished"></translation>
+        <translation>M(PMOS 3 pinos)</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>X(NMOS 3 pin)</source>
-        <translation type="unfinished"></translation>
+        <translation>X(NMOS 3 pinos)</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>X(PMOS 3 pin)</source>
-        <translation type="unfinished"></translation>
+        <translation>X(PMOS 3 pinos)</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>X(NMOS 4 pin)</source>
-        <translation type="unfinished"></translation>
+        <translation>X(NMOS 4 pinos)</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>X(PMOS 4 pin)</source>
-        <translation type="unfinished"></translation>
+        <translation>X(PMOS 4 pinos)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/MESFET_SPICE.cpp" line="+28"/>
         <source>Z(NMF) MESFET:
 Multiple line ngspice or Xyce Z model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>Z(NMF) MESFET:
+É possível especificar o modelo Z do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Z(NMF)</source>
-        <translation type="unfinished"></translation>
+        <translation>Z(NMF)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/L_SPICE.cpp" line="+28"/>
         <source>SPICE L:
 Multiple line ngspice or Xyce L specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.  </source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE L:
+É possível especificar L do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.  </translation>
     </message>
     <message>
         <location line="+46"/>
         <source>L Inductor</source>
-        <translation type="unfinished"></translation>
+        <translation>L Indutor</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/LTRA_SPICE.cpp" line="+28"/>
         <source>SPICE O(LTRA):</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE O(LTRA):</translation>
     </message>
     <message>
         <location line="+57"/>
         <source>O(LTRA)</source>
-        <translation type="unfinished"></translation>
+        <translation>O(LTRA)</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/K_SPICE.cpp" line="+28"/>
         <source>SPICE K:
 Enter the names of the coupled inductances and their coupling factor.</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE K:
+Insira os nomes das indutâncias acopladas e o fator de acoplamento entre elas.</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Coupling factor ( 0  &lt;  K  &lt;= 1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de acoplamento ( 0  &lt;  K  &lt;= 1)</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>K coupling</source>
-        <translation type="unfinished"></translation>
+        <translation>Acoplamento K</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/Icouple.cpp" line="+26"/>
         <source>XSPICE coupled inductor block:
 two line XSPICE specification. </source>
-        <translation type="unfinished"></translation>
+        <translation>Bloco de indutor acoplado XSPICE:
+especificação XSPICE de duas linhas. </translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Icouple</source>
-        <translation type="unfinished"></translation>
+        <translation>Icouple</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/DIODE_SPICE.cpp" line="+28"/>
         <source>SPICE D:
 Multiple line ngspice or Xyce D model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE D:
+É possível especificar o modelo D do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+63"/>
         <source>D Diode</source>
-        <translation type="unfinished"></translation>
+        <translation>D Diodo</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>D Diode 3 pin</source>
-        <translation type="unfinished"></translation>
+        <translation>D Diodo 3 pinos</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/C_SPICE.cpp" line="+28"/>
         <source>SPICE C:
 Multiple line ngspice or Xyce C specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
-        <translation type="unfinished"></translation>
+        <translation>SPICE C:
+É possível especificar C do ngspice ou do Xyce em várias linhas usando linhas de continuação com &quot;+&quot;.
+Deixe as linhas de continuação em branco quando NÃO forem usadas.</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>C Capacitor</source>
-        <translation type="unfinished"></translation>
+        <translation>C Capacitor</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>C Capacitor 3 pin</source>
-        <translation type="unfinished"></translation>
+        <translation>C Capacitor 3 pinos</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/BJT_SPICE.cpp" line="+9"/>
         <source>Q(NPN) 4 pin</source>
-        <translation type="unfinished"></translation>
+        <translation>Q(NPN) 4 pinos</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Q(PNP) 4 pin</source>
-        <translation type="unfinished"></translation>
+        <translation>Q(PNP) 4 pinos</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Q(NPN) 5 pin</source>
-        <translation type="unfinished"></translation>
+        <translation>Q(NPN) 5 pinos</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Q(PNP) 5 pin</source>
-        <translation type="unfinished"></translation>
+        <translation>Q(PNP) 5 pinos</translation>
     </message>
     <message>
         <location filename="../qucs/schematic.cpp" line="+2679"/>
         <source>The schematic name and dataset/display file name is not matching! This may happen if schematic was copied using the file manager instead of using File-&gt;SaveAs. Correct dataset and display names automatically?
 
 </source>
-        <translation type="unfinished"></translation>
+        <translation>O nome do esquemático não corresponde ao nome do arquivo de conjunto de dados/exibição! Isso pode acontecer se o esquemático foi copiado pelo gerenciador de arquivos em vez de usar Arquivo-&gt;Salvar Como. Corrigir automaticamente os nomes do conjunto de dados e da exibição?
+
+</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Schematic file: </source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivo do esquemático: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dataset file: </source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivo do conjunto de dados: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Display file: </source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivo de exibição: </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Open document</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir documento</translation>
     </message>
     <message>
         <location filename="../qucs/extsimkernels/spicecompat.cpp" line="+394"/>
         <source>Not Specified</source>
-        <translation type="unfinished"></translation>
+        <translation>Não especificado</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+12"/>
         <source>Qucsator</source>
-        <translation type="unfinished"></translation>
+        <translation>Qucsator</translation>
     </message>
     <message>
         <location line="-9"/>
         <source>Ngspice</source>
-        <translation type="unfinished"></translation>
+        <translation>Ngspice</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SpiceOpus</source>
-        <translation type="unfinished"></translation>
+        <translation>SpiceOpus</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Xyce</source>
-        <translation type="unfinished"></translation>
+        <translation>Xyce</translation>
     </message>
     <message>
         <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="-1"/>
         <source>Save netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar netlist</translation>
     </message>
     <message>
         <location filename="../qucs/components/indq.cpp" line="-45"/>
         <source>Lossy inductor</source>
-        <translation type="unfinished"></translation>
+        <translation>Indutor com perdas</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Inductance</source>
-        <translation type="unfinished"></translation>
+        <translation>Indutância</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/capq.cpp" line="-7"/>
         <source>Quality factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Fator de qualidade</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/capq.cpp" line="+2"/>
         <source>Frequency at which Q is measured</source>
-        <translation type="unfinished"></translation>
+        <translation>Frequência na qual Q é medido</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/capq.cpp" line="+2"/>
         <source>Q frequency profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Perfil de Q com a frequência</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Inductor with Q</source>
-        <translation type="unfinished"></translation>
+        <translation>Indutor com Q</translation>
     </message>
     <message>
         <location filename="../qucs/components/capq.cpp" line="-42"/>
         <source>Lossy capacitor</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitor com perdas</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Capacitance</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitância</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Capacitor with Q</source>
-        <translation type="unfinished"></translation>
+        <translation>Capacitor com Q</translation>
     </message>
     <message>
         <location filename="../qucs/dialogs/matchdialog.cpp" line="-136"/>
         <source>The load has not resistive part. It cannot be matched using the quarter wavelength method</source>
-        <translation type="unfinished"></translation>
+        <translation>A carga não tem parte resistiva. Não é possível casá-la com o método de quarto de onda</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+131"/>
         <source>Reactive loads cannot be matched. Only the real part will be matched</source>
-        <translation type="unfinished"></translation>
+        <translation>Cargas reativas não podem ser casadas. Somente a parte real será casada</translation>
     </message>
     <message>
         <location line="-103"/>
         <location filename="../qucs-powercombining/qucspowercombiningtool.cpp" line="+1"/>
         <source>Chebyshev weighting for N&gt;7 is not available</source>
-        <translation type="unfinished"></translation>
+        <translation>A ponderação Chebyshev para N&gt;7 não está disponível</translation>
     </message>
     <message>
         <location line="+97"/>
         <source>The load is reactive. It cannot be matched using the quarter wavelength method</source>
-        <translation type="unfinished"></translation>
+        <translation>A carga é reativa. Não é possível casá-la com o método de quarto de onda</translation>
     </message>
     <message>
         <location filename="../qucs/components/taperedline.cpp" line="-37"/>
         <source>Exponential Tapered line</source>
-        <translation type="unfinished"></translation>
+        <translation>Linha afunilada exponencial</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Characteristic impedance at port 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Impedância característica na porta 1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Characteristic impedance at port 2</source>
-        <translation type="unfinished"></translation>
+        <translation>Impedância característica na porta 2</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Line length</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprimento da linha</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Taper weighting</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponderação do afunilamento</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Maximum ripple (Klopfenstein taper only) </source>
-        <translation type="unfinished"></translation>
+        <translation>Ripple máximo (somente afunilamento Klopfenstein) </translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Tapered line</source>
-        <translation type="unfinished"></translation>
+        <translation>Linha afunilada</translation>
     </message>
     <message>
         <location filename="../qucs/components/circline.cpp" line="+30"/>
         <location line="+53"/>
         <source>Circular Waveguide</source>
-        <translation type="unfinished"></translation>
+        <translation>Guia de Onda Circular</translation>
     </message>
     <message>
         <location filename="../qucs/components/circularloop.cpp" line="-21"/>
         <source>Printed loop inductor</source>
-        <translation type="unfinished"></translation>
+        <translation>Indutor de espira impressa</translation>
     </message>
     <message>
         <location line="+25"/>
         <location filename="../qucs/components/circline.cpp" line="-29"/>
         <source>Radius</source>
-        <translation type="unfinished"></translation>
+        <translation>Raio</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Circular loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Espira circular</translation>
     </message>
     <message>
         <location filename="../qucs/components/circline.cpp" line="+2"/>
         <source>Mechanical length of the line</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprimento mecânico da linha</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Relative permittivity of dielectric</source>
-        <translation type="unfinished"></translation>
+        <translation>Permissividade relativa do dielétrico</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Relative permeability of conductor</source>
-        <translation type="unfinished"></translation>
+        <translation>Permeabilidade relativa do condutor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Loss tangent</source>
-        <translation type="unfinished"></translation>
+        <translation>Tangente de perda</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Specific resistance of conductor</source>
-        <translation type="unfinished"></translation>
+        <translation>Resistência específica do condutor</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Simulation temperature in degree Celsius</source>
-        <translation type="unfinished"></translation>
+        <translation>Temperatura de simulação em graus Celsius</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Material parameter for temperature model</source>
-        <translation type="unfinished"></translation>
+        <translation>Parâmetro do material para o modelo de temperatura</translation>
     </message>
     <message>
         <location filename="../qucs/paintings/portsymbol.cpp" line="+241"/>
         <location line="+35"/>
         <source>Port name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome da porta</translation>
     </message>
     <message>
         <location line="-34"/>
         <location line="+35"/>
         <source>Input port name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome da porta de entrada:</translation>
     </message>
     <message>
         <location filename="../qucs/components/spiralinductor.cpp" line="-25"/>
         <source>Planar spiral inductor</source>
-        <translation type="unfinished"></translation>
+        <translation>Indutor espiral planar</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Spiral type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tipo de espiral</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../qucs/components/circularloop.cpp" line="-19"/>
         <source>Width of line</source>
-        <translation type="unfinished"></translation>
+        <translation>Largura da linha</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Inner diameter</source>
-        <translation type="unfinished"></translation>
+        <translation>Diâmetro interno</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Spacing between turns</source>
-        <translation type="unfinished"></translation>
+        <translation>Espaçamento entre espiras</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Number of turns</source>
-        <translation type="unfinished"></translation>
+        <translation>Número de espiras</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Spiral inductor</source>
-        <translation type="unfinished"></translation>
+        <translation>Indutor espiral</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_csparameter.cpp" line="+27"/>
         <source>.CSPARAM section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .CSPARAM</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+6"/>
         <source>.CSPARAM</source>
-        <translation type="unfinished"></translation>
+        <translation>.CSPARAM</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>.CSPARAM Section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção .CSPARAM</translation>
     </message>
 </context>
 <context>
@@ -11593,19 +11676,21 @@ Leave continuation lines blank when NOT in use.</source>
     <message>
         <location line="+1"/>
         <source>&amp;Console</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Console</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Enables/disables the filter calculation console</source>
-        <translation type="unfinished"></translation>
+        <translation>Ativa/desativa o console de cálculo do filtro</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Console
 
 Enables/disables the filter calculation console</source>
-        <translation type="unfinished"></translation>
+        <translation>Console
+
+Ativa/desativa o console de cálculo do filtro</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -11620,7 +11705,7 @@ Enables/disables the filter calculation console</source>
     <message>
         <location line="+4"/>
         <source>&amp;About QucsActiveFilter...</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Sobre QucsActiveFilter...</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -11631,34 +11716,34 @@ Enables/disables the filter calculation console</source>
         <location line="+15"/>
         <location line="+474"/>
         <source>Passband attenuation, Ap (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Atenuação na banda passante, Ap (dB)</translation>
     </message>
     <message>
         <location line="-473"/>
         <source>Stopband attenuation, As (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Atenuação na banda de rejeição, As (dB)</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+470"/>
         <source>Cutoff frequency, Fc (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Frequência de corte, Fc (Hz)</translation>
     </message>
     <message>
         <location line="-469"/>
         <location line="+470"/>
         <source>Stopband frequency, Fs (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Frequência da banda de rejeição, Fs (Hz)</translation>
     </message>
     <message>
         <location line="-469"/>
         <source>Passband ripple Rp(dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ripple na banda passante Rp(dB)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Passband gain, Kv (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ganho na banda passante, Kv (dB)</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -11693,37 +11778,37 @@ Enables/disables the filter calculation console</source>
     <message>
         <location line="+1"/>
         <source>Bessel</source>
-        <translation type="unfinished"></translation>
+        <translation>Bessel</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Legendre</source>
-        <translation type="unfinished"></translation>
+        <translation>Legendre</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>User defined</source>
-        <translation type="unfinished"></translation>
+        <translation>Definida pelo usuário</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Manually define transfer function</source>
-        <translation type="unfinished"></translation>
+        <translation>Definir manualmente a função de transferência</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Calculate and copy to clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Calcular e copiar para a área de transferência</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Low Pass</source>
-        <translation type="unfinished"></translation>
+        <translation>Passa-baixas</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>General filter amplitude-frequency response</source>
-        <translation type="unfinished"></translation>
+        <translation>Resposta geral de amplitude em frequência do filtro</translation>
     </message>
     <message>
         <location line="+146"/>
@@ -11731,28 +11816,29 @@ Enables/disables the filter calculation console</source>
         <location line="+21"/>
         <source>Unable to implement filter with such parameters and topology 
 Change parameters and/or topology and try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível implementar o filtro com esses parâmetros e topologia
+Altere os parâmetros e/ou a topologia e tente novamente!</translation>
     </message>
     <message>
         <location line="+10"/>
         <location line="+2"/>
         <source>Filter calculation was successful</source>
-        <translation type="unfinished"></translation>
+        <translation>Cálculo do filtro concluído com sucesso</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Filter calculation terminated with error!</source>
-        <translation type="unfinished"></translation>
+        <translation>O cálculo do filtro terminou com erro!</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Filter calculation terminated with error</source>
-        <translation type="unfinished"></translation>
+        <translation>O cálculo do filtro terminou com erro</translation>
     </message>
     <message>
         <location line="+130"/>
         <source>Lower cutoff frequency, Fl (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Frequência de corte inferior, Fl (Hz)</translation>
     </message>
     <message>
         <location line="+55"/>
@@ -11798,27 +11884,27 @@ Change parameters and/or topology and try again!</source>
         <location line="+1"/>
         <location line="+360"/>
         <source>Cauer section</source>
-        <translation type="unfinished"></translation>
+        <translation>Seção Cauer</translation>
     </message>
     <message>
         <location line="-352"/>
         <source>Filter parameters</source>
-        <translation type="unfinished"></translation>
+        <translation>Parâmetros do filtro</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Transfer function and Topology</source>
-        <translation type="unfinished"></translation>
+        <translation>Função de transferência e Topologia</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Filter topology preview</source>
-        <translation type="unfinished"></translation>
+        <translation>Pré-visualização da topologia do filtro</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Filter calculation console</source>
-        <translation type="unfinished"></translation>
+        <translation>Console de cálculo do filtro</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11831,34 +11917,38 @@ Change parameters and/or topology and try again!</source>
         <source>Upper cutoff frequency of band-pass/band-stop filter is
 less than lower. Unable to implement such filter.
 Change parameters and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>A frequência de corte superior do filtro passa-banda/rejeita-faixa é
+menor que a inferior. Não é possível implementar esse filtro.
+Altere os parâmetros e tente novamente.</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>Unable to use Cauer section for Chebyshev or Butterworth 
 frequency response. Try to use another topology.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível usar a seção Cauer para a resposta em frequência
+Chebyshev ou Butterworth. Tente usar outra topologia.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Unable to use MFB filter for Cauer or Inverse Chebyshev 
 frequency response. Try to use another topology.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível usar o filtro MFB para a resposta em frequência
+Cauer ou Chebyshev inversa. Tente usar outra topologia.</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Function will be implemented in future version</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta função será implementada em uma versão futura</translation>
     </message>
     <message>
         <location line="+141"/>
         <source>Upper cutoff frequency, Fu (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Frequência de corte superior, Fu (Hz)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Transient bandwidth, TW (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Largura da banda de transição, TW (Hz)</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -11868,7 +11958,7 @@ frequency response. Try to use another topology.</source>
     <message>
         <location line="+1"/>
         <source>Active filter design</source>
-        <translation type="unfinished"></translation>
+        <translation>Projeto de filtro ativo</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -11947,7 +12037,7 @@ Programa de síntese de filtro ativo
     <message>
         <location filename="../qucs/qucs.cpp" line="+361"/>
         <source>The schematic search path has been refreshed.</source>
-        <translation type="unfinished"></translation>
+        <translation>O caminho de busca de esquemáticos foi atualizado.</translation>
     </message>
     <message>
         <location line="+705"/>
@@ -11962,39 +12052,39 @@ Programa de síntese de filtro ativo
     <message>
         <location line="-1201"/>
         <source>Open file</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir arquivo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Document opened in read-only mode! Simulation will not work. Please copy the document to the directory where you have write permission!</source>
-        <translation type="unfinished"></translation>
+        <translation>Documento aberto no modo somente leitura! A simulação não funcionará. Copie o documento para um diretório em que você tenha permissão de escrita!</translation>
     </message>
     <message>
         <location line="+354"/>
         <source>Open example…</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir exemplo…</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Select example schematic</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecionar esquemático de exemplo</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Open example canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>Abertura de exemplo cancelada</translation>
     </message>
     <message>
         <location line="+491"/>
         <location line="+951"/>
         <location line="+30"/>
         <source>Simulate schematic</source>
-        <translation type="unfinished"></translation>
+        <translation>Simular esquemático</translation>
     </message>
     <message>
         <location line="-980"/>
         <source>DC bias simulation mode is not supported for digital schematic!</source>
-        <translation type="unfinished"></translation>
+        <translation>O modo de simulação de polarização CC não é suportado em esquemáticos digitais!</translation>
     </message>
     <message>
         <location line="+343"/>
@@ -12009,41 +12099,44 @@ Programa de síntese de filtro ativo
     <message>
         <location line="-221"/>
         <source>Symbol only</source>
-        <translation type="unfinished"></translation>
+        <translation>Somente símbolo</translation>
     </message>
     <message>
         <location line="+107"/>
         <location line="+33"/>
         <source>QucsatorRF found at: </source>
-        <translation type="unfinished"></translation>
+        <translation>QucsatorRF encontrado em: </translation>
     </message>
     <message>
         <location line="-30"/>
         <source>
 You can specify another location later using Simulation-&gt;Simulators Setings
 </source>
-        <translation type="unfinished"></translation>
+        <translation>
+Você pode indicar outro local depois em Simulação-&gt;Configurações dos simuladores
+</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>
 NOTE: Only QucsatorRF found. This simulator is not recommended for general purpose schematics.  Please install Ngspice.</source>
-        <translation type="unfinished"></translation>
+        <translation>
+NOTA: Somente o QucsatorRF foi encontrado. Este simulador não é recomendado para esquemáticos de uso geral. Instale o Ngspice.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Qucs</source>
-        <translation type="unfinished"></translation>
+        <translation>Qucs</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>No simulators found automatically. Please specify simulators in the next dialog window.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum simulador foi encontrado automaticamente. Indique os simuladores na próxima janela.</translation>
     </message>
     <message>
         <location line="+63"/>
         <source>Main Dock</source>
-        <translation type="unfinished"></translation>
+        <translation>Painel principal</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -12109,12 +12202,12 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
     <message>
         <location line="+1"/>
         <source>system and user component libraries</source>
-        <translation type="unfinished"></translation>
+        <translation>bibliotecas de componentes do sistema e do usuário</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Octave Dock</source>
-        <translation type="unfinished"></translation>
+        <translation>Painel do Octave</translation>
     </message>
     <message>
         <location filename="../qucs/qucs_actions.cpp" line="-654"/>
@@ -12194,7 +12287,8 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <location filename="../qucs/qucs.cpp" line="-949"/>
         <source>Default icon not found:
  %1.png</source>
-        <translation type="unfinished"></translation>
+        <translation>Ícone padrão não encontrado:
+ %1.png</translation>
     </message>
     <message>
         <location line="+270"/>
@@ -12216,7 +12310,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
     <message>
         <location line="-739"/>
         <source>Do you want to save the changes before copying?</source>
-        <translation type="unfinished"></translation>
+        <translation>Deseja salvar as alterações antes de copiar?</translation>
     </message>
     <message>
         <location filename="../qucs/qucs_init.cpp" line="+74"/>
@@ -12226,7 +12320,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
     <message>
         <location filename="../qucs/qucs.cpp" line="+23"/>
         <source>Copy file</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar arquivo</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -12236,7 +12330,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
     <message>
         <location line="+8"/>
         <source>error</source>
-        <translation type="unfinished"></translation>
+        <translation>erro</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -12357,7 +12451,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
     <message>
         <location line="-134"/>
         <source>Cannot delete file: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível apagar o arquivo: %1</translation>
     </message>
     <message>
         <location line="-494"/>
@@ -12366,72 +12460,72 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <location line="+94"/>
         <location line="+79"/>
         <source>Search results</source>
-        <translation type="unfinished"></translation>
+        <translation>Resultados da busca</translation>
     </message>
     <message>
         <location line="-654"/>
         <source>Search Lib Components</source>
-        <translation type="unfinished"></translation>
+        <translation>Buscar componentes de biblioteca</translation>
     </message>
     <message>
         <location line="-265"/>
         <source>Set simulator</source>
-        <translation type="unfinished"></translation>
+        <translation>Definir simulador</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>Ngspice found at: </source>
-        <translation type="unfinished"></translation>
+        <translation>Ngspice encontrado em: </translation>
     </message>
     <message>
         <location line="+308"/>
         <source>Show model</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar modelo</translation>
     </message>
     <message>
         <location line="+534"/>
         <source>verilog-a user devices</source>
-        <translation type="unfinished"></translation>
+        <translation>dispositivos verilog-a do usuário</translation>
     </message>
     <message>
         <location line="+224"/>
         <source>Cannot copy file to identical name: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível copiar o arquivo com o mesmo nome: %1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Cannot copy schematic: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível copiar o esquemático: %1</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Enter new filename:</source>
-        <translation type="unfinished"></translation>
+        <translation>Insira o novo nome do arquivo:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Cannot rename file: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível renomear o arquivo: %1</translation>
     </message>
     <message>
         <location line="+109"/>
         <source>Cannot access project directory: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível acessar o diretório do projeto: %1</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Project directory name does not end in &apos;_prj&apos;(%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>O nome do diretório do projeto não termina em &apos;_prj&apos;(%1)</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Project: </source>
-        <translation type="unfinished"></translation>
+        <translation>Projeto: </translation>
     </message>
     <message>
         <location line="+88"/>
         <source>Project directory name does not end in &apos;_prj&apos; (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>O nome do diretório do projeto não termina em &apos;_prj&apos; (%1)</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -12454,7 +12548,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
     <message>
         <location line="+5"/>
         <source>Cannot remove project directory!</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível remover o diretório do projeto!</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -12464,7 +12558,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
     <message>
         <location line="+15"/>
         <source>No project is selected!</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum projeto selecionado!</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -12529,23 +12623,23 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
     <message>
         <location line="-93"/>
         <source>Qucs Netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Netlist do Qucs</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>SPICE Netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Netlist SPICE</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Plain Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Texto simples</translation>
     </message>
     <message>
         <location line="+18"/>
         <location line="+1"/>
         <source>Subcircuit symbol</source>
-        <translation type="unfinished"></translation>
+        <translation>Símbolo de subcircuito</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -12614,7 +12708,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
     <message>
         <location line="+243"/>
         <source>untitled</source>
-        <translation type="unfinished">Sem título</translation>
+        <translation>sem título</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -12629,64 +12723,65 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
     <message>
         <location line="+135"/>
         <source>No simulations found. Tuning not possible. Please add at least one simulation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhuma simulação encontrada. Não é possível fazer o ajuste. Adicione pelo menos uma simulação.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tuning not possible for digital simulation. Only analog simulation supported.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível fazer o ajuste em simulação digital. Somente a simulação analógica é suportada.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Tuning has no effect without diagrams. Add at least one diagram on schematic.</source>
-        <translation type="unfinished"></translation>
+        <translation>O ajuste não tem efeito sem diagramas. Adicione pelo menos um diagrama ao esquemático.</translation>
     </message>
     <message>
         <location line="+677"/>
         <source>Symbol editing supported only for schematics and Verilog-A documents!</source>
-        <translation type="unfinished"></translation>
+        <translation>A edição de símbolos só é suportada em esquemáticos e documentos Verilog-A!</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Attaching symbols to Verilog-A sources is deprecated and not recommended for new designs. Use SPICE generic device instead. See the documentation for more details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Associar símbolos a fontes Verilog-A está obsoleto e não é recomendado para novos projetos. Use o dispositivo genérico SPICE. Consulte a documentação para mais detalhes.</translation>
     </message>
     <message>
         <location line="+372"/>
         <source>Schematic not saved! Simulation of unsaved schematic not possible. Save schematic first!</source>
-        <translation type="unfinished"></translation>
+        <translation>Esquemático não salvo! Não é possível simular um esquemático não salvo. Salve o esquemático primeiro!</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Simulation of text document is not possible!</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível simular um documento de texto!</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>This action is supported only for SPICE simulators!</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta ação só é suportada em simuladores SPICE!</translation>
     </message>
     <message>
         <location line="+32"/>
         <location line="+31"/>
         <source>Save CDL netlist failed!</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao salvar a netlist CDL!</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Save Verilog-A module</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar módulo Verilog-A</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Build Verilog-A module</source>
-        <translation type="unfinished"></translation>
+        <translation>Compilar módulo Verilog-A</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This schematic is not a subcircuit!
 Use subcircuit to crete Verilog-A module!</source>
-        <translation type="unfinished"></translation>
+        <translation>Este esquemático não é um subcircuito!
+Use um subcircuito para criar o módulo Verilog-A!</translation>
     </message>
     <message>
         <source>Quit...</source>
@@ -12784,57 +12879,64 @@ Use subcircuit to crete Verilog-A module!</source>
         <source>Cannot start text editor! 
 
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível iniciar o editor de texto!
+
+%1</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Show netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar netlist</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Not a schematic tab!</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta aba não é de esquemático!</translation>
     </message>
     <message>
         <location line="+125"/>
         <source>Executable %1 not found! 
 
 (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Executável %1 não encontrado!
+
+(%2)</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Cannot start %1 program! 
 
 (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível iniciar o programa %1!
+
+(%2)</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Layouting of display pages is not supported!</source>
-        <translation type="unfinished"></translation>
+        <translation>O layout de páginas de exibição não é suportado!</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Cannot write netlist!</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível escrever a netlist!</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Digital schematic not supported!</source>
-        <translation type="unfinished"></translation>
+        <translation>Esquemático digital não suportado!</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Layouting of text documents is not supported!</source>
-        <translation type="unfinished"></translation>
+        <translation>O layout de documentos de texto não é suportado!</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Cannot start Qucs-RFLayout: 
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível iniciar o Qucs-RFLayout:
+%1</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -12923,32 +13025,35 @@ Sobrescrever?</translation>
 
 Is the project open?
 Have you saved the Verilog-A symbols?</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivos de símbolo não encontrados em: %1
+
+O projeto está aberto?
+Você salvou os símbolos Verilog-A?</translation>
     </message>
     <message>
         <location line="+92"/>
         <source>admsXml</source>
-        <translation type="unfinished">admsXml</translation>
+        <translation>admsXml</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Compiler</source>
-        <translation type="unfinished">Compilador</translation>
+        <translation>Compilador</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>admsXml Dock</source>
-        <translation type="unfinished"></translation>
+        <translation>Painel do admsXml</translation>
     </message>
     <message>
         <location line="+107"/>
         <source>OpenVAF</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenVAF</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>OpenVAF Dock</source>
-        <translation type="unfinished"></translation>
+        <translation>Painel do OpenVAF</translation>
     </message>
     <message>
         <location filename="../qucs/qucs_init.cpp" line="-941"/>
@@ -12977,7 +13082,7 @@ Cria um novo esquema elétrico ou exibe um documento de dados</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+Shift+V</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+V</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13053,7 +13158,7 @@ Salva o documento atual com um novo nome de arquivo</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+Shift+S</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+S</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13091,7 +13196,7 @@ Fecha o documento atual</translation>
     <message>
         <location line="+9"/>
         <source>Clear Recent</source>
-        <translation type="unfinished"></translation>
+        <translation>Limpar recentes</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -13137,7 +13242,7 @@ Edita o símbolo para este esquemático</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13180,7 +13285,7 @@ Imprime o documento atual</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+Shift+P</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+P</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13223,7 +13328,7 @@ Sai do aplicativo</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+,</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+,</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13254,7 +13359,9 @@ Define as propriedades do aplicativo</translation>
         <source>Refresh Path
 
 Rechecks the list of paths for subcircuit files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizar caminho
+
+Verifica novamente a lista de caminhos dos arquivos de subcircuito.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -13264,7 +13371,7 @@ Rechecks the list of paths for subcircuit files.</source>
     <message>
         <location line="+1"/>
         <source>Ctrl+T</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+T</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13421,7 +13528,7 @@ Centralizar os elementos selecionados na vertical</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+U</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+U</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13445,7 +13552,7 @@ Encaixa elementos selecionados na grade</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+K</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+K</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13491,7 +13598,7 @@ texto no código VHDL</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+X</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+X</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13591,14 +13698,16 @@ Busca por uma porção de texto</translation>
     <message>
         <location line="+2"/>
         <source>Exports the current document to an image file</source>
-        <translation type="unfinished"></translation>
+        <translation>Exporta o documento atual para um arquivo de imagem</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Export as image
 
 Exports the current document to an image file</source>
-        <translation type="unfinished"></translation>
+        <translation>Exportar como imagem
+
+Exporta o documento atual para um arquivo de imagem</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -13646,7 +13755,7 @@ Refaz a última ação mais uma vez</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+Shift+N</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+N</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13670,7 +13779,7 @@ Cria un novo projeto</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+Shift+O</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+O</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13694,7 +13803,7 @@ Abre um projeto existente</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+Shift+D</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+D</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13718,7 +13827,7 @@ Apaga um projeto existente</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+Shift+W</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+W</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13742,7 +13851,7 @@ Fecha o projeto atual</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+Shift+A</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+A</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13766,7 +13875,7 @@ Copia arquivos para o diretório do projeto</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+Shift+L</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+L</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13785,34 +13894,36 @@ Cria uma Biblioteca dos Subcircuitos</translation>
     <message>
         <location line="+198"/>
         <source>S-parameter Viewer</source>
-        <translation type="unfinished"></translation>
+        <translation>Visualizador de parâmetros S</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starts S-parameter viewer</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicia o visualizador de parâmetros S</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>S-parameter Viewer
 
 Starts S-parameter viewer</source>
-        <translation type="unfinished"></translation>
+        <translation>Visualizador de parâmetros S
+
+Inicia o visualizador de parâmetros S</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Tune</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajustar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Tuner</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajustador</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Allows to live tune variables and show the result in the dataview</source>
-        <translation type="unfinished"></translation>
+        <translation>Permite ajustar variáveis em tempo real e mostrar o resultado na exibição de dados</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -13821,39 +13932,41 @@ Starts S-parameter viewer</source>
         <location line="+13"/>
         <location line="+18"/>
         <source>Save CDL netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar netlist CDL</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Show Grid (current document)</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar grade (documento atual)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Alt+G</source>
-        <translation type="unfinished"></translation>
+        <translation>Alt+G</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Show or hide the grid for the current document.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra ou oculta a grade do documento atual.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Show / Hide Grid
 
 Show or hide the grid for the current document.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar / Ocultar grade
+
+Mostra ou oculta a grade do documento atual.</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>&amp;About Qucs-S</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Sobre Qucs-S</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>&amp;About Qt</source>
-        <translation type="unfinished">Sobre Qt(&amp;A)</translation>
+        <translation>Sobre &amp;Qt</translation>
     </message>
     <message>
         <source>Create &amp;Package...</source>
@@ -13913,36 +14026,40 @@ Converte arquivos de dados file para varios formatos</translation>
     <message>
         <location line="-276"/>
         <source>New symbol</source>
-        <translation type="unfinished"></translation>
+        <translation>Novo símbolo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Creates a new symbol</source>
-        <translation type="unfinished"></translation>
+        <translation>Cria um novo símbolo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New
 
 Creates a new schematic symbol document</source>
-        <translation type="unfinished"></translation>
+        <translation>Novo
+
+Cria um novo documento de símbolo de esquemático</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>Starts file chooser dialog to open one of example schematics</source>
-        <translation type="unfinished"></translation>
+        <translation>Abre a janela de seleção de arquivo para abrir um dos esquemáticos de exemplo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Examples
 
 Start file chooser dialog and open one of example schematics</source>
-        <translation type="unfinished"></translation>
+        <translation>Exemplos
+
+Abre a janela de seleção de arquivo para abrir um dos esquemáticos de exemplo</translation>
     </message>
     <message>
         <location line="+229"/>
         <source>Ctrl+Shift+C</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+C</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13961,34 +14078,36 @@ Converte dados do gráfico para um arquivo CSV</translation>
     <message>
         <location line="+3"/>
         <source>Build Verilog-A module...</source>
-        <translation type="unfinished"></translation>
+        <translation>Compilar módulo Verilog-A...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Run admsXml and C++ compiler</source>
-        <translation type="unfinished"></translation>
+        <translation>Executa o admsXml e o compilador C++</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Build Verilog-A module
 Runs amdsXml and C++ compiler</source>
-        <translation type="unfinished"></translation>
+        <translation>Compilar módulo Verilog-A
+Executa o admsXml e o compilador C++</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Load Verilog-A module...</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregar módulo Verilog-A...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Verilog-A symbols to be loaded</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleciona os símbolos Verilog-A a carregar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Load Verilog-A module
 Let the user select and load symbols</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregar módulo Verilog-A
+Permite ao usuário selecionar e carregar símbolos</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -14012,24 +14131,26 @@ Exibe todo o conteúdo da página</translation>
     <message>
         <location line="+3"/>
         <source>Zoom to selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Ampliar para a seleção</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Z</source>
-        <translation type="unfinished"></translation>
+        <translation>Z</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Zoom to selected components</source>
-        <translation type="unfinished"></translation>
+        <translation>Amplia para os componentes selecionados</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Zoom to selection
 
 Zoom to selected components</source>
-        <translation type="unfinished"></translation>
+        <translation>Ampliar para a seleção
+
+Amplia para os componentes selecionados</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -14115,7 +14236,7 @@ Ativa o modo de seleção</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+A</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+A</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14139,7 +14260,7 @@ Seleciona todos os elementos do documento</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+Shift+M</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+M</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14163,41 +14284,41 @@ Seleciona todos os marcadores de diagrama do documento</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+R</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+R</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Rotates the selected component by 90�</source>
-        <translation type="unfinished">Girar o componente selecionado 90° {90�?}</translation>
+        <translation>Gira o componente selecionado em 90°</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Rotate
 
 Rotates the selected component by 90� counter-clockwise</source>
-        <translation type="unfinished">Girar
+        <translation>Girar
 
-Gira o componente selecionado 90° anti-horário {90�?}</translation>
+Gira o componente selecionado em 90° no sentido anti-horário</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Ctrl+W</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+W</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>Power combining</source>
-        <translation type="unfinished"></translation>
+        <translation>Combinação de potência</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ctrl+7</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+7</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starts QucsPowerCombining</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicia o QucsPowerCombining</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14205,83 +14326,91 @@ Gira o componente selecionado 90° anti-horário {90�?}</translation>
         <source>Power combining
 
 Starts power combining calculation program</source>
-        <translation type="unfinished"></translation>
+        <translation>Combinação de potência
+
+Inicia o programa de cálculo de combinação de potência</translation>
     </message>
     <message>
         <location line="-9"/>
         <source>Data files converter</source>
-        <translation type="unfinished"></translation>
+        <translation>Conversor de arquivos de dados</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ctrl+8</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+8</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>RF Layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Layout de RF</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ctrl+9</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+9</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starts Qucs-RFLayout</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicia o Qucs-RFLayout</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>View Data Display/Schematic
 
 Changes to data display or schematic page</source>
-        <translation type="unfinished"></translation>
+        <translation>Visualizar Monitor de Dados/Esquemático
+
+Muda para a página do monitor de dados ou do esquemático</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Set Diagram Limits</source>
-        <translation type="unfinished"></translation>
+        <translation>Definir limites do diagrama</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Pick the diagram limits using the mouse. Right click for default.</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolha os limites do diagrama com o mouse. Clique com o botão direito para o padrão.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Set Diagram Limits
 
 Pick the diagram limits using the mouse. Right click for default.</source>
-        <translation type="unfinished"></translation>
+        <translation>Definir limites do diagrama
+
+Escolha os limites do diagrama com o mouse. Clique com o botão direito para o padrão.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Reset Diagram Limits</source>
-        <translation type="unfinished"></translation>
+        <translation>Redefinir limites do diagrama</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ctrl+Shift+E</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+E</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resets the limits for all axis to auto.</source>
-        <translation type="unfinished"></translation>
+        <translation>Redefine os limites de todos os eixos para automático.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Reset Diagram Limits
 
 Resets the limits for all axis to auto.</source>
-        <translation type="unfinished"></translation>
+        <translation>Redefinir limites do diagrama
+
+Redefine os limites de todos os eixos para automático.</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Simulators Settings...</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurações dos simuladores...</translation>
     </message>
     <message>
         <source>Rotates the selected component by 90°</source>
@@ -14303,7 +14432,7 @@ Gira o componente selecionado 90° anti-horário</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+J</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+J</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14327,7 +14456,7 @@ Espelha o item selecionado ao longo do eixo horizontal</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+M</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+M</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14351,7 +14480,7 @@ Espelha o item selecionado ao longo do eixo vertical</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+I</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+I</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14375,7 +14504,7 @@ Entra no subcircuito selecionado</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+H</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+H</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14399,7 +14528,7 @@ Volta um nível na hierarquia, ou seja, deixa o subcircuito </translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+D</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+D</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14423,7 +14552,7 @@ Desativar/Activar os componentes selecionados</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+&lt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+&lt;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14447,7 +14576,7 @@ Insere uma equação definida pelo usuário</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+G</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+G</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14509,7 +14638,7 @@ Insere um fio</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+L</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+L</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14533,7 +14662,7 @@ Insere um rótulo em fio ou pino</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+Space</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Space</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14557,7 +14686,7 @@ Isere o esqueleto de uma entidade VHDL</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+1</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14581,7 +14710,7 @@ Inicia o editor de texto do Qucs</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+2</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+2</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14600,24 +14729,26 @@ Inicia o QucsFilter</translation>
     <message>
         <location line="+3"/>
         <source>Active filter synthesis</source>
-        <translation type="unfinished"></translation>
+        <translation>Síntese de filtros ativos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ctrl+3</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+3</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starts QucsActiveFilter</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicia o QucsActiveFilter</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Active filter synthesis
 
 Starts QucsActiveFilter</source>
-        <translation type="unfinished"></translation>
+        <translation>Síntese de filtros ativos
+
+Inicia o QucsActiveFilter</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -14627,7 +14758,7 @@ Starts QucsActiveFilter</source>
     <message>
         <location line="+1"/>
         <source>Ctrl+4</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+4</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14667,7 +14798,7 @@ Inicia o programa de biblioteca de componentes</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+5</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+5</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14691,7 +14822,7 @@ Janela para Criação de Circuitos de Casamento</translation>
     <message>
         <location line="+1"/>
         <source>Ctrl+6</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+6</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14784,7 +14915,7 @@ Calcular polarização CC e mostrar</translation>
         <location line="+1"/>
         <location filename="../qucs/qucs.cpp" line="-63"/>
         <source>Save netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar netlist</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -14846,7 +14977,7 @@ Mostra a netlist da última simulação</translation>
     <message>
         <location line="+5"/>
         <source>Build Verilog-A module from subcircuit</source>
-        <translation type="unfinished"></translation>
+        <translation>Compilar módulo Verilog-A a partir do subcircuito</translation>
     </message>
     <message>
         <source>Tool&amp;bar</source>
@@ -15030,7 +15161,7 @@ Sobre Qt da Trolltech</translation>
     <message>
         <location line="+13"/>
         <source>Compact modelling</source>
-        <translation type="unfinished"></translation>
+        <translation>Modelagem compacta</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -15066,7 +15197,9 @@ Sobre Qt da Trolltech</translation>
         <source>
 
 Open </source>
-        <translation type="unfinished"></translation>
+        <translation>
+
+Abrir </translation>
     </message>
     <message>
         <location line="-28"/>
@@ -15166,31 +15299,31 @@ Open </source>
         <location line="+39"/>
         <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+37"/>
         <source>Pin:</source>
-        <translation type="unfinished"></translation>
+        <translation>Pin:</translation>
     </message>
     <message>
         <location line="+25"/>
         <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+25"/>
         <source>Freq:</source>
-        <translation type="unfinished"></translation>
+        <translation>Freq:</translation>
     </message>
     <message>
         <location line="+39"/>
         <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+39"/>
         <source>Put into Clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Colocar na área de transferência</translation>
     </message>
     <message>
         <location line="+76"/>
         <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+76"/>
         <source>R4:</source>
-        <translation type="unfinished"></translation>
+        <translation>R4:</translation>
     </message>
     <message>
         <location line="+92"/>
         <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+92"/>
         <source>Copyright (C) 2024 by</source>
-        <translation type="unfinished"></translation>
+        <translation>Copyright (C) 2024 por</translation>
     </message>
     <message>
         <source>1</source>
@@ -15284,7 +15417,7 @@ Open </source>
         <location line="+1"/>
         <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+1"/>
         <source>QucsAttenuator is an attenuator synthesis program. To create a attenuator, simply enter all the input parameters and press the calculation button. Immediately, the schematic of the attenuator is calculated and put into the clipboard. Now go to Qucs, open an schematic and press CTRL-V (paste from clipboard). The attenuator schematic can now be inserted. Have lots of fun!</source>
-        <translation type="unfinished"></translation>
+        <translation>O QucsAttenuator é um programa de síntese de atenuadores. Para criar um atenuador, basta inserir todos os parâmetros de entrada e pressionar o botão de cálculo. O esquemático do atenuador é calculado na hora e colocado na área de transferência. Agora vá ao Qucs, abra um esquemático e pressione CTRL-V (colar da área de transferência). O esquemático do atenuador pode então ser inserido. Divirta-se!</translation>
     </message>
     <message>
         <source>QucsAttenuator is an attenuator synthesis program. To create a attenuator, simply enter all the input parameters and press the calculation button. Immediatly, the schematic of the attenuator is calculated and put into the clipboard. Now go to Qucs, open an schematic and press CTRL-V (paste from clipboard). The attenuator schematic can now be inserted. Have lots of fun!</source>
@@ -15450,7 +15583,7 @@ Editor muito simples para Qucs</translation>
     <message>
         <location line="+8"/>
         <source>Realization:</source>
-        <translation type="unfinished"></translation>
+        <translation>Realização:</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -15523,32 +15656,32 @@ Editor muito simples para Qucs</translation>
     <message>
         <location line="+9"/>
         <source>Microstrip Substrate</source>
-        <translation type="unfinished"></translation>
+        <translation>Substrato microstrip</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Relative permittivity:</source>
-        <translation type="unfinished"></translation>
+        <translation>Permissividade relativa:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Substrate height:</source>
-        <translation type="unfinished"></translation>
+        <translation>Altura do substrato:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>metal thickness:</source>
-        <translation type="unfinished"></translation>
+        <translation>espessura do metal:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>minimum width:</source>
-        <translation type="unfinished"></translation>
+        <translation>largura mínima:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>maximum width:</source>
-        <translation type="unfinished"></translation>
+        <translation>largura máxima:</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -15794,22 +15927,22 @@ Ativar/desativar o sumário</translation>
     <message>
         <location filename="../qucs-powercombining/qucspowercombiningtool.cpp" line="-218"/>
         <source>Ready! Use CTRL+V to paste the schematic</source>
-        <translation type="unfinished"></translation>
+        <translation>Pronto! Use CTRL+V para colar o esquemático</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Error! The network could not be generated</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro! Não foi possível gerar a rede</translation>
     </message>
     <message>
         <location line="+785"/>
         <source>Bagley</source>
-        <translation type="unfinished"></translation>
+        <translation>Bagley</translation>
     </message>
     <message>
         <location line="+340"/>
         <source>Tree combiner</source>
-        <translation type="unfinished"></translation>
+        <translation>Combinador em árvore</translation>
     </message>
 </context>
 <context>
@@ -15822,12 +15955,12 @@ Ativar/desativar o sumário</translation>
     <message>
         <location line="+94"/>
         <source>Large font size:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamanho da fonte grande:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Document Background Color:</source>
-        <translation type="unfinished"></translation>
+        <translation>Cor de fundo do documento:</translation>
     </message>
     <message>
         <location line="-60"/>
@@ -15942,12 +16075,12 @@ Ativar/desativar o sumário</translation>
     <message>
         <location line="+59"/>
         <source>Schematic font (set after reload):</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte do esquemático (definida após reiniciar):</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Application font (set after reload):</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte do aplicativo (definida após reiniciar):</translation>
     </message>
     <message>
         <location line="-56"/>
@@ -15957,67 +16090,67 @@ Ativar/desativar o sumário</translation>
     <message>
         <location line="+18"/>
         <source>Maximum undo operations:</source>
-        <translation type="unfinished"></translation>
+        <translation>Máximo de operações de desfazer:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Text editor:</source>
-        <translation type="unfinished"></translation>
+        <translation>Editor de texto:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Set to qucs, qucsedit or the path to your favorite text editor.</source>
-        <translation type="unfinished"></translation>
+        <translation>Defina como qucs, qucsedit ou o caminho do seu editor de texto preferido.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Start wiring when clicking open node:</source>
-        <translation type="unfinished"></translation>
+        <translation>Iniciar fiação ao clicar em nó aberto:</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Load documents from future versions:</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregar documentos de versões futuras:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Try to load also documents created with newer versions of Qucs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tenta carregar também documentos criados com versões mais novas do Qucs.</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Draw diagrams with anti-aliasing feature:</source>
-        <translation type="unfinished"></translation>
+        <translation>Desenhar diagramas com anti-aliasing:</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Draw text with anti-aliasing feature:</source>
-        <translation type="unfinished"></translation>
+        <translation>Desenhar texto com anti-aliasing:</translation>
     </message>
     <message>
         <location line="-4"/>
         <source>Use anti-aliasing for graphs for a smoother appearance.</source>
-        <translation type="unfinished"></translation>
+        <translation>Usa anti-aliasing nos gráficos para uma aparência mais suave.</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Text document font (set after reload):</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte dos documentos de texto (definida após reiniciar):</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Use anti-aliasing for text for a smoother appearance.</source>
-        <translation type="unfinished"></translation>
+        <translation>Usa anti-aliasing no texto para uma aparência mais suave.</translation>
     </message>
     <message>
         <location line="-52"/>
         <source>Show trace name prefix on diagrams:</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar prefixo do nome dos traços nos diagramas:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Show prefixes for trace names on diagrams like &quot;ngspice/&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra prefixos nos nomes dos traços nos diagramas, como &quot;ngspice/&quot;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -16027,22 +16160,22 @@ Ativar/desativar o sumário</translation>
     <message>
         <location line="+33"/>
         <source>Grid Color (set after reload):</source>
-        <translation type="unfinished"></translation>
+        <translation>Cor da grade (definida após reiniciar):</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Default graph line thickness:</source>
-        <translation type="unfinished"></translation>
+        <translation>Espessura padrão da linha dos gráficos:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>App Style:</source>
-        <translation type="unfinished"></translation>
+        <translation>Estilo do aplicativo:</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Appearance</source>
-        <translation type="unfinished"></translation>
+        <translation>Aparência</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16057,32 +16190,32 @@ Ativar/desativar o sumário</translation>
     <message>
         <location line="+8"/>
         <source>String</source>
-        <translation type="unfinished"></translation>
+        <translation>String</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Integer Number</source>
-        <translation type="unfinished"></translation>
+        <translation>Número inteiro</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Real Number</source>
-        <translation type="unfinished"></translation>
+        <translation>Número real</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Character</source>
-        <translation type="unfinished"></translation>
+        <translation>Caractere</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Data Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tipo de dado</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Attribute</source>
-        <translation type="unfinished"></translation>
+        <translation>Atributo</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -16103,32 +16236,33 @@ Ativar/desativar o sumário</translation>
         <location line="+8"/>
         <source>Register filename extensions here in order to
 open files with an appropriate program.</source>
-        <translation type="unfinished"></translation>
+        <translation>Registre aqui as extensões de arquivo para
+abrir os arquivos com o programa adequado.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Suffix</source>
-        <translation type="unfinished"></translation>
+        <translation>Sufixo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Program</source>
-        <translation type="unfinished"></translation>
+        <translation>Programa</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Suffix:</source>
-        <translation type="unfinished"></translation>
+        <translation>Sufixo:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Program:</source>
-        <translation type="unfinished"></translation>
+        <translation>Programa:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Set</source>
-        <translation type="unfinished"></translation>
+        <translation>Definir</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16143,7 +16277,7 @@ open files with an appropriate program.</source>
     <message>
         <location line="+8"/>
         <source>Edit the standard paths and external applications</source>
-        <translation type="unfinished"></translation>
+        <translation>Editar os caminhos padrão e os aplicativos externos</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16158,7 +16292,7 @@ open files with an appropriate program.</source>
         <location line="+7"/>
         <location line="+7"/>
         <source>Browse</source>
-        <translation type="unfinished">Procurar</translation>
+        <translation>Procurar</translation>
     </message>
     <message>
         <location line="-31"/>
@@ -16178,37 +16312,37 @@ open files with an appropriate program.</source>
     <message>
         <location line="+7"/>
         <source>OpenVAF Path:</source>
-        <translation type="unfinished"></translation>
+        <translation>Caminho para OpenVAF:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>RF Layout Path:</source>
-        <translation type="unfinished"></translation>
+        <translation>Caminho para RF Layout:</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Subcircuit Search Path List</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista de caminhos de busca de subcircuitos</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Add Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar caminho</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Path With SubFolders</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar caminho com subpastas</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Remove Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover caminho</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Locations</source>
-        <translation type="unfinished"></translation>
+        <translation>Locais</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -16243,32 +16377,32 @@ open files with an appropriate program.</source>
     <message>
         <location line="+510"/>
         <source>Select the home directory</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione o diretório inicial</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Select the admsXml bin directory</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione o diretório bin do admsXml</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Select the ASCO bin directory</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione o diretório bin do ASCO</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Select the octave executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione o executável do octave</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Select the OpenVAF executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione o executável do OpenVAF</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Select the Qucs-RFLayout executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione o executável do Qucs-RFLayout</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -16292,7 +16426,7 @@ open files with an appropriate program.</source>
     <message>
         <location line="+1"/>
         <source>Ctrl+L</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+L</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -16302,7 +16436,7 @@ open files with an appropriate program.</source>
     <message>
         <location line="+1"/>
         <source>Ctrl+S</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+S</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -16312,7 +16446,7 @@ open files with an appropriate program.</source>
     <message>
         <location line="+1"/>
         <source>Ctrl+O</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+O</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -16388,7 +16522,7 @@ open files with an appropriate program.</source>
     <message>
         <location line="+1"/>
         <source>Stripline</source>
-        <translation type="unfinished"></translation>
+        <translation>Stripline</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -16505,22 +16639,22 @@ open files with an appropriate program.</source>
     <message>
         <location line="+1"/>
         <source>Conductor Losses Even</source>
-        <translation type="unfinished"></translation>
+        <translation>Perdas no Condutor Par</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Conductor Losses Odd</source>
-        <translation type="unfinished"></translation>
+        <translation>Perdas no Condutor Ímpar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dielectric Losses Even</source>
-        <translation type="unfinished"></translation>
+        <translation>Perdas no Dielétrico Par</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dielectric Losses Odd</source>
-        <translation type="unfinished"></translation>
+        <translation>Perdas no Dielétrico Ímpar</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -16554,7 +16688,7 @@ open files with an appropriate program.</source>
         <location line="-65"/>
         <location line="+66"/>
         <source>Height of Box Top</source>
-        <translation type="unfinished"></translation>
+        <translation>Altura do Topo da Caixa</translation>
     </message>
     <message>
         <location line="-65"/>
@@ -16562,7 +16696,7 @@ open files with an appropriate program.</source>
         <location line="+13"/>
         <location line="+40"/>
         <source>Strip Thickness</source>
-        <translation type="unfinished"></translation>
+        <translation>Espessura da Fita</translation>
     </message>
     <message>
         <location line="-65"/>
@@ -16570,7 +16704,7 @@ open files with an appropriate program.</source>
         <location line="+13"/>
         <location line="+40"/>
         <source>Strip Conductivity</source>
-        <translation type="unfinished"></translation>
+        <translation>Condutividade da Fita</translation>
     </message>
     <message>
         <location line="-65"/>
@@ -16581,7 +16715,7 @@ open files with an appropriate program.</source>
         <location line="+16"/>
         <location line="+13"/>
         <source>Dielectric Loss Tangent</source>
-        <translation type="unfinished"></translation>
+        <translation>Tangente de Perda do Dielétrico</translation>
     </message>
     <message>
         <location line="-78"/>
@@ -16641,7 +16775,7 @@ open files with an appropriate program.</source>
         <location line="+13"/>
         <location line="+41"/>
         <source>Gap Width</source>
-        <translation type="unfinished"></translation>
+        <translation>Largura da Lacuna</translation>
     </message>
     <message>
         <location line="-33"/>
@@ -16690,27 +16824,27 @@ open files with an appropriate program.</source>
     <message>
         <location line="-13"/>
         <source>Even-Mode Impedance</source>
-        <translation type="unfinished"></translation>
+        <translation>Impedância do Modo Par</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Odd-Mode Impedance</source>
-        <translation type="unfinished"></translation>
+        <translation>Impedância do Modo Ímpar</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Conductor thickness</source>
-        <translation type="unfinished"></translation>
+        <translation>Espessura do condutor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Substrate height</source>
-        <translation type="unfinished"></translation>
+        <translation>Altura do substrato</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Width</source>
-        <translation type="unfinished"></translation>
+        <translation>Largura</translation>
     </message>
     <message>
         <location line="+141"/>
@@ -16720,7 +16854,7 @@ open files with an appropriate program.</source>
     <message>
         <location line="+5"/>
         <source>Check item for Calculation</source>
-        <translation type="unfinished"></translation>
+        <translation>Marque o item para o cálculo</translation>
     </message>
     <message>
         <location line="+216"/>
@@ -16840,75 +16974,77 @@ open files with an appropriate program.</source>
     <message>
         <location filename="../qucs-s-spar-viewer/qucs-s-spar-viewer.cpp" line="+56"/>
         <source>&amp;File</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Arquivo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&amp;Quit</source>
-        <translation type="unfinished">Sair(&amp;Q)</translation>
+        <translation>Sai&amp;r</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>&amp;Open session file</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Abrir arquivo de sessão</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>&amp;Save session as ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar sessão &amp;como ...</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>&amp;Save session</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Salvar sessão</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+2"/>
         <source>&amp;Help</source>
-        <translation type="unfinished"></translation>
+        <translation>A&amp;juda</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>&amp;About</source>
-        <translation type="unfinished">Sobre</translation>
+        <translation>&amp;Sobre</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>About Qt...</source>
-        <translation type="unfinished">Sobre Qt...</translation>
+        <translation>Sobre Qt...</translation>
     </message>
     <message>
         <location line="+464"/>
         <source>Qucs-S S-parameter Help</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajuda de parâmetros S do Qucs-S</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This is a simple viewer for S-parameter data.
 It can show several .snp files at a time in the same diagram. Trace markers can also be added so that the user can read the trace value at at an specific frequency.</source>
-        <translation type="unfinished"></translation>
+        <translation>Este é um visualizador simples de dados de parâmetros S.
+Ele pode mostrar vários arquivos .snp ao mesmo tempo no mesmo diagrama. Também é possível adicionar marcadores aos traços para ler o valor do traço em uma frequência específica.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>About Qt</source>
-        <translation type="unfinished">Sobre Qt</translation>
+        <translation>Sobre Qt</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>About...</source>
-        <translation type="unfinished">Sobre...</translation>
+        <translation>Sobre...</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>
 Copyright (C) 2024 by</source>
-        <translation type="unfinished"></translation>
+        <translation>
+Copyright (C) 2024 por</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>S-Parameter Files (*.s1p *.s2p *.s3p *.s4p);;All Files (*.*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivos de parâmetros S (*.s1p *.s2p *.s3p *.s4p);;Todos os arquivos (*.*)</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -16916,51 +17052,51 @@ Copyright (C) 2024 by</source>
         <location line="+800"/>
         <location line="+569"/>
         <source>Warning</source>
-        <translation type="unfinished">Aviso</translation>
+        <translation>Aviso</translation>
     </message>
     <message>
         <location line="-1933"/>
         <source>This file is already in the dataset.</source>
-        <translation type="unfinished"></translation>
+        <translation>Este arquivo já está no conjunto de dados.</translation>
     </message>
     <message>
         <location line="+565"/>
         <source>This trace is already shown</source>
-        <translation type="unfinished"></translation>
+        <translation>Este traço já está sendo mostrado</translation>
     </message>
     <message>
         <location line="+800"/>
         <location line="+569"/>
         <source>The display contains no traces.</source>
-        <translation type="unfinished"></translation>
+        <translation>A exibição não contém traços.</translation>
     </message>
     <message>
         <location line="+220"/>
         <location line="+24"/>
         <source>Error</source>
-        <translation type="unfinished">Erro</translation>
+        <translation>Erro</translation>
     </message>
     <message>
         <location line="-23"/>
         <location line="+24"/>
         <source>Nothing to save: No data was loaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nada para salvar: nenhum dado foi carregado.</translation>
     </message>
     <message>
         <location line="-18"/>
         <source>Save session</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar sessão</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+201"/>
         <source>Qucs-S snp viewer session (*.spar);</source>
-        <translation type="unfinished"></translation>
+        <translation>Sessão do visualizador snp do Qucs-S (*.spar);</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>Open S-parameter Viewer Session</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir sessão do visualizador de parâmetros S</translation>
     </message>
 </context>
 <context>
@@ -17105,12 +17241,12 @@ Definir o local de admsXml sobre as configurações do aplicativo.</translation>
     <message>
         <location line="+917"/>
         <source>Netlist error</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro na netlist</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>S2Spice warning</source>
-        <translation type="unfinished"></translation>
+        <translation>Aviso do S2Spice</translation>
     </message>
     <message>
         <location line="+155"/>
@@ -17193,7 +17329,7 @@ Definir o local de admsXml sobre as configurações do aplicativo.</translation>
         <location line="+8"/>
         <location line="+11"/>
         <source>Browse</source>
-        <translation type="unfinished">Procurar</translation>
+        <translation>Procurar</translation>
     </message>
     <message>
         <location line="-15"/>
@@ -17419,7 +17555,7 @@ Definir o local de admsXml sobre as configurações do aplicativo.</translation>
     <message>
         <location line="+1"/>
         <source>Please report this error to qucs-bugs@lists.sourceforge.net</source>
-        <translation type="unfinished"></translation>
+        <translation>Informe este erro em qucs-bugs@lists.sourceforge.net</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -17457,12 +17593,13 @@ Definir o local de admsXml sobre as configurações do aplicativo.</translation>
         <location line="+4"/>
         <source>Errors and Warnings:
 --------------------</source>
-        <translation type="unfinished"></translation>
+        <translation>Erros e Avisos:
+--------------------</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Simulation aborted by the user!</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulação abortada pelo usuário!</translation>
     </message>
 </context>
 <context>
@@ -17470,32 +17607,32 @@ Definir o local de admsXml sobre as configurações do aplicativo.</translation>
     <message>
         <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="+30"/>
         <source>Ngspice executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Local do executável do Ngspice</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Xyce executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Local do executável do Xyce</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>SpiceOpus executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Local do executável do SpiceOpus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Qucsator executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Local do executável do Qucsator</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Apply changes</source>
-        <translation type="unfinished"></translation>
+        <translation>Aplicar alterações</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -17503,62 +17640,62 @@ Definir o local de admsXml sobre as configurações do aplicativo.</translation>
         <location line="+1"/>
         <location line="+1"/>
         <source>Select ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecionar ...</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>Ngspice compatibility mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Modo de compatibilidade do Ngspice</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Ngspice CLI parameters</source>
-        <translation type="unfinished"></translation>
+        <translation>Parâmetros de linha de comando do Ngspice</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Xyce CLI parameters</source>
-        <translation type="unfinished"></translation>
+        <translation>Parâmetros de linha de comando do Xyce</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>SpiceOpus CLI parameters</source>
-        <translation type="unfinished"></translation>
+        <translation>Parâmetros de linha de comando do SpiceOpus</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>SPICE settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurações do SPICE</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Qucsator settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurações do Qucsator</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Setup simulators executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurar o local dos executáveis dos simuladores</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Select Ngspice executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione o local do executável do Ngspice</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Select Xyce executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione o local do executável do Xyce</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Select SpiceOpus executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione o local do executável do SpiceOpus</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Select Qucsator executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione o local do executável do Qucsator</translation>
     </message>
 </context>
 <context>
@@ -17588,17 +17725,19 @@ Definir o local de admsXml sobre as configurações do aplicativo.</translation>
         <source>Set SPICE parameters string as a plain text.
 Example:
 V0=1.0 I0=2.0</source>
-        <translation type="unfinished"></translation>
+        <translation>Defina a string de parâmetros SPICE como texto simples.
+Exemplo:
+V0=1.0 I0=2.0</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>SPICE parameters:</source>
-        <translation type="unfinished"></translation>
+        <translation>Parâmetros SPICE:</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -17729,83 +17868,87 @@ V0=1.0 I0=2.0</source>
         <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="+30"/>
         <location line="+4"/>
         <source>Open</source>
-        <translation type="unfinished">Abrir</translation>
+        <translation>Abrir</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Automatic symbol</source>
-        <translation type="unfinished"></translation>
+        <translation>Símbolo automático</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Symbol from template</source>
-        <translation type="unfinished"></translation>
+        <translation>Símbolo a partir de modelo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Symbol from file</source>
-        <translation type="unfinished"></translation>
+        <translation>Símbolo a partir de arquivo</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <location line="+1"/>
         <source>Show</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar</translation>
     </message>
     <message>
         <location line="-12"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Apply</source>
-        <translation type="unfinished">Aplicar</translation>
+        <translation>Aplicar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>No symbol files found at the following path:
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum arquivo de símbolo encontrado no seguinte caminho:
+</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>
 Check you installation!
 </source>
-        <translation type="unfinished"></translation>
+        <translation>
+Verifique a sua instalação!
+</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>SPICE model</source>
-        <translation type="unfinished"></translation>
+        <translation>Modelo SPICE</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Edit SPICE library device</source>
-        <translation type="unfinished"></translation>
+        <translation>Editar dispositivo de biblioteca SPICE</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Failed open file: </source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao abrir o arquivo: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SPICE library parse error.
 No SUBCKT directive found in library </source>
-        <translation type="unfinished"></translation>
+        <translation>Erro ao analisar a biblioteca SPICE.
+Nenhuma diretiva SUBCKT encontrada na biblioteca </translation>
     </message>
     <message>
         <location line="+4"/>
         <source>SPICE library parse error</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro ao analisar a biblioteca SPICE</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -17814,65 +17957,65 @@ No SUBCKT directive found in library </source>
         <location line="+155"/>
         <location line="+15"/>
         <source>Error</source>
-        <translation type="unfinished">Erro</translation>
+        <translation>Erro</translation>
     </message>
     <message>
         <location line="-299"/>
         <source>Failed to open file: </source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao abrir o arquivo: </translation>
     </message>
     <message>
         <location line="+101"/>
         <source>No symbol loaded</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum símbolo carregado</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Failed to load symbol file!</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao carregar o arquivo de símbolo!</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>Open SPICE library</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir biblioteca SPICE</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>SPICE files (*.cir +.ckt *.sp *.lib)</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivos SPICE (*.cir +.ckt *.sp *.lib)</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Open symbol file</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir arquivo de símbolo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Schematic symbol (*.sym)</source>
-        <translation type="unfinished"></translation>
+        <translation>Símbolo de esquemático (*.sym)</translation>
     </message>
     <message>
         <location line="-403"/>
         <location line="+423"/>
         <location line="+10"/>
         <source>Warning</source>
-        <translation type="unfinished">Aviso</translation>
+        <translation>Aviso</translation>
     </message>
     <message>
         <location line="-10"/>
         <source>All pins must be assigned</source>
-        <translation type="unfinished"></translation>
+        <translation>Todos os pinos devem ser atribuídos</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Set a valid symbol file name</source>
-        <translation type="unfinished"></translation>
+        <translation>Defina um nome de arquivo de símbolo válido</translation>
     </message>
     <message>
         <location line="+44"/>
         <location line="+15"/>
         <source>There were library file parse error! Cannot apply changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Houve erro ao analisar o arquivo de biblioteca! Não é possível aplicar as alterações.</translation>
     </message>
 </context>
 <context>
@@ -17906,23 +18049,25 @@ No SUBCKT directive found in library </source>
         <source>Warning: Symbol &apos;%1&apos; missing in Qucs Library.
 Drag and Drop may still work.
 Please contact the developers.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aviso: o símbolo &apos;%1&apos; não está na biblioteca do Qucs.
+Arrastar e soltar ainda pode funcionar.
+Entre em contato com os desenvolvedores.</translation>
     </message>
     <message>
         <location line="+52"/>
         <location line="+4"/>
         <source>Error</source>
-        <translation type="unfinished">Erro</translation>
+        <translation>Erro</translation>
     </message>
     <message>
         <location line="-4"/>
         <source>Cannot open &quot;%1&quot;.</source>
-        <translation type="unfinished">Não é possível abrir &quot;%1&quot;.</translation>
+        <translation>Não é possível abrir &quot;%1&quot;.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Library is corrupt.</source>
-        <translation type="unfinished">Biblioteca corrupta.</translation>
+        <translation>Biblioteca corrupta.</translation>
     </message>
 </context>
 <context>
@@ -17930,27 +18075,27 @@ Please contact the developers.</source>
     <message>
         <location filename="../qucs/dialogs/textboxdialog.cpp" line="+36"/>
         <source>Component: </source>
-        <translation type="unfinished"></translation>
+        <translation>Componente: </translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Apply</source>
-        <translation type="unfinished">Aplicar</translation>
+        <translation>Aplicar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>Editor</translation>
     </message>
 </context>
 <context>
@@ -18096,37 +18241,37 @@ Isere o esqueleto de uma função do Octave</translation>
         <location filename="../qucs/dialogs/tuner.cpp" line="+666"/>
         <location line="+1"/>
         <source>Tuner</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajustador</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Close</source>
-        <translation type="unfinished">Fechar</translation>
+        <translation>Fechar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Values</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizar valores</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Reset Values</source>
-        <translation type="unfinished"></translation>
+        <translation>Redefinir valores</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Please select a component to tune</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione um componente para ajustar</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Add component</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar componente</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Adding components from different schematics is not supported!</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é suportado adicionar componentes de esquemáticos diferentes!</translation>
     </message>
 </context>
 <context>
@@ -18227,71 +18372,75 @@ Isere o esqueleto de uma função do Octave</translation>
     <message>
         <location filename="../qucs/dialogs/fillfromspicedialog.cpp" line="+21"/>
         <source>Insert .MODEL text here</source>
-        <translation type="unfinished"></translation>
+        <translation>Insira aqui o texto do .MODEL</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Convert number notation</source>
-        <translation type="unfinished"></translation>
+        <translation>Converter notação numérica</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Import SPICE model</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar modelo SPICE</translation>
     </message>
     <message>
         <location line="+148"/>
         <source>No .MODEL directive found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhuma diretiva .MODEL encontrada</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Device type doesn&apos;t match the model type. 
 </source>
-        <translation type="unfinished"></translation>
+        <translation>O tipo do dispositivo não corresponde ao tipo do modelo.
+</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Model found: </source>
-        <translation type="unfinished"></translation>
+        <translation>Modelo encontrado: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Models expected: </source>
-        <translation type="unfinished"></translation>
+        <translation>Modelos esperados: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SPICE model parse error</source>
-        <translation type="unfinished"></translation>
+        <translation>Erro ao analisar o modelo SPICE</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Subcircuit model (.SUBCKT) found
 Modelcard (.MODEL) expected</source>
-        <translation type="unfinished"></translation>
+        <translation>Modelo de subcircuito (.SUBCKT) encontrado
+Era esperado um modelcard (.MODEL)</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Model LEVEL=%1 is not allowed for unified MOS device
 Use red SPICE device from Microelectronics group
 Allowed LEVELS are: 1,2,3,4,5,6,9</source>
-        <translation type="unfinished"></translation>
+        <translation>O modelo LEVEL=%1 não é permitido no dispositivo MOS unificado
+Use o dispositivo SPICE vermelho do grupo microeletrônica
+Os LEVELs permitidos são: 1,2,3,4,5,6,9</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Error</source>
-        <translation type="unfinished">Erro</translation>
+        <translation>Erro</translation>
     </message>
 </context>
 <context>
@@ -18299,72 +18448,72 @@ Allowed LEVELS are: 1,2,3,4,5,6,9</source>
     <message>
         <location filename="../qucs/main.cpp" line="+1048"/>
         <source>display this help and exit</source>
-        <translation type="unfinished"></translation>
+        <translation>mostra esta ajuda e sai</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>convert Qucs schematic into netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>converte o esquemático do Qucs em netlist</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>print Qucs schematic to file (eps needs inkscape)</source>
-        <translation type="unfinished"></translation>
+        <translation>imprime o esquemático do Qucs em arquivo (eps requer o inkscape)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>set print page size (default A4)</source>
-        <translation type="unfinished"></translation>
+        <translation>define o tamanho da página de impressão (padrão A4)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>set dpi value (default 96)</source>
-        <translation type="unfinished"></translation>
+        <translation>define o valor de dpi (padrão 96)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>set color mode (default RGB)</source>
-        <translation type="unfinished"></translation>
+        <translation>define o modo de cor (padrão RGB)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>set orientation (default portraid)</source>
-        <translation type="unfinished"></translation>
+        <translation>define a orientação (padrão retrato)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>use file as input schematic</source>
-        <translation type="unfinished"></translation>
+        <translation>usa o arquivo como esquemático de entrada</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>use file as output netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>usa o arquivo como netlist de saída</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>create Ngspice netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>cria a netlist do Ngspice</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>create CDL netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>cria a netlist CDL</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Xyce netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>netlist do Xyce</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>execute Ngspice/Xyce immediately</source>
-        <translation type="unfinished"></translation>
+        <translation>executa o Ngspice/Xyce imediatamente</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>create component icons under ./bitmaps_generated</source>
-        <translation type="unfinished"></translation>
+        <translation>cria os ícones dos componentes em ./bitmaps_generated</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -18376,17 +18525,24 @@ Allowed LEVELS are: 1,2,3,4,5,6,9</source>
      ([comp#]_data.csv)
    - CSV file with component properties.
      ([comp#]_props.csv)</source>
-        <translation type="unfinished"></translation>
+        <translation>exporta dados para a documentação:
+* arquivo com as categorias: categories.txt
+* um diretório por categoria (ex.: ./lumped
+   components/)
+   - arquivo CSV com os dados dos componentes
+     ([comp#]_data.csv)
+   - arquivo CSV com as propriedades dos componentes.
+     ([comp#]_props.csv)</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>list component entry formats for schematic and netlist</source>
-        <translation type="unfinished"></translation>
+        <translation>lista os formatos de entrada dos componentes no esquemático e na netlist</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>write netlist to console</source>
-        <translation type="unfinished"></translation>
+        <translation>escreve a netlist no console</translation>
     </message>
 </context>
 <context>
@@ -18394,38 +18550,38 @@ Allowed LEVELS are: 1,2,3,4,5,6,9</source>
     <message>
         <location filename="../qucs/dialogs/tuner.cpp" line="-577"/>
         <source>Max.:</source>
-        <translation type="unfinished"></translation>
+        <translation>Máx.:</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Min.:</source>
-        <translation type="unfinished"></translation>
+        <translation>Mín.:</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Val.:</source>
-        <translation type="unfinished"></translation>
+        <translation>Val.:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Step</source>
-        <translation type="unfinished"></translation>
+        <translation>Passo</translation>
     </message>
     <message>
         <location line="+242"/>
         <location line="+57"/>
         <source>ERROR</source>
-        <translation type="unfinished"></translation>
+        <translation>ERRO</translation>
     </message>
     <message>
         <location line="-57"/>
         <source>Entered step is not correct</source>
-        <translation type="unfinished"></translation>
+        <translation>O passo informado não está correto</translation>
     </message>
     <message>
         <location line="+57"/>
         <source>Value not correct</source>
-        <translation type="unfinished"></translation>
+        <translation>Valor incorreto</translation>
     </message>
 </context>
 </TS>
