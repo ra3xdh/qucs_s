@@ -42,7 +42,7 @@ ExportDialog::ExportDialog(int w, int h, int wsel, int hsel, QString filename_, 
 
     filename = filename_;
 
-    lblFilename = new QLabel(tr("Save to file (Graphics format by extension)"));
+    lblFilename = new QLabel(tr("Save to file (Supported: .png, .jpg, .svg, .pdf, .pdf_tex, .eps)"));
     lblResolutionX = new QLabel(tr("Width in pixels"));
     lblResolutionY = new QLabel(tr("Height in pixels"));
     lblRatio = new QLabel(tr("Scale factor: "));
@@ -109,6 +109,9 @@ ExportDialog::ExportDialog(int w, int h, int wsel, int hsel, QString filename_, 
     lower1->addWidget(editFilename);
     lower1->addWidget(SaveButt);
     top->addLayout(lower1);
+    QLabel *lblSupportedFormats = new QLabel(
+        tr("<small><i>Vector formats (.pdf, .pdf_tex, .eps) require Inkscape installed.</i></small>"), this);
+    top->addWidget(lblSupportedFormats);
     lower4->addWidget(lblFormat);
     lower4->addWidget(cbxImgType);
     top->addLayout(lower4);
@@ -181,7 +184,7 @@ void ExportDialog::setFileName()
 
   QFileInfo fileInfo(fileName);
 
-  currentExtension = fileInfo.suffix();
+  currentExtension = fileInfo.suffix().toLower();
 
   QString allowedExtensions = "png;jpg;jpeg;svg;pdf;pdf_tex;eps";
   QStringList extensionsList = allowedExtensions.split (';');
