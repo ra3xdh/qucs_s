@@ -252,7 +252,7 @@ int ImageWriter::print(QWidget *doc)
     } else {
         QMessageBox::critical(0, QObject::tr("Export to image"), 
             QObject::tr("Unsupported format of graphics file. \n"
-            "Use PNG, JPEG or SVG graphics!"), QMessageBox::Ok);
+            "Supported formats: PNG, JPEG, SVG, PDF, PDF_TEX, EPS!"), QMessageBox::Ok);
 	status = -1;
     }
   }
