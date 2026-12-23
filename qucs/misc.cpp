@@ -907,3 +907,22 @@ QString misc::formatValue(const QString& input, int precision) {
     }
     return input;
 }
+
+// -------------------------------------------------------------------------
+// Helper to extract option strings between [] from within a description
+QStringList misc::getOptionsFromString(const QString& description)
+{
+  // Check description for combo box options and create a combo box if found.
+  int start = description.indexOf('[');
+  int end = description.indexOf(']');
+  QStringList list, options;
+
+  if (start != -1 && end != -1)
+  {
+    list = description.mid(start + 1, end - start - 1).split(',');
+    for(const auto &entry : std::as_const(list))
+      options << entry.trimmed(); // QString::trimmed flagged by valgrind leak check
+  }
+
+  return options;
+}

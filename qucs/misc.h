@@ -89,6 +89,7 @@ namespace misc {
 
   void getSymbolPatternsList(QStringList &symbols);
   QString formatValue(const QString& input, int precision);
+  QStringList getOptionsFromString(const QString& description);
 
 }
 
