@@ -8,6 +8,7 @@
 #include "component.h"
 #include "schematic.h"
 #include "main.h"
+#include "misc.h"
 
 MagCoreDialog::MagCoreDialog(Component *pc, Schematic *sch) : QDialog(sch) {
 
@@ -16,119 +17,34 @@ MagCoreDialog::MagCoreDialog(Component *pc, Schematic *sch) : QDialog(sch) {
 
   QGroupBox *gpbParams = new QGroupBox;
   gpbParams->setTitle("Model parameters");
-  QGridLayout *vl1 = new QGridLayout;
+  QVBoxLayout *vl1 = new QVBoxLayout;
 
-  int row = 0;
-
-  vl1->addWidget(new QLabel(tr("Core model")),row,0,1,2);
+  vl1->addWidget(new QLabel(tr("Core model")));
   cbxModelType = new QComboBox;
-  QStringList model_types;
-  model_types<<"Jiles-Atherton"<<"Ideal"<<"Saturated";
+  auto pp = comp->getProperty("Model");
+  QStringList model_types
+      = misc::getOptionsFromString(pp->Description);
   cbxModelType->addItems(model_types);
   cbxModelType->setCurrentText(comp->getProperty("Model")->Value);
-  row++;
-  vl1->addWidget(cbxModelType,row,0,1,3);
+  vl1->addWidget(cbxModelType);
   connect(cbxModelType,SIGNAL(currentIndexChanged(int)),this,SLOT(slotSetModelType()));
 
-  row++;
-  vl1->addWidget(new QLabel(tr("Domains wall density, A (A/m)")),row,0,1,2);
-  edtA = new QLineEdit;
-  edtA->setText(comp->getProperty("A")->Value);
-  row++;
-  vl1->addWidget(edtA,row,0,1,2);
-  cbShowA = new QCheckBox(tr("Show"));
-  cbShowA->setChecked(comp->getProperty("A")->display);
-  vl1->addWidget(cbShowA,row,2,1,1);
+  cbxModelType->setToolTip(tr("Select used magnetic core model:\n\n"
+                              "Jiles-Atherton - full model taking into account hysteresis;\n"
+                              "Ideal - ideal core without hysteresis and saturation B=mu0*mu*H;\n"
+                              "Saturated - saturated core wihtout hysteresis;\n"
+                              "mu and Bm parameters\n"
+                              "may be taken from material datasheet;"));
 
-  row++;
-  vl1->addWidget(new QLabel(tr("Domains pinning, K (A/m)")),row,0,1,2);
-  edtK = new QLineEdit;
-  edtK->setText(comp->getProperty("K")->Value);
-  row++;
-  vl1->addWidget(edtK,row,0,1,2);
-  cbShowK = new QCheckBox(tr("Show"));
-  cbShowK->setChecked(comp->getProperty("K")->display);
-  vl1->addWidget(cbShowK,row,2,1,1);
-
-  row++;
-  vl1->addWidget(new QLabel(tr("Magnetization reversibility, C")),row,0,1,2);
-  edtC = new QLineEdit;
-  edtC->setText(comp->getProperty("C")->Value);
-  row++;
-  vl1->addWidget(edtC,row,0,1,2);
-  cbShowC = new QCheckBox(tr("Show"));
-  cbShowC->setChecked(comp->getProperty("C")->display);
-  vl1->addWidget(cbShowC,row,2,1,1);
-
-  row++;
-  vl1->addWidget(new QLabel(tr("Saturation magnetization, MS (A/m)")),row,0,1,2);
-  edtMs = new QLineEdit;
-  edtMs->setText(comp->getProperty("Ms")->Value);
-  row++;
-  vl1->addWidget(edtMs,row,0,1,2);
-  cbShowMs = new QCheckBox(tr("Show"));
-  cbShowMs->setChecked(comp->getProperty("Ms")->display);
-  vl1->addWidget(cbShowMs,row,2,1,1);
-
-  row++;
-  vl1->addWidget(new QLabel(tr("Interdomain coupling, α")),row,0,1,2);
-  edtAlpha = new QLineEdit;
-  edtAlpha->setText(comp->getProperty("alpha")->Value);
-  row++;
-  vl1->addWidget(edtAlpha,row,0,1,2);
-  cbShowAlpha = new QCheckBox(tr("Show"));
-  cbShowAlpha->setChecked(comp->getProperty("alpha")->display);
-  vl1->addWidget(cbShowAlpha,row,2,1,1);
-
-  row++;
-  vl1->addWidget(new QLabel(tr("Relative magnetic permeability")),row,0,1,2);
-  edtMu = new QLineEdit;
-  edtMu->setText(comp->getProperty("mu")->Value);
-  row++;
-  vl1->addWidget(edtMu,row,0,1,2);
-  cbShowMu = new QCheckBox(tr("Show"));
-  cbShowMu->setChecked(comp->getProperty("mu")->display);
-  vl1->addWidget(cbShowMu,row,2,1,1);
-
-  row++;
-  vl1->addWidget(new QLabel(tr("Saturation flux density (T)")),row,0,1,2);
-  edtBm = new QLineEdit;
-  edtBm->setText(comp->getProperty("Bm")->Value);
-  row++;
-  vl1->addWidget(edtBm,row,0,1,2);
-  cbShowBm = new QCheckBox(tr("Show"));
-  cbShowBm->setChecked(comp->getProperty("Bm")->display);
-  vl1->addWidget(cbShowBm,row,2,1,1);
-
-  row++;
-  vl1->addWidget(new QLabel(tr("Magnetic path length (m)")),row,0,1,2);
-  edtPath = new QLineEdit;
-  edtPath->setText(comp->getProperty("PATH")->Value);
-  row++;
-  vl1->addWidget(edtPath,row,0,1,2);
-  cbShowPath = new QCheckBox(tr("Show"));
-  cbShowPath->setChecked(comp->getProperty("PATH")->display);
-  vl1->addWidget(cbShowPath,row,2,1,1);
-
-  row++;
-  vl1->addWidget(new QLabel(tr("Core cross section area (m^2)")),row,0,1,2);
-  edtArea = new QLineEdit;
-  edtArea->setText(comp->getProperty("AREA")->Value);
-  row++;
-  vl1->addWidget(edtArea,row,0,1,2);
-  cbShowArea = new QCheckBox(tr("Show"));
-  cbShowArea->setChecked(comp->getProperty("AREA")->display);
-  vl1->addWidget(cbShowArea,row,2,1,1);
-
-  row++;
-  vl1->addWidget(new QLabel(tr("Air gap length (m)")),row,0,1,2);
-  edtGap = new QLineEdit;
-  edtGap->setText(comp->getProperty("GAP")->Value);
-  row++;
-  vl1->addWidget(edtGap,row,0,1,2);
-  cbShowGap = new QCheckBox(tr("Show"));
-  cbShowGap->setChecked(comp->getProperty("GAP")->display);
-  vl1->addWidget(cbShowGap,row,2,1,1);
+  vl1->addWidget(new QLabel(tr("Model parameters table")));
+  tbwProperties = new QTableWidget;
+  tbwProperties->setColumnCount(4);
+  QStringList hdr_lbls;
+  hdr_lbls<<"Name"<<"Value"<<"Show"<<"Description";
+  tbwProperties->setHorizontalHeaderLabels(hdr_lbls);
+  vl1->addWidget(tbwProperties);
+  tbwProperties->setMinimumWidth(400);
+  tbwProperties->setToolTip(tr("Enter model parameters in this table"));
 
   cbHBProbes = new QCheckBox(tr("H and B probe pins"));
   if (comp->getProperty("BHprobes")->Value == "true"){
@@ -136,41 +52,54 @@ MagCoreDialog::MagCoreDialog(Component *pc, Schematic *sch) : QDialog(sch) {
   } else {
     cbHBProbes->setChecked(false);
   }
-  row++;
-  vl1->addWidget(cbHBProbes,row,0,1,3);
+  cbHBProbes->setToolTip(tr("Show B and H probe pins terminals if selected;\n"
+                            "Otherwise connection of core and winding by device name"));
+  vl1->addWidget(cbHBProbes);
 
-  row++;
   btnSelFromLib =  new QPushButton(tr("Select model from library"));
   connect(btnSelFromLib,SIGNAL(clicked(bool)),this,SLOT(slotSelFromLibrary()));
-  vl1->addWidget(btnSelFromLib,row,0,1,3);
+  vl1->addWidget(btnSelFromLib);
+  btnSelFromLib->setToolTip(tr("Select Jiles-Atherton core model from library\n"
+                               "Not supported for other models"));
   //vl1->addStretch();
 
   gpbParams->setLayout(vl1);
 
   cbxCoreType = new QComboBox;
-  QStringList core_types;
-  core_types<<"generic"<<"ring"<<"E-type"<<"U-type";
+  auto pp1 = comp->getProperty("CoreType");
+  QStringList core_types
+      = misc::getOptionsFromString(pp1->Description);
   cbxCoreType->addItems(core_types);
   cbxCoreType->setCurrentText(comp->getProperty("CoreType")->Value);
   connect(cbxCoreType,SIGNAL(currentIndexChanged(int)),this,SLOT(slotSetCoreImage()));
+
+  cbxCoreType->setToolTip(tr("Select core configuration here:\n\n"
+                             "generic -- define PATH and AREA manually\n"
+                             "ring, E-type, U-type -- enter dimensions in input fields\n"
+                             "in the right side and caclulate PATH and AREA automatically\n"));
 
   QGroupBox *gpbCore = new QGroupBox;
   gpbCore->setTitle(tr("Core drawing"));
   QVBoxLayout *vl2 = new QVBoxLayout;
   vl2->addWidget(new QLabel(tr("Core configuration type:")));
   vl2->addWidget(cbxCoreType);
+
   coreImg = new QSvgWidget;
   vl2->addWidget(coreImg);
   coreImg->load(QString(":/bitmaps/svg/ringcore.svg"));
   coreImg->renderer()->setAspectRatioMode(Qt::KeepAspectRatio);
   coreImg->setMinimumSize(300,300);
   coreImg->setStyleSheet("background-color:white;");
+  coreImg->setToolTip(tr("Core preview"));
   vl2->addStretch();
   gpbCore->setLayout(vl2);
 
   QGroupBox *gpbDims = new QGroupBox;
   gpbDims->setTitle(tr("Core dimensions"));
+  gpbDims->setToolTip(tr("Enter core dimensions in this area"));
+
   QVBoxLayout *vl3 = new QVBoxLayout;
+
   lblD1 = new QLabel(tr("Ring diameter"));
   vl3->addWidget(lblD1);
   edtD1 = new QLineEdit;
@@ -240,6 +169,7 @@ MagCoreDialog::MagCoreDialog(Component *pc, Schematic *sch) : QDialog(sch) {
   setLayout(top);
 
   slotSetCoreImage();
+  slotSetModelType(true);
 
 }
 
@@ -347,16 +277,30 @@ void MagCoreDialog::slotCalcPathArea()
   }
 }
 
+void MagCoreDialog::setPathAndAreaCells(const QString &path, const QString &area)
+{
+  for (int i = 0; i < tbwProperties->rowCount(); i++) {
+    if (tbwProperties->item(i,0)->text() == "PATH") {
+      tbwProperties->item(i,1)->setText(path);
+    }
+    if (tbwProperties->item(i,0)->text() == "AREA") {
+      tbwProperties->item(i,1)->setText(area);
+    }
+  }
+  tbwProperties->resizeColumnsToContents();
+}
+
 void MagCoreDialog::slotApply()
 {
-  comp->getProperty("A")->Value = edtA->text().trimmed();
-  comp->getProperty("C")->Value = edtC->text().trimmed();
-  comp->getProperty("K")->Value = edtK->text().trimmed();
-  comp->getProperty("Ms")->Value = edtMs->text().trimmed();
-  comp->getProperty("alpha")->Value = edtAlpha->text().trimmed();
-  comp->getProperty("PATH")->Value = edtPath->text().trimmed();
-  comp->getProperty("AREA")->Value = edtArea->text().trimmed();
-  comp->getProperty("GAP")->Value = edtGap->text().trimmed();
+
+  for (int i = 0; i < tbwProperties->rowCount(); i++) {
+    QString name = tbwProperties->item(i,0)->text().trimmed();
+    QString val = tbwProperties->item(i,1)->text().trimmed();
+    bool display = tbwProperties->item(i,2)->checkState() == Qt::Checked;
+    comp->getProperty(name)->Value = val;
+    comp->getProperty(name)->display = display;
+  }
+
   comp->getProperty("CoreType")->Value = cbxCoreType->currentText();
   comp->getProperty("D1")->Value = edtD1->text().trimmed();
   comp->getProperty("D2")->Value = edtD2->text().trimmed();
@@ -364,20 +308,7 @@ void MagCoreDialog::slotApply()
   comp->getProperty("D4")->Value = edtD4->text().trimmed();
   comp->getProperty("D5")->Value = edtD5->text().trimmed();
   comp->getProperty("D6")->Value = edtD6->text().trimmed();
-  comp->getProperty("mu")->Value = edtMu->text().trimmed();
-  comp->getProperty("Bm")->Value = edtBm->text().trimmed();
   comp->getProperty("Model")->Value = cbxModelType->currentText();
-
-  comp->getProperty("A")->display = cbShowA->isChecked();
-  comp->getProperty("C")->display = cbShowC->isChecked();
-  comp->getProperty("K")->display = cbShowK->isChecked();
-  comp->getProperty("Ms")->display = cbShowMs->isChecked();
-  comp->getProperty("alpha")->display = cbShowAlpha->isChecked();
-  comp->getProperty("PATH")->display = cbShowPath->isChecked();
-  comp->getProperty("AREA")->display = cbShowArea->isChecked();
-  comp->getProperty("GAP")->display = cbShowGap->isChecked();
-  comp->getProperty("mu")->display = cbShowMu->isChecked();
-  comp->getProperty("Bm")->display = cbShowBm->isChecked();
 
   if (cbHBProbes->isChecked()) {
     comp->getProperty("BHprobes")->Value = "true";
@@ -423,8 +354,7 @@ bool MagCoreDialog::calcRingCore()
     return false;
   }
 
-  edtPath->setText(QString::number(lp));
-  edtArea->setText(QString::number(A));
+  setPathAndAreaCells(QString::number(lp), QString::number(A));
 
   return true;
 }
@@ -481,8 +411,7 @@ bool MagCoreDialog::calcECore()
     return false;
   }
 
-  edtPath->setText(QString::number(lp));
-  edtArea->setText(QString::number(Area));
+  setPathAndAreaCells(QString::number(lp), QString::number(A));
 
   return true;
 }
@@ -538,62 +467,105 @@ bool MagCoreDialog::calcUCore()
     return false;
   }
 
-  edtPath->setText(QString::number(lp));
-  edtArea->setText(QString::number(Area));
+  setPathAndAreaCells(QString::number(lp), QString::number(A));
 
   return true;
 }
 
 void MagCoreDialog::slotSelFromLibrary()
 {
+  if (cbxModelType->currentIndex() !=0) {
+    QMessageBox::warning(this, "Warning",
+                         "Library is available only for Jiles-Atherton model");
+    return;
+  }
+
   SelFromLibDialog *dlg = new SelFromLibDialog(comp);
   int r = dlg->exec();
   if (r == QDialog::Accepted) {
-    edtA->setText(comp->getProperty("A")->Value);
-    edtK->setText(comp->getProperty("K")->Value);
-    edtC->setText(comp->getProperty("C")->Value);
-    edtMs->setText(comp->getProperty("Ms")->Value);
-    edtAlpha->setText(comp->getProperty("alpha")->Value);
+    QStringList prop_names;
+    prop_names<<"A"<<"K"<<"C"<<"Ms"<<"alpha";
+    // Don't update PATH and AREA
+    for (int i = 0; i < tbwProperties->rowCount(); i++) {
+      auto name = tbwProperties->item(i,0)->text();
+      if (prop_names.contains(name)) {
+        tbwProperties->item(i,1)->setText(comp->getProperty(name)->Value);
+      }
+    }
   }
   delete dlg;
 }
 
-void MagCoreDialog::slotSetModelType()
+// first_run = true -- don't update properties visibility
+//                     only load properties list
+void MagCoreDialog::slotSetModelType(bool first_run)
 {
   auto model = cbxModelType->currentText();
+
+  QStringList props_to_show;
+  props_to_show<<"PATH"<<"AREA";
+
   if (model == "Jiles-Atherton") {
-    edtA->setEnabled(true);
-    cbShowA->setChecked(true);
-    edtK->setEnabled(true);
-    edtAlpha->setEnabled(true);
-    cbShowAlpha->setChecked(true);
-    edtMs->setEnabled(true);
-    cbShowMs->setChecked(true);
-    edtC->setEnabled(true);
-    cbShowC->setChecked(true);
-    edtMu->setEnabled(false);
-    cbShowMu->setChecked(false);
-    edtBm->setEnabled(false);
-    cbShowBm->setChecked(false);
-  } else {
-    edtA->setEnabled(false);
-    cbShowA->setChecked(false);
-    edtK->setEnabled(false);
-    cbShowK->setChecked(false);
-    edtAlpha->setEnabled(false);
-    cbShowAlpha->setChecked(false);
-    edtMs->setEnabled(false);
-    cbShowMs->setChecked(false);
-    edtC->setEnabled(false);
-    cbShowC->setChecked(false);
-    edtMu->setEnabled(true);
-    cbShowMu->setChecked(true);
-    if (model == "Saturated") {
-      edtBm->setEnabled(true);
-      cbShowBm->setChecked(true);
-    } else if (model == "Ideal") {
-      edtBm->setEnabled(false);
-      cbShowBm->setChecked(false);
+    props_to_show<<"A"<<"K"<<"C"<<"Ms"
+                  <<"alpha"<<"GAP";
+    btnSelFromLib->setEnabled(true);
+  } else if (model == "Ideal") {
+    props_to_show<<"mu";
+    btnSelFromLib->setEnabled(false);
+  } else if (model == "Saturated") {
+    props_to_show<<"mu"<<"Bm";
+    btnSelFromLib->setEnabled(false);
+  }
+
+  tbwProperties->clearContents();
+  tbwProperties->setRowCount(props_to_show.count());
+
+  if (!first_run) {
+    for (const auto &pp: comp->Props) {
+      if (props_to_show.contains(pp->Name) ||
+          pp->Name == "Model" || pp->Name == "CoreType") {
+        pp->display = true;
+      } else {
+        pp->display = false;
+      }
+    }
+  }
+
+  fillPropertiesTable(props_to_show);
+
+  tbwProperties->resizeColumnsToContents();
+
+}
+
+void MagCoreDialog::fillPropertiesTable(const QStringList &props_to_show)
+{
+  int row = 0;
+  for (const auto &pp: comp->Props) {
+    if (props_to_show.contains(pp->Name)) {
+      QTableWidgetItem *itm1 = new QTableWidgetItem;
+      itm1->setText(pp->Name);
+      itm1->setFlags(itm1->flags() ^ Qt::ItemIsEditable);
+      tbwProperties->setItem(row, 0, itm1);
+
+      QTableWidgetItem *itm2 = new QTableWidgetItem;
+      itm2->setText(pp->Value);
+      tbwProperties->setItem(row, 1, itm2);
+
+      QTableWidgetItem *itm3 = new QTableWidgetItem;
+      itm3->setFlags(Qt::ItemIsEnabled | Qt::ItemIsUserCheckable | Qt::ItemIsSelectable);
+      if (pp->display) {
+        itm3->setCheckState(Qt::Checked);
+      } else {
+        itm3->setCheckState(Qt::Unchecked);
+      }
+      tbwProperties->setItem(row, 2, itm3);
+
+      QTableWidgetItem *itm4 = new QTableWidgetItem;
+      itm4->setText(pp->Description);
+      itm4->setFlags(itm4->flags() ^ Qt::ItemIsEditable);
+      tbwProperties->setItem(row, 3, itm4);
+
+      row++;
     }
   }
 }

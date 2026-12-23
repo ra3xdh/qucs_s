@@ -48,7 +48,7 @@ JA_core::JA_core()
   Props.append(new Property("PATH", "1.0", true,QObject::tr("Magnetic path length (m)")));
   Props.append(new Property("AREA", "1.0", true,QObject::tr("Core cross section area (m^2)")));
   Props.append(new Property("GAP", "0.0", true,QObject::tr("Air gap length (m)")));
-  Props.append(new Property("CoreType", "generic", true,"[generic,ring,E-type]"));
+  Props.append(new Property("CoreType", "generic", true,"[generic,ring,E-type,U-type]"));
   Props.append(new Property("D1", "1.0", false,"Dimension 1"));
   Props.append(new Property("D2", "1.0", false,"Dimension 2"));
   Props.append(new Property("D3", "1.0", false,"Dimension 3"));
