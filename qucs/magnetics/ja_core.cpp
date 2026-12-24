@@ -48,7 +48,7 @@ JA_core::JA_core()
   Props.append(new Property("PATH", "1.0", true,QObject::tr("Magnetic path length (m)")));
   Props.append(new Property("AREA", "1.0", true,QObject::tr("Core cross section area (m^2)")));
   Props.append(new Property("GAP", "0.0", true,QObject::tr("Air gap length (m)")));
-  Props.append(new Property("CoreType", "generic", true,"[generic,ring,E-type]"));
+  Props.append(new Property("CoreType", "generic", true,"[generic,ring,E-type,U-type]"));
   Props.append(new Property("D1", "1.0", false,"Dimension 1"));
   Props.append(new Property("D2", "1.0", false,"Dimension 2"));
   Props.append(new Property("D3", "1.0", false,"Dimension 3"));
@@ -56,6 +56,9 @@ JA_core::JA_core()
   Props.append(new Property("D5", "1.0", false,"Dimension 5"));
   Props.append(new Property("D6", "1.0", false,"Dimension 6"));
   Props.append(new Property("BHprobes", "false", false,"[true,false]"));
+  Props.append(new Property("Model", "Jiles-Atherton", true,"[Jiles-Atherton,Ideal,Saturated]"));
+  Props.append(new Property("mu", "1000", false,"Magnetic permeability"));
+  Props.append(new Property("Bm", "0.3", false,"Saturation flux density (T)"));
 
   createSymbol();
 
@@ -129,18 +132,31 @@ QString JA_core::spice_netlist(spicecompat::SpiceDialect dialect /* = spicecompa
   }
 
   QString s = "X_" + Name;
-  s += QString(" %1 %2 ja_core ").arg(h_node, b_node);
-  QString A = spicecompat::normalize_value(getProperty("A")->Value);
-  QString K = spicecompat::normalize_value(getProperty("K")->Value);
-  QString C = spicecompat::normalize_value(getProperty("C")->Value);
-  QString alpha = spicecompat::normalize_value(getProperty("alpha")->Value);
-  QString MS = spicecompat::normalize_value(getProperty("Ms")->Value);
+  QString modelname = getProperty("Model")->Value;
   QString AREA = spicecompat::normalize_value(getProperty("AREA")->Value);
   QString PATH = spicecompat::normalize_value(getProperty("PATH")->Value);
   QString GAP = spicecompat::normalize_value(getProperty("GAP")->Value);
+  QString mu = spicecompat::normalize_value(getProperty("mu")->Value);
+  QString Bm = spicecompat::normalize_value(getProperty("Bm")->Value);
 
-  s += QString("A=%1 K=%2 MS=%3 C=%4 alpha=%5 AREA=%6 PATH=%7 GAP=%8\n")
-           .arg(A, K, MS, C, alpha, AREA, PATH, GAP);
+  if (modelname == "Jiles-Atherton") {
+    s += QString(" %1 %2 ja_core ").arg(h_node, b_node);
+    QString A = spicecompat::normalize_value(getProperty("A")->Value);
+    QString K = spicecompat::normalize_value(getProperty("K")->Value);
+    QString C = spicecompat::normalize_value(getProperty("C")->Value);
+    QString alpha = spicecompat::normalize_value(getProperty("alpha")->Value);
+    QString MS = spicecompat::normalize_value(getProperty("Ms")->Value);
+
+    s += QString("A=%1 K=%2 MS=%3 C=%4 alpha=%5 AREA=%6 PATH=%7 GAP=%8\n")
+             .arg(A, K, MS, C, alpha, AREA, PATH, GAP);
+  } else if (modelname == "Ideal") {
+    s += QString(" %1 %2 ideal_core ").arg(h_node, b_node);
+    s += QString("mu=%1 AREA=%2 PATH=%3\n").arg(mu, AREA, PATH);
+  } else if (modelname == "Saturated") {
+    s += QString(" %1 %2 ideal_core_sat ").arg(h_node, b_node);
+    s += QString("mu=%1 Bm=%2 AREA=%3 PATH=%4\n").arg(mu, Bm, AREA, PATH);
+  }
+
 
   return s;
 }
