@@ -348,25 +348,24 @@
         <translation>Traduttori GUI :</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/aboutdialog.cpp" line="14"/>
         <source>About…</source>
-        <translation>A proposito di...</translation>
+        <translation type="vanished">A proposito di...</translation>
     </message>
 </context>
 <context>
     <name>AbstractSpiceKernel</name>
     <message>
-        <location filename="../qucs/extsimkernels/abstractspicekernel.cpp" line="1538"/>
+        <location filename="../qucs/extsimkernels/abstractspicekernel.cpp" line="1670"/>
         <source>Simulate</source>
         <translation>Simula</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/abstractspicekernel.cpp" line="1539"/>
+        <location filename="../qucs/extsimkernels/abstractspicekernel.cpp" line="1671"/>
         <source>Failed to create dataset file </source>
         <translation>Impossibile creare il file dei dati </translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/abstractspicekernel.cpp" line="1540"/>
+        <location filename="../qucs/extsimkernels/abstractspicekernel.cpp" line="1672"/>
         <source>Check write permission of the directory </source>
         <translation>Verifica permessi di scrittura della cartella </translation>
     </message>
@@ -457,12 +456,12 @@
 <context>
     <name>AuxFilesDialog</name>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="404"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="410"/>
         <source>Select</source>
         <translation>Seleziona</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="407"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="413"/>
         <source>Cancel</source>
         <translation>Annulla</translation>
     </message>
@@ -594,146 +593,195 @@
 <context>
     <name>ComponentDialog</name>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="335"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="338"/>
         <source>Edit Component Properties</source>
         <translation>Modifica Proprietà Componente</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="351"/>
-        <location filename="../qucs/components/componentdialog.cpp" line="513"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="354"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="630"/>
         <source>Name</source>
         <translation>Nome</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="378"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="384"/>
+        <source>Xyce Option Package</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/componentdialog.cpp" line="391"/>
+        <source>Xyce option package (e.g., DEVICE, DIAGNOSTIC)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/componentdialog.cpp" line="416"/>
+        <source>Only available when using Xyce as simulator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/componentdialog.cpp" line="445"/>
+        <source>&apos;%1&apos; is not a recognized Xyce option package.
+Xyce will silently skip invalid options.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/componentdialog.cpp" line="486"/>
         <source>Equation Editor</source>
         <translation>Editor di Equazioni</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="408"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="516"/>
         <source>Open console window</source>
         <translation>Apri la finestra della console</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="409"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="517"/>
         <source>Keep terminal open after execution</source>
         <translation>Mantieni aperto il terminale dopo l&apos;esecuzione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="416"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="525"/>
+        <source>Terminal emulator:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/componentdialog.cpp" line="527"/>
+        <source>Leave empty for auto-detection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/componentdialog.cpp" line="533"/>
         <source>Put result in dataset</source>
         <translation>Inserisci il risultato nel gruppo di dati</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="434"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="551"/>
         <source>Sweep</source>
         <translation>Scansione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="439"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="556"/>
         <source>Simulation</source>
         <translation>Simulazione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="440"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="557"/>
         <source>Sweep Parameter</source>
         <translation>Parametro Scansione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="441"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="558"/>
         <source>Type</source>
         <translation>Tipo</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="442"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="559"/>
         <source>Values</source>
         <translation>Valori</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="443"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="560"/>
         <source>Start</source>
         <translation>Inizio:</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="444"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="561"/>
         <source>Stop</source>
         <translation>Fine:</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="445"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="562"/>
         <source>Step</source>
         <translation>Passo</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="446"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="563"/>
         <source>Number</source>
         <translation>Numero</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="475"/>
-        <location filename="../qucs/components/componentdialog.cpp" line="487"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="592"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="604"/>
         <source>Properties</source>
         <translation>Proprietà</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="496"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="613"/>
         <source>Populate parameters from SPICE file...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="499"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="616"/>
         <source>Select model from Library</source>
         <translation>Seleziona modello dalla Libreria</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="513"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="630"/>
         <source>Value</source>
         <translation>Valore</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="513"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="630"/>
         <source>Show</source>
         <translation>Mostra</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="513"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="630"/>
         <source>Description</source>
         <translation>Descrizione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="988"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="954"/>
+        <source>Xyce option package</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/componentdialog.cpp" line="1137"/>
         <source>Select a file</source>
         <translation>Seleziona un file</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="990"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="1139"/>
         <source>All Files</source>
         <translation>Tutti i file</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="991"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="1140"/>
         <source>Touchstone files</source>
         <translation>File Touchstone</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="992"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="1141"/>
         <source>CSV files</source>
         <translation>File CSV</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="993"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="1142"/>
         <source>SPICE files</source>
         <translation>File SPICE</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="994"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="1143"/>
         <source>VHDL files</source>
         <translation>File VHDL</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="995"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="1144"/>
         <source>Verilog files</source>
         <translation>File Verilog</translation>
+    </message>
+</context>
+<context>
+    <name>ContextMenuTabWidget</name>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="4535"/>
+        <source>Info</source>
+        <translation type="unfinished">Informazioni</translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="4536"/>
+        <source>Please save the document first before renaming it.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -816,7 +864,7 @@
         <location filename="../qucs/diagrams/diagramdialog.cpp" line="140"/>
         <location filename="../qucs/diagrams/diagramdialog.cpp" line="142"/>
         <location filename="../qucs/diagrams/diagramdialog.cpp" line="150"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="378"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="395"/>
         <source>y-Axis</source>
         <translation>Asse y</translation>
     </message>
@@ -838,376 +886,411 @@
         <translation>Asse z</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="175"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="176"/>
         <source>Graph Input</source>
         <translation>Grandezza da rappresentare</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="180"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="181"/>
         <source>Plot Vs.</source>
         <translation>in funzione di</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="205"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="206"/>
         <source>Number Notation: </source>
         <translation>Notazione Numerica: </translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="209"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="210"/>
         <source>real/imaginary</source>
         <translation>reale/immaginario</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="210"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="211"/>
         <source>magnitude/angle (degree)</source>
         <translation>modulo/angolo (gradi)</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="211"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="212"/>
         <source>magnitude/angle (radian)</source>
         <translation>modulo/angolo (radianti)</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="217"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="218"/>
         <source>Precision:</source>
         <translation>Precisione:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="229"/>
         <source>Color:</source>
-        <translation>Colore:</translation>
+        <translation type="vanished">Colore:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="241"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="258"/>
         <source>Style:</source>
         <translation>Stile:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="246"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="488"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="263"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="505"/>
         <source>solid line</source>
         <translation>linea continua</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="247"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="489"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="264"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="506"/>
         <source>dash line</source>
         <translation>linea tratteggiata</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="248"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="490"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="265"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="507"/>
         <source>dot line</source>
         <translation>linea puntinata</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="250"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="267"/>
         <source>long dash line</source>
         <translation>linea a tratti lunghi</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="251"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2226"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="268"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2307"/>
         <source>stars</source>
         <translation>stelle</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="252"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2229"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="269"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2310"/>
         <source>circles</source>
         <translation>cerchi</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="253"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2232"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="270"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2313"/>
         <source>arrows</source>
         <translation>frecce</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="262"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="279"/>
         <source>Thickness:</source>
         <translation>Spessore:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="276"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="293"/>
         <source>y-Axis:</source>
         <translation>Asse y:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="310"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="327"/>
         <source>Dataset</source>
         <translation>Gruppo di dati</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="331"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="348"/>
         <source>Data from simulator:</source>
         <translation>Dati dal simulatore:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="353"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="370"/>
         <source>Name</source>
         <translation>Nome</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="353"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="370"/>
         <source>Type</source>
         <translation>Tipo</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="353"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="370"/>
         <source>Size</source>
         <translation>Grandezza</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="359"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="376"/>
         <source>Graph</source>
         <translation>Grafico</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="377"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="384"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="394"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="401"/>
         <source>Variable</source>
         <translation>Variabile</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="377"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="233"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="394"/>
         <source>Color</source>
         <translation>Colore</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="377"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="231"/>
+        <source></source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="245"/>
+        <source>Solid color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="245"/>
+        <source>Gradient along curve</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="247"/>
+        <source>Color by sweep curve</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="248"/>
+        <source>Sweep curves are colored from blue (first) to red (last).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="394"/>
         <source>Style</source>
         <translation>Stile</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="377"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="394"/>
         <source>Thick</source>
         <translation>Spessore</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="427"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="444"/>
         <source>New Graph</source>
         <translation>Nuovo Grafico</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="431"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="448"/>
         <source>Delete Graph</source>
         <translation>Cancella Grafico</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="436"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="453"/>
         <source>Data</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="445"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="462"/>
         <source>x-Axis Label:</source>
         <translation>Etichetta asse X:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="451"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="458"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="468"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="475"/>
         <source>Label:</source>
         <translation>Etichetta:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="465"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="482"/>
         <source>&lt;b&gt;Label text&lt;/b&gt;: Use LaTeX style for special characters, e.g. \tau</source>
         <translation>&lt;b&gt;Testo etichetta&lt;/b&gt;: Usa stile LaTeX per i caratteri speciali, p.es. \tau</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="472"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="489"/>
         <source>show Grid</source>
         <translation>Mostra Griglia</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="476"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="493"/>
         <source>Grid Color:</source>
         <translation>Colore Griglia:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="485"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="502"/>
         <source>Grid Style: </source>
         <translation>Stile Griglia:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="491"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="508"/>
         <source>dash dot line</source>
         <translation>linea tratteggio punto</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="492"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="509"/>
         <source>dash dot dot line</source>
         <translation>linea tratteggio punto punto</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="509"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="527"/>
+        <source>white background</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="534"/>
+        <source>show legend</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="542"/>
         <source>Number notation: </source>
         <translation>Notazione numerica: </translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="512"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="545"/>
         <source>scientific notation</source>
         <translation>notazione scientifica</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="513"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="546"/>
         <source>engineering notation</source>
         <translation>notazione ingegneristica</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="528"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="561"/>
         <source>logarithmic X Axis Grid</source>
         <translation>Asse X Griglia logaritmica</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="536"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="551"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="569"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="584"/>
         <source>logarithmic</source>
         <translation>logaritmico</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="536"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="551"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="569"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="584"/>
         <source>Grid</source>
         <translation>Griglia</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="572"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="605"/>
         <source>hide invisible lines</source>
         <translation>nascondi linee invisibili</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="576"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="609"/>
         <source>Rotation around x-Axis:</source>
         <translation>Rotazione intorno all&apos;asse X:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="598"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="631"/>
         <source>Rotation around y-Axis:</source>
         <translation>Rotazione intorno all&apos;asse Y:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="623"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="656"/>
         <source>Rotation around z-Axis:</source>
         <translation>Rotazione intorno all&apos;asse Z:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="647"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="680"/>
         <source>2D-projection:</source>
         <translation>Proiezione-2D:</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="662"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="695"/>
         <source>Properties</source>
         <translation>Proprietà</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="669"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="702"/>
         <source>x-Axis</source>
         <translation>Asse X</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="676"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="720"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="769"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="709"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="753"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="802"/>
         <source>manual</source>
         <translation>Manuale</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="685"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="730"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="779"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="718"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="763"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="812"/>
         <source>start</source>
         <translation>Inizio</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="694"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="743"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="791"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="727"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="776"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="824"/>
         <source>step</source>
         <translation>Passo</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="703"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="752"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="800"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="736"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="785"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="833"/>
         <source>stop</source>
         <translation>Fine</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="741"/>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="789"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="774"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="822"/>
         <source>number</source>
         <translation>Numero</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="813"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="846"/>
         <source>Limits</source>
         <translation>Limiti</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="874"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="907"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="877"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="910"/>
         <source>Apply</source>
         <translation>Applica</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="880"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="913"/>
         <source>Cancel</source>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2214"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2295"/>
         <source>solid</source>
         <translation>Continua</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2217"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2298"/>
         <source>dash</source>
         <translation>Tratteggiata</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2220"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2301"/>
         <source>dot</source>
         <translation>Puntinata</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2223"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2304"/>
         <source>long dash</source>
         <translation>Tratti lunghi</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2261"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2342"/>
         <source>left</source>
         <translation>Sinistra</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2261"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2342"/>
         <source>right</source>
         <translation>Destra</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2263"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2344"/>
         <source>smith</source>
         <translation>Smith</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2263"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2344"/>
         <source>polar</source>
         <translation>Polare</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2265"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2346"/>
         <source>y</source>
         <translation>Y</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2265"/>
+        <location filename="../qucs/diagrams/diagramdialog.cpp" line="2346"/>
         <source>z</source>
         <translation>z</translation>
     </message>
@@ -1292,9 +1375,13 @@
         <translation>Esporta grafici</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/exportdialog.cpp" line="45"/>
         <source>Save to file (Graphics format by extension)</source>
-        <translation>Salva nel file (formato grafico con estensione)</translation>
+        <translation type="vanished">Salva nel file (formato grafico con estensione)</translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/exportdialog.cpp" line="45"/>
+        <source>Save to file (Supported: .png, .jpg, .svg, .pdf, .pdf_tex, .eps)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qucs/dialogs/exportdialog.cpp" line="46"/>
@@ -1362,17 +1449,22 @@
         <translation>Esporta solo la parte selezionata</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/exportdialog.cpp" line="132"/>
+        <location filename="../qucs/dialogs/exportdialog.cpp" line="113"/>
+        <source>&lt;small&gt;&lt;i&gt;Vector formats (.pdf, .pdf_tex, .eps) require Inkscape installed.&lt;/i&gt;&lt;/small&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/exportdialog.cpp" line="135"/>
         <source>Export schematic to raster or vector image</source>
         <translation>Esporta schema come immagine raster o vettoriale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/exportdialog.cpp" line="163"/>
+        <location filename="../qucs/dialogs/exportdialog.cpp" line="166"/>
         <source>Export Schematic to Image</source>
         <translation>Esporta schema in una immagine</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/exportdialog.cpp" line="336"/>
+        <location filename="../qucs/dialogs/exportdialog.cpp" line="339"/>
         <source>Export diagram to raster or vector image</source>
         <translation>Esporta diagramma come immagine raster o vettoriale</translation>
     </message>
@@ -1380,82 +1472,82 @@
 <context>
     <name>ExternSimDialog</name>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="29"/>
         <source>Stop</source>
-        <translation>Ferma</translation>
+        <translation type="vanished">Ferma</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="30"/>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="304"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="336"/>
         <source>Save netlist</source>
         <translation>Salva netlist</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="31"/>
         <source>Exit</source>
-        <translation>Esci</translation>
+        <translation type="vanished">Esci</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="46"/>
         <source>Simulate with external simulator</source>
-        <translation>Simula con un simulatore esterno</translation>
+        <translation type="vanished">Simula con un simulatore esterno</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="65"/>
         <source>Simulation console</source>
-        <translation>Console simulazione</translation>
+        <translation type="vanished">Console simulazione</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="189"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="172"/>
         <source>There were simulation errors. Please check log.</source>
         <translation>Presenti errori nella simulazione. Verifica il file di log.</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="195"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="178"/>
         <source>There were simulation warnings. Please check log.</source>
         <translation>Presenti avvisi nella simulazione. Verifica il file di log.</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="197"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="180"/>
         <source>Simulation finished. Now place diagram on schematic to plot the result.</source>
         <translation>Simulazione terminata. Inserisci un diagramma nello schema per visualizzarne il risultato.</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="202"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="185"/>
         <source>Simulation successful. Now place diagram on schematic to plot the result.</source>
         <translation>Simulazione riuscita. Ora posiziona il diagramma nello schema per tracciare il risultato.</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="241"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="223"/>
         <source> started...
 </source>
         <translation> avviato...
 </translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="242"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="224"/>
         <source>Simulation started on: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="251"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="233"/>
         <source>Failed to start simulator!</source>
         <translation>Impossibile lanciare il simulatore!</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="254"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="237"/>
         <source>Simulator crashed!</source>
         <translation>Il simulatore si è fermato inaspettatamente!</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="257"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="240"/>
         <source>Simulator error!</source>
         <translation>Errore del simulatore!</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="264"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="247"/>
         <source> error...</source>
         <translation>errore...</translation>
+    </message>
+    <message>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="321"/>
+        <source>Simulation aborted: the document was closed.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1612,56 +1704,40 @@
     </message>
 </context>
 <context>
-    <name>FreeSpaceAttenuationDialog</name>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/FreeSpaceLoss/free_space_loss.cpp" line="26"/>
-        <source>Free Space Path Loss Calculator</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>FreqWavelengthConverterDialog</name>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/FrequencyToWavelength/freq_wavelength_converter.cpp" line="28"/>
         <source>Frequency ↔ Wavelength Converter</source>
-        <translation>Conversione Frequenza ↔ Lunghezza d&apos;Onda</translation>
+        <translation type="vanished">Conversione Frequenza ↔ Lunghezza d&apos;Onda</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/FrequencyToWavelength/freq_wavelength_converter.cpp" line="33"/>
         <source>Frequency → Wavelength</source>
-        <translation>Frequenza → Lunghezza d&apos;Onda</translation>
+        <translation type="vanished">Frequenza → Lunghezza d&apos;Onda</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/FrequencyToWavelength/freq_wavelength_converter.cpp" line="34"/>
         <source>Wavelength → Frequency</source>
-        <translation>Lunghezza d&apos;Onda → Frequenza</translation>
+        <translation type="vanished">Lunghezza d&apos;Onda → Frequenza</translation>
     </message>
 </context>
 <context>
     <name>GammaCalculatorDialog</name>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/gamma_calculator/gamma_calculator.cpp" line="23"/>
         <source>Γ → Z / SWR / S11 Calculator</source>
-        <translation>Calcolatore Γ → Z / SWR / S11</translation>
+        <translation type="vanished">Calcolatore Γ → Z / SWR / S11</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/gamma_calculator/gamma_calculator.cpp" line="151"/>
         <source>∞</source>
-        <translation>∞</translation>
+        <translation type="vanished">∞</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/gamma_calculator/gamma_calculator.cpp" line="164"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/gamma_calculator/gamma_calculator.cpp" line="165"/>
         <source>NaN</source>
-        <translation>NaN</translation>
+        <translation type="vanished">NaN</translation>
     </message>
 </context>
 <context>
     <name>GraphWidget</name>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Schematic/graphwidget.cpp" line="19"/>
         <source>Schematic</source>
-        <translation>Schema</translation>
+        <translation type="vanished">Schema</translation>
     </message>
 </context>
 <context>
@@ -1725,8 +1801,8 @@
         <translation>QucsActiveFilter è un programma di sintesi di filtri attivi. Sono supportate le funzioni di trasferimento Butterworth, Chebyshev, Inversa Chebyshev, Cauer, Bessel e definite dall&apos;utente. Per creare un filtro, è sufficiente immettere tutti i parametri richiesti e premere il pulsante nella parte inferiore della finestra principale. Lo schema del filtro verrà calcolato e inserito negli appunti. È sufficiente ritornare nell&apos;interfaccia princiapale di Qucs-S, aprire uno schema vuoto e premere CTRL-V (incolla dagli appunti). Ora è possibile e simulare lo schema del filtro!</translation>
     </message>
     <message>
-        <location filename="../qucs-activefilter/helpdialog.cpp" line="69"/>
         <location filename="../qucs-filter/helpdialog.cpp" line="67"/>
+        <location filename="../qucs-activefilter/helpdialog.cpp" line="69"/>
         <source>Close</source>
         <translation>Chiudi</translation>
     </message>
@@ -1884,71 +1960,56 @@
 <context>
     <name>ImpedanceCalculatorDialog</name>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="22"/>
         <source>Z → Γ / SWR / S11 Calculator</source>
-        <translation>Calcolatore Z → Γ / SWR / S11</translation>
+        <translation type="vanished">Calcolatore Z → Γ / SWR / S11</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="44"/>
         <source>Input Parameters</source>
-        <translation>Parametri d&apos;Ingresso</translation>
+        <translation type="vanished">Parametri d&apos;Ingresso</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="46"/>
         <source>&lt;b&gt;Re{Z}&lt;/b&gt; (Ω):</source>
-        <translation>&lt;b&gt;Re{Z}&lt;/b&gt; (Ω):</translation>
+        <translation type="vanished">&lt;b&gt;Re{Z}&lt;/b&gt; (Ω):</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="47"/>
         <source>&lt;b&gt;Im{Z}&lt;/b&gt; (Ω):</source>
-        <translation>&lt;b&gt;Im{Z}&lt;/b&gt; (Ω):</translation>
+        <translation type="vanished">&lt;b&gt;Im{Z}&lt;/b&gt; (Ω):</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="48"/>
         <source>&lt;b&gt;Z₀&lt;/b&gt; (Ω):</source>
-        <translation>&lt;b&gt;Z₀&lt;/b&gt; (Ω):</translation>
+        <translation type="vanished">&lt;b&gt;Z₀&lt;/b&gt; (Ω):</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="54"/>
         <source>Calculated Results</source>
-        <translation>Risultato Calcolato</translation>
+        <translation type="vanished">Risultato Calcolato</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="59"/>
         <source>Parameter</source>
-        <translation>Parametro</translation>
+        <translation type="vanished">Parametro</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="59"/>
         <source>Value</source>
-        <translation>Valore</translation>
+        <translation type="vanished">Valore</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="63"/>
         <source>Γ (|Γ| ∠ deg)</source>
-        <translation>Γ (|Γ| ∠ deg)</translation>
+        <translation type="vanished">Γ (|Γ| ∠ deg)</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="64"/>
         <source>VSWR</source>
-        <translation>VSWR</translation>
+        <translation type="vanished">VSWR</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="65"/>
         <source>S₁₁ (dB)</source>
-        <translation>S₁₁ (dB)</translation>
+        <translation type="vanished">S₁₁ (dB)</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="142"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="144"/>
         <source>Undefined</source>
-        <translation>Indefinito</translation>
+        <translation type="vanished">Indefinito</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="143"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/impedance_calculator/impedance_calculator.cpp" line="164"/>
         <source>∞</source>
-        <translation>∞</translation>
+        <translation type="vanished">∞</translation>
     </message>
 </context>
 <context>
@@ -2194,53 +2255,32 @@
 <context>
     <name>LabelDialog</name>
     <message>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="33"/>
         <source>Insert Nodename</source>
-        <translation>Inserisci nome nodo</translation>
+        <translation type="vanished">Inserisci nome nodo</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="43"/>
         <source>Enter the label:</source>
-        <translation>Inserisci etichetta:</translation>
+        <translation type="vanished">Inserisci etichetta:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="54"/>
         <source>Initial node voltage:</source>
-        <translation>Tensione iniziale del nodo:</translation>
+        <translation type="vanished">Tensione iniziale del nodo:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="61"/>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="96"/>
         <source>Less...</source>
-        <translation>Minore...</translation>
+        <translation type="vanished">Minore...</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="63"/>
         <source>Ok</source>
-        <translation>OK</translation>
+        <translation type="vanished">OK</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="65"/>
         <source>Cancel</source>
-        <translation>Annulla</translation>
+        <translation type="vanished">Annulla</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="72"/>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="101"/>
         <source>More...</source>
-        <translation>Maggiore...</translation>
-    </message>
-    <message>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="117"/>
-        <source>SPICE checker</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="118"/>
-        <source>Node name &quot;%1&quot; is Nutmeg reserved keyword!
-Please select another node name!
-Node name will not be changed.</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Maggiore...</translation>
     </message>
 </context>
 <context>
@@ -2517,184 +2557,214 @@ Node name will not be changed.</source>
 <context>
     <name>MagCoreDialog</name>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="21"/>
-        <source>Domains wall density, A (A/m)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="25"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="33"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="41"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="49"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="57"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="65"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="73"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="81"/>
         <source>Show</source>
-        <translation>Mostra</translation>
+        <translation type="vanished">Mostra</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="29"/>
-        <source>Domains pinning, K (A/m)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="37"/>
         <source>Magnetization reversibility, C</source>
-        <translation>Magnetizzazione di reversibilità, C</translation>
+        <translation type="vanished">Magnetizzazione di reversibilità, C</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="45"/>
         <source>Saturation magnetization, MS (A/m)</source>
-        <translation>Magnetizzazione di saturazione, MS (A/m)</translation>
+        <translation type="vanished">Magnetizzazione di saturazione, MS (A/m)</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="53"/>
-        <source>Interdomain coupling, α</source>
+        <source>Magnetic path length (m)</source>
+        <translation type="vanished">Lunghezza percorso magnetico (m)</translation>
+    </message>
+    <message>
+        <source>Core cross section area (m^2)</source>
+        <translation type="vanished">Area della sezione trasversale del nucleo (m^2)</translation>
+    </message>
+    <message>
+        <source>Air gap length (m)</source>
+        <translation type="vanished">Lunghezza Air Gap (m)</translation>
+    </message>
+    <message>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="22"/>
+        <source>Core model</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="61"/>
-        <source>Magnetic path length (m)</source>
-        <translation>Lunghezza percorso magnetico (m)</translation>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="32"/>
+        <source>Select used magnetic core model:
+
+Jiles-Atherton - full model taking into account hysteresis;
+Ideal - ideal core without hysteresis and saturation B=mu0*mu*H;
+Saturated - saturated core wihtout hysteresis;
+mu and Bm parameters
+may be taken from material datasheet;</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="69"/>
-        <source>Core cross section area (m^2)</source>
-        <translation>Area della sezione trasversale del nucleo (m^2)</translation>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="39"/>
+        <source>Model parameters table</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="77"/>
-        <source>Air gap length (m)</source>
-        <translation>Lunghezza Air Gap (m)</translation>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="47"/>
+        <source>Enter model parameters in this table</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="85"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="49"/>
         <source>H and B probe pins</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="92"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="55"/>
+        <source>Show B and H probe pins terminals if selected;
+Otherwise connection of core and winding by device name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="59"/>
         <source>Select model from library</source>
         <translation>Seleziona modello dalla libreria</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="106"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="62"/>
+        <source>Select Jiles-Atherton core model from library
+Not supported for other models</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="76"/>
+        <source>Select core configuration here:
+
+generic -- define PATH and AREA manually
+ring, E-type, U-type -- enter dimensions in input fields
+in the right side and caclulate PATH and AREA automatically
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="82"/>
         <source>Core drawing</source>
         <translation>Disegno del nucleo</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="108"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="84"/>
         <source>Core configuration type:</source>
         <translation>Scegli il tipo di nucleo</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="120"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="93"/>
+        <source>Core preview</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="98"/>
         <source>Core dimensions</source>
         <translation>Dimensioni nucleo</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="122"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="129"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="136"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="143"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="150"/>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="157"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="99"/>
+        <source>Enter core dimensions in this area</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="103"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="110"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="117"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="124"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="131"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="138"/>
         <source>Ring diameter</source>
         <translation>Diametro anello</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="165"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="146"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="167"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="148"/>
         <source>Cancel</source>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="169"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="150"/>
         <source>Apply</source>
         <translation>Applica</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="196"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="178"/>
         <source>Dimension A (mm)</source>
         <translation>Dimensione di A (mm)</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="197"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="179"/>
         <source>Dimension B (mm)</source>
         <translation>Dimensione di B (mm)</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="198"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="180"/>
         <source>Dimension C (mm)</source>
         <translation>Dimensione di C (mm)</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="199"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="181"/>
         <source>Dimension D (mm)</source>
         <translation>Dimensione di D (mm)</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="200"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="182"/>
         <source>Dimension E (mm)</source>
         <translation>Dimensione di E (mm)</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="201"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="183"/>
         <source>Dimension F (mm)</source>
         <translation>Dimensione di F (mm)</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="226"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="208"/>
         <source>Ring outer diameter D (mm)</source>
         <translation>Diametro anello esterno D (mm)</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="227"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="209"/>
         <source>Ring inner diameter d (mm)</source>
         <translation>Diametro anello interno d (mm)</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="228"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="210"/>
         <source>Ring height H (mm)</source>
         <translation>Altezza anello H (mm)</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="257"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="239"/>
         <source>Dimension 1</source>
         <translation>Dimensione 1</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="258"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="240"/>
         <source>Dimension 2</source>
         <translation>Dimensione 2</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="259"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="241"/>
         <source>Dimension 3</source>
         <translation>Dimensione 3</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="260"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="242"/>
         <source>Dimension 4</source>
         <translation>Dimensione 4</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="261"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="243"/>
         <source>Dimension 5</source>
         <translation>Dimensione 5</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="262"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="244"/>
         <source>Dimension 6</source>
         <translation>Dimensione 6</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="292"/>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="274"/>
         <source>Core dimension calculation error! Check input data</source>
         <translation>Errore nel calcolo delle caratteristiche del nucleo! Verifica i dati immessi</translation>
     </message>
@@ -3026,137 +3096,173 @@ ma è %1 !</translation>
 <context>
     <name>MatchingNetworkParametersWidget</name>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="52"/>
         <source>L-section</source>
-        <translation>Sezione a L</translation>
+        <translation type="vanished">Sezione a L</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="53"/>
         <source>Single stub</source>
-        <translation>Stub singolo</translation>
+        <translation type="vanished">Stub singolo</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="54"/>
         <source>Double stub</source>
-        <translation>Doppio stub</translation>
+        <translation type="vanished">Doppio stub</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="56"/>
         <source>Multisection </source>
-        <translation>Multisezione </translation>
+        <translation type="vanished">Multisezione </translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="57"/>
         <source>Cascaded L-sections</source>
-        <translation>Sezioni a L in Cascata</translation>
+        <translation type="vanished">Sezioni a L in Cascata</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="59"/>
-        <source>Tee-matching</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="60"/>
-        <source>Pi-matching</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="61"/>
-        <source>Tapped-C transformer</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="62"/>
-        <source>Tapped-L transformer</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="63"/>
-        <source>Double-tapped resonator</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="101"/>
-        <source>Weighting</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="105"/>
         <source>Method</source>
-        <translation>Metodo</translation>
+        <translation type="vanished">Metodo</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="107"/>
         <source>Binomial</source>
-        <translation>Binomiale</translation>
+        <translation type="vanished">Binomiale</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="108"/>
         <source>Chebyshev</source>
-        <translation>Chebyshev</translation>
+        <translation type="vanished">Chebyshev</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="113"/>
         <source>Ripple</source>
-        <translation>Fattore di Ondulazione</translation>
+        <translation type="vanished">Fattore di Ondulazione</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="130"/>
         <source>Sections</source>
-        <translation>Sezioni</translation>
+        <translation type="vanished">Sezioni</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="139"/>
         <source>Q</source>
-        <translation>Q</translation>
+        <translation type="vanished">Q</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="151"/>
         <source>Network type</source>
-        <translation>Tipo di Rete</translation>
+        <translation type="vanished">Tipo di Rete</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="153"/>
         <source>LP-LP</source>
-        <translation>LP-LP</translation>
+        <translation type="vanished">LP-LP</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="154"/>
         <source>LP-HP</source>
-        <translation>LP-HP</translation>
+        <translation type="vanished">LP-HP</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="155"/>
         <source>HP-LP</source>
-        <translation>HP-LP</translation>
+        <translation type="vanished">HP-LP</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="156"/>
         <source>HP-HP</source>
-        <translation>HP-HP</translation>
+        <translation type="vanished">HP-HP</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/DesignTools/MatchingNetwork/MatchingNetworkParametersWidget.cpp" line="162"/>
         <source>L&lt;sub&gt;tap&lt;/sub&gt; (nH)</source>
-        <translation>L&lt;sub&gt;tap&lt;/sub&gt; (nH)</translation>
+        <translation type="vanished">L&lt;sub&gt;tap&lt;/sub&gt; (nH)</translation>
     </message>
 </context>
 <context>
     <name>MessageDock</name>
     <message>
-        <location filename="../qucs/messagedock.cpp" line="51"/>
+        <location filename="../qucs/messagedock.cpp" line="53"/>
         <source>admsXml</source>
         <translation>admsXml</translation>
     </message>
     <message>
-        <location filename="../qucs/messagedock.cpp" line="58"/>
+        <location filename="../qucs/messagedock.cpp" line="60"/>
         <source>Compiler</source>
         <translation>Compilatore</translation>
     </message>
     <message>
-        <location filename="../qucs/messagedock.cpp" line="60"/>
+        <location filename="../qucs/messagedock.cpp" line="67"/>
+        <source>Simulation</source>
+        <translation type="unfinished">Simulazione</translation>
+    </message>
+    <message>
+        <location filename="../qucs/messagedock.cpp" line="69"/>
+        <source>Messages</source>
+        <translation type="unfinished">Messaggi</translation>
+    </message>
+    <message>
         <source>admsXml Dock</source>
-        <translation>Pannello admsXml</translation>
+        <translation type="vanished">Pannello admsXml</translation>
+    </message>
+</context>
+<context>
+    <name>NetPropertiesDialog</name>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="30"/>
+        <source>Net Properties</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="35"/>
+        <source>Net info</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="37"/>
+        <source>Netlist name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="38"/>
+        <source>(auto)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="44"/>
+        <source>Label</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="47"/>
+        <source>Name:</source>
+        <translation type="unfinished">Nome:</translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="56"/>
+        <source>Initial voltage:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="70"/>
+        <source>Style</source>
+        <translation type="unfinished">Stile</translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="74"/>
+        <source>Net color:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="83"/>
+        <source>Line width:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="91"/>
+        <source>Default Style</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="117"/>
+        <source>Select Net Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="167"/>
+        <source>SPICE checker</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="168"/>
+        <source>Node name &quot;%1&quot; is Nutmeg reserved keyword!
+Please select another node name!</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3190,7 +3296,7 @@ ma è %1 !</translation>
 <context>
     <name>Ngspice</name>
     <message>
-        <location filename="../qucs/extsimkernels/ngspice.cpp" line="625"/>
+        <location filename="../qucs/extsimkernels/ngspice.cpp" line="629"/>
         <source>Problem with SaveNetlist</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3198,24 +3304,12 @@ ma è %1 !</translation>
 <context>
     <name>OctaveBWCalculatorDialog</name>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/OctaveBandwidthwCalculator/octaveBW_calculator.cpp" line="23"/>
-        <source>Octave Bandwidth Calculator</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/OctaveBandwidthwCalculator/octaveBW_calculator.cpp" line="139"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/OctaveBandwidthwCalculator/octaveBW_calculator.cpp" line="140"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/OctaveBandwidthwCalculator/octaveBW_calculator.cpp" line="141"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/OctaveBandwidthwCalculator/octaveBW_calculator.cpp" line="142"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/OctaveBandwidthwCalculator/octaveBW_calculator.cpp" line="143"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/OctaveBandwidthwCalculator/octaveBW_calculator.cpp" line="144"/>
         <source>Error</source>
-        <translation>Errore</translation>
+        <translation type="vanished">Errore</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/OctaveBandwidthwCalculator/octaveBW_calculator.cpp" line="180"/>
         <source>∞</source>
-        <translation>∞</translation>
+        <translation type="vanished">∞</translation>
     </message>
 </context>
 <context>
@@ -3618,23 +3712,21 @@ ma è %1 !</translation>
     <message>
         <location filename="../qucs-transcalc/optionsdialog.cpp" line="83"/>
         <source>Dismiss</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Abbandona</translation>
     </message>
 </context>
 <context>
     <name>ParallelInductorsDialog</name>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/General/EquivalentCalculators/ParallelInductors/parallel_inductors.cpp" line="25"/>
         <source>Equivalent Inductance of Parallel Inductors</source>
-        <translation>Induttanza Equivalente di Induttanze in Parallelo</translation>
+        <translation type="vanished">Induttanza Equivalente di Induttanze in Parallelo</translation>
     </message>
 </context>
 <context>
     <name>ParallelResistorsDialog</name>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/General/EquivalentCalculators/ParallelResistors/parallel_resistors.cpp" line="25"/>
         <source>Equivalent Resistance of Parallel Resistors</source>
-        <translation>Resistenza Equivalente di Resistori in Parallelo</translation>
+        <translation type="vanished">Resistenza Equivalente di Resistori in Parallelo</translation>
     </message>
 </context>
 <context>
@@ -3714,41 +3806,41 @@ ma è %1 !</translation>
         <translation>Simulazione AC</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ac_sim.cpp" line="35"/>
-        <location filename="../qucs/components/param_sweep.cpp" line="36"/>
-        <location filename="../qucs/components/sp_sim.cpp" line="34"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="36"/>
-        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="34"/>
-        <location filename="../qucs/spicecomponents/sp_noise.cpp" line="35"/>
         <location filename="../qucs/spicecomponents/sp_sens_ac.cpp" line="35"/>
+        <location filename="../qucs/spicecomponents/sp_noise.cpp" line="35"/>
+        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="34"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="36"/>
+        <location filename="../qucs/components/sp_sim.cpp" line="34"/>
+        <location filename="../qucs/components/param_sweep.cpp" line="36"/>
+        <location filename="../qucs/components/ac_sim.cpp" line="35"/>
         <source>sweep type</source>
         <translation>tipo di scansione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ac_sim.cpp" line="37"/>
-        <location filename="../qucs/components/sp_sim.cpp" line="36"/>
-        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="36"/>
-        <location filename="../qucs/spicecomponents/sp_noise.cpp" line="37"/>
         <location filename="../qucs/spicecomponents/sp_sens_ac.cpp" line="37"/>
+        <location filename="../qucs/spicecomponents/sp_noise.cpp" line="37"/>
+        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="36"/>
+        <location filename="../qucs/components/sp_sim.cpp" line="36"/>
+        <location filename="../qucs/components/ac_sim.cpp" line="37"/>
         <source>start frequency in Hertz</source>
         <translation>frequenza d&apos;inizio in Hertz</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ac_sim.cpp" line="39"/>
-        <location filename="../qucs/components/sp_sim.cpp" line="38"/>
-        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="38"/>
-        <location filename="../qucs/spicecomponents/sp_noise.cpp" line="39"/>
         <location filename="../qucs/spicecomponents/sp_sens_ac.cpp" line="39"/>
+        <location filename="../qucs/spicecomponents/sp_noise.cpp" line="39"/>
+        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="38"/>
+        <location filename="../qucs/components/sp_sim.cpp" line="38"/>
+        <location filename="../qucs/components/ac_sim.cpp" line="39"/>
         <source>stop frequency in Hertz</source>
         <translation>frequenza di fine in Hertz</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ac_sim.cpp" line="41"/>
-        <location filename="../qucs/components/param_sweep.cpp" line="44"/>
-        <location filename="../qucs/components/sp_sim.cpp" line="40"/>
-        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="40"/>
-        <location filename="../qucs/spicecomponents/sp_noise.cpp" line="41"/>
         <location filename="../qucs/spicecomponents/sp_sens_ac.cpp" line="41"/>
+        <location filename="../qucs/spicecomponents/sp_noise.cpp" line="41"/>
+        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="40"/>
+        <location filename="../qucs/components/sp_sim.cpp" line="40"/>
+        <location filename="../qucs/components/param_sweep.cpp" line="44"/>
+        <location filename="../qucs/components/ac_sim.cpp" line="41"/>
         <source>number of simulation steps</source>
         <translation>numero di passi della simulazione</translation>
     </message>
@@ -3768,27 +3860,28 @@ ma è %1 !</translation>
         <translation>AM</translation>
     </message>
     <message>
-        <location filename="../qucs/components/am_modulator.cpp" line="58"/>
-        <location filename="../qucs/components/pm_modulator.cpp" line="58"/>
         <location filename="../qucs/components/volt_ac.cpp" line="53"/>
+        <location filename="../qucs/components/pm_modulator.cpp" line="58"/>
+        <location filename="../qucs/components/am_modulator.cpp" line="58"/>
         <source>peak voltage in Volts</source>
         <translation>tensione di picco in Volt</translation>
     </message>
     <message>
-        <location filename="../qucs/components/am_modulator.cpp" line="60"/>
-        <location filename="../qucs/components/ampere_ac.cpp" line="53"/>
-        <location filename="../qucs/components/hb_sim.cpp" line="35"/>
-        <location filename="../qucs/components/pm_modulator.cpp" line="60"/>
-        <location filename="../qucs/components/source_ac.cpp" line="69"/>
         <location filename="../qucs/components/volt_ac.cpp" line="55"/>
+        <location filename="../qucs/components/source_ac.cpp" line="69"/>
+        <location filename="../qucs/components/pm_modulator.cpp" line="60"/>
+        <location filename="../qucs/components/hb_sim.cpp" line="35"/>
+        <location filename="../qucs/components/ampere_ac.cpp" line="53"/>
+        <location filename="../qucs/components/am_modulator.cpp" line="60"/>
         <source>frequency in Hertz</source>
         <translation>frequenza in Hertz</translation>
     </message>
     <message>
-        <location filename="../qucs/components/am_modulator.cpp" line="62"/>
-        <location filename="../qucs/components/ampere_ac.cpp" line="55"/>
-        <location filename="../qucs/components/pm_modulator.cpp" line="62"/>
         <location filename="../qucs/components/volt_ac.cpp" line="57"/>
+        <location filename="../qucs/components/source_ac.cpp" line="71"/>
+        <location filename="../qucs/components/pm_modulator.cpp" line="62"/>
+        <location filename="../qucs/components/ampere_ac.cpp" line="55"/>
+        <location filename="../qucs/components/am_modulator.cpp" line="62"/>
         <source>initial phase in degrees</source>
         <translation>fase iniziale in gradi</translation>
     </message>
@@ -3813,8 +3906,8 @@ ma è %1 !</translation>
         <translation>corrente di picco in Ampere</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ampere_ac.cpp" line="57"/>
         <location filename="../qucs/components/volt_ac.cpp" line="59"/>
+        <location filename="../qucs/components/ampere_ac.cpp" line="57"/>
         <source>damping factor (transient simulation only)</source>
         <translation>fattore di smorzamento (solo simulazione transitorio)</translation>
     </message>
@@ -3824,8 +3917,8 @@ ma è %1 !</translation>
         <translation>Corrente di offset (solo in SPICE)</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ampere_ac.cpp" line="61"/>
         <location filename="../qucs/components/volt_ac.cpp" line="63"/>
+        <location filename="../qucs/components/ampere_ac.cpp" line="61"/>
         <source>delay time (SPICE only)</source>
         <translation>tempo di ritardo (solo in SPICE)</translation>
     </message>
@@ -3845,7 +3938,7 @@ ma è %1 !</translation>
         <translation>corrente in Ampere</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ampere_dc.cpp" line="86"/>
+        <location filename="../qucs/components/ampere_dc.cpp" line="85"/>
         <source>dc Current Source</source>
         <translation>Generatore di Corrente DC</translation>
     </message>
@@ -3860,29 +3953,29 @@ ma è %1 !</translation>
         <translation>densità spettrale di potenza per la corrente in A^2/Hz</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ampere_noise.cpp" line="59"/>
-        <location filename="../qucs/components/noise_ii.cpp" line="83"/>
-        <location filename="../qucs/components/noise_iv.cpp" line="77"/>
-        <location filename="../qucs/components/noise_vv.cpp" line="71"/>
         <location filename="../qucs/components/volt_noise.cpp" line="51"/>
+        <location filename="../qucs/components/noise_vv.cpp" line="71"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="77"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="83"/>
+        <location filename="../qucs/components/ampere_noise.cpp" line="59"/>
         <source>frequency exponent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/ampere_noise.cpp" line="61"/>
-        <location filename="../qucs/components/noise_ii.cpp" line="85"/>
-        <location filename="../qucs/components/noise_iv.cpp" line="79"/>
-        <location filename="../qucs/components/noise_vv.cpp" line="73"/>
         <location filename="../qucs/components/volt_noise.cpp" line="53"/>
+        <location filename="../qucs/components/noise_vv.cpp" line="73"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="79"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="85"/>
+        <location filename="../qucs/components/ampere_noise.cpp" line="61"/>
         <source>frequency coefficient</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/ampere_noise.cpp" line="63"/>
-        <location filename="../qucs/components/noise_ii.cpp" line="87"/>
-        <location filename="../qucs/components/noise_iv.cpp" line="81"/>
-        <location filename="../qucs/components/noise_vv.cpp" line="75"/>
         <location filename="../qucs/components/volt_noise.cpp" line="55"/>
+        <location filename="../qucs/components/noise_vv.cpp" line="75"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="81"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="87"/>
+        <location filename="../qucs/components/ampere_noise.cpp" line="63"/>
         <source>additive frequency term</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3897,21 +3990,21 @@ ma è %1 !</translation>
         <translation>amplificatore ideale</translation>
     </message>
     <message>
-        <location filename="../qucs/components/amplifier.cpp" line="46"/>
-        <location filename="../qucs/components/opamp.cpp" line="54"/>
         <location filename="../qucs/components/vfile.cpp" line="64"/>
+        <location filename="../qucs/components/opamp.cpp" line="54"/>
+        <location filename="../qucs/components/amplifier.cpp" line="46"/>
         <source>voltage gain</source>
         <translation>guadagno di tensione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/amplifier.cpp" line="48"/>
         <location filename="../qucs/components/isolator.cpp" line="51"/>
+        <location filename="../qucs/components/amplifier.cpp" line="48"/>
         <source>reference impedance of input port</source>
         <translation>impedenza di riferimento della porta di ingresso</translation>
     </message>
     <message>
-        <location filename="../qucs/components/amplifier.cpp" line="50"/>
         <location filename="../qucs/components/isolator.cpp" line="53"/>
+        <location filename="../qucs/components/amplifier.cpp" line="50"/>
         <source>reference impedance of output port</source>
         <translation>impedenza di riferimento della porta di uscita</translation>
     </message>
@@ -3931,65 +4024,57 @@ ma è %1 !</translation>
         <translation>dispositivo Verilog 4x2 AndOr</translation>
     </message>
     <message>
-        <location filename="../qucs/components/andor4x2.cpp" line="28"/>
-        <location filename="../qucs/components/andor4x3.cpp" line="28"/>
-        <location filename="../qucs/components/andor4x4.cpp" line="28"/>
-        <location filename="../qucs/components/comp_1bit.cpp" line="29"/>
-        <location filename="../qucs/components/comp_2bit.cpp" line="28"/>
-        <location filename="../qucs/components/comp_4bit.cpp" line="28"/>
-        <location filename="../qucs/components/dmux2to4.cpp" line="28"/>
-        <location filename="../qucs/components/dmux3to8.cpp" line="29"/>
-        <location filename="../qucs/components/dmux4to16.cpp" line="28"/>
-        <location filename="../qucs/components/fa1b.cpp" line="28"/>
-        <location filename="../qucs/components/fa2b.cpp" line="28"/>
-        <location filename="../qucs/components/ha1b.cpp" line="28"/>
-        <location filename="../qucs/components/mux2to1.cpp" line="28"/>
-        <location filename="../qucs/components/mux4to1.cpp" line="28"/>
         <location filename="../qucs/components/mux8to1.cpp" line="28"/>
+        <location filename="../qucs/components/mux4to1.cpp" line="28"/>
+        <location filename="../qucs/components/mux2to1.cpp" line="28"/>
+        <location filename="../qucs/components/ha1b.cpp" line="28"/>
+        <location filename="../qucs/components/fa2b.cpp" line="28"/>
+        <location filename="../qucs/components/fa1b.cpp" line="28"/>
+        <location filename="../qucs/components/dmux4to16.cpp" line="28"/>
+        <location filename="../qucs/components/dmux3to8.cpp" line="29"/>
+        <location filename="../qucs/components/dmux2to4.cpp" line="28"/>
+        <location filename="../qucs/components/comp_4bit.cpp" line="28"/>
+        <location filename="../qucs/components/comp_2bit.cpp" line="28"/>
+        <location filename="../qucs/components/comp_1bit.cpp" line="29"/>
+        <location filename="../qucs/components/andor4x4.cpp" line="28"/>
+        <location filename="../qucs/components/andor4x3.cpp" line="28"/>
+        <location filename="../qucs/components/andor4x2.cpp" line="28"/>
         <source>transfer function high scaling factor</source>
         <translation>funzione di trasferimento ad alto fattore di guadagno</translation>
     </message>
     <message>
-        <location filename="../qucs/components/andor4x2.cpp" line="30"/>
-        <location filename="../qucs/components/andor4x3.cpp" line="30"/>
-        <location filename="../qucs/components/andor4x4.cpp" line="30"/>
-        <location filename="../qucs/components/binarytogrey4bit.cpp" line="30"/>
-        <location filename="../qucs/components/comp_1bit.cpp" line="31"/>
-        <location filename="../qucs/components/comp_2bit.cpp" line="30"/>
-        <location filename="../qucs/components/comp_4bit.cpp" line="30"/>
-        <location filename="../qucs/components/dmux2to4.cpp" line="30"/>
-        <location filename="../qucs/components/dmux3to8.cpp" line="31"/>
-        <location filename="../qucs/components/dmux4to16.cpp" line="30"/>
-        <location filename="../qucs/components/fa1b.cpp" line="30"/>
-        <location filename="../qucs/components/fa2b.cpp" line="30"/>
-        <location filename="../qucs/components/greytobinary4bit.cpp" line="30"/>
-        <location filename="../qucs/components/ha1b.cpp" line="30"/>
-        <location filename="../qucs/components/hpribin4bit.cpp" line="30"/>
-        <location filename="../qucs/components/mux2to1.cpp" line="30"/>
-        <location filename="../qucs/components/mux4to1.cpp" line="30"/>
         <location filename="../qucs/components/mux8to1.cpp" line="30"/>
+        <location filename="../qucs/components/mux4to1.cpp" line="30"/>
+        <location filename="../qucs/components/mux2to1.cpp" line="30"/>
+        <location filename="../qucs/components/hpribin4bit.cpp" line="30"/>
+        <location filename="../qucs/components/ha1b.cpp" line="30"/>
+        <location filename="../qucs/components/greytobinary4bit.cpp" line="30"/>
+        <location filename="../qucs/components/fa2b.cpp" line="30"/>
+        <location filename="../qucs/components/fa1b.cpp" line="30"/>
+        <location filename="../qucs/components/dmux4to16.cpp" line="30"/>
+        <location filename="../qucs/components/dmux3to8.cpp" line="31"/>
+        <location filename="../qucs/components/dmux2to4.cpp" line="30"/>
+        <location filename="../qucs/components/comp_4bit.cpp" line="30"/>
+        <location filename="../qucs/components/comp_2bit.cpp" line="30"/>
+        <location filename="../qucs/components/comp_1bit.cpp" line="31"/>
+        <location filename="../qucs/components/binarytogrey4bit.cpp" line="30"/>
+        <location filename="../qucs/components/andor4x4.cpp" line="30"/>
+        <location filename="../qucs/components/andor4x3.cpp" line="30"/>
+        <location filename="../qucs/components/andor4x2.cpp" line="30"/>
         <source>output delay</source>
         <translation>ritardo del segnale all&apos;uscita</translation>
     </message>
     <message>
-        <location filename="../qucs/components/andor4x2.cpp" line="31"/>
-        <location filename="../qucs/components/andor4x3.cpp" line="31"/>
-        <location filename="../qucs/components/andor4x4.cpp" line="31"/>
-        <location filename="../qucs/components/binarytogrey4bit.cpp" line="31"/>
-        <location filename="../qucs/components/comp_1bit.cpp" line="32"/>
-        <location filename="../qucs/components/comp_2bit.cpp" line="31"/>
-        <location filename="../qucs/components/comp_4bit.cpp" line="31"/>
-        <location filename="../qucs/components/dff_SR.cpp" line="34"/>
-        <location filename="../qucs/components/DLS_1ton.cpp" line="21"/>
-        <location filename="../qucs/components/DLS_nto1.cpp" line="22"/>
-        <location filename="../qucs/components/dmux2to4.cpp" line="31"/>
-        <location filename="../qucs/components/dmux3to8.cpp" line="32"/>
-        <location filename="../qucs/components/dmux4to16.cpp" line="31"/>
-        <location filename="../qucs/components/fa1b.cpp" line="31"/>
-        <location filename="../qucs/components/fa2b.cpp" line="31"/>
-        <location filename="../qucs/components/gatedDlatch.cpp" line="33"/>
-        <location filename="../qucs/components/greytobinary4bit.cpp" line="31"/>
-        <location filename="../qucs/components/ha1b.cpp" line="31"/>
+        <location filename="../qucs/components/tff_SR.cpp" line="34"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="54"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="57"/>
+        <location filename="../qucs/components/photodiode.cpp" line="50"/>
+        <location filename="../qucs/components/nigbt.cpp" line="30"/>
+        <location filename="../qucs/components/mux8to1.cpp" line="31"/>
+        <location filename="../qucs/components/mux4to1.cpp" line="31"/>
+        <location filename="../qucs/components/mux2to1.cpp" line="31"/>
+        <location filename="../qucs/components/jkff_SR.cpp" line="34"/>
+        <location filename="../qucs/components/hpribin4bit.cpp" line="31"/>
         <location filename="../qucs/components/hic2_full.cpp" line="58"/>
         <location filename="../qucs/components/hic2_full.cpp" line="120"/>
         <location filename="../qucs/components/hic2_full.cpp" line="186"/>
@@ -3998,17 +4083,25 @@ ma è %1 !</translation>
         <location filename="../qucs/components/hic2_full.cpp" line="195"/>
         <location filename="../qucs/components/hic2_full.cpp" line="200"/>
         <location filename="../qucs/components/hic2_full.cpp" line="219"/>
-        <location filename="../qucs/components/hpribin4bit.cpp" line="31"/>
-        <location filename="../qucs/components/jkff_SR.cpp" line="34"/>
+        <location filename="../qucs/components/ha1b.cpp" line="31"/>
+        <location filename="../qucs/components/greytobinary4bit.cpp" line="31"/>
+        <location filename="../qucs/components/gatedDlatch.cpp" line="33"/>
+        <location filename="../qucs/components/fa2b.cpp" line="31"/>
+        <location filename="../qucs/components/fa1b.cpp" line="31"/>
+        <location filename="../qucs/components/dmux4to16.cpp" line="31"/>
+        <location filename="../qucs/components/dmux3to8.cpp" line="32"/>
+        <location filename="../qucs/components/dmux2to4.cpp" line="31"/>
+        <location filename="../qucs/components/dff_SR.cpp" line="34"/>
+        <location filename="../qucs/components/comp_4bit.cpp" line="31"/>
+        <location filename="../qucs/components/comp_2bit.cpp" line="31"/>
+        <location filename="../qucs/components/comp_1bit.cpp" line="32"/>
+        <location filename="../qucs/components/binarytogrey4bit.cpp" line="31"/>
+        <location filename="../qucs/components/andor4x4.cpp" line="31"/>
+        <location filename="../qucs/components/andor4x3.cpp" line="31"/>
+        <location filename="../qucs/components/andor4x2.cpp" line="31"/>
         <location filename="../qucs/components/MESFET.cpp" line="71"/>
-        <location filename="../qucs/components/mux2to1.cpp" line="31"/>
-        <location filename="../qucs/components/mux4to1.cpp" line="31"/>
-        <location filename="../qucs/components/mux8to1.cpp" line="31"/>
-        <location filename="../qucs/components/nigbt.cpp" line="30"/>
-        <location filename="../qucs/components/photodiode.cpp" line="50"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="54"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="57"/>
-        <location filename="../qucs/components/tff_SR.cpp" line="34"/>
+        <location filename="../qucs/components/DLS_nto1.cpp" line="22"/>
+        <location filename="../qucs/components/DLS_1ton.cpp" line="21"/>
         <source>s</source>
         <translation>s</translation>
     </message>
@@ -4048,43 +4141,43 @@ ma è %1 !</translation>
         <translation>attenuazione di potenza</translation>
     </message>
     <message>
-        <location filename="../qucs/components/attenuator.cpp" line="56"/>
-        <location filename="../qucs/components/coupler.cpp" line="70"/>
-        <location filename="../qucs/components/gyrator.cpp" line="62"/>
-        <location filename="../qucs/components/hybrid.cpp" line="60"/>
         <location filename="../qucs/components/phaseshifter.cpp" line="51"/>
+        <location filename="../qucs/components/hybrid.cpp" line="60"/>
+        <location filename="../qucs/components/gyrator.cpp" line="62"/>
+        <location filename="../qucs/components/coupler.cpp" line="70"/>
+        <location filename="../qucs/components/attenuator.cpp" line="56"/>
         <source>reference impedance</source>
         <translation>impedenza di riferimento</translation>
     </message>
     <message>
-        <location filename="../qucs/components/attenuator.cpp" line="58"/>
-        <location filename="../qucs/components/bjtsub.cpp" line="97"/>
-        <location filename="../qucs/components/bondwire.cpp" line="60"/>
-        <location filename="../qucs/components/circularloop.cpp" line="57"/>
-        <location filename="../qucs/components/coaxialline.cpp" line="63"/>
-        <location filename="../qucs/components/ctline.cpp" line="73"/>
-        <location filename="../qucs/components/dc_sim.cpp" line="29"/>
-        <location filename="../qucs/components/diode.cpp" line="62"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="46"/>
-        <location filename="../qucs/components/isolator.cpp" line="55"/>
-        <location filename="../qucs/components/jfet.cpp" line="64"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="121"/>
-        <location filename="../qucs/components/mscoupled.cpp" line="73"/>
-        <location filename="../qucs/components/mslange.cpp" line="64"/>
-        <location filename="../qucs/components/msline.cpp" line="61"/>
-        <location filename="../qucs/components/msvia.cpp" line="51"/>
-        <location filename="../qucs/components/rectline.cpp" line="66"/>
-        <location filename="../qucs/components/relais.cpp" line="42"/>
-        <location filename="../qucs/components/rlcg.cpp" line="75"/>
-        <location filename="../qucs/components/source_ac.cpp" line="71"/>
-        <location filename="../qucs/components/spiralinductor.cpp" line="68"/>
-        <location filename="../qucs/components/taperedline.cpp" line="67"/>
-        <location filename="../qucs/components/tline.cpp" line="59"/>
-        <location filename="../qucs/components/tline_4port.cpp" line="63"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="63"/>
-        <location filename="../qucs/components/tunneldiode.cpp" line="54"/>
-        <location filename="../qucs/components/twistedpair.cpp" line="75"/>
         <location filename="../qucs/components/vdmos.cpp" line="133"/>
+        <location filename="../qucs/components/twistedpair.cpp" line="75"/>
+        <location filename="../qucs/components/tunneldiode.cpp" line="54"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="63"/>
+        <location filename="../qucs/components/tline_4port.cpp" line="63"/>
+        <location filename="../qucs/components/tline.cpp" line="59"/>
+        <location filename="../qucs/components/taperedline.cpp" line="67"/>
+        <location filename="../qucs/components/spiralinductor.cpp" line="68"/>
+        <location filename="../qucs/components/source_ac.cpp" line="74"/>
+        <location filename="../qucs/components/rlcg.cpp" line="75"/>
+        <location filename="../qucs/components/relais.cpp" line="42"/>
+        <location filename="../qucs/components/rectline.cpp" line="66"/>
+        <location filename="../qucs/components/msvia.cpp" line="51"/>
+        <location filename="../qucs/components/msline.cpp" line="61"/>
+        <location filename="../qucs/components/mslange.cpp" line="64"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="73"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="121"/>
+        <location filename="../qucs/components/jfet.cpp" line="64"/>
+        <location filename="../qucs/components/isolator.cpp" line="55"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="46"/>
+        <location filename="../qucs/components/diode.cpp" line="62"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="29"/>
+        <location filename="../qucs/components/ctline.cpp" line="73"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="63"/>
+        <location filename="../qucs/components/circularloop.cpp" line="57"/>
+        <location filename="../qucs/components/bondwire.cpp" line="60"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="97"/>
+        <location filename="../qucs/components/attenuator.cpp" line="58"/>
         <source>simulation temperature in degree Celsius</source>
         <translation>temperatura di simulazione in gradi Celsius</translation>
     </message>
@@ -4099,14 +4192,14 @@ ma è %1 !</translation>
         <translation>Bias T</translation>
     </message>
     <message>
-        <location filename="../qucs/components/biast.cpp" line="60"/>
         <location filename="../qucs/components/dcfeed.cpp" line="51"/>
+        <location filename="../qucs/components/biast.cpp" line="60"/>
         <source>for transient simulation: inductance in Henry</source>
         <translation>per la simulazione in transitorio: induttanza in Henry</translation>
     </message>
     <message>
-        <location filename="../qucs/components/biast.cpp" line="62"/>
         <location filename="../qucs/components/dcblock.cpp" line="50"/>
+        <location filename="../qucs/components/biast.cpp" line="62"/>
         <source>for transient simulation: capacitance in Farad</source>
         <translation>per la simulazione in transitorio: capacità in Farad</translation>
     </message>
@@ -4121,12 +4214,12 @@ ma è %1 !</translation>
         <translation>dispositivo Verilog Convertitore 4Bit da Binario a codice Gray</translation>
     </message>
     <message>
-        <location filename="../qucs/components/binarytogrey4bit.cpp" line="28"/>
-        <location filename="../qucs/components/component.cpp" line="1514"/>
-        <location filename="../qucs/components/greytobinary4bit.cpp" line="28"/>
-        <location filename="../qucs/components/hpribin4bit.cpp" line="28"/>
-        <location filename="../qucs/components/logical_buf.cpp" line="34"/>
         <location filename="../qucs/components/logical_inv.cpp" line="34"/>
+        <location filename="../qucs/components/logical_buf.cpp" line="34"/>
+        <location filename="../qucs/components/hpribin4bit.cpp" line="28"/>
+        <location filename="../qucs/components/greytobinary4bit.cpp" line="28"/>
+        <location filename="../qucs/components/component.cpp" line="1561"/>
+        <location filename="../qucs/components/binarytogrey4bit.cpp" line="28"/>
         <source>transfer function scaling factor</source>
         <translation>fattore di guadagno della funzione di trasferimento</translation>
     </message>
@@ -4141,67 +4234,67 @@ ma è %1 !</translation>
         <translation>transistore a giunzione bipolare</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjt.cpp" line="89"/>
         <location filename="../qucs/components/bjtsub.cpp" line="155"/>
+        <location filename="../qucs/components/bjt.cpp" line="88"/>
         <source>npn transistor</source>
         <translation>transistor NPN</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjt.cpp" line="99"/>
         <location filename="../qucs/components/bjtsub.cpp" line="165"/>
+        <location filename="../qucs/components/bjt.cpp" line="98"/>
         <source>pnp transistor</source>
         <translation>transistor PNP</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="27"/>
-        <location filename="../qucs/components/jfet.cpp" line="28"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="27"/>
         <location filename="../qucs/components/vdmos.cpp" line="29"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="27"/>
+        <location filename="../qucs/components/jfet.cpp" line="28"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="27"/>
         <source>polarity</source>
         <translation>polarità</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="29"/>
-        <location filename="../qucs/components/diac.cpp" line="55"/>
-        <location filename="../qucs/components/diode.cpp" line="28"/>
-        <location filename="../qucs/components/thyristor.cpp" line="55"/>
         <location filename="../qucs/components/triac.cpp" line="59"/>
+        <location filename="../qucs/components/thyristor.cpp" line="55"/>
+        <location filename="../qucs/components/diode.cpp" line="28"/>
+        <location filename="../qucs/components/diac.cpp" line="55"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="29"/>
         <source>saturation current</source>
         <translation>corrente di saturazione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="31"/>
         <location filename="../qucs/components/phototransistor.cpp" line="27"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="31"/>
         <source>forward emission coefficient</source>
         <translation>coefficiente di emissione diretto</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="33"/>
         <location filename="../qucs/components/phototransistor.cpp" line="29"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="33"/>
         <source>reverse emission coefficient</source>
         <translation>coefficiente di emissione inverso</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="35"/>
         <location filename="../qucs/components/phototransistor.cpp" line="59"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="35"/>
         <source>high current corner for forward beta</source>
         <translation>angolo di alta corrente per beta diretto (IKF o IK)</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="37"/>
         <location filename="../qucs/components/phototransistor.cpp" line="62"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="37"/>
         <source>high current corner for reverse beta</source>
         <translation>angolo di alta corrente per beta inverso</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="39"/>
         <location filename="../qucs/components/phototransistor.cpp" line="31"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="39"/>
         <source>forward early voltage</source>
         <translation>tensione di Early diretta</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="41"/>
         <location filename="../qucs/components/phototransistor.cpp" line="34"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="41"/>
         <source>reverse early voltage</source>
         <translation>tensione di Early inversa</translation>
     </message>
@@ -4226,14 +4319,14 @@ ma è %1 !</translation>
         <translation>coefficiente di emissione dispersione (leakage) Base-Collettore</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="51"/>
         <location filename="../qucs/components/phototransistor.cpp" line="20"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="51"/>
         <source>forward beta</source>
         <translation>Beta diretto</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="53"/>
         <location filename="../qucs/components/phototransistor.cpp" line="22"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="53"/>
         <source>reverse beta</source>
         <translation>Beta inverso</translation>
     </message>
@@ -4263,38 +4356,38 @@ ma è %1 !</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="65"/>
         <location filename="../qucs/components/phototransistor.cpp" line="42"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="65"/>
         <source>base-emitter zero-bias depletion capacitance</source>
         <translation>capacità di svuotamento Base-Emettitore in assenza di polarizzazione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="67"/>
         <location filename="../qucs/components/phototransistor.cpp" line="39"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="67"/>
         <source>base-emitter junction built-in potential</source>
         <translation>potenziale interno di giunzione Base-Emettitore</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="69"/>
         <location filename="../qucs/components/phototransistor.cpp" line="37"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="69"/>
         <source>base-emitter junction exponential factor</source>
         <translation>fattore esponenziale tensione giunzione Base-Emettitore</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="71"/>
         <location filename="../qucs/components/phototransistor.cpp" line="50"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="71"/>
         <source>base-collector zero-bias depletion capacitance</source>
         <translation>capacità di svuotamento Base-Collettore in assenza di con polarizzazione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="73"/>
         <location filename="../qucs/components/phototransistor.cpp" line="47"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="73"/>
         <source>base-collector junction built-in potential</source>
         <translation>potenziale di giunzione intrinseco Base-Collettore</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="75"/>
         <location filename="../qucs/components/phototransistor.cpp" line="45"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="75"/>
         <source>base-collector junction exponential factor</source>
         <translation>fattore esponenziale tensione giunzione Base-Collettore</translation>
     </message>
@@ -4319,16 +4412,16 @@ ma è %1 !</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="85"/>
-        <location filename="../qucs/components/diode.cpp" line="38"/>
-        <location filename="../qucs/components/MESFET.cpp" line="68"/>
         <location filename="../qucs/components/photodiode.cpp" line="47"/>
+        <location filename="../qucs/components/diode.cpp" line="38"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="85"/>
+        <location filename="../qucs/components/MESFET.cpp" line="68"/>
         <source>forward-bias depletion capacitance coefficient</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="87"/>
         <location filename="../qucs/components/phototransistor.cpp" line="56"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="87"/>
         <source>ideal forward transit time</source>
         <translation>tempo di transito diretto ideale</translation>
     </message>
@@ -4348,42 +4441,42 @@ ma è %1 !</translation>
         <translation>effetto delle alte correnti sulla temperatura Tf</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="95"/>
         <location filename="../qucs/components/phototransistor.cpp" line="53"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="95"/>
         <source>ideal reverse transit time</source>
         <translation>tempo di transito inverso ideale</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="99"/>
-        <location filename="../qucs/components/diode.cpp" line="52"/>
-        <location filename="../qucs/components/jfet.cpp" line="58"/>
-        <location filename="../qucs/components/MESFET.cpp" line="146"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="115"/>
-        <location filename="../qucs/components/photodiode.cpp" line="71"/>
+        <location filename="../qucs/components/vdmos.cpp" line="49"/>
         <location filename="../qucs/components/phototransistor.cpp" line="74"/>
         <location filename="../qucs/components/phototransistor.cpp" line="76"/>
-        <location filename="../qucs/components/vdmos.cpp" line="49"/>
+        <location filename="../qucs/components/photodiode.cpp" line="71"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="115"/>
+        <location filename="../qucs/components/jfet.cpp" line="58"/>
+        <location filename="../qucs/components/diode.cpp" line="52"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="99"/>
+        <location filename="../qucs/components/MESFET.cpp" line="146"/>
         <source>flicker noise coefficient</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="101"/>
-        <location filename="../qucs/components/diode.cpp" line="54"/>
-        <location filename="../qucs/components/jfet.cpp" line="60"/>
-        <location filename="../qucs/components/MESFET.cpp" line="144"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="117"/>
-        <location filename="../qucs/components/photodiode.cpp" line="73"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="78"/>
         <location filename="../qucs/components/vdmos.cpp" line="51"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="78"/>
+        <location filename="../qucs/components/photodiode.cpp" line="73"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="117"/>
+        <location filename="../qucs/components/jfet.cpp" line="60"/>
+        <location filename="../qucs/components/diode.cpp" line="54"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="101"/>
+        <location filename="../qucs/components/MESFET.cpp" line="144"/>
         <source>flicker noise exponent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="103"/>
-        <location filename="../qucs/components/diode.cpp" line="56"/>
-        <location filename="../qucs/components/jfet.cpp" line="62"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="119"/>
         <location filename="../qucs/components/photodiode.cpp" line="75"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="119"/>
+        <location filename="../qucs/components/jfet.cpp" line="62"/>
+        <location filename="../qucs/components/diode.cpp" line="56"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="103"/>
         <source>flicker noise frequency exponent</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4413,23 +4506,23 @@ ma è %1 !</translation>
         <translation>esponente della temperatura per beta diretto e inverso</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="115"/>
-        <location filename="../qucs/components/diode.cpp" line="64"/>
-        <location filename="../qucs/components/jfet.cpp" line="66"/>
         <location filename="../qucs/components/photodiode.cpp" line="52"/>
+        <location filename="../qucs/components/jfet.cpp" line="66"/>
+        <location filename="../qucs/components/diode.cpp" line="64"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="115"/>
         <source>saturation current temperature exponent</source>
         <translation>esponente della dipendenza dalla temperatura della corrente di saturazione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="117"/>
         <location filename="../qucs/components/diode.cpp" line="66"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="117"/>
         <source>energy bandgap in eV</source>
         <translation>banda proibita in eV</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="119"/>
-        <location filename="../qucs/components/diode.cpp" line="80"/>
         <location filename="../qucs/components/jfet.cpp" line="72"/>
+        <location filename="../qucs/components/diode.cpp" line="80"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="119"/>
         <source>temperature at which parameters were extracted</source>
         <translation>temperatura alla quale i parametri vengono specificati</translation>
     </message>
@@ -4439,27 +4532,27 @@ ma è %1 !</translation>
         <translation>area predefinita per il transistore bipolare</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="123"/>
-        <location filename="../qucs/components/diode.cpp" line="86"/>
-        <location filename="../qucs/components/jfet.cpp" line="76"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="125"/>
         <location filename="../qucs/components/vdmos.cpp" line="137"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="125"/>
+        <location filename="../qucs/components/jfet.cpp" line="76"/>
+        <location filename="../qucs/components/diode.cpp" line="86"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="123"/>
         <source>Use global SPICE temperature</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="125"/>
-        <location filename="../qucs/components/diode.cpp" line="88"/>
-        <location filename="../qucs/components/jfet.cpp" line="78"/>
         <location filename="../qucs/components/mosfet_sub.cpp" line="127"/>
+        <location filename="../qucs/components/jfet.cpp" line="78"/>
+        <location filename="../qucs/components/diode.cpp" line="88"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="125"/>
         <source>Library name</source>
         <translation>Nome Libreria</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="127"/>
-        <location filename="../qucs/components/diode.cpp" line="90"/>
-        <location filename="../qucs/components/jfet.cpp" line="80"/>
         <location filename="../qucs/components/mosfet_sub.cpp" line="129"/>
+        <location filename="../qucs/components/jfet.cpp" line="80"/>
+        <location filename="../qucs/components/diode.cpp" line="90"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="127"/>
         <source>Component name in library</source>
         <translation>Nome del componente nella libreria</translation>
     </message>
@@ -4504,13 +4597,13 @@ ma è %1 !</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/bondwire.cpp" line="58"/>
-        <location filename="../qucs/components/mscorner.cpp" line="50"/>
-        <location filename="../qucs/components/mscross.cpp" line="31"/>
-        <location filename="../qucs/components/msmbend.cpp" line="51"/>
-        <location filename="../qucs/components/msstep.cpp" line="52"/>
-        <location filename="../qucs/components/mstee.cpp" line="39"/>
         <location filename="../qucs/components/msvia.cpp" line="47"/>
+        <location filename="../qucs/components/mstee.cpp" line="39"/>
+        <location filename="../qucs/components/msstep.cpp" line="52"/>
+        <location filename="../qucs/components/msmbend.cpp" line="51"/>
+        <location filename="../qucs/components/mscross.cpp" line="31"/>
+        <location filename="../qucs/components/mscorner.cpp" line="50"/>
+        <location filename="../qucs/components/bondwire.cpp" line="58"/>
         <source>substrate</source>
         <translation>substrato</translation>
     </message>
@@ -4535,12 +4628,12 @@ ma è %1 !</translation>
         <translation>tensione iniziale per la simulazione del transitorio</translation>
     </message>
     <message>
-        <location filename="../qucs/components/capacitor.cpp" line="33"/>
-        <location filename="../qucs/components/component.cpp" line="1518"/>
-        <location filename="../qucs/components/diode.cpp" line="84"/>
-        <location filename="../qucs/components/logical_buf.cpp" line="38"/>
-        <location filename="../qucs/components/logical_inv.cpp" line="38"/>
         <location filename="../qucs/components/resistor.cpp" line="50"/>
+        <location filename="../qucs/components/logical_inv.cpp" line="38"/>
+        <location filename="../qucs/components/logical_buf.cpp" line="38"/>
+        <location filename="../qucs/components/diode.cpp" line="84"/>
+        <location filename="../qucs/components/component.cpp" line="1565"/>
+        <location filename="../qucs/components/capacitor.cpp" line="33"/>
         <source>schematic symbol</source>
         <translation>simbolo schema</translation>
     </message>
@@ -4560,28 +4653,28 @@ ma è %1 !</translation>
         <translation>Capacità</translation>
     </message>
     <message>
-        <location filename="../qucs/components/capq.cpp" line="68"/>
         <location filename="../qucs/components/indq.cpp" line="71"/>
+        <location filename="../qucs/components/capq.cpp" line="68"/>
         <source>Quality factor</source>
         <translation>Fattore di Qualità</translation>
     </message>
     <message>
-        <location filename="../qucs/components/capq.cpp" line="71"/>
         <location filename="../qucs/components/indq.cpp" line="75"/>
+        <location filename="../qucs/components/capq.cpp" line="71"/>
         <source>Frequency at which Q is measured</source>
         <translation>Frequenza alla quale Q è misurato</translation>
     </message>
     <message>
-        <location filename="../qucs/components/capq.cpp" line="72"/>
         <location filename="../qucs/components/indq.cpp" line="77"/>
+        <location filename="../qucs/components/capq.cpp" line="72"/>
         <source>Q frequency profile</source>
         <translation>profilo di frequenza del fattore di merito Q</translation>
     </message>
     <message>
-        <location filename="../qucs/components/capq.cpp" line="75"/>
-        <location filename="../qucs/components/indq.cpp" line="82"/>
-        <location filename="../qucs/components/resistor.cpp" line="35"/>
         <location filename="../qucs/components/switch.cpp" line="41"/>
+        <location filename="../qucs/components/resistor.cpp" line="35"/>
+        <location filename="../qucs/components/indq.cpp" line="82"/>
+        <location filename="../qucs/components/capq.cpp" line="75"/>
         <source>simulation temperature in degree Celsius (Qucsator only)</source>
         <translation>temperatura di simulazione in gradi Celsius (solo Qucsator)</translation>
     </message>
@@ -4596,17 +4689,17 @@ ma è %1 !</translation>
         <translation>generatore di corrente controllato in corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/components/cccs.cpp" line="65"/>
-        <location filename="../qucs/components/ccvs.cpp" line="65"/>
         <location filename="../qucs/components/vcvs.cpp" line="75"/>
+        <location filename="../qucs/components/ccvs.cpp" line="65"/>
+        <location filename="../qucs/components/cccs.cpp" line="65"/>
         <source>forward transfer factor</source>
         <translation>fattore di trasferimento diretto</translation>
     </message>
     <message>
-        <location filename="../qucs/components/cccs.cpp" line="68"/>
-        <location filename="../qucs/components/ccvs.cpp" line="67"/>
-        <location filename="../qucs/components/vccs.cpp" line="70"/>
         <location filename="../qucs/components/vcvs.cpp" line="77"/>
+        <location filename="../qucs/components/vccs.cpp" line="70"/>
+        <location filename="../qucs/components/ccvs.cpp" line="67"/>
+        <location filename="../qucs/components/cccs.cpp" line="68"/>
         <source>delay time (Qucsator only)</source>
         <translation>tempo di ritardo (solo in Qucsator)</translation>
     </message>
@@ -4632,8 +4725,8 @@ ma è %1 !</translation>
         <translation>Guida d&apos;onda Circolare</translation>
     </message>
     <message>
-        <location filename="../qucs/components/circline.cpp" line="54"/>
         <location filename="../qucs/components/circularloop.cpp" line="55"/>
+        <location filename="../qucs/components/circline.cpp" line="54"/>
         <source>Radius</source>
         <translation>Raggio</translation>
     </message>
@@ -4678,15 +4771,15 @@ ma è %1 !</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/circularloop.cpp" line="51"/>
-        <location filename="../qucs/components/spiralinductor.cpp" line="55"/>
         <location filename="../qucs/components/substrate.cpp" line="87"/>
+        <location filename="../qucs/components/spiralinductor.cpp" line="55"/>
+        <location filename="../qucs/components/circularloop.cpp" line="51"/>
         <source>Substrate</source>
         <translation>Substrato</translation>
     </message>
     <message>
-        <location filename="../qucs/components/circularloop.cpp" line="53"/>
         <location filename="../qucs/components/spiralinductor.cpp" line="60"/>
+        <location filename="../qucs/components/circularloop.cpp" line="53"/>
         <source>Width of line</source>
         <translation>Larghezza della linea</translation>
     </message>
@@ -4726,22 +4819,22 @@ ma è %1 !</translation>
         <translation>linea di trasmissione coassiale</translation>
     </message>
     <message>
-        <location filename="../qucs/components/coaxialline.cpp" line="49"/>
         <location filename="../qucs/components/rectline.cpp" line="58"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="49"/>
         <source>relative permittivity of dielectric</source>
         <translation>permittività relativa del dielettrico</translation>
     </message>
     <message>
-        <location filename="../qucs/components/coaxialline.cpp" line="51"/>
-        <location filename="../qucs/components/rectline.cpp" line="64"/>
         <location filename="../qucs/components/twistedpair.cpp" line="71"/>
+        <location filename="../qucs/components/rectline.cpp" line="64"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="51"/>
         <source>specific resistance of conductor</source>
         <translation>resistenza specifica del conduttore</translation>
     </message>
     <message>
-        <location filename="../qucs/components/coaxialline.cpp" line="53"/>
-        <location filename="../qucs/components/rectline.cpp" line="60"/>
         <location filename="../qucs/components/twistedpair.cpp" line="69"/>
+        <location filename="../qucs/components/rectline.cpp" line="60"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="53"/>
         <source>relative permeability of conductor</source>
         <translation>permeabilità relativa del conduttore</translation>
     </message>
@@ -4756,16 +4849,16 @@ ma è %1 !</translation>
         <translation>diametro del conduttore interno</translation>
     </message>
     <message>
-        <location filename="../qucs/components/coaxialline.cpp" line="59"/>
         <location filename="../qucs/components/rectline.cpp" line="56"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="59"/>
         <source>mechanical length of the line</source>
         <translation>lunghezza meccanica della linea</translation>
     </message>
     <message>
-        <location filename="../qucs/components/coaxialline.cpp" line="61"/>
-        <location filename="../qucs/components/rectline.cpp" line="62"/>
-        <location filename="../qucs/components/substrate.cpp" line="69"/>
         <location filename="../qucs/components/twistedpair.cpp" line="73"/>
+        <location filename="../qucs/components/substrate.cpp" line="69"/>
+        <location filename="../qucs/components/rectline.cpp" line="62"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="61"/>
         <source>loss tangent</source>
         <translation>fattore di dissipazione (tan D)</translation>
     </message>
@@ -4805,39 +4898,31 @@ ma è %1 !</translation>
         <translation>Comparatore 4Bit</translation>
     </message>
     <message>
-        <location filename="../qucs/components/component.cpp" line="1508"/>
+        <location filename="../qucs/components/component.cpp" line="1555"/>
         <source>number of input ports</source>
         <translation>numero di porte di ingresso</translation>
     </message>
     <message>
-        <location filename="../qucs/components/component.cpp" line="1510"/>
-        <location filename="../qucs/components/digi_source.cpp" line="60"/>
-        <location filename="../qucs/components/logical_buf.cpp" line="30"/>
         <location filename="../qucs/components/logical_inv.cpp" line="30"/>
+        <location filename="../qucs/components/logical_buf.cpp" line="30"/>
+        <location filename="../qucs/components/digi_source.cpp" line="60"/>
+        <location filename="../qucs/components/component.cpp" line="1557"/>
         <source>voltage of high level</source>
         <translation>valore di tensione del livello alto</translation>
     </message>
     <message>
-        <location filename="../qucs/components/component.cpp" line="1512"/>
-        <location filename="../qucs/components/d_flipflop.cpp" line="27"/>
-        <location filename="../qucs/components/ifile.cpp" line="62"/>
-        <location filename="../qucs/components/jk_flipflop.cpp" line="28"/>
-        <location filename="../qucs/components/logical_buf.cpp" line="32"/>
-        <location filename="../qucs/components/logical_inv.cpp" line="32"/>
-        <location filename="../qucs/components/rs_flipflop.cpp" line="26"/>
         <location filename="../qucs/components/vfile.cpp" line="65"/>
+        <location filename="../qucs/components/rs_flipflop.cpp" line="26"/>
+        <location filename="../qucs/components/logical_inv.cpp" line="32"/>
+        <location filename="../qucs/components/logical_buf.cpp" line="32"/>
+        <location filename="../qucs/components/jk_flipflop.cpp" line="28"/>
+        <location filename="../qucs/components/ifile.cpp" line="62"/>
+        <location filename="../qucs/components/d_flipflop.cpp" line="27"/>
+        <location filename="../qucs/components/component.cpp" line="1559"/>
         <source>delay time</source>
         <translation>tempo di ritardo</translation>
     </message>
     <message>
-        <location filename="../qucs/components/component.cpp" line="1769"/>
-        <location filename="../qucs/components/component.cpp" line="1815"/>
-        <location filename="../qucs/components/vacomponent.cpp" line="334"/>
-        <location filename="../qucs/components/vacomponent.cpp" line="358"/>
-        <location filename="../qucs/dialogs/matchdialog.cpp" line="1399"/>
-        <location filename="../qucs/dialogs/matchdialog.cpp" line="1433"/>
-        <location filename="../qucs/dialogs/matchdialog.cpp" line="1530"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1489"/>
         <location filename="../qucs/schematic_file.cpp" line="123"/>
         <location filename="../qucs/schematic_file.cpp" line="238"/>
         <location filename="../qucs/schematic_file.cpp" line="258"/>
@@ -4849,48 +4934,56 @@ ma è %1 !</translation>
         <location filename="../qucs/schematic_file.cpp" line="542"/>
         <location filename="../qucs/schematic_file.cpp" line="588"/>
         <location filename="../qucs/schematic_file.cpp" line="667"/>
-        <location filename="../qucs/schematic_file.cpp" line="874"/>
-        <location filename="../qucs/schematic_file.cpp" line="879"/>
-        <location filename="../qucs/schematic_file.cpp" line="924"/>
-        <location filename="../qucs/schematic_file.cpp" line="929"/>
-        <location filename="../qucs/schematic_file.cpp" line="935"/>
-        <location filename="../qucs/schematic_file.cpp" line="984"/>
-        <location filename="../qucs/schematic_file.cpp" line="1023"/>
-        <location filename="../qucs/schematic_file.cpp" line="1061"/>
-        <location filename="../qucs/schematic_file.cpp" line="1090"/>
-        <location filename="../qucs/schematic_file.cpp" line="1096"/>
-        <location filename="../qucs/schematic_file.cpp" line="1104"/>
-        <location filename="../qucs/schematic_file.cpp" line="1123"/>
-        <location filename="../qucs/schematic_file.cpp" line="1140"/>
-        <location filename="../qucs/schematic_file.cpp" line="1146"/>
-        <location filename="../qucs/schematic_file.cpp" line="1154"/>
-        <location filename="../qucs/schematic_file.cpp" line="1169"/>
-        <location filename="../qucs/schematic_file.cpp" line="1195"/>
-        <location filename="../qucs/schematic_file.cpp" line="1251"/>
-        <location filename="../qucs-filter/quarterwave_filter.cpp" line="46"/>
+        <location filename="../qucs/schematic_file.cpp" line="892"/>
+        <location filename="../qucs/schematic_file.cpp" line="897"/>
+        <location filename="../qucs/schematic_file.cpp" line="942"/>
+        <location filename="../qucs/schematic_file.cpp" line="947"/>
+        <location filename="../qucs/schematic_file.cpp" line="953"/>
+        <location filename="../qucs/schematic_file.cpp" line="1002"/>
+        <location filename="../qucs/schematic_file.cpp" line="1043"/>
+        <location filename="../qucs/schematic_file.cpp" line="1081"/>
+        <location filename="../qucs/schematic_file.cpp" line="1110"/>
+        <location filename="../qucs/schematic_file.cpp" line="1116"/>
+        <location filename="../qucs/schematic_file.cpp" line="1124"/>
+        <location filename="../qucs/schematic_file.cpp" line="1143"/>
+        <location filename="../qucs/schematic_file.cpp" line="1160"/>
+        <location filename="../qucs/schematic_file.cpp" line="1166"/>
+        <location filename="../qucs/schematic_file.cpp" line="1174"/>
+        <location filename="../qucs/schematic_file.cpp" line="1189"/>
+        <location filename="../qucs/schematic_file.cpp" line="1215"/>
+        <location filename="../qucs/schematic_file.cpp" line="1271"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1540"/>
+        <location filename="../qucs/dialogs/matchdialog.cpp" line="1399"/>
+        <location filename="../qucs/dialogs/matchdialog.cpp" line="1433"/>
+        <location filename="../qucs/dialogs/matchdialog.cpp" line="1530"/>
+        <location filename="../qucs/components/vacomponent.cpp" line="331"/>
+        <location filename="../qucs/components/vacomponent.cpp" line="355"/>
+        <location filename="../qucs/components/component.cpp" line="1816"/>
+        <location filename="../qucs/components/component.cpp" line="1870"/>
         <location filename="../qucs-powercombining/qucspowercombiningtool.cpp" line="789"/>
+        <location filename="../qucs-filter/quarterwave_filter.cpp" line="46"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
     <message>
-        <location filename="../qucs/components/component.cpp" line="1770"/>
+        <location filename="../qucs/components/component.cpp" line="1817"/>
         <source>Format Error:
 Wrong line start!</source>
         <translation>Errore di formato:
 Inizio linea errato!</translation>
     </message>
     <message>
-        <location filename="../qucs/components/component.cpp" line="1790"/>
+        <location filename="../qucs/schematic_file.cpp" line="1225"/>
         <location filename="../qucs/dialogs/matchdialog.cpp" line="1405"/>
         <location filename="../qucs/dialogs/matchdialog.cpp" line="1536"/>
-        <location filename="../qucs/schematic_file.cpp" line="1205"/>
+        <location filename="../qucs/components/component.cpp" line="1845"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1211"/>
         <location filename="../qucs-filter/stepz_filter.cpp" line="45"/>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1134"/>
         <source>Warning</source>
         <translation>Attenzione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/component.cpp" line="1791"/>
+        <location filename="../qucs/components/component.cpp" line="1846"/>
         <source>Format Error:
 Unknown component!
 %1
@@ -4907,15 +5000,15 @@ I componenti non riconosciuti verranno
 sostituiti con sottocircuiti fittizi.</translation>
     </message>
     <message>
-        <location filename="../qucs/components/component.cpp" line="1816"/>
+        <location filename="../qucs/components/component.cpp" line="1871"/>
         <source>Format Error:
 Wrong &apos;component&apos; line format!</source>
         <translation>Errore di formato:
 Formato della linea &apos;component&apos; errato!</translation>
     </message>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="830"/>
         <location filename="../qucs/components/equation.cpp" line="55"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="979"/>
         <source>put result into dataset</source>
         <translation>copia il risultato nel gruppo di dati</translation>
     </message>
@@ -4925,53 +5018,53 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>linea coplanare</translation>
     </message>
     <message>
-        <location filename="../qucs/components/coplanar.cpp" line="62"/>
-        <location filename="../qucs/components/cpwgap.cpp" line="66"/>
-        <location filename="../qucs/components/cpwopen.cpp" line="65"/>
-        <location filename="../qucs/components/cpwshort.cpp" line="64"/>
-        <location filename="../qucs/components/cpwstep.cpp" line="68"/>
-        <location filename="../qucs/components/mscoupled.cpp" line="60"/>
-        <location filename="../qucs/components/msgap.cpp" line="53"/>
-        <location filename="../qucs/components/mslange.cpp" line="51"/>
-        <location filename="../qucs/components/msline.cpp" line="49"/>
-        <location filename="../qucs/components/msopen.cpp" line="48"/>
         <location filename="../qucs/components/msrstub.cpp" line="44"/>
+        <location filename="../qucs/components/msopen.cpp" line="48"/>
+        <location filename="../qucs/components/msline.cpp" line="49"/>
+        <location filename="../qucs/components/mslange.cpp" line="51"/>
+        <location filename="../qucs/components/msgap.cpp" line="53"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="60"/>
+        <location filename="../qucs/components/cpwstep.cpp" line="68"/>
+        <location filename="../qucs/components/cpwshort.cpp" line="64"/>
+        <location filename="../qucs/components/cpwopen.cpp" line="65"/>
+        <location filename="../qucs/components/cpwgap.cpp" line="66"/>
+        <location filename="../qucs/components/coplanar.cpp" line="62"/>
         <source>name of substrate definition</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/coplanar.cpp" line="64"/>
-        <location filename="../qucs/components/cpwgap.cpp" line="68"/>
-        <location filename="../qucs/components/cpwopen.cpp" line="67"/>
-        <location filename="../qucs/components/cpwshort.cpp" line="66"/>
-        <location filename="../qucs/components/mscoupled.cpp" line="62"/>
-        <location filename="../qucs/components/mslange.cpp" line="53"/>
-        <location filename="../qucs/components/msline.cpp" line="51"/>
         <location filename="../qucs/components/msopen.cpp" line="50"/>
+        <location filename="../qucs/components/msline.cpp" line="51"/>
+        <location filename="../qucs/components/mslange.cpp" line="53"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="62"/>
+        <location filename="../qucs/components/cpwshort.cpp" line="66"/>
+        <location filename="../qucs/components/cpwopen.cpp" line="67"/>
+        <location filename="../qucs/components/cpwgap.cpp" line="68"/>
+        <location filename="../qucs/components/coplanar.cpp" line="64"/>
         <source>width of the line</source>
         <translation>larghezza della linea</translation>
     </message>
     <message>
-        <location filename="../qucs/components/coplanar.cpp" line="66"/>
-        <location filename="../qucs/components/cpwgap.cpp" line="70"/>
-        <location filename="../qucs/components/cpwopen.cpp" line="69"/>
         <location filename="../qucs/components/cpwshort.cpp" line="68"/>
+        <location filename="../qucs/components/cpwopen.cpp" line="69"/>
+        <location filename="../qucs/components/cpwgap.cpp" line="70"/>
+        <location filename="../qucs/components/coplanar.cpp" line="66"/>
         <source>width of a gap</source>
         <translation>larghezza di un&apos;interruzione (gap)</translation>
     </message>
     <message>
-        <location filename="../qucs/components/coplanar.cpp" line="68"/>
-        <location filename="../qucs/components/mscoupled.cpp" line="64"/>
-        <location filename="../qucs/components/mslange.cpp" line="55"/>
         <location filename="../qucs/components/msline.cpp" line="53"/>
+        <location filename="../qucs/components/mslange.cpp" line="55"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="64"/>
+        <location filename="../qucs/components/coplanar.cpp" line="68"/>
         <source>length of the line</source>
         <translation>lunghezza della linea</translation>
     </message>
     <message>
-        <location filename="../qucs/components/coplanar.cpp" line="70"/>
-        <location filename="../qucs/components/cpwopen.cpp" line="73"/>
-        <location filename="../qucs/components/cpwshort.cpp" line="70"/>
         <location filename="../qucs/components/cpwstep.cpp" line="76"/>
+        <location filename="../qucs/components/cpwshort.cpp" line="70"/>
+        <location filename="../qucs/components/cpwopen.cpp" line="73"/>
+        <location filename="../qucs/components/coplanar.cpp" line="70"/>
         <source>material at the backside of the substrate</source>
         <translation>materiale dietro il substrato</translation>
     </message>
@@ -5051,16 +5144,16 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/cpwstep.cpp" line="70"/>
-        <location filename="../qucs/components/mscross.cpp" line="33"/>
         <location filename="../qucs/components/mstee.cpp" line="41"/>
+        <location filename="../qucs/components/mscross.cpp" line="33"/>
+        <location filename="../qucs/components/cpwstep.cpp" line="70"/>
         <source>width of line 1</source>
         <translation>larghezza della linea 1</translation>
     </message>
     <message>
-        <location filename="../qucs/components/cpwstep.cpp" line="72"/>
-        <location filename="../qucs/components/mscross.cpp" line="35"/>
         <location filename="../qucs/components/mstee.cpp" line="43"/>
+        <location filename="../qucs/components/mscross.cpp" line="35"/>
+        <location filename="../qucs/components/cpwstep.cpp" line="72"/>
         <source>width of line 2</source>
         <translation>larghezza della linea 2</translation>
     </message>
@@ -5090,10 +5183,10 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>Impedenza caratteristica di modo differenziale (modalità odd)</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ctline.cpp" line="63"/>
-        <location filename="../qucs/components/rlcg.cpp" line="73"/>
-        <location filename="../qucs/components/tline.cpp" line="55"/>
         <location filename="../qucs/components/tline_4port.cpp" line="59"/>
+        <location filename="../qucs/components/tline.cpp" line="55"/>
+        <location filename="../qucs/components/rlcg.cpp" line="73"/>
+        <location filename="../qucs/components/ctline.cpp" line="63"/>
         <source>electrical length of the line</source>
         <translation>lunghezza elettrica della linea</translation>
     </message>
@@ -5139,26 +5232,26 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>Simulazione DC</translation>
     </message>
     <message>
-        <location filename="../qucs/components/dc_sim.cpp" line="31"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="40"/>
-        <location filename="../qucs/components/hb_sim.cpp" line="43"/>
         <location filename="../qucs/components/tr_sim.cpp" line="57"/>
+        <location filename="../qucs/components/hb_sim.cpp" line="43"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="40"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="31"/>
         <source>relative tolerance for convergence</source>
         <translation>tolleranza relativa per la convergenza</translation>
     </message>
     <message>
-        <location filename="../qucs/components/dc_sim.cpp" line="33"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="42"/>
-        <location filename="../qucs/components/hb_sim.cpp" line="39"/>
         <location filename="../qucs/components/tr_sim.cpp" line="59"/>
+        <location filename="../qucs/components/hb_sim.cpp" line="39"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="42"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="33"/>
         <source>absolute tolerance for currents</source>
         <translation>tolleranza assoluta per le correnti</translation>
     </message>
     <message>
-        <location filename="../qucs/components/dc_sim.cpp" line="35"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="44"/>
-        <location filename="../qucs/components/hb_sim.cpp" line="41"/>
         <location filename="../qucs/components/tr_sim.cpp" line="61"/>
+        <location filename="../qucs/components/hb_sim.cpp" line="41"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="44"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="35"/>
         <source>absolute tolerance for voltages</source>
         <translation>tolleranza assoluta per le tensioni</translation>
     </message>
@@ -5168,10 +5261,10 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/dc_sim.cpp" line="40"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="38"/>
-        <location filename="../qucs/components/hb_sim.cpp" line="45"/>
         <location filename="../qucs/components/tr_sim.cpp" line="55"/>
+        <location filename="../qucs/components/hb_sim.cpp" line="45"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="38"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="40"/>
         <source>maximum number of iterations until error</source>
         <translation>numero massimo di iterazioni fino all&apos;errore</translation>
     </message>
@@ -5186,9 +5279,9 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>scelta algoritmo di convergenza</translation>
     </message>
     <message>
-        <location filename="../qucs/components/dc_sim.cpp" line="48"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="54"/>
         <location filename="../qucs/components/tr_sim.cpp" line="71"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="54"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="48"/>
         <source>method for solving the circuit matrix</source>
         <translation>metodo risoluzione matrice circuitale</translation>
     </message>
@@ -5218,26 +5311,26 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>dispositivo Verilog Flip-Flop tipo D con Set e Reset</translation>
     </message>
     <message>
-        <location filename="../qucs/components/dff_SR.cpp" line="29"/>
-        <location filename="../qucs/components/gatedDlatch.cpp" line="28"/>
-        <location filename="../qucs/components/jkff_SR.cpp" line="29"/>
         <location filename="../qucs/components/tff_SR.cpp" line="29"/>
+        <location filename="../qucs/components/jkff_SR.cpp" line="29"/>
+        <location filename="../qucs/components/gatedDlatch.cpp" line="28"/>
+        <location filename="../qucs/components/dff_SR.cpp" line="29"/>
         <source>cross coupled gate transfer function high scaling factor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/dff_SR.cpp" line="31"/>
-        <location filename="../qucs/components/gatedDlatch.cpp" line="30"/>
-        <location filename="../qucs/components/jkff_SR.cpp" line="31"/>
         <location filename="../qucs/components/tff_SR.cpp" line="31"/>
+        <location filename="../qucs/components/jkff_SR.cpp" line="31"/>
+        <location filename="../qucs/components/gatedDlatch.cpp" line="30"/>
+        <location filename="../qucs/components/dff_SR.cpp" line="31"/>
         <source>cross coupled gate transfer function low scaling factor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/dff_SR.cpp" line="33"/>
-        <location filename="../qucs/components/gatedDlatch.cpp" line="32"/>
-        <location filename="../qucs/components/jkff_SR.cpp" line="33"/>
         <location filename="../qucs/components/tff_SR.cpp" line="33"/>
+        <location filename="../qucs/components/jkff_SR.cpp" line="33"/>
+        <location filename="../qucs/components/gatedDlatch.cpp" line="32"/>
+        <location filename="../qucs/components/dff_SR.cpp" line="33"/>
         <source>cross coupled gate delay</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5252,8 +5345,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>Diac (diodo bidirezionale)</translation>
     </message>
     <message>
-        <location filename="../qucs/components/diac.cpp" line="49"/>
         <location filename="../qucs/components/triac.cpp" line="53"/>
+        <location filename="../qucs/components/diac.cpp" line="49"/>
         <source>(bidirectional) breakover voltage</source>
         <translation>tensione di rottura (breakover) dispositivo bidirezionale</translation>
     </message>
@@ -5263,38 +5356,38 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>corrente di breakover dispositivi bidirezionale (p.es. TRIAC e DIAC)</translation>
     </message>
     <message>
-        <location filename="../qucs/components/diac.cpp" line="53"/>
-        <location filename="../qucs/components/thyristor.cpp" line="53"/>
         <location filename="../qucs/components/triac.cpp" line="57"/>
+        <location filename="../qucs/components/thyristor.cpp" line="53"/>
+        <location filename="../qucs/components/diac.cpp" line="53"/>
         <source>parasitic capacitance</source>
         <translation>capacità parassita</translation>
     </message>
     <message>
-        <location filename="../qucs/components/diac.cpp" line="57"/>
-        <location filename="../qucs/components/diode.cpp" line="30"/>
-        <location filename="../qucs/components/thyristor.cpp" line="57"/>
         <location filename="../qucs/components/triac.cpp" line="61"/>
+        <location filename="../qucs/components/thyristor.cpp" line="57"/>
+        <location filename="../qucs/components/diode.cpp" line="30"/>
+        <location filename="../qucs/components/diac.cpp" line="57"/>
         <source>emission coefficient</source>
         <translation>coefficiente di emissione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/diac.cpp" line="59"/>
-        <location filename="../qucs/components/thyristor.cpp" line="59"/>
         <location filename="../qucs/components/triac.cpp" line="63"/>
+        <location filename="../qucs/components/thyristor.cpp" line="59"/>
+        <location filename="../qucs/components/diac.cpp" line="59"/>
         <source>intrinsic junction resistance</source>
         <translation>resistenza intrinseca della giunzione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/diac.cpp" line="61"/>
-        <location filename="../qucs/components/hic2_full.cpp" line="305"/>
-        <location filename="../qucs/components/log_amp.cpp" line="66"/>
-        <location filename="../qucs/components/MESFET.cpp" line="153"/>
-        <location filename="../qucs/components/nigbt.cpp" line="71"/>
-        <location filename="../qucs/components/photodiode.cpp" line="77"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="93"/>
-        <location filename="../qucs/components/potentiometer.cpp" line="49"/>
-        <location filename="../qucs/components/thyristor.cpp" line="63"/>
         <location filename="../qucs/components/triac.cpp" line="67"/>
+        <location filename="../qucs/components/thyristor.cpp" line="63"/>
+        <location filename="../qucs/components/potentiometer.cpp" line="49"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="93"/>
+        <location filename="../qucs/components/photodiode.cpp" line="77"/>
+        <location filename="../qucs/components/nigbt.cpp" line="71"/>
+        <location filename="../qucs/components/log_amp.cpp" line="66"/>
+        <location filename="../qucs/components/hic2_full.cpp" line="305"/>
+        <location filename="../qucs/components/diac.cpp" line="61"/>
+        <location filename="../qucs/components/MESFET.cpp" line="153"/>
         <source>simulation temperature</source>
         <translation>temperatura della simulazione</translation>
     </message>
@@ -5305,22 +5398,22 @@ Formato della linea &apos;component&apos; errato!</translation>
     </message>
     <message>
         <location filename="../qucs/components/digi_sim.cpp" line="23"/>
-        <location filename="../qucs/components/digi_sim.cpp" line="51"/>
+        <location filename="../qucs/components/digi_sim.cpp" line="52"/>
         <source>digital simulation</source>
         <translation>Simulazione Digitale</translation>
     </message>
     <message>
-        <location filename="../qucs/components/digi_sim.cpp" line="30"/>
+        <location filename="../qucs/components/digi_sim.cpp" line="31"/>
         <source>type of simulation</source>
         <translation>tipo simulazione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/digi_sim.cpp" line="32"/>
+        <location filename="../qucs/components/digi_sim.cpp" line="33"/>
         <source>duration of TimeList simulation</source>
         <translation>durata della simulazione TimeList</translation>
     </message>
     <message>
-        <location filename="../qucs/components/digi_sim.cpp" line="34"/>
+        <location filename="../qucs/components/digi_sim.cpp" line="35"/>
         <source>netlist format</source>
         <translation>formato netlist</translation>
     </message>
@@ -5331,8 +5424,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>generatore digitale</translation>
     </message>
     <message>
-        <location filename="../qucs/components/digi_source.cpp" line="54"/>
         <location filename="../qucs/components/source_ac.cpp" line="63"/>
+        <location filename="../qucs/components/digi_source.cpp" line="54"/>
         <source>number of the port</source>
         <translation>numero della porta</translation>
     </message>
@@ -5352,23 +5445,23 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>diodo</translation>
     </message>
     <message>
-        <location filename="../qucs/components/diode.cpp" line="32"/>
         <location filename="../qucs/components/photodiode.cpp" line="37"/>
+        <location filename="../qucs/components/diode.cpp" line="32"/>
         <source>zero-bias junction capacitance</source>
         <translation>capacità giunzione in assenza di polarizzazione</translation>
     </message>
     <message>
+        <location filename="../qucs/components/tunneldiode.cpp" line="47"/>
+        <location filename="../qucs/components/photodiode.cpp" line="40"/>
         <location filename="../qucs/components/diode.cpp" line="34"/>
         <location filename="../qucs/components/MESFET.cpp" line="81"/>
-        <location filename="../qucs/components/photodiode.cpp" line="40"/>
-        <location filename="../qucs/components/tunneldiode.cpp" line="47"/>
         <source>grading coefficient</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/diode.cpp" line="36"/>
-        <location filename="../qucs/components/photodiode.cpp" line="34"/>
         <location filename="../qucs/components/tunneldiode.cpp" line="49"/>
+        <location filename="../qucs/components/photodiode.cpp" line="34"/>
+        <location filename="../qucs/components/diode.cpp" line="36"/>
         <source>junction potential</source>
         <translation>potenziale giunzione</translation>
     </message>
@@ -5393,8 +5486,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/diode.cpp" line="48"/>
         <location filename="../qucs/components/photodiode.cpp" line="49"/>
+        <location filename="../qucs/components/diode.cpp" line="48"/>
         <source>transit time</source>
         <translation>tempo di transito</translation>
     </message>
@@ -5404,14 +5497,14 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/diode.cpp" line="58"/>
         <location filename="../qucs/components/photodiode.cpp" line="28"/>
+        <location filename="../qucs/components/diode.cpp" line="58"/>
         <source>reverse breakdown voltage</source>
         <translation>tensione di rottura inversa</translation>
     </message>
     <message>
-        <location filename="../qucs/components/diode.cpp" line="60"/>
         <location filename="../qucs/components/photodiode.cpp" line="31"/>
+        <location filename="../qucs/components/diode.cpp" line="60"/>
         <source>current at reverse breakdown voltage</source>
         <translation>valore di corrente alla tensione di rottura inversa</translation>
     </message>
@@ -5446,13 +5539,13 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>Coefficiente di temperatura quadratico M</translation>
     </message>
     <message>
-        <location filename="../qucs/components/diode.cpp" line="82"/>
         <location filename="../qucs/components/tunneldiode.cpp" line="56"/>
+        <location filename="../qucs/components/diode.cpp" line="82"/>
         <source>default area for diode</source>
         <translation>area predefinita per il diodo</translation>
     </message>
     <message>
-        <location filename="../qucs/components/diode.cpp" line="173"/>
+        <location filename="../qucs/components/diode.cpp" line="172"/>
         <source>Diode</source>
         <translation>Diodo</translation>
     </message>
@@ -5462,14 +5555,14 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>dispositivo Verilog Traslatore Livello di Tensione (da digitale a analogico)</translation>
     </message>
     <message>
-        <location filename="../qucs/components/DLS_1ton.cpp" line="18"/>
         <location filename="../qucs/components/DLS_nto1.cpp" line="18"/>
+        <location filename="../qucs/components/DLS_1ton.cpp" line="18"/>
         <source>voltage level</source>
         <translation>livello di tensione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/DLS_1ton.cpp" line="20"/>
         <location filename="../qucs/components/DLS_nto1.cpp" line="21"/>
+        <location filename="../qucs/components/DLS_1ton.cpp" line="20"/>
         <source>time delay</source>
         <translation>ritardo</translation>
     </message>
@@ -5484,7 +5577,17 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>dispositivo Verilog Traslatore Livello di Tensione (da analogico a digitale)</translation>
     </message>
     <message>
-        <location filename="../qucs/components/DLS_nto1.cpp" line="19"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="32"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="35"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="40"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="48"/>
+        <location filename="../qucs/components/photodiode.cpp" line="29"/>
+        <location filename="../qucs/components/photodiode.cpp" line="35"/>
+        <location filename="../qucs/components/nigbt.cpp" line="63"/>
+        <location filename="../qucs/components/nigbt.cpp" line="66"/>
+        <location filename="../qucs/components/logic_1.cpp" line="28"/>
+        <location filename="../qucs/components/logic_0.cpp" line="28"/>
+        <location filename="../qucs/components/log_amp.cpp" line="37"/>
         <location filename="../qucs/components/hic2_full.cpp" line="132"/>
         <location filename="../qucs/components/hic2_full.cpp" line="142"/>
         <location filename="../qucs/components/hic2_full.cpp" line="152"/>
@@ -5500,23 +5603,13 @@ Formato della linea &apos;component&apos; errato!</translation>
         <location filename="../qucs/components/hic2_full.cpp" line="270"/>
         <location filename="../qucs/components/hic2_full.cpp" line="273"/>
         <location filename="../qucs/components/hic2_full.cpp" line="276"/>
-        <location filename="../qucs/components/log_amp.cpp" line="37"/>
-        <location filename="../qucs/components/logic_0.cpp" line="28"/>
-        <location filename="../qucs/components/logic_1.cpp" line="28"/>
         <location filename="../qucs/components/MESFET.cpp" line="23"/>
         <location filename="../qucs/components/MESFET.cpp" line="43"/>
         <location filename="../qucs/components/MESFET.cpp" line="46"/>
         <location filename="../qucs/components/MESFET.cpp" line="49"/>
         <location filename="../qucs/components/MESFET.cpp" line="61"/>
         <location filename="../qucs/components/MESFET.cpp" line="64"/>
-        <location filename="../qucs/components/nigbt.cpp" line="63"/>
-        <location filename="../qucs/components/nigbt.cpp" line="66"/>
-        <location filename="../qucs/components/photodiode.cpp" line="29"/>
-        <location filename="../qucs/components/photodiode.cpp" line="35"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="32"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="35"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="40"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="48"/>
+        <location filename="../qucs/components/DLS_nto1.cpp" line="19"/>
         <source>V</source>
         <translation>V</translation>
     </message>
@@ -5561,8 +5654,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/ecvs.cpp" line="67"/>
         <location filename="../qucs/components/volt_dc.cpp" line="48"/>
+        <location filename="../qucs/components/ecvs.cpp" line="67"/>
         <source>voltage in Volts</source>
         <translation>tensione in Volt</translation>
     </message>
@@ -5588,13 +5681,13 @@ Formato della linea &apos;component&apos; errato!</translation>
     </message>
     <message>
         <location filename="../qucs/components/eqndefined.cpp" line="47"/>
-        <location filename="../qucs/components/eqndefined.cpp" line="281"/>
+        <location filename="../qucs/components/eqndefined.cpp" line="280"/>
         <source>current equation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qucs/components/eqndefined.cpp" line="49"/>
-        <location filename="../qucs/components/eqndefined.cpp" line="283"/>
+        <location filename="../qucs/components/eqndefined.cpp" line="282"/>
         <source>charge equation</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5625,62 +5718,62 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/etr_sim.cpp" line="29"/>
         <location filename="../qucs/components/tr_sim.cpp" line="46"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="29"/>
         <source>integration method</source>
         <translation>metodo di integrazione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/etr_sim.cpp" line="32"/>
         <location filename="../qucs/components/tr_sim.cpp" line="49"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="32"/>
         <source>order of integration method</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/etr_sim.cpp" line="34"/>
         <location filename="../qucs/components/tr_sim.cpp" line="51"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="34"/>
         <source>initial step size in seconds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/etr_sim.cpp" line="36"/>
         <location filename="../qucs/components/tr_sim.cpp" line="53"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="36"/>
         <source>minimum step size in seconds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/etr_sim.cpp" line="48"/>
         <location filename="../qucs/components/tr_sim.cpp" line="65"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="48"/>
         <source>relative tolerance of local truncation error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/etr_sim.cpp" line="50"/>
         <location filename="../qucs/components/tr_sim.cpp" line="67"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="50"/>
         <source>absolute tolerance of local truncation error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/etr_sim.cpp" line="52"/>
         <location filename="../qucs/components/tr_sim.cpp" line="69"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="52"/>
         <source>overestimation of local truncation error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/etr_sim.cpp" line="57"/>
         <location filename="../qucs/components/tr_sim.cpp" line="74"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="57"/>
         <source>relax time step raster</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/etr_sim.cpp" line="59"/>
         <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="45"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="59"/>
         <source>perform an initial DC analysis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/etr_sim.cpp" line="61"/>
         <location filename="../qucs/components/tr_sim.cpp" line="80"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="61"/>
         <source>maximum step size in seconds</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5811,6 +5904,13 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/phototransistor.cpp" line="25"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="60"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="63"/>
+        <location filename="../qucs/components/photodiode.cpp" line="26"/>
+        <location filename="../qucs/components/photodiode.cpp" line="32"/>
+        <location filename="../qucs/components/log_amp.cpp" line="26"/>
+        <location filename="../qucs/components/log_amp.cpp" line="29"/>
         <location filename="../qucs/components/hic2_full.cpp" line="25"/>
         <location filename="../qucs/components/hic2_full.cpp" line="36"/>
         <location filename="../qucs/components/hic2_full.cpp" line="41"/>
@@ -5821,14 +5921,7 @@ Formato della linea &apos;component&apos; errato!</translation>
         <location filename="../qucs/components/hic2_full.cpp" line="71"/>
         <location filename="../qucs/components/hic2_full.cpp" line="110"/>
         <location filename="../qucs/components/hic2_full.cpp" line="115"/>
-        <location filename="../qucs/components/log_amp.cpp" line="26"/>
-        <location filename="../qucs/components/log_amp.cpp" line="29"/>
         <location filename="../qucs/components/MESFET.cpp" line="136"/>
-        <location filename="../qucs/components/photodiode.cpp" line="26"/>
-        <location filename="../qucs/components/photodiode.cpp" line="32"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="25"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="60"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="63"/>
         <source>A</source>
         <translation>A</translation>
     </message>
@@ -5943,11 +6036,11 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/nigbt.cpp" line="60"/>
         <location filename="../qucs/components/hic2_full.cpp" line="78"/>
         <location filename="../qucs/components/MESFET.cpp" line="29"/>
         <location filename="../qucs/components/MESFET.cpp" line="32"/>
         <location filename="../qucs/components/MESFET.cpp" line="35"/>
-        <location filename="../qucs/components/nigbt.cpp" line="60"/>
         <source>1/V</source>
         <translation>1/V</translation>
     </message>
@@ -5982,22 +6075,22 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/potentiometer.cpp" line="22"/>
+        <location filename="../qucs/components/potentiometer.cpp" line="41"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="66"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="69"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="72"/>
+        <location filename="../qucs/components/photodiode.cpp" line="23"/>
+        <location filename="../qucs/components/photodiode.cpp" line="61"/>
+        <location filename="../qucs/components/log_amp.cpp" line="40"/>
+        <location filename="../qucs/components/log_amp.cpp" line="46"/>
         <location filename="../qucs/components/hic2_full.cpp" line="90"/>
         <location filename="../qucs/components/hic2_full.cpp" line="93"/>
         <location filename="../qucs/components/hic2_full.cpp" line="104"/>
         <location filename="../qucs/components/hic2_full.cpp" line="107"/>
         <location filename="../qucs/components/hic2_full.cpp" line="123"/>
         <location filename="../qucs/components/hic2_full.cpp" line="207"/>
-        <location filename="../qucs/components/log_amp.cpp" line="40"/>
-        <location filename="../qucs/components/log_amp.cpp" line="46"/>
         <location filename="../qucs/components/MESFET.cpp" line="74"/>
-        <location filename="../qucs/components/photodiode.cpp" line="23"/>
-        <location filename="../qucs/components/photodiode.cpp" line="61"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="66"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="69"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="72"/>
-        <location filename="../qucs/components/potentiometer.cpp" line="22"/>
-        <location filename="../qucs/components/potentiometer.cpp" line="41"/>
         <source>Ohm</source>
         <translation>Ohm</translation>
     </message>
@@ -6072,6 +6165,9 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/phototransistor.cpp" line="43"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="51"/>
+        <location filename="../qucs/components/photodiode.cpp" line="38"/>
         <location filename="../qucs/components/hic2_full.cpp" line="126"/>
         <location filename="../qucs/components/hic2_full.cpp" line="129"/>
         <location filename="../qucs/components/hic2_full.cpp" line="139"/>
@@ -6083,9 +6179,6 @@ Formato della linea &apos;component&apos; errato!</translation>
         <location filename="../qucs/components/MESFET.cpp" line="84"/>
         <location filename="../qucs/components/MESFET.cpp" line="87"/>
         <location filename="../qucs/components/MESFET.cpp" line="90"/>
-        <location filename="../qucs/components/photodiode.cpp" line="38"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="43"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="51"/>
         <source>F</source>
         <translation>F</translation>
     </message>
@@ -6425,8 +6518,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>K/W</translation>
     </message>
     <message>
-        <location filename="../qucs/components/hic2_full.cpp" line="294"/>
         <location filename="../qucs/components/vdmos.cpp" line="129"/>
+        <location filename="../qucs/components/hic2_full.cpp" line="294"/>
         <source>Thermal capacitance</source>
         <translation>Capacità Termica</translation>
     </message>
@@ -6481,8 +6574,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/hybrid.cpp" line="58"/>
         <location filename="../qucs/components/phaseshifter.cpp" line="49"/>
+        <location filename="../qucs/components/hybrid.cpp" line="58"/>
         <source>phase shift in degree</source>
         <translation>sfasamaento della fase in gradi</translation>
     </message>
@@ -6507,14 +6600,14 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>corrente massima dell&apos;impulso</translation>
     </message>
     <message>
-        <location filename="../qucs/components/iexp.cpp" line="59"/>
         <location filename="../qucs/components/vexp.cpp" line="60"/>
+        <location filename="../qucs/components/iexp.cpp" line="59"/>
         <source>start time of the exponentially rising edge</source>
         <translation>tempo di inizio del fronte di salita esponenziale</translation>
     </message>
     <message>
-        <location filename="../qucs/components/iexp.cpp" line="61"/>
         <location filename="../qucs/components/vexp.cpp" line="62"/>
+        <location filename="../qucs/components/iexp.cpp" line="61"/>
         <source>start of exponential decay</source>
         <translation>tempo di inizio del decadimento esponenziale</translation>
     </message>
@@ -6539,21 +6632,22 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>generatore di corrente descritto da file</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ifile.cpp" line="56"/>
         <location filename="../qucs/components/vfile.cpp" line="59"/>
+        <location filename="../qucs/components/ifile.cpp" line="56"/>
         <source>name of the sample file</source>
         <translation>Nome file dei campioni</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ifile.cpp" line="58"/>
-        <location filename="../qucs/components/sparamfile.cpp" line="40"/>
         <location filename="../qucs/components/vfile.cpp" line="61"/>
+        <location filename="../qucs/components/spdeembed.cpp" line="32"/>
+        <location filename="../qucs/components/sparamfile.cpp" line="40"/>
+        <location filename="../qucs/components/ifile.cpp" line="58"/>
         <source>interpolation type</source>
         <translation>tipo di interpolazione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ifile.cpp" line="60"/>
         <location filename="../qucs/components/vfile.cpp" line="63"/>
+        <location filename="../qucs/components/ifile.cpp" line="60"/>
         <source>repeat waveform</source>
         <translation>ripete la forma d&apos;onda</translation>
     </message>
@@ -6598,7 +6692,7 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>corrente iniziale per la simulazione del transitorio</translation>
     </message>
     <message>
-        <location filename="../qucs/components/inductor.cpp" line="106"/>
+        <location filename="../qucs/components/inductor.cpp" line="105"/>
         <source>Inductor</source>
         <translation>Induttore</translation>
     </message>
@@ -6628,30 +6722,30 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>corrente dell&apos;impulso</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ipulse.cpp" line="63"/>
         <location filename="../qucs/components/vpulse.cpp" line="61"/>
+        <location filename="../qucs/components/ipulse.cpp" line="63"/>
         <source>start time of the pulse</source>
         <translation>tempo di inizio dell&apos;impulso</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ipulse.cpp" line="65"/>
         <location filename="../qucs/components/vpulse.cpp" line="63"/>
+        <location filename="../qucs/components/ipulse.cpp" line="65"/>
         <source>ending time of the pulse</source>
         <translation>tempo di fine dell&apos;impulso</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ipulse.cpp" line="67"/>
-        <location filename="../qucs/components/irect.cpp" line="70"/>
-        <location filename="../qucs/components/vpulse.cpp" line="65"/>
         <location filename="../qucs/components/vrect.cpp" line="62"/>
+        <location filename="../qucs/components/vpulse.cpp" line="65"/>
+        <location filename="../qucs/components/irect.cpp" line="70"/>
+        <location filename="../qucs/components/ipulse.cpp" line="67"/>
         <source>rise time of the leading edge</source>
         <translation>tempo di salita sul primo fronte (leading) dell&apos;impulso</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ipulse.cpp" line="69"/>
-        <location filename="../qucs/components/irect.cpp" line="72"/>
-        <location filename="../qucs/components/vpulse.cpp" line="67"/>
         <location filename="../qucs/components/vrect.cpp" line="64"/>
+        <location filename="../qucs/components/vpulse.cpp" line="67"/>
+        <location filename="../qucs/components/irect.cpp" line="72"/>
+        <location filename="../qucs/components/ipulse.cpp" line="69"/>
         <source>fall time of the trailing edge</source>
         <translation>tempo di discesa sul secondo fronte (trailing) del&apos;impulso</translation>
     </message>
@@ -6671,20 +6765,20 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>valore di corrente al livello alto</translation>
     </message>
     <message>
-        <location filename="../qucs/components/irect.cpp" line="66"/>
         <location filename="../qucs/components/vrect.cpp" line="58"/>
+        <location filename="../qucs/components/irect.cpp" line="66"/>
         <source>duration of high pulses</source>
         <translation>durata del livello alto</translation>
     </message>
     <message>
-        <location filename="../qucs/components/irect.cpp" line="68"/>
         <location filename="../qucs/components/vrect.cpp" line="60"/>
+        <location filename="../qucs/components/irect.cpp" line="68"/>
         <source>duration of low pulses</source>
         <translation>durata del livello basso</translation>
     </message>
     <message>
-        <location filename="../qucs/components/irect.cpp" line="74"/>
         <location filename="../qucs/components/vrect.cpp" line="66"/>
+        <location filename="../qucs/components/irect.cpp" line="74"/>
         <source>initial delay time</source>
         <translation>tempo di ritardo iniziale</translation>
     </message>
@@ -6709,8 +6803,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>transistore a giunzione a effetto di campo</translation>
     </message>
     <message>
-        <location filename="../qucs/components/jfet.cpp" line="30"/>
         <location filename="../qucs/components/nigbt.cpp" line="62"/>
+        <location filename="../qucs/components/jfet.cpp" line="30"/>
         <source>threshold voltage</source>
         <translation>tensione di soglia</translation>
     </message>
@@ -6796,12 +6890,12 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>area predefinita per JFET</translation>
     </message>
     <message>
-        <location filename="../qucs/components/jfet.cpp" line="155"/>
+        <location filename="../qucs/components/jfet.cpp" line="154"/>
         <source>n-JFET</source>
         <translation>JFET a canale N</translation>
     </message>
     <message>
-        <location filename="../qucs/components/jfet.cpp" line="165"/>
+        <location filename="../qucs/components/jfet.cpp" line="164"/>
         <source>p-JFET</source>
         <translation>JFET a canale P</translation>
     </message>
@@ -6856,11 +6950,11 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/log_amp.cpp" line="23"/>
-        <location filename="../qucs/components/log_amp.cpp" line="34"/>
-        <location filename="../qucs/components/photodiode.cpp" line="64"/>
         <location filename="../qucs/components/potentiometer.cpp" line="35"/>
         <location filename="../qucs/components/potentiometer.cpp" line="38"/>
+        <location filename="../qucs/components/photodiode.cpp" line="64"/>
+        <location filename="../qucs/components/log_amp.cpp" line="23"/>
+        <location filename="../qucs/components/log_amp.cpp" line="34"/>
         <source>%</source>
         <translation>%</translation>
     </message>
@@ -6880,8 +6974,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>numero di decadi</translation>
     </message>
     <message>
-        <location filename="../qucs/components/log_amp.cpp" line="33"/>
         <location filename="../qucs/components/potentiometer.cpp" line="34"/>
+        <location filename="../qucs/components/log_amp.cpp" line="33"/>
         <source>conformity error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6956,23 +7050,23 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/vdmos.cpp" line="135"/>
+        <location filename="../qucs/components/potentiometer.cpp" line="46"/>
+        <location filename="../qucs/components/photodiode.cpp" line="44"/>
+        <location filename="../qucs/components/nigbt.cpp" line="68"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="123"/>
         <location filename="../qucs/components/log_amp.cpp" line="63"/>
         <location filename="../qucs/components/MESFET.cpp" line="150"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="123"/>
-        <location filename="../qucs/components/nigbt.cpp" line="68"/>
-        <location filename="../qucs/components/photodiode.cpp" line="44"/>
-        <location filename="../qucs/components/potentiometer.cpp" line="46"/>
-        <location filename="../qucs/components/vdmos.cpp" line="135"/>
         <source>parameter measurement temperature</source>
         <translation>temperatura alla quale i parametri vengono misurati</translation>
     </message>
     <message>
-        <location filename="../qucs/components/log_amp.cpp" line="64"/>
-        <location filename="../qucs/components/MESFET.cpp" line="151"/>
+        <location filename="../qucs/components/potentiometer.cpp" line="47"/>
+        <location filename="../qucs/components/photodiode.cpp" line="45"/>
         <location filename="../qucs/components/nigbt.cpp" line="69"/>
         <location filename="../qucs/components/nigbt.cpp" line="72"/>
-        <location filename="../qucs/components/photodiode.cpp" line="45"/>
-        <location filename="../qucs/components/potentiometer.cpp" line="47"/>
+        <location filename="../qucs/components/log_amp.cpp" line="64"/>
+        <location filename="../qucs/components/MESFET.cpp" line="151"/>
         <source>Celsius</source>
         <translation>Celsius</translation>
     </message>
@@ -7218,14 +7312,14 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/MESFET.cpp" line="78"/>
         <location filename="../qucs/components/photodiode.cpp" line="54"/>
+        <location filename="../qucs/components/MESFET.cpp" line="78"/>
         <source>energy gap</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/MESFET.cpp" line="79"/>
         <location filename="../qucs/components/photodiode.cpp" line="55"/>
+        <location filename="../qucs/components/MESFET.cpp" line="79"/>
         <source>eV</source>
         <translation>eV</translation>
     </message>
@@ -7300,9 +7394,9 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>Coefficiente di temperatura Vt0</translation>
     </message>
     <message>
-        <location filename="../qucs/components/MESFET.cpp" line="117"/>
-        <location filename="../qucs/components/thyristor.cpp" line="61"/>
         <location filename="../qucs/components/triac.cpp" line="65"/>
+        <location filename="../qucs/components/thyristor.cpp" line="61"/>
+        <location filename="../qucs/components/MESFET.cpp" line="117"/>
         <source>gate resistance</source>
         <translation>resistenza di Gate</translation>
     </message>
@@ -7473,20 +7567,20 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>Transistore MOS a effetto di campo</translation>
     </message>
     <message>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="225"/>
         <location filename="../qucs/components/mosfet.cpp" line="50"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="232"/>
         <source>n-MOSFET</source>
         <translation>MOSFET a canale N</translation>
     </message>
     <message>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="236"/>
         <location filename="../qucs/components/mosfet.cpp" line="60"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="243"/>
         <source>p-MOSFET</source>
         <translation>MOSFET a canale P</translation>
     </message>
     <message>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="253"/>
         <location filename="../qucs/components/mosfet.cpp" line="76"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="260"/>
         <source>depletion MOSFET</source>
         <translation>MOSFET a svuotamento</translation>
     </message>
@@ -7691,8 +7785,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>angolo microstrip</translation>
     </message>
     <message>
-        <location filename="../qucs/components/mscorner.cpp" line="52"/>
         <location filename="../qucs/components/msmbend.cpp" line="53"/>
+        <location filename="../qucs/components/mscorner.cpp" line="52"/>
         <source>width of line</source>
         <translation>larghezza della linea</translation>
     </message>
@@ -7707,32 +7801,32 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>linea microstrip accoppiata</translation>
     </message>
     <message>
-        <location filename="../qucs/components/mscoupled.cpp" line="66"/>
         <location filename="../qucs/components/mslange.cpp" line="57"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="66"/>
         <source>spacing between the lines</source>
         <translation>spazio fra le linee</translation>
     </message>
     <message>
-        <location filename="../qucs/components/mscoupled.cpp" line="68"/>
         <location filename="../qucs/components/mslange.cpp" line="59"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="68"/>
         <source>microstrip model</source>
         <translation>modello microstrip</translation>
     </message>
     <message>
-        <location filename="../qucs/components/mscoupled.cpp" line="70"/>
-        <location filename="../qucs/components/mscross.cpp" line="44"/>
-        <location filename="../qucs/components/msgap.cpp" line="64"/>
-        <location filename="../qucs/components/mslange.cpp" line="61"/>
-        <location filename="../qucs/components/msline.cpp" line="58"/>
-        <location filename="../qucs/components/msopen.cpp" line="55"/>
-        <location filename="../qucs/components/msstep.cpp" line="61"/>
         <location filename="../qucs/components/mstee.cpp" line="50"/>
+        <location filename="../qucs/components/msstep.cpp" line="61"/>
+        <location filename="../qucs/components/msopen.cpp" line="55"/>
+        <location filename="../qucs/components/msline.cpp" line="58"/>
+        <location filename="../qucs/components/mslange.cpp" line="61"/>
+        <location filename="../qucs/components/msgap.cpp" line="64"/>
+        <location filename="../qucs/components/mscross.cpp" line="44"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="70"/>
         <source>microstrip dispersion model</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/mscoupled.cpp" line="75"/>
         <location filename="../qucs/components/msline.cpp" line="63"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="75"/>
         <source>Transisent model</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7747,8 +7841,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/mscross.cpp" line="37"/>
         <location filename="../qucs/components/mstee.cpp" line="45"/>
+        <location filename="../qucs/components/mscross.cpp" line="37"/>
         <source>width of line 3</source>
         <translation>larghezza della linea 3</translation>
     </message>
@@ -7758,18 +7852,18 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>larghezza della linea 4</translation>
     </message>
     <message>
-        <location filename="../qucs/components/mscross.cpp" line="41"/>
-        <location filename="../qucs/components/msgap.cpp" line="61"/>
-        <location filename="../qucs/components/msline.cpp" line="55"/>
-        <location filename="../qucs/components/msopen.cpp" line="52"/>
-        <location filename="../qucs/components/msstep.cpp" line="58"/>
         <location filename="../qucs/components/mstee.cpp" line="47"/>
+        <location filename="../qucs/components/msstep.cpp" line="58"/>
+        <location filename="../qucs/components/msopen.cpp" line="52"/>
+        <location filename="../qucs/components/msline.cpp" line="55"/>
+        <location filename="../qucs/components/msgap.cpp" line="61"/>
+        <location filename="../qucs/components/mscross.cpp" line="41"/>
         <source>quasi-static microstrip model</source>
         <translation>modello microstrip quasi statico</translation>
     </message>
     <message>
-        <location filename="../qucs/components/mscross.cpp" line="47"/>
         <location filename="../qucs/components/mstee.cpp" line="55"/>
+        <location filename="../qucs/components/mscross.cpp" line="47"/>
         <source>show port numbers in symbol or not</source>
         <translation>mostra o meno i numeri di porta nel simbolo</translation>
     </message>
@@ -7874,9 +7968,9 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/msrstub.cpp" line="52"/>
         <location filename="../qucs/components/potentiometer.cpp" line="25"/>
         <location filename="../qucs/components/potentiometer.cpp" line="32"/>
+        <location filename="../qucs/components/msrstub.cpp" line="52"/>
         <source>degrees</source>
         <translation>gradi</translation>
     </message>
@@ -7951,20 +8045,20 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>2 mutui induttori</translation>
     </message>
     <message>
-        <location filename="../qucs/components/mutual.cpp" line="62"/>
         <location filename="../qucs/components/mutual2.cpp" line="86"/>
+        <location filename="../qucs/components/mutual.cpp" line="62"/>
         <source>inductance of coil 1</source>
         <translation>induttanza dell&apos;avvolgimento 1</translation>
     </message>
     <message>
-        <location filename="../qucs/components/mutual.cpp" line="64"/>
         <location filename="../qucs/components/mutual2.cpp" line="88"/>
+        <location filename="../qucs/components/mutual.cpp" line="64"/>
         <source>inductance of coil 2</source>
         <translation>induttanza dell&apos;avvolgimento 2</translation>
     </message>
     <message>
-        <location filename="../qucs/components/mutual.cpp" line="66"/>
         <location filename="../qucs/components/mutual2.cpp" line="92"/>
+        <location filename="../qucs/components/mutual.cpp" line="66"/>
         <source>coupling factor between coil 1 and 2</source>
         <translation>fattore di accoppiamento avvolgimento 1 e 2</translation>
     </message>
@@ -8185,15 +8279,15 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>NIGBT</translation>
     </message>
     <message>
-        <location filename="../qucs/components/noise_ii.cpp" line="24"/>
-        <location filename="../qucs/components/noise_iv.cpp" line="24"/>
         <location filename="../qucs/components/noise_vv.cpp" line="24"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="24"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="24"/>
         <source>correlated current sources</source>
         <translation>generatori di corrente correlati</translation>
     </message>
     <message>
-        <location filename="../qucs/components/noise_ii.cpp" line="77"/>
         <location filename="../qucs/components/noise_iv.cpp" line="71"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="77"/>
         <source>current power spectral density of source 1</source>
         <translation>densità spettrale di potenza della corrente per il generatore 1</translation>
     </message>
@@ -8203,22 +8297,22 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>densità spettrale di potenza della corrente per il generatore 2</translation>
     </message>
     <message>
-        <location filename="../qucs/components/noise_ii.cpp" line="81"/>
-        <location filename="../qucs/components/noise_iv.cpp" line="75"/>
         <location filename="../qucs/components/noise_vv.cpp" line="69"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="75"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="81"/>
         <source>normalized correlation coefficient</source>
         <translation>coefficiente di correlazione normalizzato</translation>
     </message>
     <message>
-        <location filename="../qucs/components/noise_ii.cpp" line="101"/>
-        <location filename="../qucs/components/noise_iv.cpp" line="95"/>
         <location filename="../qucs/components/noise_vv.cpp" line="89"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="95"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="101"/>
         <source>Correlated Noise Sources</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/noise_iv.cpp" line="73"/>
         <location filename="../qucs/components/noise_vv.cpp" line="67"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="73"/>
         <source>voltage power spectral density of source 2</source>
         <translation>densità spettrale di potenza della tensione per il generatore 2</translation>
     </message>
@@ -8258,9 +8352,9 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>dispositivo Verilog generatore pattern 2bit</translation>
     </message>
     <message>
-        <location filename="../qucs/components/pad2bit.cpp" line="19"/>
-        <location filename="../qucs/components/pad3bit.cpp" line="19"/>
         <location filename="../qucs/components/pad4bit.cpp" line="19"/>
+        <location filename="../qucs/components/pad3bit.cpp" line="19"/>
+        <location filename="../qucs/components/pad2bit.cpp" line="19"/>
         <source>pad output value</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8301,20 +8395,20 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/param_sweep.cpp" line="38"/>
         <location filename="../qucs/spicecomponents/sp_sens.cpp" line="35"/>
+        <location filename="../qucs/components/param_sweep.cpp" line="38"/>
         <source>parameter to sweep</source>
         <translation>parametri per la scansione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/param_sweep.cpp" line="40"/>
         <location filename="../qucs/spicecomponents/sp_sens.cpp" line="37"/>
+        <location filename="../qucs/components/param_sweep.cpp" line="40"/>
         <source>start value for sweep</source>
         <translation>valore iniziale della scansione</translation>
     </message>
     <message>
-        <location filename="../qucs/components/param_sweep.cpp" line="42"/>
         <location filename="../qucs/spicecomponents/sp_sens.cpp" line="39"/>
+        <location filename="../qucs/components/param_sweep.cpp" line="42"/>
         <source>stop value for sweep</source>
         <translation>valore finale della scansione</translation>
     </message>
@@ -8359,8 +8453,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/photodiode.cpp" line="58"/>
         <location filename="../qucs/components/phototransistor.cpp" line="81"/>
+        <location filename="../qucs/components/photodiode.cpp" line="58"/>
         <source>A/W</source>
         <translation>A/W</translation>
     </message>
@@ -8449,9 +8543,9 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>PM</translation>
     </message>
     <message>
-        <location filename="../qucs/components/pm_modulator.cpp" line="64"/>
-        <location filename="../qucs/spicecomponents/isffm.cpp" line="64"/>
         <location filename="../qucs/spicecomponents/vsffm.cpp" line="62"/>
+        <location filename="../qucs/spicecomponents/isffm.cpp" line="64"/>
+        <location filename="../qucs/components/pm_modulator.cpp" line="64"/>
         <source>modulation index</source>
         <translation>indice di modulazione</translation>
     </message>
@@ -8521,8 +8615,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>B</translation>
     </message>
     <message>
-        <location filename="../qucs/components/potentiometer.cpp" line="104"/>
         <location filename="../qucs/spicecomponents/LTL_SPICE.cpp" line="81"/>
+        <location filename="../qucs/components/potentiometer.cpp" line="104"/>
         <source>T</source>
         <translation>T</translation>
     </message>
@@ -8573,18 +8667,18 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>resistenza in Ohm nello stato &quot;OFF&quot;</translation>
     </message>
     <message>
-        <location filename="../qucs/components/relais.cpp" line="44"/>
         <location filename="../qucs/components/switch.cpp" line="51"/>
+        <location filename="../qucs/components/relais.cpp" line="44"/>
         <source>Switch type)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/relais.cpp" line="160"/>
+        <location filename="../qucs/components/relais.cpp" line="164"/>
         <source>Relay SPST</source>
         <translation>Relé SPST</translation>
     </message>
     <message>
-        <location filename="../qucs/components/relais.cpp" line="169"/>
+        <location filename="../qucs/components/relais.cpp" line="173"/>
         <source>Relay SPDT</source>
         <translation>Relé SPDT</translation>
     </message>
@@ -8629,25 +8723,31 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/rfedd.cpp" line="34"/>
         <location filename="../qucs/components/rfedd2p.cpp" line="36"/>
+        <location filename="../qucs/components/rfedd.cpp" line="34"/>
         <source>type of parameters</source>
         <translation>tipi di parametri</translation>
     </message>
     <message>
-        <location filename="../qucs/components/rfedd.cpp" line="36"/>
+        <location filename="../qucs/components/spdeembed.cpp" line="39"/>
         <location filename="../qucs/components/sparamfile.cpp" line="47"/>
+        <location filename="../qucs/components/rfedd.cpp" line="36"/>
         <source>number of ports</source>
         <translation>numero di porte</translation>
     </message>
     <message>
-        <location filename="../qucs/components/rfedd.cpp" line="38"/>
-        <location filename="../qucs/components/rfedd2p.cpp" line="38"/>
+        <location filename="../qucs/components/spdeembed.cpp" line="34"/>
         <location filename="../qucs/components/sparamfile.cpp" line="42"/>
+        <location filename="../qucs/components/rfedd2p.cpp" line="38"/>
+        <location filename="../qucs/components/rfedd.cpp" line="38"/>
         <source>representation during DC analysis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/rfedd2p.cpp" line="43"/>
+        <location filename="../qucs/components/rfedd2p.cpp" line="45"/>
+        <location filename="../qucs/components/rfedd2p.cpp" line="47"/>
+        <location filename="../qucs/components/rfedd2p.cpp" line="49"/>
         <location filename="../qucs/components/rfedd.cpp" line="43"/>
         <location filename="../qucs/components/rfedd.cpp" line="45"/>
         <location filename="../qucs/components/rfedd.cpp" line="47"/>
@@ -8655,10 +8755,6 @@ Formato della linea &apos;component&apos; errato!</translation>
         <location filename="../qucs/components/rfedd.cpp" line="132"/>
         <location filename="../qucs/components/rfedd.cpp" line="137"/>
         <location filename="../qucs/components/rfedd.cpp" line="146"/>
-        <location filename="../qucs/components/rfedd2p.cpp" line="43"/>
-        <location filename="../qucs/components/rfedd2p.cpp" line="45"/>
-        <location filename="../qucs/components/rfedd2p.cpp" line="47"/>
-        <location filename="../qucs/components/rfedd2p.cpp" line="49"/>
         <source>parameter equation</source>
         <translation>parametro equazione</translation>
     </message>
@@ -8763,12 +8859,17 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/source_ac.cpp" line="73"/>
+        <location filename="../qucs/components/source_ac.cpp" line="76"/>
         <source>enable transient model as sine source [true,false]</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/source_ac.cpp" line="89"/>
+        <location filename="../qucs/components/source_ac.cpp" line="78"/>
+        <source>disable as a source (AC and transient), passive termination only [true,false]</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/source_ac.cpp" line="94"/>
         <source>Power Source</source>
         <translation>Generatore di Potenza</translation>
     </message>
@@ -8813,13 +8914,37 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/spdeembed.cpp" line="21"/>
+        <source>S parameter file de-embedding</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/spdeembed.cpp" line="28"/>
         <location filename="../qucs/components/sparamfile.cpp" line="36"/>
         <source>name of the s parameter file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/spdeembed.cpp" line="30"/>
         <location filename="../qucs/components/sparamfile.cpp" line="38"/>
         <source>data type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/spdeembed.cpp" line="55"/>
+        <source>de-embedding n-port S parameter file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/spdeembed.cpp" line="220"/>
+        <source>Invalid port count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/spdeembed.cpp" line="221"/>
+        <source>The file &quot;%1&quot; specifies %2 port(s).
+
+De-embedding requires an even number of ports.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -8838,6 +8963,7 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/spdeembed.cpp" line="134"/>
         <location filename="../qucs/components/sparamfile.cpp" line="165"/>
         <source>file</source>
         <translation>file</translation>
@@ -8863,8 +8989,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>spice</translation>
     </message>
     <message>
+        <location filename="../qucs/schematic_file.cpp" line="1726"/>
         <location filename="../qucs/components/spicefile.cpp" line="181"/>
-        <location filename="../qucs/schematic_file.cpp" line="1674"/>
         <source>ERROR: No file name in SPICE component &quot;%1&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8884,8 +9010,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/mouseactions.cpp" line="892"/>
         <location filename="../qucs/components/spicefile.cpp" line="300"/>
-        <location filename="../qucs/mouseactions.cpp" line="803"/>
         <source>Info</source>
         <translation>Informazioni</translation>
     </message>
@@ -8912,7 +9038,7 @@ Formato della linea &apos;component&apos; errato!</translation>
     <message>
         <location filename="../qucs/components/spicefile.cpp" line="396"/>
         <source>Converting SPICE file &quot;%1&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Conversione file SPICE &quot;%1&quot;.</translation>
     </message>
     <message>
         <location filename="../qucs/components/spiralinductor.cpp" line="30"/>
@@ -8935,8 +9061,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>Spazio tra spire</translation>
     </message>
     <message>
-        <location filename="../qucs/components/spiralinductor.cpp" line="66"/>
         <location filename="../qucs/magnetics/winding.cpp" line="70"/>
+        <location filename="../qucs/components/spiralinductor.cpp" line="66"/>
         <source>Number of turns</source>
         <translation>Numero di spire</translation>
     </message>
@@ -9083,7 +9209,7 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/systemcommand.cpp" line="59"/>
+        <location filename="../qucs/components/systemcommand.cpp" line="60"/>
         <source>Command</source>
         <translation>Comando</translation>
     </message>
@@ -9118,9 +9244,9 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/taperedline.cpp" line="65"/>
-        <location filename="../qucs/components/tline.cpp" line="57"/>
         <location filename="../qucs/components/tline_4port.cpp" line="61"/>
+        <location filename="../qucs/components/tline.cpp" line="57"/>
+        <location filename="../qucs/components/taperedline.cpp" line="65"/>
         <source>attenuation factor per length in 1/m</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9165,8 +9291,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>linea di trasmissione ideale</translation>
     </message>
     <message>
-        <location filename="../qucs/components/tline.cpp" line="53"/>
         <location filename="../qucs/components/tline_4port.cpp" line="57"/>
+        <location filename="../qucs/components/tline.cpp" line="53"/>
         <source>characteristic impedance</source>
         <translation>impedenza caratteristica</translation>
     </message>
@@ -9191,14 +9317,14 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>simulazione transitorio</translation>
     </message>
     <message>
-        <location filename="../qucs/components/tr_sim.cpp" line="38"/>
         <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="39"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="38"/>
         <source>start time in seconds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/tr_sim.cpp" line="40"/>
         <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="41"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="40"/>
         <source>stop time in seconds</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9208,8 +9334,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/tr_sim.cpp" line="78"/>
         <location filename="../qucs/spicecomponents/sp_spectrum.cpp" line="40"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="78"/>
         <source>perform initial DC (set &quot;no&quot; to activate UIC)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9354,8 +9480,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/vacomponent.cpp" line="335"/>
-        <location filename="../qucs/components/vacomponent.cpp" line="359"/>
+        <location filename="../qucs/components/vacomponent.cpp" line="332"/>
+        <location filename="../qucs/components/vacomponent.cpp" line="356"/>
         <source>Symbol file not found: %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9676,15 +9802,15 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>Verilog</translation>
     </message>
     <message>
-        <location filename="../qucs/components/verilogfile.cpp" line="177"/>
+        <location filename="../qucs/schematic_file.cpp" line="1773"/>
         <location filename="../qucs/components/vhdlfile.cpp" line="221"/>
-        <location filename="../qucs/schematic_file.cpp" line="1721"/>
+        <location filename="../qucs/components/verilogfile.cpp" line="177"/>
         <source>ERROR: No file name in %1 component &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/verilogfile.cpp" line="188"/>
         <location filename="../qucs/components/vhdlfile.cpp" line="232"/>
+        <location filename="../qucs/components/verilogfile.cpp" line="188"/>
         <source>ERROR: Cannot open %1 file &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9761,8 +9887,8 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>tensione di offset (solo SPICE)</translation>
     </message>
     <message>
-        <location filename="../qucs/components/volt_ac.cpp" line="79"/>
         <location filename="../qucs/spicecomponents/volt_ac_SPICE.cpp" line="68"/>
+        <location filename="../qucs/components/volt_ac.cpp" line="79"/>
         <source>ac Voltage Source</source>
         <translation>Sorgente di Tensione AC</translation>
     </message>
@@ -9847,13 +9973,13 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>Curve di Luogo</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagram.h" line="29"/>
+        <location filename="../qucs/diagrams/diagram.h" line="30"/>
         <source> &lt;invalid&gt;</source>
         <translation> &lt;non valido&gt;</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/marker.cpp" line="302"/>
         <location filename="../qucs/diagrams/tabdiagram.cpp" line="264"/>
+        <location filename="../qucs/diagrams/marker.cpp" line="300"/>
         <source>invalid</source>
         <translation>non valido</translation>
     </message>
@@ -9883,35 +10009,35 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation>Cartesiano</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/smithdiagram.cpp" line="113"/>
+        <location filename="../qucs/diagrams/smithdiagram.cpp" line="114"/>
         <source>Smith Chart</source>
         <translation>Carta di Smith</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/smithdiagram.cpp" line="123"/>
+        <location filename="../qucs/diagrams/smithdiagram.cpp" line="124"/>
         <source>Admittance Smith</source>
         <translation>Carta di Smith dell&apos;Ammettenza</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/tabdiagram.cpp" line="169"/>
-        <location filename="../qucs/diagrams/timingdiagram.cpp" line="165"/>
         <location filename="../qucs/diagrams/truthdiagram.cpp" line="88"/>
+        <location filename="../qucs/diagrams/timingdiagram.cpp" line="165"/>
+        <location filename="../qucs/diagrams/tabdiagram.cpp" line="169"/>
         <source>no variables</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/tabdiagram.cpp" line="313"/>
+        <location filename="../qucs/diagrams/truthdiagram.cpp" line="221"/>
         <location filename="../qucs/diagrams/timingdiagram.cpp" line="214"/>
         <location filename="../qucs/diagrams/timingdiagram.cpp" line="303"/>
-        <location filename="../qucs/diagrams/truthdiagram.cpp" line="221"/>
+        <location filename="../qucs/diagrams/tabdiagram.cpp" line="313"/>
         <source>wrong dependency</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/tabdiagram.cpp" line="320"/>
+        <location filename="../qucs/diagrams/truthdiagram.cpp" line="228"/>
         <location filename="../qucs/diagrams/timingdiagram.cpp" line="181"/>
         <location filename="../qucs/diagrams/timingdiagram.cpp" line="294"/>
-        <location filename="../qucs/diagrams/truthdiagram.cpp" line="228"/>
+        <location filename="../qucs/diagrams/tabdiagram.cpp" line="320"/>
         <source>no data</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9973,39 +10099,39 @@ Formato della linea &apos;component&apos; errato!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="330"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="362"/>
         <source>Save netlist</source>
         <translation>Salva netlist</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="331"/>
         <location filename="../qucs/imagewriter.cpp" line="249"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="363"/>
         <source>Disk write error!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="394"/>
+        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="393"/>
         <source>Not Specified</source>
         <translation>Non Specificato</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="397"/>
-        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="409"/>
+        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="396"/>
+        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="408"/>
         <source>Qucsator</source>
         <translation>Qucsator</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="400"/>
+        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="399"/>
         <source>Ngspice</source>
         <translation>Ngspice</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="403"/>
+        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="402"/>
         <source>SpiceOpus</source>
         <translation>SpiceOpus</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="406"/>
+        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="405"/>
         <source>Xyce</source>
         <translation>Xyce</translation>
     </message>
@@ -10036,8 +10162,13 @@ Sovrascriverlo?</translation>
     <message>
         <location filename="../qucs/imagewriter.cpp" line="254"/>
         <source>Unsupported format of graphics file. 
+Supported formats: PNG, JPEG, SVG, PDF, PDF_TEX, EPS!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unsupported format of graphics file. 
 Use PNG, JPEG or SVG graphics!</source>
-        <translation>Formato file immagine non supportato. 
+        <translation type="vanished">Formato file immagine non supportato. 
 Usa solo i formati PNG, JPEG o SVG!</translation>
     </message>
     <message>
@@ -10088,7 +10219,7 @@ Usa solo i formati PNG, JPEG o SVG!</translation>
         <translation>Lunghezza Air Gap (m)</translation>
     </message>
     <message>
-        <location filename="../qucs/magnetics/ja_core.cpp" line="104"/>
+        <location filename="../qucs/magnetics/ja_core.cpp" line="107"/>
         <source>Magnetic core</source>
         <translation>Nucleo Magnetico</translation>
     </message>
@@ -10115,160 +10246,175 @@ Usa solo i formati PNG, JPEG o SVG!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="128"/>
-        <location filename="../qucs/qucs.cpp" line="905"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1643"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1664"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1694"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1715"/>
+        <location filename="../qucs/qucs.cpp" line="918"/>
+        <location filename="../qucs/module.cpp" line="149"/>
         <source>verilog-a user devices</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="196"/>
-        <location filename="../qucs/module.cpp" line="198"/>
+        <location filename="../qucs/module.cpp" line="217"/>
+        <location filename="../qucs/module.cpp" line="219"/>
         <source>lumped components</source>
         <translation>Componenti a costanti concentrate</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="200"/>
+        <location filename="../qucs/module.cpp" line="221"/>
         <source>sources</source>
         <translation>Generatori</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="202"/>
+        <location filename="../qucs/module.cpp" line="223"/>
         <source>probes</source>
         <translation>Misuratori</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="204"/>
+        <location filename="../qucs/module.cpp" line="225"/>
         <source>RF components</source>
         <translation>Componenti RF</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="206"/>
+        <location filename="../qucs/module.cpp" line="227"/>
         <source>transmission lines</source>
         <translation>Linee di Trasmissione</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="208"/>
-        <location filename="../qucs/module.cpp" line="210"/>
-        <location filename="../qucs/module.cpp" line="212"/>
+        <location filename="../qucs/module.cpp" line="229"/>
+        <location filename="../qucs/module.cpp" line="231"/>
+        <location filename="../qucs/module.cpp" line="233"/>
         <source>nonlinear components</source>
         <translation>Componenti non lineari</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="214"/>
-        <location filename="../qucs/module.cpp" line="216"/>
+        <location filename="../qucs/module.cpp" line="235"/>
+        <location filename="../qucs/module.cpp" line="237"/>
         <source>microelectronics</source>
         <translation>Microelettronica</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="218"/>
-        <location filename="../qucs/module.cpp" line="220"/>
+        <location filename="../qucs/module.cpp" line="239"/>
+        <location filename="../qucs/module.cpp" line="241"/>
         <source>verilog-a devices</source>
         <translation>Dispositivi Verilog</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="222"/>
+        <location filename="../qucs/module.cpp" line="243"/>
         <source>digital components</source>
         <translation>Componenti digitali</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="224"/>
-        <location filename="../qucs/module.cpp" line="226"/>
+        <location filename="../qucs/module.cpp" line="245"/>
+        <location filename="../qucs/module.cpp" line="247"/>
         <source>file components</source>
         <translation>File di componenti (X)SPICE</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="228"/>
+        <location filename="../qucs/module.cpp" line="249"/>
         <source>simulations</source>
         <translation>Simulazioni</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="230"/>
-        <location filename="../qucs/module.cpp" line="234"/>
-        <location filename="../qucs/qucs.cpp" line="2798"/>
-        <location filename="../qucs/qucs.cpp" line="2894"/>
-        <location filename="../qucs/qucs.cpp" line="3841"/>
+        <location filename="../qucs/qucs.cpp" line="2866"/>
+        <location filename="../qucs/qucs.cpp" line="2969"/>
+        <location filename="../qucs/qucs.cpp" line="4090"/>
+        <location filename="../qucs/module.cpp" line="251"/>
+        <location filename="../qucs/module.cpp" line="255"/>
         <source>diagrams</source>
         <translation>Diagrammi</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="232"/>
-        <location filename="../qucs/module.cpp" line="570"/>
+        <location filename="../qucs/module.cpp" line="253"/>
+        <location filename="../qucs/module.cpp" line="593"/>
         <source>equations</source>
         <translation>Equazioni</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="236"/>
-        <location filename="../qucs/module.cpp" line="238"/>
         <location filename="../qucs/qucs.cpp" line="767"/>
+        <location filename="../qucs/module.cpp" line="257"/>
+        <location filename="../qucs/module.cpp" line="259"/>
         <source>paintings</source>
         <translation>Elementi artistici</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="240"/>
+        <location filename="../qucs/module.cpp" line="261"/>
         <source>external sim components</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="242"/>
+        <location filename="../qucs/module.cpp" line="263"/>
         <source>SPICE components</source>
         <translation>componenti SPICE</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="244"/>
+        <location filename="../qucs/module.cpp" line="265"/>
         <source>SPICE netlist sections</source>
         <translation>Sezione netlist SPICE</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="246"/>
+        <location filename="../qucs/module.cpp" line="267"/>
         <source>SPICE simulations</source>
         <translation>simulazioni SPICE</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="248"/>
+        <location filename="../qucs/module.cpp" line="269"/>
         <source>XSPICE devices</source>
         <translation>Dispositivi XSPICE</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="250"/>
+        <location filename="../qucs/module.cpp" line="271"/>
         <source>magnetic cores</source>
         <translation>Nuclei magnetici</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="252"/>
-        <location filename="../qucs/module.cpp" line="254"/>
-        <location filename="../qucs/module.cpp" line="256"/>
+        <location filename="../qucs/module.cpp" line="273"/>
+        <location filename="../qucs/module.cpp" line="275"/>
+        <location filename="../qucs/module.cpp" line="277"/>
         <source>Qucs legacy devices</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="666"/>
+        <location filename="../qucs/mouseactions.cpp" line="724"/>
+        <source>Set Net Properties...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/mouseactions.cpp" line="731"/>
         <source>Edit Properties</source>
         <translation>Modifica le Proprietà</translation>
     </message>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="708"/>
+        <location filename="../qucs/mouseactions.cpp" line="774"/>
+        <source>Show Legend</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/mouseactions.cpp" line="784"/>
         <source>Export as image</source>
         <translation>Esporta come immagine</translation>
     </message>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="724"/>
+        <location filename="../qucs/mouseactions.cpp" line="791"/>
+        <source>Copy as Image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/mouseactions.cpp" line="806"/>
         <source>power matching</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="726"/>
+        <location filename="../qucs/mouseactions.cpp" line="808"/>
         <source>noise matching</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="734"/>
+        <location filename="../qucs/mouseactions.cpp" line="816"/>
         <source>2-port matching</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="804"/>
+        <location filename="../qucs/mouseactions.cpp" line="893"/>
         <source>The ground potential cannot be labeled!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10288,7 +10434,7 @@ Usa solo i formati PNG, JPEG o SVG!</translation>
         <translation>Ellisse riempita</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/ellipse.cpp" line="338"/>
+        <location filename="../qucs/paintings/ellipse.cpp" line="336"/>
         <source>Edit Ellipse Properties</source>
         <translation>Modifica Proprietà Ellisse</translation>
     </message>
@@ -10318,72 +10464,79 @@ Usa solo i formati PNG, JPEG o SVG!</translation>
         <translation>Testo</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="219"/>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="553"/>
         <source>Images (*.bmp *.gif *.jpg *.jpeg *.png)</source>
-        <translation>Immagini (*.bmp *.gif *.jpg *.jpeg *.png)</translation>
+        <translation type="vanished">Immagini (*.bmp *.gif *.jpg *.jpeg *.png)</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="222"/>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="556"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="483"/>
         <source>Select Image</source>
         <translation>Seleziona imagine</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="352"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="288"/>
         <source>Image Properties</source>
         <translation>Proprietà immagine</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="357"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="293"/>
         <source>Image Path:</source>
         <translation>Percorso immagine:</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="359"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="295"/>
         <source>Browse...</source>
         <translation>Sfoglia...</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="364"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="296"/>
+        <source>Gallery...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="301"/>
         <source>Image embedded in schematic</source>
         <translation>Immagine inclusa nello schema</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="367"/>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="564"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="304"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="491"/>
         <source>External image file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="370"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="307"/>
         <source>No image loaded</source>
         <translation>Nessuna immagine caricata</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="386"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="327"/>
         <source>Width:</source>
         <translation>Larghezza:</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="394"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="335"/>
         <source>Height:</source>
         <translation>Altezza:</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="401"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="342"/>
         <source>Keep aspect ratio</source>
         <translation>Mantieni il rapporto d&apos;aspetto</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="405"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="346"/>
         <source>Reset to original dimensions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/imagepainting.cpp" line="468"/>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="409"/>
         <source>Image</source>
         <translation>Immagine</translation>
+    </message>
+    <message>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="480"/>
+        <source>Images (*.bmp *.gif *.jpg *.jpeg *.png *.svg)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qucs/paintings/portsymbol.cpp" line="269"/>
@@ -10408,7 +10561,7 @@ Usa solo i formati PNG, JPEG o SVG!</translation>
         <translation>Rettangolo riempito</translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/rectangle.cpp" line="349"/>
+        <location filename="../qucs/paintings/rectangle.cpp" line="347"/>
         <source>Edit Rectangle Properties</source>
         <translation>Modifica Proprietà Rettangolo</translation>
     </message>
@@ -10418,12 +10571,12 @@ Usa solo i formati PNG, JPEG o SVG!</translation>
         <translation>Stampa Documento</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3658"/>
+        <location filename="../qucs/qucs.cpp" line="3733"/>
         <source>Successfully exported</source>
         <translation>Esportato con Successo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1490"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1541"/>
         <source>Cannot create output file!</source>
         <translation>Impossibile creare il file d&apos;uscita!</translation>
     </message>
@@ -10438,35 +10591,35 @@ Usa solo i formati PNG, JPEG o SVG!</translation>
         <translation>Sequenza di tasti non valida</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="2186"/>
+        <location filename="../qucs/schematic.cpp" line="2405"/>
         <source>The schematic name and dataset/display file name is not matching! This may happen if schematic was copied using the file manager instead of using File-&gt;SaveAs. Correct dataset and display names automatically?
 
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="2191"/>
+        <location filename="../qucs/schematic.cpp" line="2410"/>
         <source>Schematic file: </source>
         <translation>File Schema: </translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="2192"/>
+        <location filename="../qucs/schematic.cpp" line="2411"/>
         <source>Dataset file: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="2193"/>
+        <location filename="../qucs/schematic.cpp" line="2412"/>
         <source>Display file: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="2195"/>
+        <location filename="../qucs/schematic.cpp" line="2414"/>
         <source>Open document</source>
         <translation>Apri documento</translation>
     </message>
     <message>
         <location filename="../qucs/schematic_file.cpp" line="124"/>
-        <location filename="../qucs/schematic_file.cpp" line="1155"/>
+        <location filename="../qucs/schematic_file.cpp" line="1175"/>
         <source>Format Error:
 &apos;Painting&apos; field is not closed!</source>
         <translation type="unfinished"></translation>
@@ -10516,177 +10669,182 @@ Campo sconosciuto!</translation>
         <translation>Impossibile salvare il documento!</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="875"/>
-        <location filename="../qucs/schematic_file.cpp" line="880"/>
+        <location filename="../qucs/schematic_file.cpp" line="893"/>
+        <location filename="../qucs/schematic_file.cpp" line="898"/>
         <source>Format Error:
 Wrong property field limiter!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="925"/>
+        <location filename="../qucs/schematic_file.cpp" line="943"/>
         <source>Format Error:
 Unknown property: </source>
         <translation>Errore di formato:
 Proprietà sconosciuta: </translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="930"/>
+        <location filename="../qucs/schematic_file.cpp" line="948"/>
         <source>Format Error:
 Number expected in property field!</source>
         <translation>Errore di formato:
 Atteso un numero nel campo della proprietà!</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="936"/>
+        <location filename="../qucs/schematic_file.cpp" line="954"/>
         <source>Format Error:
 &apos;Property&apos; field is not closed!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="985"/>
+        <location filename="../qucs/schematic_file.cpp" line="1003"/>
         <source>Format Error:
 &apos;Component&apos; field is not closed!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1024"/>
+        <location filename="../qucs/schematic_file.cpp" line="1044"/>
         <source>Format Error:
 Wrong &apos;wire&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1062"/>
+        <location filename="../qucs/schematic_file.cpp" line="1082"/>
         <source>Format Error:
 &apos;Wire&apos; field is not closed!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1091"/>
+        <location filename="../qucs/schematic_file.cpp" line="1111"/>
         <source>Format Error:
 Unknown diagram!</source>
         <translation>Errore di formato:
 Diagramma sconosciuto!</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1097"/>
+        <location filename="../qucs/schematic_file.cpp" line="1117"/>
         <source>Format Error:
 Wrong &apos;diagram&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1105"/>
+        <location filename="../qucs/schematic_file.cpp" line="1125"/>
         <source>Format Error:
 &apos;Diagram&apos; field is not closed!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1124"/>
+        <location filename="../qucs/schematic_file.cpp" line="1144"/>
         <source>Format Error:
 Wrong &apos;painting&apos; line delimiter!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1141"/>
+        <location filename="../qucs/schematic_file.cpp" line="1161"/>
         <source>Format Error:
 Unknown painting!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1147"/>
+        <location filename="../qucs/schematic_file.cpp" line="1167"/>
         <source>Format Error:
 Wrong &apos;painting&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1170"/>
-        <location filename="../qucs/schematic_file.cpp" line="1173"/>
+        <location filename="../qucs/schematic_file.cpp" line="1190"/>
+        <location filename="../qucs/schematic_file.cpp" line="1193"/>
         <source>Cannot load document: </source>
         <translation>Impossibile caricare il documento: </translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1196"/>
+        <location filename="../qucs/schematic_file.cpp" line="1216"/>
         <source>Wrong document type: </source>
         <translation>Tipo di documento errato: </translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1206"/>
+        <location filename="../qucs/schematic_file.cpp" line="1226"/>
         <source>Wrong document version 
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1208"/>
+        <location filename="../qucs/schematic_file.cpp" line="1228"/>
         <source>Try to open it anyway?</source>
         <translation>Provare ad aprirlo comunque?</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1252"/>
+        <location filename="../qucs/schematic_file.cpp" line="1272"/>
         <source>File Format Error:
 Unknown field!</source>
         <translation>Errore nel formato del file:
 Campo sconosciuto!</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1548"/>
+        <location filename="../qucs/schematic_file.cpp" line="1587"/>
+        <source>ERROR: Component &quot;%1&quot; (%2) is not compatible with the selected simulator &quot;%3&quot;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematic_file.cpp" line="1600"/>
         <source>ERROR: Component &quot;%1&quot; has no analog model.</source>
         <translation>ERRORE: Il componente &quot;%1&quot; non ha un modello analogico.</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1553"/>
+        <location filename="../qucs/schematic_file.cpp" line="1605"/>
         <source>ERROR: Component &quot;%1&quot; has no digital model.</source>
         <translation>ERRORE: Il componente &quot;%1&quot; non ha un modello digitale.</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1600"/>
+        <location filename="../qucs/schematic_file.cpp" line="1652"/>
         <source>ERROR: Cannot load subcircuit &quot;%1&quot;.</source>
         <translation>ERRORE: Impossibile caricare il sottocircuito &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1638"/>
+        <location filename="../qucs/schematic_file.cpp" line="1690"/>
         <source>WARNING: Skipping library component &quot;%1&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1661"/>
+        <location filename="../qucs/schematic_file.cpp" line="1713"/>
         <source>ERROR: &quot;%1&quot;: Cannot load library component &quot;%2&quot; from &quot;%3&quot;</source>
         <translation>ERRORE: &quot;%1&quot;: Impossibile caricare la libreria componente &quot;%2&quot; da &quot;%3&quot;</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1874"/>
+        <location filename="../qucs/schematic_file.cpp" line="1925"/>
         <source>WARNING: Ignore simulation component in subcircuit &quot;%1&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="2087"/>
+        <location filename="../qucs/schematic_file.cpp" line="2138"/>
         <source>WARNING: Equations in &quot;%1&quot; are &apos;time&apos; typed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="2198"/>
+        <location filename="../qucs/schematic_file.cpp" line="2249"/>
         <source>ERROR: Only one digital simulation allowed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="2211"/>
+        <location filename="../qucs/schematic_file.cpp" line="2262"/>
         <source>ERROR: Analog and digital simulations cannot be mixed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="2230"/>
+        <location filename="../qucs/schematic_file.cpp" line="2281"/>
         <source>ERROR: Digital simulation needs at least one digital source.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/BJT_SPICE.cpp" line="28"/>
         <location filename="../qucs/spicecomponents/NPN_SPICE.cpp" line="28"/>
+        <location filename="../qucs/spicecomponents/BJT_SPICE.cpp" line="28"/>
         <source>Q(NPN) BJT:
 Multiple line ngspice or Xyce Q model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/BJT_SPICE.cpp" line="116"/>
         <location filename="../qucs/spicecomponents/NPN_SPICE.cpp" line="85"/>
+        <location filename="../qucs/spicecomponents/BJT_SPICE.cpp" line="116"/>
         <source>Q(NPN) BJT</source>
         <translation>Q(NPN) BJT</translation>
     </message>
@@ -10785,32 +10943,32 @@ Leave continuation lines blank when NOT in use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="55"/>
         <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="56"/>
+        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="55"/>
         <source>voltage amplitude</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="57"/>
         <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="58"/>
+        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="57"/>
         <source>offset voltage</source>
         <translation>tensione di offset</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="59"/>
         <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="60"/>
+        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="59"/>
         <source>modulation frequency</source>
         <translation>modulazione di frequenza</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="61"/>
         <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="62"/>
+        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="61"/>
         <source>carrier frequency</source>
         <translation>frequenza portante</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="63"/>
         <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="64"/>
+        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="63"/>
         <source>signal delay</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10874,14 +11032,14 @@ Leave continuation lines blank when NOT in use. </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/isffm.cpp" line="62"/>
         <location filename="../qucs/spicecomponents/vsffm.cpp" line="60"/>
+        <location filename="../qucs/spicecomponents/isffm.cpp" line="62"/>
         <source>carrier signal frequency</source>
         <translation>frequenza del segnale portante</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/isffm.cpp" line="66"/>
         <location filename="../qucs/spicecomponents/vsffm.cpp" line="64"/>
+        <location filename="../qucs/spicecomponents/isffm.cpp" line="66"/>
         <source>modulating signal frequency</source>
         <translation>frequenza del segnale modulante</translation>
     </message>
@@ -10896,40 +11054,40 @@ Leave continuation lines blank when NOT in use. </source>
         <translation>SPICE I(TRNOISE):</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="60"/>
         <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="57"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="60"/>
         <source> Rms noise amplitude Gaussian)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="62"/>
         <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="59"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="62"/>
         <source>Time step</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="64"/>
         <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="61"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="64"/>
         <source>1/f exponent (0  &lt; alpha &lt; 2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="66"/>
-        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="68"/>
         <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="63"/>
         <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="65"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="66"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="68"/>
         <source>Amplitude (1/f)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="70"/>
         <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="67"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="70"/>
         <source>Trap capture time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="72"/>
         <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="69"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="72"/>
         <source>Trap emission time</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11454,6 +11612,106 @@ Leave continuation lines blank when NOT in use.</source>
         <translation>Sezione .OPTIONS</translation>
     </message>
     <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="98"/>
+        <source>Device Model</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="99"/>
+        <source>Diagnostic Simulation Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="100"/>
+        <source>Time Integration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="101"/>
+        <source>Nonlinear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="102"/>
+        <source>Transient Nonlinear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="103"/>
+        <source>HB Nonlinear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="104"/>
+        <source>Continuation/Bifurcation Tracking</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="105"/>
+        <source>Linear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="106"/>
+        <source>HB Linear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="107"/>
+        <source>AC Linear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="108"/>
+        <source>Output</source>
+        <translation type="unfinished">Uscita</translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="109"/>
+        <source>Restart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="110"/>
+        <source>Sampling analysis and non-intrusive Polynomial Chaos (PCE)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="111"/>
+        <source>EmbeddedSampling and non-intrusive Polynomial Chaos (PCE)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="112"/>
+        <source>Fully intrusive Polynomial Chaos (PCE)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="113"/>
+        <source>Direct and Adjoint sensitivities</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="114"/>
+        <source>Harmonic Balance (HB)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="115"/>
+        <source>Distribution</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="116"/>
+        <source>Measure</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/spicecomponents/sp_options.cpp" line="117"/>
+        <source>Parsing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../qucs/spicecomponents/sp_parameter.cpp" line="27"/>
         <source>.PARAM section</source>
         <translation>sezione .PARAM</translation>
@@ -11496,15 +11754,15 @@ Leave continuation lines blank when NOT in use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/spicecomponents/sp_sens_xyce.cpp" line="57"/>
         <location filename="../qucs/spicecomponents/sp_sens.cpp" line="24"/>
         <location filename="../qucs/spicecomponents/sp_sens.cpp" line="55"/>
-        <location filename="../qucs/spicecomponents/sp_sens_xyce.cpp" line="57"/>
         <source>DC sensitivity simulation</source>
         <translation>Sensitività DC</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/sp_sens.cpp" line="33"/>
         <location filename="../qucs/spicecomponents/sp_sens_ac.cpp" line="33"/>
+        <location filename="../qucs/spicecomponents/sp_sens.cpp" line="33"/>
         <source>Output variable</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11525,14 +11783,14 @@ Leave continuation lines blank when NOT in use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="33"/>
         <location filename="../qucs/spicecomponents/sp_sens_xyce.cpp" line="33"/>
+        <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="33"/>
         <source>Output expressions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="35"/>
         <location filename="../qucs/spicecomponents/sp_sens_xyce.cpp" line="35"/>
+        <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="35"/>
         <source>Reference parameter for .SENS analysis</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11883,9 +12141,210 @@ a substrate with lower permittivity and larger height.
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1135"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1212"/>
         <source>Cannot save GUI settings in
 </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="77"/>
+        <source>Missing subcircuit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="78"/>
+        <source>Cannot load subcircuit file &apos;%1&apos;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="80"/>
+        <source>Check that the subcircuit file exists and is a valid schematic.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="94"/>
+        <source>[in subcircuit &apos;%1&apos;] %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="125"/>
+        <source>Wrong sweep</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="128"/>
+        <source>%1 uses a &apos;list&apos; frequency sweep, which %2 does not support.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="135"/>
+        <source>Use lin or log frequency sweep in %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="158"/>
+        <source>Wrong Monte Carlo runs count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="160"/>
+        <source>%1 uses a malformed or negative runs count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="165"/>
+        <source>Set Runs property as positive integer number at component %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="192"/>
+        <location filename="../qucs/schematicvalidator.cpp" line="217"/>
+        <source>Monte Carlo simulation conflict</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="194"/>
+        <source>Two Monte Carlo simulations points to the same simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="199"/>
+        <source>Delete one of conflictiing Monte Carlo simulation blocks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="219"/>
+        <source>Monte Carlo and Parameter sweep simulations attached to the same block</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="223"/>
+        <source>Delete one of simulation blocks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="266"/>
+        <source>Wrong S-parameter simulation setup</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="267"/>
+        <source>The schematic has %1 AC power source. Ngspice requires at least 2 for S-parameter analysis.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="271"/>
+        <source>If this is a 1-port SP simulation, add another AC Power souce component with the negative port connected to GND</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="302"/>
+        <source>Missing simulation block</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="303"/>
+        <source>The schematic does not contain any active simulation block.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="306"/>
+        <source>Add a simulation block (e.g. .AC, .SP, .TR, .DC) to the schematic.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="336"/>
+        <location filename="../qucs/schematicvalidator.cpp" line="351"/>
+        <location filename="../qucs/schematicvalidator.cpp" line="362"/>
+        <source>Dangling wire</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="337"/>
+        <source>Wire is not connected to anything at either end (near (%1, %2) and (%3, %4)).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="343"/>
+        <source>Remove the wire.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="352"/>
+        <location filename="../qucs/schematicvalidator.cpp" line="363"/>
+        <source>Wire has an unconnected end near (%1, %2).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="354"/>
+        <location filename="../qucs/schematicvalidator.cpp" line="365"/>
+        <source>Terminate the open end or remove the dangling wire.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="392"/>
+        <source>%1 component at (%2, %3)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="400"/>
+        <source>Disconnected port</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="401"/>
+        <source>Port of %1 is not connected to anything.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="404"/>
+        <source>Connect this pin to the intended net, or check for a typo in the net label.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/monte_carlo.cpp" line="22"/>
+        <location filename="../qucs/components/monte_carlo.cpp" line="56"/>
+        <source>Monte Carlo simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/monte_carlo.cpp" line="33"/>
+        <source>simulation to run the Monte Carlo analysis on</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/monte_carlo.cpp" line="35"/>
+        <source>number of Monte Carlo runs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/monte_carlo.cpp" line="37"/>
+        <source>Variable name defined in .PARAM block to apply variation; or semicolon separated list of variables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/monte_carlo.cpp" line="40"/>
+        <source>Initial value or semicolon separated list of values</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/monte_carlo.cpp" line="42"/>
+        <source>Variable relative variance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/monte_carlo.cpp" line="44"/>
+        <source>Sigmas number for Gauss distribution</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/monte_carlo.cpp" line="46"/>
+        <source>Distribution function [unif,gauss]</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/diagrams/legend.cpp" line="64"/>
+        <source> [%1 curves]</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -12217,74 +12676,74 @@ Programma per la sintesi di filtri attivi
 <context>
     <name>QucsApp</name>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="72"/>
+        <location filename="../qucs/mouseactions.cpp" line="71"/>
         <source>Wiring mode: free. RMB to switch to orthogonal.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="76"/>
+        <location filename="../qucs/mouseactions.cpp" line="75"/>
         <source>Wiring mode: orthogonal. RMB to switch to free.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="79"/>
+        <location filename="../qucs/mouseactions.cpp" line="78"/>
         <source>Wiring mode: orthogonal. RMB to cycle through variants.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="114"/>
-        <location filename="../qucs/qucs.cpp" line="1907"/>
+        <location filename="../qucs/qucs.cpp" line="113"/>
+        <location filename="../qucs/qucs.cpp" line="1959"/>
         <source>Schematic</source>
         <translation>Schema</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="115"/>
+        <location filename="../qucs/qucs.cpp" line="114"/>
         <source>Symbol only</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="116"/>
+        <location filename="../qucs/qucs.cpp" line="115"/>
         <source>Data Display</source>
         <translation>Visualizza dati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="117"/>
+        <location filename="../qucs/qucs.cpp" line="116"/>
         <source>Qucs Documents</source>
         <translation>Documenti Qucs</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="118"/>
-        <location filename="../qucs/qucs.cpp" line="1879"/>
+        <location filename="../qucs/qucs.cpp" line="117"/>
+        <location filename="../qucs/qucs.cpp" line="1931"/>
         <source>VHDL Sources</source>
         <translation>Sorgenti VHDL</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="119"/>
-        <location filename="../qucs/qucs.cpp" line="1880"/>
+        <location filename="../qucs/qucs.cpp" line="118"/>
+        <location filename="../qucs/qucs.cpp" line="1932"/>
         <source>Verilog Sources</source>
         <translation>Sorgenti Verilog</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="120"/>
-        <location filename="../qucs/qucs.cpp" line="1881"/>
+        <location filename="../qucs/qucs.cpp" line="119"/>
+        <location filename="../qucs/qucs.cpp" line="1933"/>
         <source>Verilog-A Sources</source>
         <translation>Sorgenti Verilog-A</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="121"/>
-        <location filename="../qucs/qucs.cpp" line="1882"/>
+        <location filename="../qucs/qucs.cpp" line="120"/>
+        <location filename="../qucs/qucs.cpp" line="1934"/>
         <source>Octave Scripts</source>
         <translation>Script Octave</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="122"/>
+        <location filename="../qucs/qucs.cpp" line="121"/>
         <source>Spice Files</source>
         <translation>File Spice</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="123"/>
-        <location filename="../qucs/qucs.cpp" line="1886"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1470"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1521"/>
+        <location filename="../qucs/qucs.cpp" line="122"/>
+        <location filename="../qucs/qucs.cpp" line="1938"/>
         <source>Any File</source>
         <translation>Qualsiasi file</translation>
     </message>
@@ -12419,11 +12878,11 @@ NOTA: È stato trovato solo QucsatorRF. Questo simulatore non è raccomandato.  
     </message>
     <message>
         <location filename="../qucs/qucs.cpp" line="594"/>
-        <location filename="../qucs/qucs.cpp" line="1383"/>
-        <location filename="../qucs/qucs.cpp" line="1623"/>
-        <location filename="../qucs/qucs.cpp" line="1929"/>
-        <location filename="../qucs/qucs.cpp" line="2698"/>
-        <location filename="../qucs/qucs.cpp" line="3305"/>
+        <location filename="../qucs/qucs.cpp" line="1428"/>
+        <location filename="../qucs/qucs.cpp" line="1668"/>
+        <location filename="../qucs/qucs.cpp" line="1987"/>
+        <location filename="../qucs/qucs.cpp" line="2764"/>
+        <location filename="../qucs/qucs.cpp" line="3380"/>
         <source>Warning</source>
         <translation>Attenzione</translation>
     </message>
@@ -12433,46 +12892,46 @@ NOTA: È stato trovato solo QucsatorRF. Questo simulatore non è raccomandato.  
         <translation>Impossibile creare la cartella di lavoro !</translation>
     </message>
     <message>
+        <location filename="../qucs/qucs_actions.cpp" line="845"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1012"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1025"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1040"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1051"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1059"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1067"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1084"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1139"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1171"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1188"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1199"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1205"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1458"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1508"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1658"/>
         <location filename="../qucs/qucs.cpp" line="673"/>
         <location filename="../qucs/qucs.cpp" line="677"/>
         <location filename="../qucs/qucs.cpp" line="811"/>
-        <location filename="../qucs/qucs.cpp" line="1304"/>
-        <location filename="../qucs/qucs.cpp" line="1329"/>
-        <location filename="../qucs/qucs.cpp" line="1349"/>
-        <location filename="../qucs/qucs.cpp" line="1413"/>
-        <location filename="../qucs/qucs.cpp" line="1492"/>
-        <location filename="../qucs/qucs.cpp" line="1498"/>
-        <location filename="../qucs/qucs.cpp" line="1609"/>
-        <location filename="../qucs/qucs.cpp" line="2553"/>
-        <location filename="../qucs/qucs.cpp" line="2558"/>
-        <location filename="../qucs/qucs.cpp" line="2562"/>
-        <location filename="../qucs/qucs.cpp" line="2878"/>
-        <location filename="../qucs/qucs.cpp" line="2906"/>
-        <location filename="../qucs/qucs.cpp" line="3033"/>
-        <location filename="../qucs/qucs.cpp" line="3148"/>
-        <location filename="../qucs/qucs.cpp" line="3171"/>
-        <location filename="../qucs/qucs.cpp" line="3301"/>
-        <location filename="../qucs/qucs.cpp" line="3402"/>
-        <location filename="../qucs/qucs.cpp" line="3409"/>
-        <location filename="../qucs/qucs.cpp" line="3416"/>
-        <location filename="../qucs/qucs.cpp" line="3423"/>
-        <location filename="../qucs/qucs.cpp" line="3429"/>
-        <location filename="../qucs/qucs_actions.cpp" line="799"/>
-        <location filename="../qucs/qucs_actions.cpp" line="961"/>
-        <location filename="../qucs/qucs_actions.cpp" line="974"/>
-        <location filename="../qucs/qucs_actions.cpp" line="989"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1000"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1008"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1016"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1033"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1088"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1120"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1137"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1148"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1154"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1407"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1457"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1607"/>
+        <location filename="../qucs/qucs.cpp" line="1317"/>
+        <location filename="../qucs/qucs.cpp" line="1390"/>
+        <location filename="../qucs/qucs.cpp" line="1395"/>
+        <location filename="../qucs/qucs.cpp" line="1458"/>
+        <location filename="../qucs/qucs.cpp" line="1537"/>
+        <location filename="../qucs/qucs.cpp" line="1543"/>
+        <location filename="../qucs/qucs.cpp" line="1654"/>
+        <location filename="../qucs/qucs.cpp" line="2611"/>
+        <location filename="../qucs/qucs.cpp" line="2616"/>
+        <location filename="../qucs/qucs.cpp" line="2620"/>
+        <location filename="../qucs/qucs.cpp" line="2953"/>
+        <location filename="../qucs/qucs.cpp" line="2981"/>
+        <location filename="../qucs/qucs.cpp" line="3108"/>
+        <location filename="../qucs/qucs.cpp" line="3223"/>
+        <location filename="../qucs/qucs.cpp" line="3246"/>
+        <location filename="../qucs/qucs.cpp" line="3376"/>
+        <location filename="../qucs/qucs.cpp" line="3477"/>
+        <location filename="../qucs/qucs.cpp" line="3484"/>
+        <location filename="../qucs/qucs.cpp" line="3491"/>
+        <location filename="../qucs/qucs.cpp" line="3498"/>
+        <location filename="../qucs/qucs.cpp" line="3504"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
@@ -12483,8 +12942,8 @@ NOTA: È stato trovato solo QucsatorRF. Questo simulatore non è raccomandato.  
     </message>
     <message>
         <location filename="../qucs/qucs.cpp" line="677"/>
-        <location filename="../qucs/qucs.cpp" line="3148"/>
-        <location filename="../qucs/qucs.cpp" line="3171"/>
+        <location filename="../qucs/qucs.cpp" line="3223"/>
+        <location filename="../qucs/qucs.cpp" line="3246"/>
         <source>Library is corrupt.</source>
         <translation>La Libreria è danneggiata.</translation>
     </message>
@@ -12501,621 +12960,700 @@ Please configure simulator paths in Simulation-&gt;Simulator settings menu.
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="877"/>
-        <location filename="../qucs/qucs.cpp" line="985"/>
-        <location filename="../qucs/qucs.cpp" line="988"/>
-        <location filename="../qucs/qucs.cpp" line="1082"/>
-        <location filename="../qucs/qucs.cpp" line="1161"/>
+        <location filename="../qucs/qucs.cpp" line="890"/>
+        <location filename="../qucs/qucs.cpp" line="998"/>
+        <location filename="../qucs/qucs.cpp" line="1001"/>
+        <location filename="../qucs/qucs.cpp" line="1095"/>
+        <location filename="../qucs/qucs.cpp" line="1174"/>
         <source>Search results</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="934"/>
-        <location filename="../qucs/qucs.cpp" line="1372"/>
-        <location filename="../qucs/qucs.cpp" line="1471"/>
-        <location filename="../qucs/qucs.cpp" line="1547"/>
-        <location filename="../qucs/qucs.cpp" line="1617"/>
-        <location filename="../qucs/qucs.cpp" line="1628"/>
-        <location filename="../qucs/qucs.cpp" line="1654"/>
-        <location filename="../qucs/qucs.cpp" line="1940"/>
-        <location filename="../qucs/qucs_actions.cpp" line="623"/>
-        <location filename="../qucs/qucs_actions.cpp" line="635"/>
-        <location filename="../qucs/qucs_actions.cpp" line="647"/>
-        <location filename="../qucs/qucs_actions.cpp" line="659"/>
-        <location filename="../qucs/qucs_actions.cpp" line="691"/>
-        <location filename="../qucs/qucs_actions.cpp" line="703"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1483"/>
+        <location filename="../qucs/qucs_actions.cpp" line="669"/>
+        <location filename="../qucs/qucs_actions.cpp" line="681"/>
+        <location filename="../qucs/qucs_actions.cpp" line="693"/>
+        <location filename="../qucs/qucs_actions.cpp" line="705"/>
+        <location filename="../qucs/qucs_actions.cpp" line="737"/>
+        <location filename="../qucs/qucs_actions.cpp" line="749"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1534"/>
+        <location filename="../qucs/qucs.cpp" line="947"/>
+        <location filename="../qucs/qucs.cpp" line="1417"/>
+        <location filename="../qucs/qucs.cpp" line="1516"/>
+        <location filename="../qucs/qucs.cpp" line="1592"/>
+        <location filename="../qucs/qucs.cpp" line="1662"/>
+        <location filename="../qucs/qucs.cpp" line="1673"/>
+        <location filename="../qucs/qucs.cpp" line="1699"/>
+        <location filename="../qucs/qucs.cpp" line="1998"/>
         <source>Info</source>
         <translation>Informazioni</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="935"/>
+        <location filename="../qucs/qucs.cpp" line="948"/>
         <source>Default icon not found:
  %1.png</source>
         <translation>Icona predefinita non trovata:
  %1.png</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1067"/>
+        <location filename="../qucs/qucs.cpp" line="1080"/>
         <source>verilog-a user devices</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1208"/>
+        <location filename="../qucs/qucs.cpp" line="1221"/>
         <source>-port</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">-porta</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1222"/>
+        <location filename="../qucs/qucs.cpp" line="1235"/>
         <source>unknown</source>
         <translation>sconosciuto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1224"/>
+        <location filename="../qucs/qucs.cpp" line="1237"/>
         <source>Verilog source</source>
         <translation>sorgente Verilog</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1226"/>
+        <location filename="../qucs/qucs.cpp" line="1239"/>
         <source>Verilog-A source</source>
         <translation>sorgente Verilog-A</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1228"/>
+        <location filename="../qucs/qucs.cpp" line="1241"/>
         <source>VHDL source</source>
         <translation>sorgente VHDL</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1230"/>
+        <location filename="../qucs/qucs.cpp" line="1243"/>
         <source>data file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1232"/>
+        <location filename="../qucs/qucs.cpp" line="1245"/>
         <source>data display</source>
         <translation>visualizza dati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1234"/>
+        <location filename="../qucs/qucs.cpp" line="1247"/>
         <source>schematic</source>
         <translation>schema</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1236"/>
+        <location filename="../qucs/qucs.cpp" line="1249"/>
         <source>symbol</source>
         <translation>simbolo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1238"/>
+        <location filename="../qucs/qucs.cpp" line="1251"/>
         <source>VHDL configuration</source>
         <translation>Configurazione VHDL</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1240"/>
+        <location filename="../qucs/qucs.cpp" line="1253"/>
         <source>configuration</source>
         <translation>configurazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1266"/>
+        <location filename="../qucs/qucs.cpp" line="1279"/>
         <source>Copying Qucs document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1267"/>
-        <location filename="../qucs/qucs.cpp" line="2055"/>
+        <location filename="../qucs/qucs.cpp" line="1280"/>
+        <location filename="../qucs/qucs.cpp" line="2113"/>
+        <location filename="../qucs/qucs.cpp" line="4355"/>
         <source>The document contains unsaved changes!
 </source>
         <translation>Il documento contiene modifiche non salvate!
 </translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1268"/>
+        <location filename="../qucs/qucs.cpp" line="1281"/>
         <source>Do you want to save the changes before copying?</source>
         <translation>Vuoi salvare le modifiche prima di copiarle?</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1291"/>
+        <location filename="../qucs/qucs.cpp" line="1304"/>
         <source>Copy file</source>
         <translation>Copia file</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1291"/>
+        <location filename="../qucs/qucs.cpp" line="1304"/>
         <source>Enter new name:</source>
         <translation>Inserisci nuovo nome:</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1299"/>
+        <location filename="../qucs/qucs.cpp" line="1312"/>
         <source>error</source>
         <translation>Errore</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1299"/>
+        <location filename="../qucs/qucs.cpp" line="1312"/>
         <source>Cannot copy file to identical name: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1304"/>
+        <location filename="../qucs/qucs.cpp" line="1317"/>
         <source>Cannot copy schematic: %1</source>
         <translation>Impossibile copiare lo schema: %1</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1330"/>
         <source>Cannot rename an open file!</source>
-        <translation>Impossibile rinominare un file aperto!</translation>
+        <translation type="vanished">Impossibile rinominare un file aperto!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1341"/>
+        <location filename="../qucs/qucs.cpp" line="1358"/>
         <source>Rename file</source>
         <translation>Rinomina file</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1341"/>
+        <location filename="../qucs/qucs.cpp" line="1358"/>
         <source>Enter new filename:</source>
         <translation>Inserisci il nuovo nome del file:</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1349"/>
+        <location filename="../qucs/qucs.cpp" line="1391"/>
+        <source>A file named &apos;%1&apos; already exists!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="1396"/>
         <source>Cannot rename file: %1</source>
         <translation>Impossibile rinominare il file: %1</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1372"/>
+        <location filename="../qucs/qucs.cpp" line="1417"/>
         <source>No files selected for deletion!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1378"/>
+        <location filename="../qucs/qucs.cpp" line="1423"/>
         <source>This will delete %1 files permanently! Continue?</source>
         <translation>Questo cancellerà %1 file permanentemente! Continuare?</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1380"/>
+        <location filename="../qucs/qucs.cpp" line="1425"/>
         <source>This will delete the file permanently! Continue?</source>
         <translation>Questo cancellerà il file permanentemente! Continuare?</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1399"/>
+        <location filename="../qucs/qucs.cpp" line="1444"/>
         <source>file is open</source>
         <translation>il file è aperto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1411"/>
+        <location filename="../qucs/qucs.cpp" line="1456"/>
         <source>Could not delete the following files:
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1472"/>
+        <location filename="../qucs/qucs.cpp" line="1517"/>
         <source>Cannot create project directory !</source>
         <translation>Impossibile creare la cartella di progetto !</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1493"/>
+        <location filename="../qucs/qucs.cpp" line="1538"/>
         <source>Cannot access project directory: %1</source>
         <translation>Impossibile creare la cartella di progetto: %1</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1499"/>
+        <location filename="../qucs/qucs.cpp" line="1544"/>
         <source>Project directory name does not end in &apos;_prj&apos;(%1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1522"/>
+        <location filename="../qucs/qucs.cpp" line="1567"/>
         <source>Project: </source>
         <translation>Progetto:</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1531"/>
+        <location filename="../qucs/qucs.cpp" line="1576"/>
         <source>Choose Project Directory for Opening</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1548"/>
+        <location filename="../qucs/qucs.cpp" line="1593"/>
         <source>No project is selected !</source>
         <translation>Nessun progetto è selezionato !</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1610"/>
+        <location filename="../qucs/qucs.cpp" line="1655"/>
         <source>Project directory name does not end in &apos;_prj&apos; (%1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1618"/>
+        <location filename="../qucs/qucs.cpp" line="1663"/>
         <source>Cannot delete an open project !</source>
         <translation>Impossibile cancellare un progetto aperto !</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1624"/>
+        <location filename="../qucs/qucs.cpp" line="1669"/>
         <source>This will destroy all the project files permanently ! Continue ?</source>
         <translation>Questo distruggerà tutti i file del progetto permanentemente! Continuare?</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1629"/>
+        <location filename="../qucs/qucs.cpp" line="1674"/>
         <source>Cannot remove project directory!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1640"/>
+        <location filename="../qucs/qucs.cpp" line="1685"/>
         <source>Choose Project Directory for Deleting</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1655"/>
+        <location filename="../qucs/qucs.cpp" line="1700"/>
         <source>No project is selected!</source>
         <translation>Nessun progetto è selezionato!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1670"/>
-        <location filename="../qucs/qucs.cpp" line="1682"/>
+        <location filename="../qucs/qucs.cpp" line="1715"/>
+        <location filename="../qucs/qucs.cpp" line="1727"/>
         <source>Creating new schematic...</source>
         <translation>Creazione di un nuovo schema...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1677"/>
-        <location filename="../qucs/qucs.cpp" line="1690"/>
-        <location filename="../qucs/qucs.cpp" line="1702"/>
-        <location filename="../qucs/qucs.cpp" line="1802"/>
-        <location filename="../qucs/qucs.cpp" line="1839"/>
-        <location filename="../qucs/qucs.cpp" line="1844"/>
-        <location filename="../qucs/qucs.cpp" line="1977"/>
-        <location filename="../qucs/qucs.cpp" line="1982"/>
-        <location filename="../qucs/qucs.cpp" line="2017"/>
-        <location filename="../qucs/qucs.cpp" line="2074"/>
-        <location filename="../qucs/qucs.cpp" line="2173"/>
-        <location filename="../qucs/qucs.cpp" line="2397"/>
-        <location filename="../qucs/qucs.cpp" line="2427"/>
-        <location filename="../qucs/qucs_actions.cpp" line="407"/>
-        <location filename="../qucs/qucs_actions.cpp" line="421"/>
-        <location filename="../qucs/qucs_actions.cpp" line="760"/>
-        <location filename="../qucs/qucs_actions.cpp" line="1167"/>
-        <location filename="../qucs/qucs_init.cpp" line="1183"/>
+        <location filename="../qucs/qucs_init.cpp" line="1218"/>
+        <location filename="../qucs/qucs_actions.cpp" line="453"/>
+        <location filename="../qucs/qucs_actions.cpp" line="467"/>
+        <location filename="../qucs/qucs_actions.cpp" line="806"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1218"/>
+        <location filename="../qucs/qucs.cpp" line="1722"/>
+        <location filename="../qucs/qucs.cpp" line="1735"/>
+        <location filename="../qucs/qucs.cpp" line="1747"/>
+        <location filename="../qucs/qucs.cpp" line="1847"/>
+        <location filename="../qucs/qucs.cpp" line="1891"/>
+        <location filename="../qucs/qucs.cpp" line="1896"/>
+        <location filename="../qucs/qucs.cpp" line="2035"/>
+        <location filename="../qucs/qucs.cpp" line="2040"/>
+        <location filename="../qucs/qucs.cpp" line="2075"/>
+        <location filename="../qucs/qucs.cpp" line="2132"/>
+        <location filename="../qucs/qucs.cpp" line="2231"/>
+        <location filename="../qucs/qucs.cpp" line="2455"/>
+        <location filename="../qucs/qucs.cpp" line="2485"/>
         <source>Ready.</source>
         <translation>Pronto.</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1696"/>
+        <location filename="../qucs/qucs.cpp" line="1741"/>
         <source>Creating new text editor...</source>
         <translation>Creazione di un nuovo editor di testi...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1749"/>
+        <location filename="../qucs/qucs.cpp" line="1794"/>
         <source>Open file</source>
         <translation>Apri file</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1750"/>
+        <location filename="../qucs/qucs.cpp" line="1795"/>
         <source>Document opened in read-only mode! Simulation will not work. Please copy the document to the directory where you have write permission!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1789"/>
-        <location filename="../qucs/qucs_actions.cpp" line="751"/>
+        <location filename="../qucs/qucs_actions.cpp" line="797"/>
+        <location filename="../qucs/qucs.cpp" line="1834"/>
         <source>Opening file...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1791"/>
+        <location filename="../qucs/qucs.cpp" line="1836"/>
         <source>Enter a Schematic Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1795"/>
+        <location filename="../qucs/qucs.cpp" line="1840"/>
         <source>Opening aborted</source>
         <translation>Apertura annullata</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1832"/>
+        <location filename="../qucs/qucs.cpp" line="1884"/>
         <source>Saving file...</source>
         <translation>Salvataggio file in corso...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1838"/>
-        <location filename="../qucs/qucs.cpp" line="1976"/>
+        <location filename="../qucs/qucs.cpp" line="1890"/>
+        <location filename="../qucs/qucs.cpp" line="2034"/>
         <source>Saving aborted</source>
         <translation>Salvataggio annullato.</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1883"/>
+        <location filename="../qucs/qucs.cpp" line="1935"/>
         <source>Qucs Netlist</source>
         <translation>netlist Qucs</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1884"/>
+        <location filename="../qucs/qucs.cpp" line="1936"/>
         <source>SPICE Netlist</source>
         <translation>netlist SPICE</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1885"/>
+        <location filename="../qucs/qucs.cpp" line="1937"/>
         <source>Plain Text</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1903"/>
-        <location filename="../qucs/qucs.cpp" line="1904"/>
+        <location filename="../qucs/qucs.cpp" line="1955"/>
+        <location filename="../qucs/qucs.cpp" line="1956"/>
         <source>Subcircuit symbol</source>
         <translation>Simbolo sottocircuito</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1911"/>
+        <location filename="../qucs/qucs.cpp" line="1963"/>
         <source>Enter a Document Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1930"/>
+        <location filename="../qucs/qucs.cpp" line="1988"/>
         <source>The file &apos;</source>
         <translation>Il file &apos;</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1930"/>
+        <location filename="../qucs/qucs.cpp" line="1988"/>
         <source>&apos; already exists!
 </source>
         <translation>&apos; già esiste!
 </translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1931"/>
+        <location filename="../qucs/qucs.cpp" line="1989"/>
         <source>Saving will overwrite the old one! Continue?</source>
         <translation>Il salvataggio sovrascriverà il vecchio file! Continuare?</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1941"/>
+        <location filename="../qucs/qucs.cpp" line="1999"/>
         <source>Cannot overwrite an open document</source>
         <translation>Impossibile sovrascrivere un documento aperto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1970"/>
+        <location filename="../qucs/qucs.cpp" line="2028"/>
         <source>Saving file under new filename...</source>
         <translation>Salvataggio file con nuovo nome...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="1995"/>
+        <location filename="../qucs/qucs.cpp" line="2053"/>
         <source>Saving all files...</source>
         <translation>Salvataggio in corso di tutti i file...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2048"/>
+        <location filename="../qucs/qucs.cpp" line="2106"/>
         <source>Closing file...</source>
         <translation>Chiusura file...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2054"/>
+        <location filename="../qucs/qucs.cpp" line="2112"/>
         <source>Closing Qucs document</source>
         <translation>Chiusura documento Qucs</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2056"/>
+        <location filename="../qucs/qucs.cpp" line="2114"/>
         <source>Do you want to save the changes before closing?</source>
         <translation>Si desidera salvare le modifiche prima di chiudere?</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2161"/>
+        <location filename="../qucs/qucs.cpp" line="2219"/>
         <source>Open example…</source>
         <translation>Apri esempio...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2164"/>
+        <location filename="../qucs/qucs.cpp" line="2222"/>
         <source>Select example schematic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2168"/>
+        <location filename="../qucs/qucs.cpp" line="2226"/>
         <source>Open example canceled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2304"/>
+        <location filename="../qucs/qucs.cpp" line="2362"/>
         <source>The schematic search path has been refreshed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2360"/>
+        <location filename="../qucs/qucs.cpp" line="2418"/>
         <source>untitled</source>
         <translation>senza titolo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2389"/>
+        <location filename="../qucs/qucs.cpp" line="2447"/>
         <source>Printing...</source>
         <translation>Stampa in corso...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2418"/>
+        <location filename="../qucs/qucs.cpp" line="2476"/>
         <source>Exiting application...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2553"/>
+        <location filename="../qucs/qucs.cpp" line="2611"/>
         <source>No simulations found. Tuning not possible. Please add at least one simulation.</source>
         <translation>Nessuna simulazione trovata. Ottimizzazione non possibile. Si prega di aggiungere almeno una simulazione.</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2558"/>
+        <location filename="../qucs/qucs.cpp" line="2616"/>
         <source>Tuning not possible for digital simulation. Only analog simulation supported.</source>
         <translation>Ottimizzazione non possibile per la simulazione digitale. Supportata solo la simulazione analogica.</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2562"/>
+        <location filename="../qucs/qucs.cpp" line="2620"/>
         <source>Tuning has no effect without diagrams. Add at least one diagram on schematic.</source>
         <translation>L&apos;ottimizzazione non ha alcun senso senza un diagramma per la comparazione. Aggiungere almeno un diagramma sullo schema.</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2663"/>
-        <location filename="../qucs/qucs.cpp" line="3698"/>
-        <location filename="../qucs/qucs.cpp" line="3728"/>
+        <location filename="../qucs/qucs.cpp" line="3908"/>
+        <source>Issues found</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="3908"/>
+        <source>Schematic issues found</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="3910"/>
+        <source>The schematic contains %1 issue(s)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="3938"/>
+        <source>Issue</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="3950"/>
+        <source>Ok</source>
+        <translation type="unfinished">OK</translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="3951"/>
+        <source>Go back to the schematic and fix the issues</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="3955"/>
+        <source>Simulate Anyway</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="3956"/>
+        <source>Run the simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="3960"/>
+        <source>OK</source>
+        <translation type="unfinished">OK</translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="4327"/>
+        <source>Could not launch the specified terminal emulator &apos;%1&apos;.
+Check the &apos;terminal&apos; property or leave it empty for auto-detection.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="4332"/>
+        <source>Could not find a terminal emulator. Tried: xterm, konsole, gnome-terminal, qterminal.
+Install one or run without console mode.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="4354"/>
+        <source>Renaming Qucs-S document</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="4356"/>
+        <source>Do you want to save and rename?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="855"/>
+        <location filename="../qucs/qucs.cpp" line="2722"/>
+        <location filename="../qucs/qucs.cpp" line="2899"/>
+        <location filename="../qucs/qucs.cpp" line="3743"/>
+        <location filename="../qucs/qucs.cpp" line="3785"/>
+        <location filename="../qucs/qucs.cpp" line="3821"/>
+        <location filename="../qucs/qucs.cpp" line="3864"/>
         <source>Simulate schematic</source>
         <translation>Simula schema</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2664"/>
+        <location filename="../qucs/qucs.cpp" line="856"/>
+        <location filename="../qucs/qucs.cpp" line="2900"/>
+        <location filename="../qucs/qucs.cpp" line="3744"/>
+        <location filename="../qucs/qucs.cpp" line="3786"/>
+        <source>A simulation is already running. Please wait until it has finished.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="2723"/>
         <source>DC bias simulation mode is not supported for digital schematic!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2699"/>
+        <location filename="../qucs/qucs.cpp" line="2765"/>
         <source>The document was modified by another program !</source>
         <translation>Il documento è stato modificato da un altro programma !</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2700"/>
+        <location filename="../qucs/qucs.cpp" line="2766"/>
         <source>Do you want to reload or keep this version ?</source>
         <translation>Si vuole ricaricare il documento o mantenere questa versione ?</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2878"/>
+        <location filename="../qucs/qucs.cpp" line="2953"/>
         <source>Cannot create </source>
         <translation>Impossibile creare </translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="2906"/>
+        <location filename="../qucs/qucs.cpp" line="2981"/>
         <source>No page set !</source>
         <translation>Nessuna pagina impostata!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3034"/>
+        <location filename="../qucs/qucs.cpp" line="3109"/>
         <source>Cannot start &quot;%1&quot;!</source>
         <translation>Impossibile avviare &quot;%1&quot;!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3070"/>
+        <location filename="../qucs/qucs.cpp" line="3145"/>
         <source>Schematics</source>
         <translation>Schemi</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3074"/>
+        <location filename="../qucs/qucs.cpp" line="3149"/>
         <source>VHDL</source>
         <translation>VHDL</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3076"/>
+        <location filename="../qucs/qucs.cpp" line="3151"/>
         <source>Verilog</source>
         <translation>Verilog</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3302"/>
+        <location filename="../qucs/qucs.cpp" line="3377"/>
         <source>Symbol editing supported only for schematics and Verilog-A documents!</source>
         <translation>Modifica dei simboli supportata solo per schemi e documenti Verilog-A!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3306"/>
+        <location filename="../qucs/qucs.cpp" line="3381"/>
         <source>Attaching symbols to Verilog-A sources is deprecated and not recommended for new designs. Use SPICE generic device instead. See the documentation for more details.</source>
         <translation>L&apos;associazione di simboli a sorgenti Verilog-A è deprecata e non consigliata per i nuovi progetti. Utilizzare il dispositivo generico SPICE. Consultare la documentazione per maggiori informazioni.</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3402"/>
+        <location filename="../qucs/qucs.cpp" line="3477"/>
         <source>Could not load S[1,1].</source>
         <translation>Impossibile caricare S[1,1].</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3409"/>
+        <location filename="../qucs/qucs.cpp" line="3484"/>
         <source>Could not load S[1,2].</source>
         <translation>Impossibile caricare S[1,2].</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3416"/>
+        <location filename="../qucs/qucs.cpp" line="3491"/>
         <source>Could not load S[2,1].</source>
         <translation>Impossibile caricare S[2,1].</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3423"/>
+        <location filename="../qucs/qucs.cpp" line="3498"/>
         <source>Could not load S[2,2].</source>
         <translation>Impossibile caricare S[2,2].</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3429"/>
+        <location filename="../qucs/qucs.cpp" line="3504"/>
         <source>Wrong dependency!</source>
         <translation>Dipendenza errata!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3699"/>
+        <location filename="../qucs/qucs.cpp" line="3822"/>
         <source>Schematic not saved! Simulation of unsaved schematic not possible. Save schematic first!</source>
         <translation>Schema non salvato! Non è possibile simulare schemi elettrici non salvati. Salva prima lo schema!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3729"/>
+        <location filename="../qucs/qucs.cpp" line="3865"/>
         <source>Simulation of text document is not possible!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3739"/>
-        <location filename="../qucs/qucs_init.cpp" line="735"/>
-        <location filename="../qucs/qucs_init.cpp" line="736"/>
+        <location filename="../qucs/qucs_init.cpp" line="752"/>
+        <location filename="../qucs/qucs_init.cpp" line="753"/>
+        <location filename="../qucs/qucs.cpp" line="3982"/>
         <source>Save netlist</source>
         <translation>Salva netlist</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3740"/>
+        <location filename="../qucs/qucs.cpp" line="3983"/>
         <source>This action is supported only for SPICE simulators!</source>
         <translation>Questa azione è supportata solo da simulatori SPICE!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3777"/>
-        <location filename="../qucs/qucs.cpp" line="3790"/>
-        <location filename="../qucs/qucs.cpp" line="3808"/>
-        <location filename="../qucs/qucs_init.cpp" line="743"/>
-        <location filename="../qucs/qucs_init.cpp" line="744"/>
+        <location filename="../qucs/qucs_init.cpp" line="760"/>
+        <location filename="../qucs/qucs_init.cpp" line="761"/>
+        <location filename="../qucs/qucs.cpp" line="4020"/>
+        <location filename="../qucs/qucs.cpp" line="4033"/>
+        <location filename="../qucs/qucs.cpp" line="4051"/>
         <source>Save CDL netlist</source>
         <translation>Salva netlist CDL</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3778"/>
-        <location filename="../qucs/qucs.cpp" line="3809"/>
+        <location filename="../qucs/qucs.cpp" line="4021"/>
+        <location filename="../qucs/qucs.cpp" line="4052"/>
         <source>Save CDL netlist failed!</source>
         <translation>Salvataggio netlist CDL fallito!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3870"/>
+        <location filename="../qucs/qucs.cpp" line="4122"/>
         <source>Save Verilog-A module</source>
         <translation>Salva modulo Verilog-A</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3880"/>
+        <location filename="../qucs/qucs.cpp" line="4132"/>
         <source>Build Verilog-A module</source>
         <translation>Costruisci modulo Verilog-A</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="3881"/>
+        <location filename="../qucs/qucs.cpp" line="4133"/>
         <source>This schematic is not a subcircuit!
 Use subcircuit to crete Verilog-A module!</source>
         <translation>Questo schema non è un sottocircuito!
 Utilizzare un sottocircuito per creare il modulo Verilog A!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="4065"/>
+        <location filename="../qucs/qucs.cpp" line="4326"/>
+        <location filename="../qucs/qucs.cpp" line="4331"/>
         <source>System Command</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="4066"/>
-        <source>Could not find a terminal emulator. Tried: xterm, konsole, gnome-terminal.
-Install one or run without console mode.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs/qucs_actions.cpp" line="397"/>
+        <location filename="../qucs/qucs_actions.cpp" line="443"/>
         <source>Cutting selection...</source>
         <translation>Taglio selezione...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="412"/>
+        <location filename="../qucs/qucs_actions.cpp" line="458"/>
         <source>Copying selection to clipboard...</source>
         <translation>Copia della selezione negli appunti...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="624"/>
-        <location filename="../qucs/qucs_actions.cpp" line="636"/>
-        <location filename="../qucs/qucs_actions.cpp" line="648"/>
-        <location filename="../qucs/qucs_actions.cpp" line="660"/>
-        <location filename="../qucs/qucs_actions.cpp" line="692"/>
-        <location filename="../qucs/qucs_actions.cpp" line="704"/>
+        <location filename="../qucs/qucs_actions.cpp" line="670"/>
+        <location filename="../qucs/qucs_actions.cpp" line="682"/>
+        <location filename="../qucs/qucs_actions.cpp" line="694"/>
+        <location filename="../qucs/qucs_actions.cpp" line="706"/>
+        <location filename="../qucs/qucs_actions.cpp" line="738"/>
+        <location filename="../qucs/qucs_actions.cpp" line="750"/>
         <source>At least two elements must be selected !</source>
         <translation>Almeno due elementi devono essere selezionati !</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="756"/>
+        <location filename="../qucs/qucs_actions.cpp" line="802"/>
         <source>Opening aborted, file not found.</source>
         <translation>Apertura annullata, file non trovato.</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="800"/>
+        <location filename="../qucs/qucs_actions.cpp" line="846"/>
         <source>Cannot start text editor! 
 
 %1</source>
@@ -13124,17 +13662,17 @@ Install one or run without console mode.</source>
 %1</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="827"/>
+        <location filename="../qucs/qucs_actions.cpp" line="873"/>
         <source>Show netlist</source>
         <translation>Mostra netlist</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="828"/>
+        <location filename="../qucs/qucs_actions.cpp" line="874"/>
         <source>Not a schematic tab!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="962"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1013"/>
         <source>Executable %1 not found! 
 
 (%2)</source>
@@ -13143,118 +13681,118 @@ Install one or run without console mode.</source>
 (%2)</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="975"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1026"/>
         <source>Cannot start %1 program! 
 
 (%2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="990"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1041"/>
         <source>Layouting of display pages is not supported!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1000"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1051"/>
         <source>Cannot write netlist!</source>
         <translation>Impossibile scrivere la netlist!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1009"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1060"/>
         <source>Digital schematic not supported!</source>
         <translation>Schema digitale non supportato!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1017"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1068"/>
         <source>Layouting of text documents is not supported!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1034"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1085"/>
         <source>Cannot start Qucs-RFLayout: 
 %1</source>
         <translation>Impossibile avviare Qucs-RFLayout: 
 %1</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1088"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1139"/>
         <source>No project open!</source>
         <translation>Nessun progetto aperto!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1093"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1144"/>
         <source>Select files to copy</source>
         <translation>Selezionare file da copiare</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1097"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1148"/>
         <source>No files copied.</source>
         <translation>Nessun file copiato.</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1121"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1172"/>
         <source>Cannot open &quot;%1&quot; !</source>
         <translation>Impossibile aprire &quot;%1&quot; !</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1128"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1179"/>
         <source>Overwrite</source>
         <translation>Sovrascrivere</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1129"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1180"/>
         <source>File &quot;%1&quot; already exists.
 Overwrite ?</source>
         <translation>Il file &quot;%1&quot; esiste già.
 Sovrascriverlo ?</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1138"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1189"/>
         <source>Cannot create &quot;%1&quot; !</source>
         <translation>Impossibile creare &quot;%1&quot; !</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1149"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1200"/>
         <source>Cannot read &quot;%1&quot; !</source>
         <translation>Impossibile leggere &quot;%1&quot; !</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1155"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1206"/>
         <source>Cannot write &quot;%1&quot; !</source>
         <translation>Impossibile scrivere &quot;%1&quot; !</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1408"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1459"/>
         <source>Please open project with subcircuits!</source>
         <translation>Apri progetto con i sottocircuiti!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1458"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1509"/>
         <source>Please select a diagram graph!</source>
         <translation>Seleziona un diagramma!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1468"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1519"/>
         <source>Enter an Output File Name</source>
         <translation>Inserisci un Nome di File di uscita</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1470"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1521"/>
         <source>CSV file</source>
         <translation>File CSV</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1484"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1535"/>
         <source>Output file already exists!</source>
         <translation>Il file di uscita esiste già!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1484"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1535"/>
         <source>Overwrite it?</source>
         <translation>Sovrascriverlo?</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1608"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1659"/>
         <source>Symbol files not found in: %1
 
 Is the project open?
@@ -13265,42 +13803,40 @@ Il progetto è aperto?
 Hai salvato i simboli Verilog-A?</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1698"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1749"/>
         <source>admsXml</source>
         <translation>admsXml</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1700"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1751"/>
         <source>Compiler</source>
         <translation>Compilatore</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1701"/>
         <source>admsXml Dock</source>
-        <translation>Pannello admsXml</translation>
+        <translation type="vanished">Pannello admsXml</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1808"/>
+        <location filename="../qucs/qucs_actions.cpp" line="1858"/>
         <source>OpenVAF</source>
         <translation>OpenVAF</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="1809"/>
         <source>OpenVAF Dock</source>
-        <translation>Pannello OpenVAF</translation>
+        <translation type="vanished">Pannello OpenVAF</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="48"/>
+        <location filename="../qucs/qucs_init.cpp" line="50"/>
         <source>&amp;New</source>
         <translation>&amp;Nuovo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="50"/>
+        <location filename="../qucs/qucs_init.cpp" line="52"/>
         <source>Creates a new document</source>
         <translation>Crea un nuovo documento</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="52"/>
+        <location filename="../qucs/qucs_init.cpp" line="54"/>
         <source>New
 
 Creates a new schematic or data display document</source>
@@ -13309,22 +13845,22 @@ Creates a new schematic or data display document</source>
 Crea un nuovo documento schema o vista dati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="56"/>
+        <location filename="../qucs/qucs_init.cpp" line="58"/>
         <source>New &amp;Text</source>
         <translation>Nuovo file &amp;Testo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="57"/>
+        <location filename="../qucs/qucs_init.cpp" line="59"/>
         <source>Ctrl+Shift+V</source>
         <translation>Ctrl+Shift+V</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="58"/>
+        <location filename="../qucs/qucs_init.cpp" line="60"/>
         <source>Creates a new text document</source>
         <translation>Crea un nuovo documento di testo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="59"/>
+        <location filename="../qucs/qucs_init.cpp" line="61"/>
         <source>New Text
 
 Creates a new text document</source>
@@ -13333,34 +13869,34 @@ Creates a new text document</source>
 Crea un nuovo documento di testo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="63"/>
+        <location filename="../qucs/qucs_init.cpp" line="65"/>
         <source>New symbol</source>
         <translation>Nuovo simbolo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="64"/>
+        <location filename="../qucs/qucs_init.cpp" line="66"/>
         <source>Creates a new symbol</source>
         <translation>Crea un nuovo simbolo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="65"/>
+        <location filename="../qucs/qucs_init.cpp" line="67"/>
         <source>New
 
 Creates a new schematic symbol document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="69"/>
+        <location filename="../qucs/qucs_init.cpp" line="71"/>
         <source>&amp;Open...</source>
         <translation>&amp;Apri...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="71"/>
+        <location filename="../qucs/qucs_init.cpp" line="73"/>
         <source>Opens an existing document</source>
         <translation>Apre un documento esistente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="72"/>
+        <location filename="../qucs/qucs_init.cpp" line="74"/>
         <source>Open File
 
 Opens an existing document</source>
@@ -13369,17 +13905,17 @@ Opens an existing document</source>
 Apre un documento esistente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="76"/>
+        <location filename="../qucs/qucs_init.cpp" line="78"/>
         <source>&amp;Save</source>
         <translation>&amp;Salva</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="78"/>
+        <location filename="../qucs/qucs_init.cpp" line="80"/>
         <source>Saves the current document</source>
         <translation>Salva il documento corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="79"/>
+        <location filename="../qucs/qucs_init.cpp" line="81"/>
         <source>Save File
 
 Saves the current document</source>
@@ -13388,17 +13924,17 @@ Saves the current document</source>
 Salva il documento corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="82"/>
+        <location filename="../qucs/qucs_init.cpp" line="84"/>
         <source>Save as...</source>
         <translation>Salva con nome...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="85"/>
+        <location filename="../qucs/qucs_init.cpp" line="87"/>
         <source>Saves the current document under a new filename</source>
         <translation>Salva il documento corrente con un nuovo nome</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="87"/>
+        <location filename="../qucs/qucs_init.cpp" line="89"/>
         <source>Save As
 
 Saves the current document under a new filename</source>
@@ -13407,22 +13943,22 @@ Saves the current document under a new filename</source>
 Salva il documento corrente con un nuovo nome</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="91"/>
+        <location filename="../qucs/qucs_init.cpp" line="93"/>
         <source>Save &amp;All</source>
         <translation>Salva &amp;Tutti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="92"/>
+        <location filename="../qucs/qucs_init.cpp" line="94"/>
         <source>Ctrl+Shift+S</source>
         <translation>Ctrl+Shift+S</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="93"/>
+        <location filename="../qucs/qucs_init.cpp" line="95"/>
         <source>Saves all open documents</source>
         <translation>Salva tutti i documenti aperti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="94"/>
+        <location filename="../qucs/qucs_init.cpp" line="96"/>
         <source>Save All Files
 
 Saves all open documents</source>
@@ -13431,17 +13967,17 @@ Saves all open documents</source>
 Salva tutti i documenti aperti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="98"/>
+        <location filename="../qucs/qucs_init.cpp" line="100"/>
         <source>&amp;Close</source>
         <translation>&amp;Chiudi</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="100"/>
+        <location filename="../qucs/qucs_init.cpp" line="102"/>
         <source>Closes the current document</source>
         <translation>Chiude il documento corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="101"/>
+        <location filename="../qucs/qucs_init.cpp" line="103"/>
         <source>Close File
 
 Closes the current document</source>
@@ -13450,68 +13986,68 @@ Closes the current document</source>
 Chiude il documento corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="105"/>
+        <location filename="../qucs/qucs_init.cpp" line="107"/>
         <source>Close all but current</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="107"/>
+        <location filename="../qucs/qucs_init.cpp" line="109"/>
         <source>Closes all documents except the current one</source>
         <translation>Chiudi tutti i documenti eccetto quello corremte</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="108"/>
+        <location filename="../qucs/qucs_init.cpp" line="110"/>
         <source>Close all but current
 
 Closes all documents except the current one</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="113"/>
+        <location filename="../qucs/qucs_init.cpp" line="115"/>
         <source>Close all left</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="115"/>
+        <location filename="../qucs/qucs_init.cpp" line="117"/>
         <source>Closes all documents to the left of the current one</source>
         <translation>Chiudi tutti i documenti a sinistra di quello corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="116"/>
+        <location filename="../qucs/qucs_init.cpp" line="118"/>
         <source>Close all left
 
 Closes all documents to the left of the current one</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="121"/>
+        <location filename="../qucs/qucs_init.cpp" line="123"/>
         <source>Close all right</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="123"/>
+        <location filename="../qucs/qucs_init.cpp" line="125"/>
         <source>Closes all documents to the right of the current one</source>
         <translation>Chiudi tutti i documenti a destra di quello corremte</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="124"/>
+        <location filename="../qucs/qucs_init.cpp" line="126"/>
         <source>Close all right
 
 Closes all documents to the right of the current one</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="130"/>
+        <location filename="../qucs/qucs_init.cpp" line="132"/>
         <source>Close &amp;All</source>
         <translation>Chiudi &amp;Tutto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="131"/>
+        <location filename="../qucs/qucs_init.cpp" line="133"/>
         <source>Closes all documents</source>
         <translation>Chiudi tutti i documenti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="132"/>
+        <location filename="../qucs/qucs_init.cpp" line="134"/>
         <source>Close All
 
 Closes all documents</source>
@@ -13520,156 +14056,158 @@ Closes all documents</source>
 Chiudi tutti i documenti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="141"/>
+        <location filename="../qucs/qucs_init.cpp" line="143"/>
         <source>Clear Recent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="144"/>
+        <location filename="../qucs/qucs_init.cpp" line="146"/>
         <source>&amp;Examples</source>
         <translation>&amp;Esempi</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="146"/>
+        <location filename="../qucs/qucs_init.cpp" line="148"/>
         <source>Starts file chooser dialog to open one of example schematics</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="147"/>
+        <location filename="../qucs/qucs_init.cpp" line="149"/>
         <source>Examples
 
 Start file chooser dialog and open one of example schematics</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="170"/>
+        <location filename="../qucs/qucs_init.cpp" line="172"/>
         <source>&amp;Edit Circuit Symbol</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="172"/>
+        <location filename="../qucs/qucs_init.cpp" line="174"/>
         <source>Edits the symbol for this schematic</source>
         <translation>Modifica i simboli per questo schema</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="174"/>
+        <location filename="../qucs/qucs_init.cpp" line="176"/>
         <source>Edit Circuit Symbol
 
 Edits the symbol for this schematic</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Modifica simbolo del circuito
+
+Modifica il simbolo per questo schema</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="177"/>
+        <location filename="../qucs/qucs_init.cpp" line="179"/>
         <source>&amp;Document Settings...</source>
         <translation>Impostazioni &amp;Documento...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="178"/>
+        <location filename="../qucs/qucs_init.cpp" line="180"/>
         <source>Ctrl+.</source>
         <translation>Ctrl+.</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="179"/>
+        <location filename="../qucs/qucs_init.cpp" line="181"/>
         <source>Document Settings</source>
         <translation>Impostazioni Documento</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="180"/>
+        <location filename="../qucs/qucs_init.cpp" line="182"/>
         <source>Settings
 
 Sets properties of the file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="189"/>
+        <location filename="../qucs/qucs_init.cpp" line="191"/>
         <source>&amp;Print...</source>
         <translation>Stam&amp;pa...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="191"/>
+        <location filename="../qucs/qucs_init.cpp" line="193"/>
         <source>Prints the current document</source>
         <translation>Stampa il documento corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="192"/>
+        <location filename="../qucs/qucs_init.cpp" line="194"/>
         <source>Print File
 
 Prints the current document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="195"/>
+        <location filename="../qucs/qucs_init.cpp" line="197"/>
         <source>Print Fit to Page...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="196"/>
+        <location filename="../qucs/qucs_init.cpp" line="198"/>
         <source>Ctrl+Shift+P</source>
         <translation>Ctrl+Shift+P</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="197"/>
+        <location filename="../qucs/qucs_init.cpp" line="199"/>
         <source>Print Fit to Page</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="198"/>
+        <location filename="../qucs/qucs_init.cpp" line="200"/>
         <source>Print Fit to Page
 
 Print and fit content to the page size</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="202"/>
+        <location filename="../qucs/qucs_init.cpp" line="204"/>
         <source>E&amp;xit</source>
         <translation>E&amp;sci</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="204"/>
+        <location filename="../qucs/qucs_init.cpp" line="206"/>
         <source>Quits the application</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="205"/>
+        <location filename="../qucs/qucs_init.cpp" line="207"/>
         <source>Exit
 
 Quits the application</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="208"/>
+        <location filename="../qucs/qucs_init.cpp" line="210"/>
         <source>Application Settings...</source>
         <translation>Impostazioni Applicazione...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="209"/>
+        <location filename="../qucs/qucs_init.cpp" line="211"/>
         <source>Ctrl+,</source>
         <translation>Ctrl+,</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="210"/>
+        <location filename="../qucs/qucs_init.cpp" line="212"/>
         <source>Application Settings</source>
         <translation>Impostazioni Applicazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="212"/>
+        <location filename="../qucs/qucs_init.cpp" line="214"/>
         <source>Qucs Settings
 
 Sets properties of the application</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="215"/>
+        <location filename="../qucs/qucs_init.cpp" line="217"/>
         <source>Refresh Search Path...</source>
         <translation>Aggiorna Percorso di Ricerca...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="217"/>
+        <location filename="../qucs/qucs_init.cpp" line="219"/>
         <source>Refresh Search Path</source>
         <translation>Aggiorna Percorso di Ricerca</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="219"/>
+        <location filename="../qucs/qucs_init.cpp" line="221"/>
         <source>Refresh Path
 
 Rechecks the list of paths for subcircuit files.</source>
@@ -13678,22 +14216,22 @@ Rechecks the list of paths for subcircuit files.</source>
 Ricontrolla l&apos;elenco dei percorsi per i file dei sottocircuiti.</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="222"/>
+        <location filename="../qucs/qucs_init.cpp" line="224"/>
         <source>Align top</source>
         <translation>Allinea in alto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="223"/>
+        <location filename="../qucs/qucs_init.cpp" line="225"/>
         <source>Ctrl+T</source>
         <translation>Ctrl+T</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="224"/>
+        <location filename="../qucs/qucs_init.cpp" line="226"/>
         <source>Align top selected elements</source>
         <translation>Allinea in alto gli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="226"/>
+        <location filename="../qucs/qucs_init.cpp" line="228"/>
         <source>Align top
 
 Align selected elements to their upper edge</source>
@@ -13702,17 +14240,17 @@ Align selected elements to their upper edge</source>
 Allinea i bordi superiori degli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="229"/>
+        <location filename="../qucs/qucs_init.cpp" line="231"/>
         <source>Align bottom</source>
         <translation>Allinea in basso</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="230"/>
+        <location filename="../qucs/qucs_init.cpp" line="232"/>
         <source>Align bottom selected elements</source>
         <translation>Allinea in basso gli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="232"/>
+        <location filename="../qucs/qucs_init.cpp" line="234"/>
         <source>Align bottom
 
 Align selected elements to their lower edge</source>
@@ -13721,17 +14259,17 @@ Align selected elements to their lower edge</source>
 Allinea i bordi inferiori degli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="235"/>
+        <location filename="../qucs/qucs_init.cpp" line="237"/>
         <source>Align left</source>
         <translation>Allinea a sinistra</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="236"/>
+        <location filename="../qucs/qucs_init.cpp" line="238"/>
         <source>Align left selected elements</source>
         <translation>Allinea a sinistra gli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="238"/>
+        <location filename="../qucs/qucs_init.cpp" line="240"/>
         <source>Align left
 
 Align selected elements to their left edge</source>
@@ -13740,17 +14278,17 @@ Align selected elements to their left edge</source>
 Allinea il bordo sinistro degli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="241"/>
+        <location filename="../qucs/qucs_init.cpp" line="243"/>
         <source>Align right</source>
         <translation>Allinea a destra</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="242"/>
+        <location filename="../qucs/qucs_init.cpp" line="244"/>
         <source>Align right selected elements</source>
         <translation>Allinea a destra gli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="243"/>
+        <location filename="../qucs/qucs_init.cpp" line="245"/>
         <source>Align right
 
 Align selected elements to their right edge</source>
@@ -13759,17 +14297,17 @@ Align selected elements to their right edge</source>
 Allinea il bordo destro degli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="247"/>
+        <location filename="../qucs/qucs_init.cpp" line="249"/>
         <source>Distribute horizontally</source>
         <translation>Distribuisci orizzontalmente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="248"/>
+        <location filename="../qucs/qucs_init.cpp" line="250"/>
         <source>Distribute equally horizontally</source>
         <translation>Distrubuisce uniformemente in orizzontale</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="249"/>
+        <location filename="../qucs/qucs_init.cpp" line="251"/>
         <source>Distribute horizontally
 
 Distribute horizontally selected elements</source>
@@ -13778,17 +14316,17 @@ Distribute horizontally selected elements</source>
 Distribuisce in orizzontale gli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="253"/>
+        <location filename="../qucs/qucs_init.cpp" line="255"/>
         <source>Distribute vertically</source>
         <translation>Distrubuisci verticalmente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="254"/>
+        <location filename="../qucs/qucs_init.cpp" line="256"/>
         <source>Distribute equally vertically</source>
         <translation>Distrubuisce uniformemente in verticale</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="255"/>
+        <location filename="../qucs/qucs_init.cpp" line="257"/>
         <source>Distribute vertically
 
 Distribute vertically selected elements</source>
@@ -13797,17 +14335,17 @@ Distribute vertically selected elements</source>
 Distrubuisce in verticale gli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="259"/>
+        <location filename="../qucs/qucs_init.cpp" line="261"/>
         <source>Center horizontally</source>
         <translation>Centra orizzontalmente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="260"/>
+        <location filename="../qucs/qucs_init.cpp" line="262"/>
         <source>Center horizontally selected elements</source>
         <translation>Centra orizzontalmente gli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="261"/>
+        <location filename="../qucs/qucs_init.cpp" line="263"/>
         <source>Center horizontally
 
 Center horizontally selected elements</source>
@@ -13816,17 +14354,17 @@ Center horizontally selected elements</source>
 Centra orizzontalmente gli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="265"/>
+        <location filename="../qucs/qucs_init.cpp" line="267"/>
         <source>Center vertically</source>
         <translation>Centra verticalmente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="266"/>
+        <location filename="../qucs/qucs_init.cpp" line="268"/>
         <source>Center vertically selected elements</source>
         <translation>Centra verticalmente gli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="267"/>
+        <location filename="../qucs/qucs_init.cpp" line="269"/>
         <source>Center vertically
 
 Center vertically selected elements</source>
@@ -13835,22 +14373,22 @@ Center vertically selected elements</source>
 Centra verticalmente gli elementi selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="271"/>
+        <location filename="../qucs/qucs_init.cpp" line="273"/>
         <source>Set on Grid</source>
         <translation>Imposta sulla griglia</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="272"/>
+        <location filename="../qucs/qucs_init.cpp" line="274"/>
         <source>Ctrl+U</source>
         <translation>Ctrl+U</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="273"/>
+        <location filename="../qucs/qucs_init.cpp" line="275"/>
         <source>Sets selected elements on grid</source>
         <translation>Imposta gli elementi selezionati sulla griglia</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="274"/>
+        <location filename="../qucs/qucs_init.cpp" line="276"/>
         <source>Set on Grid
 
 Sets selected elements on grid</source>
@@ -13859,22 +14397,22 @@ Sets selected elements on grid</source>
 Imposta gli elementi selezionati sulla griglia</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="278"/>
+        <location filename="../qucs/qucs_init.cpp" line="280"/>
         <source>Move Component Text</source>
         <translation>Sposta Testo Componente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="279"/>
+        <location filename="../qucs/qucs_init.cpp" line="281"/>
         <source>Ctrl+K</source>
         <translation>Ctrl+K</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="280"/>
+        <location filename="../qucs/qucs_init.cpp" line="282"/>
         <source>Moves the property text of components</source>
         <translation>Sposta il testo del componente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="282"/>
+        <location filename="../qucs/qucs_init.cpp" line="284"/>
         <source>Move Component Text
 
 Moves the property text of components</source>
@@ -13883,17 +14421,17 @@ Moves the property text of components</source>
 Sposta il testo del componente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="286"/>
+        <location filename="../qucs/qucs_init.cpp" line="288"/>
         <source>Replace...</source>
         <translation>Sostituisci...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="288"/>
+        <location filename="../qucs/qucs_init.cpp" line="290"/>
         <source>Replace component properties or VHDL code</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="290"/>
+        <location filename="../qucs/qucs_init.cpp" line="292"/>
         <source>Replace
 
 Change component properties
@@ -13902,22 +14440,22 @@ text in VHDL code</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="293"/>
+        <location filename="../qucs/qucs_init.cpp" line="295"/>
         <source>Cu&amp;t</source>
         <translation>&amp;Taglia</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="294"/>
+        <location filename="../qucs/qucs_init.cpp" line="296"/>
         <source>Ctrl+X</source>
         <translation>Ctrl+X</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="296"/>
+        <location filename="../qucs/qucs_init.cpp" line="298"/>
         <source>Cuts out the selection and puts it into the clipboard</source>
         <translation>Taglia la selezione e la incolla negli appunti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="298"/>
+        <location filename="../qucs/qucs_init.cpp" line="300"/>
         <source>Cut
 
 Cuts out the selection and puts it into the clipboard</source>
@@ -13926,17 +14464,17 @@ Cuts out the selection and puts it into the clipboard</source>
 Taglia la selezione e la incolla negli appunti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="302"/>
+        <location filename="../qucs/qucs_init.cpp" line="304"/>
         <source>&amp;Copy</source>
         <translation>&amp;Copia</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="304"/>
+        <location filename="../qucs/qucs_init.cpp" line="306"/>
         <source>Copies the selection into the clipboard</source>
         <translation>Copia la selezione negli appunti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="305"/>
+        <location filename="../qucs/qucs_init.cpp" line="307"/>
         <source>Copy
 
 Copies the selection into the clipboard</source>
@@ -13945,17 +14483,17 @@ Copies the selection into the clipboard</source>
 Copia la selezione negli appunti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="309"/>
+        <location filename="../qucs/qucs_init.cpp" line="311"/>
         <source>&amp;Paste</source>
         <translation>&amp;Incolla</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="312"/>
+        <location filename="../qucs/qucs_init.cpp" line="314"/>
         <source>Pastes the clipboard contents to the cursor position</source>
         <translation>Incolla il contenuto degli appunti nella posizione del cursore</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="314"/>
+        <location filename="../qucs/qucs_init.cpp" line="316"/>
         <source>Paste
 
 Pastes the clipboard contents to the cursor position</source>
@@ -13964,17 +14502,17 @@ Pastes the clipboard contents to the cursor position</source>
 Incolla il contenuto degli appunti nella posizione del cursore</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="319"/>
+        <location filename="../qucs/qucs_init.cpp" line="321"/>
         <source>&amp;Delete</source>
         <translation>&amp;Cancella</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="326"/>
+        <location filename="../qucs/qucs_init.cpp" line="328"/>
         <source>Deletes the selected components</source>
         <translation>Cancella i componenti selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="327"/>
+        <location filename="../qucs/qucs_init.cpp" line="329"/>
         <source>Delete
 
 Deletes the selected components</source>
@@ -13983,17 +14521,17 @@ Deletes the selected components</source>
 Cancella i componenti selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="331"/>
+        <location filename="../qucs/qucs_init.cpp" line="333"/>
         <source>Find...</source>
         <translation>Trova...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="333"/>
+        <location filename="../qucs/qucs_init.cpp" line="335"/>
         <source>Find a piece of text</source>
         <translation>Trova una stringa di testo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="334"/>
+        <location filename="../qucs/qucs_init.cpp" line="336"/>
         <source>Find
 
 Searches for a piece of text</source>
@@ -14002,17 +14540,17 @@ Searches for a piece of text</source>
 Cerca una stringa di testo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="342"/>
+        <location filename="../qucs/qucs_init.cpp" line="344"/>
         <source>Export as image...</source>
         <translation>Esporta come immagine...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="346"/>
+        <location filename="../qucs/qucs_init.cpp" line="348"/>
         <source>Exports the current document to an image file</source>
         <translation>Esporta il documento corrente in un file immagine</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="348"/>
+        <location filename="../qucs/qucs_init.cpp" line="350"/>
         <source>Export as image
 
 Exports the current document to an image file</source>
@@ -14021,17 +14559,17 @@ Exports the current document to an image file</source>
 Esporta il documento corrente in un file immagine</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="363"/>
+        <location filename="../qucs/qucs_init.cpp" line="365"/>
         <source>&amp;Undo</source>
         <translation>&amp;Annulla</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="365"/>
+        <location filename="../qucs/qucs_init.cpp" line="367"/>
         <source>Undoes the last command</source>
         <translation>Annulla l&apos;ultima operazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="366"/>
+        <location filename="../qucs/qucs_init.cpp" line="368"/>
         <source>Undo
 
 Makes the last action undone</source>
@@ -14040,17 +14578,17 @@ Makes the last action undone</source>
 Annulla l&apos;ultima operazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="369"/>
+        <location filename="../qucs/qucs_init.cpp" line="371"/>
         <source>&amp;Redo</source>
         <translation>&amp;Ripeti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="371"/>
+        <location filename="../qucs/qucs_init.cpp" line="373"/>
         <source>Redoes the last command</source>
         <translation>Ripete l&apos;ultima operazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="372"/>
+        <location filename="../qucs/qucs_init.cpp" line="374"/>
         <source>Redo
 
 Repeats the last action once more</source>
@@ -14059,22 +14597,22 @@ Repeats the last action once more</source>
 Ripete l&apos;ultima operazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="375"/>
+        <location filename="../qucs/qucs_init.cpp" line="377"/>
         <source>&amp;New Project...</source>
         <translation>&amp;Nuovo Progetto...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="376"/>
+        <location filename="../qucs/qucs_init.cpp" line="378"/>
         <source>Ctrl+Shift+N</source>
         <translation>Ctrl+Shift+N</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="377"/>
+        <location filename="../qucs/qucs_init.cpp" line="379"/>
         <source>Creates a new project</source>
         <translation>Crea un nuovo progetto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="378"/>
+        <location filename="../qucs/qucs_init.cpp" line="380"/>
         <source>New Project
 
 Creates a new project</source>
@@ -14083,22 +14621,22 @@ Creates a new project</source>
 Crea un nuovo progetto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="381"/>
+        <location filename="../qucs/qucs_init.cpp" line="383"/>
         <source>&amp;Open Project...</source>
         <translation>&amp;Apri Progetto...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="382"/>
+        <location filename="../qucs/qucs_init.cpp" line="384"/>
         <source>Ctrl+Shift+O</source>
         <translation>Ctrl+Shift+O</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="383"/>
+        <location filename="../qucs/qucs_init.cpp" line="385"/>
         <source>Opens an existing project</source>
         <translation>Apre un progetto esistente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="384"/>
+        <location filename="../qucs/qucs_init.cpp" line="386"/>
         <source>Open Project
 
 Opens an existing project</source>
@@ -14107,27 +14645,27 @@ Opens an existing project</source>
 Apre un progetto esistente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="394"/>
+        <location filename="../qucs/qucs_init.cpp" line="396"/>
         <source>Clear recent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="398"/>
+        <location filename="../qucs/qucs_init.cpp" line="400"/>
         <source>&amp;Delete Project...</source>
         <translation>&amp;Cancella Progetto...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="399"/>
+        <location filename="../qucs/qucs_init.cpp" line="401"/>
         <source>Ctrl+Shift+D</source>
         <translation>Ctrl+Shift+D</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="400"/>
+        <location filename="../qucs/qucs_init.cpp" line="402"/>
         <source>Deletes an existing project</source>
         <translation>Cancella un progetto esistente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="401"/>
+        <location filename="../qucs/qucs_init.cpp" line="403"/>
         <source>Delete Project
 
 Deletes an existing project</source>
@@ -14136,22 +14674,22 @@ Deletes an existing project</source>
 Cancella un progetto esistente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="404"/>
+        <location filename="../qucs/qucs_init.cpp" line="406"/>
         <source>&amp;Close Project</source>
         <translation>&amp;Chiudi Progetto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="405"/>
+        <location filename="../qucs/qucs_init.cpp" line="407"/>
         <source>Ctrl+Shift+W</source>
         <translation>Ctrl+Shift+W</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="406"/>
+        <location filename="../qucs/qucs_init.cpp" line="408"/>
         <source>Closes the current project</source>
         <translation>Chiude il progetto corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="407"/>
+        <location filename="../qucs/qucs_init.cpp" line="409"/>
         <source>Close Project
 
 Closes the current project</source>
@@ -14160,22 +14698,22 @@ Closes the current project</source>
 Chiude il progetto corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="410"/>
+        <location filename="../qucs/qucs_init.cpp" line="412"/>
         <source>&amp;Add Files to Project...</source>
         <translation>&amp;Aggiungi File al Progetto...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="411"/>
+        <location filename="../qucs/qucs_init.cpp" line="413"/>
         <source>Ctrl+Shift+A</source>
         <translation>Ctrl+Shift+A</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="412"/>
+        <location filename="../qucs/qucs_init.cpp" line="414"/>
         <source>Copies files to project directory</source>
         <translation>Copia file nella cartella del progetto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="414"/>
+        <location filename="../qucs/qucs_init.cpp" line="416"/>
         <source>Add Files to Project
 
 Copies files to project directory</source>
@@ -14184,22 +14722,22 @@ Copies files to project directory</source>
 Copia file nella cartella del progetto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="417"/>
+        <location filename="../qucs/qucs_init.cpp" line="419"/>
         <source>Create &amp;Library...</source>
         <translation>Crea &amp;Libreria...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="418"/>
+        <location filename="../qucs/qucs_init.cpp" line="420"/>
         <source>Ctrl+Shift+L</source>
         <translation>Ctrl+Shift+L</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="419"/>
+        <location filename="../qucs/qucs_init.cpp" line="421"/>
         <source>Create Library from Subcircuits</source>
         <translation>Crea libreria dai Sottocircuiti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="421"/>
+        <location filename="../qucs/qucs_init.cpp" line="423"/>
         <source>Create Library
 
 Create Library from Subcircuits</source>
@@ -14208,22 +14746,22 @@ Create Library from Subcircuits</source>
 Crea libreria dai Sottocircuiti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="424"/>
+        <location filename="../qucs/qucs_init.cpp" line="426"/>
         <source>Export to &amp;CSV...</source>
         <translation>Esporta come &amp;CSV...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="425"/>
+        <location filename="../qucs/qucs_init.cpp" line="427"/>
         <source>Ctrl+Shift+C</source>
         <translation>Ctrl+Shift+C</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="426"/>
+        <location filename="../qucs/qucs_init.cpp" line="428"/>
         <source>Convert graph data to CSV file</source>
         <translation>Converte i dati del grafico in file CSV</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="428"/>
+        <location filename="../qucs/qucs_init.cpp" line="430"/>
         <source>Export to CSV
 
 Convert graph data to CSV file</source>
@@ -14232,49 +14770,49 @@ Convert graph data to CSV file</source>
 Converte i dati del grafico in file CSV</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="431"/>
+        <location filename="../qucs/qucs_init.cpp" line="433"/>
         <source>Build Verilog-A module...</source>
         <translation>Costruisci modulo Verilog-A...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="432"/>
+        <location filename="../qucs/qucs_init.cpp" line="434"/>
         <source>Run admsXml and C++ compiler</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="434"/>
+        <location filename="../qucs/qucs_init.cpp" line="436"/>
         <source>Build Verilog-A module
 Runs amdsXml and C++ compiler</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="437"/>
+        <location filename="../qucs/qucs_init.cpp" line="439"/>
         <source>Load Verilog-A module...</source>
         <translation>Carica modulo Verilog-A...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="438"/>
+        <location filename="../qucs/qucs_init.cpp" line="440"/>
         <source>Select Verilog-A symbols to be loaded</source>
         <translation>Seleziona simboli Verilog-A da caricare</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="440"/>
+        <location filename="../qucs/qucs_init.cpp" line="442"/>
         <source>Load Verilog-A module
 Let the user select and load symbols</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="443"/>
+        <location filename="../qucs/qucs_init.cpp" line="445"/>
         <source>View All</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="446"/>
+        <location filename="../qucs/qucs_init.cpp" line="448"/>
         <source>Show the whole page</source>
         <translation>Mostra l&apos;intera pagina</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="447"/>
+        <location filename="../qucs/qucs_init.cpp" line="449"/>
         <source>View All
 
 Shows the whole page content</source>
@@ -14283,22 +14821,22 @@ Shows the whole page content</source>
 Mostra l&apos;intera pagina</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="451"/>
+        <location filename="../qucs/qucs_init.cpp" line="453"/>
         <source>Zoom to selection</source>
         <translation>Ingrandisci la selezione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="452"/>
+        <location filename="../qucs/qucs_init.cpp" line="454"/>
         <source>Z</source>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="453"/>
+        <location filename="../qucs/qucs_init.cpp" line="455"/>
         <source>Zoom to selected components</source>
         <translation>Ingrandisci i componenti selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="454"/>
+        <location filename="../qucs/qucs_init.cpp" line="456"/>
         <source>Zoom to selection
 
 Zoom to selected components</source>
@@ -14307,17 +14845,17 @@ Zoom to selected components</source>
 Ingrandisci i componenti selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="458"/>
+        <location filename="../qucs/qucs_init.cpp" line="460"/>
         <source>View 1:1</source>
         <translation>Vista 1:1</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="460"/>
+        <location filename="../qucs/qucs_init.cpp" line="462"/>
         <source>Views without magnification</source>
         <translation>Visualizza in dimensioni reali</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="462"/>
+        <location filename="../qucs/qucs_init.cpp" line="464"/>
         <source>View 1:1
 
 Shows the page content without magnification</source>
@@ -14326,17 +14864,17 @@ Shows the page content without magnification</source>
 Visualizza il contenuto della pagina in dimensioni reali</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="466"/>
+        <location filename="../qucs/qucs_init.cpp" line="468"/>
         <source>Zoom in</source>
         <translation>Aumenta ingrandimento</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="468"/>
+        <location filename="../qucs/qucs_init.cpp" line="470"/>
         <source>Zooms into the current view</source>
         <translation>Ingrandisce la vista corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="469"/>
+        <location filename="../qucs/qucs_init.cpp" line="471"/>
         <source>Zoom in
 
 Zooms the current view</source>
@@ -14345,17 +14883,17 @@ Zooms the current view</source>
 Ingrandisce la vista corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="474"/>
+        <location filename="../qucs/qucs_init.cpp" line="476"/>
         <source>Zoom out</source>
         <translation>Riduci ingrandimento</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="476"/>
+        <location filename="../qucs/qucs_init.cpp" line="478"/>
         <source>Zooms out the current view</source>
         <translation>Rimpicciolisce la vista corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="477"/>
+        <location filename="../qucs/qucs_init.cpp" line="479"/>
         <source>Zoom out
 
 Zooms out the current view</source>
@@ -14364,17 +14902,17 @@ Zooms out the current view</source>
 Rimpicciolisce la vista corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="486"/>
+        <location filename="../qucs/qucs_init.cpp" line="488"/>
         <source>Select</source>
         <translation>Seleziona</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="487"/>
+        <location filename="../qucs/qucs_init.cpp" line="489"/>
         <source>Activate select mode</source>
         <translation>Attiva il modo selezione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="488"/>
+        <location filename="../qucs/qucs_init.cpp" line="490"/>
         <source>Select
 
 Activates select mode</source>
@@ -14383,22 +14921,22 @@ Activates select mode</source>
 Attiva il modo selezione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="492"/>
+        <location filename="../qucs/qucs_init.cpp" line="494"/>
         <source>Select All</source>
         <translation>Seleziona tutto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="493"/>
+        <location filename="../qucs/qucs_init.cpp" line="495"/>
         <source>Ctrl+A</source>
         <translation>Ctrl+A</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="494"/>
+        <location filename="../qucs/qucs_init.cpp" line="496"/>
         <source>Selects all elements</source>
         <translation>Seleziona tutti gli elementi</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="496"/>
+        <location filename="../qucs/qucs_init.cpp" line="498"/>
         <source>Select All
 
 Selects all elements of the document</source>
@@ -14407,22 +14945,22 @@ Selects all elements of the document</source>
 Seleziona tutti gli elementi del documento</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="499"/>
+        <location filename="../qucs/qucs_init.cpp" line="501"/>
         <source>Select Markers</source>
         <translation>Seleziona Marcatori</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="500"/>
+        <location filename="../qucs/qucs_init.cpp" line="502"/>
         <source>Ctrl+Shift+M</source>
         <translation>Ctrl+Shift+M</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="501"/>
+        <location filename="../qucs/qucs_init.cpp" line="503"/>
         <source>Selects all markers</source>
         <translation>Seleziona tutti i marcatori</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="503"/>
+        <location filename="../qucs/qucs_init.cpp" line="505"/>
         <source>Select Markers
 
 Selects all diagram markers of the document</source>
@@ -14431,22 +14969,22 @@ Selects all diagram markers of the document</source>
 Selezione tutti i marcatori dei diagrammi  del documento</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="507"/>
+        <location filename="../qucs/qucs_init.cpp" line="509"/>
         <source>Move and Stretch</source>
         <translation>Sposta e Distendi</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="508"/>
+        <location filename="../qucs/qucs_init.cpp" line="510"/>
         <source>M</source>
         <translation>M</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="510"/>
+        <location filename="../qucs/qucs_init.cpp" line="512"/>
         <source>Move the selected components and stretch the connected wiring</source>
         <translation>Sposta i componenti selezionati e ne distende il cablaggio</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="512"/>
+        <location filename="../qucs/qucs_init.cpp" line="514"/>
         <source>Move selection (Stretching Wires)
 
 </source>
@@ -14455,22 +14993,22 @@ Selezione tutti i marcatori dei diagrammi  del documento</translation>
 </translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="520"/>
+        <location filename="../qucs/qucs_init.cpp" line="522"/>
         <source>Move</source>
         <translation>Sposta</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="521"/>
+        <location filename="../qucs/qucs_init.cpp" line="523"/>
         <source>Shift+M</source>
         <translation>Shift+M</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="523"/>
+        <location filename="../qucs/qucs_init.cpp" line="525"/>
         <source>Move the selected components and disconnect wiring</source>
         <translation>Sposta i componenti selezionati e ne disconnette il cablaggio</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="525"/>
+        <location filename="../qucs/qucs_init.cpp" line="527"/>
         <source>Move selection (Disconnecting Wires)
 
 </source>
@@ -14479,46 +15017,56 @@ Selezione tutti i marcatori dei diagrammi  del documento</translation>
 </translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="532"/>
+        <location filename="../qucs/qucs_init.cpp" line="534"/>
         <source>Rotate</source>
         <translation>Ruota</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="533"/>
+        <location filename="../qucs/qucs_init.cpp" line="535"/>
         <source>Ctrl+R</source>
         <translation>Ctrl+R</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="534"/>
-        <source>Rotates the selected component by 90B0</source>
-        <translation>Ruota il componente selezionato di 90°</translation>
+        <location filename="../qucs/qucs_init.cpp" line="536"/>
+        <source>Rotates the selected component by 90<byte value="x0"/>B0</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="535"/>
+        <location filename="../qucs/qucs_init.cpp" line="537"/>
+        <source>Rotate
+
+Rotates the selected component by 90<byte value="x0"/>B0 counter-clockwise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rotates the selected component by 90B0</source>
+        <translation type="obsolete">Ruota il componente selezionato di 90°</translation>
+    </message>
+    <message>
         <source>Rotate
 
 Rotates the selected component by 90B0 counter-clockwise</source>
-        <translation>Ruota
+        <translation type="obsolete">Ruota
 
 Ruota il componente selezionato di 90° in verso antiorario</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="541"/>
+        <location filename="../qucs/qucs_init.cpp" line="543"/>
         <source>Mirror about X Axis</source>
         <translation>Ribalta rispetto all&apos;asse delle X</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="542"/>
+        <location filename="../qucs/qucs_init.cpp" line="544"/>
         <source>Ctrl+J</source>
         <translation>Ctrl+J</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="543"/>
+        <location filename="../qucs/qucs_init.cpp" line="545"/>
         <source>Mirrors the selected item about X Axis</source>
         <translation>Ribalta rispetto all&apos;asse delle X l&apos;elemento selezionato</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="545"/>
+        <location filename="../qucs/qucs_init.cpp" line="547"/>
         <source>Mirror about X Axis
 
 Mirrors the selected item about X Axis</source>
@@ -14527,22 +15075,22 @@ Mirrors the selected item about X Axis</source>
 Ribalta rispetto all&apos;asse delle X l&apos;elemento selezionato</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="550"/>
+        <location filename="../qucs/qucs_init.cpp" line="552"/>
         <source>Mirror about Y Axis</source>
         <translation>Ribalta rispetto all&apos;asse delle Y</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="551"/>
+        <location filename="../qucs/qucs_init.cpp" line="553"/>
         <source>Ctrl+M</source>
         <translation>Ctrl+M</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="552"/>
+        <location filename="../qucs/qucs_init.cpp" line="554"/>
         <source>Mirrors the selected item about Y Axis</source>
         <translation>Ribalta rispetto all&apos;asse delle Y l&apos;elemento selezionato</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="554"/>
+        <location filename="../qucs/qucs_init.cpp" line="556"/>
         <source>Mirror about Y Axis
 
 Mirrors the selected item about Y Axis</source>
@@ -14551,22 +15099,22 @@ Mirrors the selected item about Y Axis</source>
 Ribalta rispetto all&apos;asse delle Y l&apos;elemento selezionato</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="559"/>
+        <location filename="../qucs/qucs_init.cpp" line="561"/>
         <source>Go into Subcircuit</source>
         <translation>Vai nel Sottocircuito</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="560"/>
+        <location filename="../qucs/qucs_init.cpp" line="562"/>
         <source>Ctrl+I</source>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="561"/>
+        <location filename="../qucs/qucs_init.cpp" line="563"/>
         <source>Goes inside the selected subcircuit</source>
         <translation>Si sposta nel sottocircuito selezionato</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="563"/>
+        <location filename="../qucs/qucs_init.cpp" line="565"/>
         <source>Go into Subcircuit
 
 Goes inside the selected subcircuit</source>
@@ -14575,22 +15123,22 @@ Goes inside the selected subcircuit</source>
 Si sposta nel sottocircuito selezionato</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="566"/>
+        <location filename="../qucs/qucs_init.cpp" line="568"/>
         <source>Pop out</source>
         <translation>Esci dal Sottocircuito</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="567"/>
+        <location filename="../qucs/qucs_init.cpp" line="569"/>
         <source>Ctrl+H</source>
         <translation>Ctrl+H</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="568"/>
+        <location filename="../qucs/qucs_init.cpp" line="570"/>
         <source>Pop outside subcircuit</source>
         <translation>Esce dal sottocircuito</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="570"/>
+        <location filename="../qucs/qucs_init.cpp" line="572"/>
         <source>Pop out
 
 Goes up one hierarchy level, i.e. leaves subcircuit</source>
@@ -14599,22 +15147,22 @@ Goes up one hierarchy level, i.e. leaves subcircuit</source>
 Sale di un livello nella gerarchia circuitale, p.es. lascia il sottocircuito per spostarsi al livello superiore</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="575"/>
+        <location filename="../qucs/qucs_init.cpp" line="577"/>
         <source>Deactivate/Activate</source>
         <translation>Disattiva/Attiva</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="576"/>
+        <location filename="../qucs/qucs_init.cpp" line="578"/>
         <source>Ctrl+D</source>
         <translation>Ctrl+D</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="577"/>
+        <location filename="../qucs/qucs_init.cpp" line="579"/>
         <source>Deactivate/Activate selected components</source>
         <translation>DIsattiva/Attiva i componenti selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="579"/>
+        <location filename="../qucs/qucs_init.cpp" line="581"/>
         <source>Deactivate/Activate
 
 Deactivate/Activate the selected components</source>
@@ -14623,22 +15171,22 @@ Deactivate/Activate the selected components</source>
 DIsattiva/Attiva i componenti selezionati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="584"/>
+        <location filename="../qucs/qucs_init.cpp" line="586"/>
         <source>Insert Equation</source>
         <translation>Inserisci Equazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="585"/>
+        <location filename="../qucs/qucs_init.cpp" line="587"/>
         <source>Ctrl+&lt;</source>
         <translation>Ctrl+&lt;</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="586"/>
+        <location filename="../qucs/qucs_init.cpp" line="588"/>
         <source>Inserts an equation</source>
         <translation>Inserisci una equazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="588"/>
+        <location filename="../qucs/qucs_init.cpp" line="590"/>
         <source>Insert Equation
 
 Inserts a user defined equation</source>
@@ -14647,22 +15195,22 @@ Inserts a user defined equation</source>
 Inserisce un&apos;equazione definita dall&apos;utente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="593"/>
+        <location filename="../qucs/qucs_init.cpp" line="595"/>
         <source>Insert Ground</source>
         <translation>Inserisci Massa</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="594"/>
+        <location filename="../qucs/qucs_init.cpp" line="596"/>
         <source>Ctrl+G</source>
         <translation>Ctrl+G</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="595"/>
+        <location filename="../qucs/qucs_init.cpp" line="597"/>
         <source>Inserts a ground symbol</source>
         <translation>Inserisce un simbolo di massa</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="596"/>
+        <location filename="../qucs/qucs_init.cpp" line="598"/>
         <source>Insert Ground
 
 Inserts a ground symbol</source>
@@ -14671,39 +15219,39 @@ Inserts a ground symbol</source>
 Inserisce un simbolo di massa</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="601"/>
+        <location filename="../qucs/qucs_init.cpp" line="603"/>
         <source>Insert Port</source>
         <translation>Inserisci Porta</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="602"/>
+        <location filename="../qucs/qucs_init.cpp" line="604"/>
         <source>Inserts a port symbol</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="603"/>
+        <location filename="../qucs/qucs_init.cpp" line="605"/>
         <source>Insert Port
 
 Inserts a port symbol</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="607"/>
+        <location filename="../qucs/qucs_init.cpp" line="609"/>
         <source>Wire</source>
         <translation>Filo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="608"/>
+        <location filename="../qucs/qucs_init.cpp" line="610"/>
         <source>Ctrl+W</source>
         <translation>Ctrl+W</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="609"/>
+        <location filename="../qucs/qucs_init.cpp" line="611"/>
         <source>Inserts a wire</source>
         <translation>INserisce un collegamento (filo)</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="610"/>
+        <location filename="../qucs/qucs_init.cpp" line="612"/>
         <source>Wire
 
 Inserts a wire</source>
@@ -14712,132 +15260,134 @@ Inserts a wire</source>
 Inserisce un collegamento (filo)</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="615"/>
+        <location filename="../qucs/qucs_init.cpp" line="617"/>
         <source>Wire Label</source>
         <translation>Etichetta Filo</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="616"/>
+        <location filename="../qucs/qucs_init.cpp" line="618"/>
         <source>Ctrl+L</source>
         <translation>Ctrl+L</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="617"/>
+        <location filename="../qucs/qucs_init.cpp" line="619"/>
         <source>Inserts a wire or pin label</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="618"/>
+        <location filename="../qucs/qucs_init.cpp" line="620"/>
         <source>Wire Label
 
 Inserts a wire or pin label</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="622"/>
+        <location filename="../qucs/qucs_init.cpp" line="624"/>
         <source>VHDL entity</source>
         <translation>entità VHDL</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="623"/>
+        <location filename="../qucs/qucs_init.cpp" line="625"/>
         <source>Ctrl+Space</source>
         <translation>Ctrl+Space</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="624"/>
+        <location filename="../qucs/qucs_init.cpp" line="626"/>
         <source>Inserts skeleton of VHDL entity</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Inserisce scheletro entità VHDL</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="626"/>
+        <location filename="../qucs/qucs_init.cpp" line="628"/>
         <source>VHDL entity
 
 Inserts the skeleton of a VHDL entity</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Entità VHDL
+
+Inserisce scheletro entità VHDL</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="629"/>
+        <location filename="../qucs/qucs_init.cpp" line="631"/>
         <source>Text Editor</source>
         <translation>Editori di Testi</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="630"/>
+        <location filename="../qucs/qucs_init.cpp" line="632"/>
         <source>Ctrl+1</source>
         <translation>Ctrl+1</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="631"/>
+        <location filename="../qucs/qucs_init.cpp" line="633"/>
         <source>Starts the Qucs text editor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="632"/>
+        <location filename="../qucs/qucs_init.cpp" line="634"/>
         <source>Text editor
 
 Starts the Qucs text editor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="635"/>
+        <location filename="../qucs/qucs_init.cpp" line="637"/>
         <source>Filter synthesis</source>
         <translation>Sintesi filtri passivi</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="636"/>
+        <location filename="../qucs/qucs_init.cpp" line="638"/>
         <source>Ctrl+2</source>
         <translation>Ctrl+2</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="637"/>
+        <location filename="../qucs/qucs_init.cpp" line="639"/>
         <source>Starts QucsFilter</source>
         <translation>Avvia QucsFilter</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="638"/>
+        <location filename="../qucs/qucs_init.cpp" line="640"/>
         <source>Filter synthesis
 
 Starts QucsFilter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="641"/>
+        <location filename="../qucs/qucs_init.cpp" line="643"/>
         <source>Active filter synthesis</source>
         <translation>Sintesi di Filtri Attivi</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="642"/>
+        <location filename="../qucs/qucs_init.cpp" line="644"/>
         <source>Ctrl+3</source>
         <translation>Ctrl+3</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="643"/>
+        <location filename="../qucs/qucs_init.cpp" line="645"/>
         <source>Starts QucsActiveFilter</source>
         <translation>Avvia QucsActiveFilter</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="645"/>
+        <location filename="../qucs/qucs_init.cpp" line="647"/>
         <source>Active filter synthesis
 
 Starts QucsActiveFilter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="648"/>
+        <location filename="../qucs/qucs_init.cpp" line="650"/>
         <source>Line calculation</source>
         <translation>Calcolo linee</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="649"/>
+        <location filename="../qucs/qucs_init.cpp" line="651"/>
         <source>Ctrl+4</source>
         <translation>Ctrl+4</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="650"/>
+        <location filename="../qucs/qucs_init.cpp" line="652"/>
         <source>Starts QucsTrans</source>
         <translation>Avvia QucsTrans</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="652"/>
+        <location filename="../qucs/qucs_init.cpp" line="654"/>
         <source>Line calculation
 
 Starts transmission line calculator</source>
@@ -14846,44 +15396,44 @@ Starts transmission line calculator</source>
 Avvia il calcolatore perle linee di trasmissione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="655"/>
+        <location filename="../qucs/qucs_init.cpp" line="657"/>
         <source>Matching Circuit</source>
         <translation>Circuiti per l&apos;Adattamento di Impedenza</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="656"/>
+        <location filename="../qucs/qucs_init.cpp" line="658"/>
         <source>Ctrl+5</source>
         <translation>Ctrl+5</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="657"/>
+        <location filename="../qucs/qucs_init.cpp" line="659"/>
         <source>Creates Matching Circuit</source>
         <translation>Crea circuiti necessari all&apos;adattemtno di impedenza</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="659"/>
+        <location filename="../qucs/qucs_init.cpp" line="661"/>
         <source>Matching Circuit
 
 Dialog for Creating Matching Circuit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="662"/>
+        <location filename="../qucs/qucs_init.cpp" line="664"/>
         <source>Attenuator synthesis</source>
         <translation>Sintesi Attenuatori</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="663"/>
+        <location filename="../qucs/qucs_init.cpp" line="665"/>
         <source>Ctrl+6</source>
         <translation>Ctrl+6</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="664"/>
+        <location filename="../qucs/qucs_init.cpp" line="666"/>
         <source>Starts QucsAttenuator</source>
         <translation>Avvia QucsAttenuator</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="666"/>
+        <location filename="../qucs/qucs_init.cpp" line="668"/>
         <source>Attenuator synthesis
 
 Starts attenuator calculation program</source>
@@ -14892,40 +15442,40 @@ Starts attenuator calculation program</source>
 Avvia il programma per il calcolo degli attenuatori</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="669"/>
+        <location filename="../qucs/qucs_init.cpp" line="671"/>
         <source>Power combining</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="670"/>
+        <location filename="../qucs/qucs_init.cpp" line="672"/>
         <source>Ctrl+7</source>
         <translation>Ctrl+7</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="671"/>
+        <location filename="../qucs/qucs_init.cpp" line="673"/>
         <source>Starts QucsPowerCombining</source>
         <translation>Avvia QucsPowerCombining</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="673"/>
-        <location filename="../qucs/qucs_init.cpp" line="702"/>
+        <location filename="../qucs/qucs_init.cpp" line="675"/>
+        <location filename="../qucs/qucs_init.cpp" line="704"/>
         <source>Power combining
 
 Starts power combining calculation program</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="677"/>
+        <location filename="../qucs/qucs_init.cpp" line="679"/>
         <source>S-parameter Viewer &amp;&amp; RF Circuit Synthesis</source>
         <translation>Visualizzatore di Parametri S - Sintesi di Circuiti RF</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="679"/>
+        <location filename="../qucs/qucs_init.cpp" line="681"/>
         <source>Starts the S-parameter Viewer &amp;&amp; RF Circuit Synthesis Tool</source>
         <translation>Avvia il programma di Visualizzazione di Parametri S e Sintesi di Circuiti RF</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="681"/>
+        <location filename="../qucs/qucs_init.cpp" line="683"/>
         <source>S-parameter Viewer &amp;&amp; RF Circuit Synthesis
 
 Starts the S-parameter Viewer &amp;&amp; RF Circuit Synthesis Tool</source>
@@ -14934,39 +15484,39 @@ Starts the S-parameter Viewer &amp;&amp; RF Circuit Synthesis Tool</source>
 Avvia il programma di Visualizzazione di Parametri S e Sintesi di Circuiti RF</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="685"/>
+        <location filename="../qucs/qucs_init.cpp" line="687"/>
         <source>Receiver calculator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="686"/>
+        <location filename="../qucs/qucs_init.cpp" line="688"/>
         <source>Starts receiver calculator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="688"/>
+        <location filename="../qucs/qucs_init.cpp" line="690"/>
         <source>Receiver calculator
 
 Starts receiver calculator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="691"/>
+        <location filename="../qucs/qucs_init.cpp" line="693"/>
         <source>Data files converter</source>
         <translation>Convertitore di file di dati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="692"/>
+        <location filename="../qucs/qucs_init.cpp" line="694"/>
         <source>Ctrl+8</source>
         <translation>Ctrl+8</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="693"/>
+        <location filename="../qucs/qucs_init.cpp" line="695"/>
         <source>Convert data file</source>
         <translation>Converti file di dati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="695"/>
+        <location filename="../qucs/qucs_init.cpp" line="697"/>
         <source>Import/Export Data
 
 Convert data file to various file formats</source>
@@ -14975,33 +15525,50 @@ Convert data file to various file formats</source>
 Converti file di dati in vari formati di file</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="698"/>
+        <location filename="../qucs/qucs_init.cpp" line="700"/>
         <source>RF Layout</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="699"/>
+        <location filename="../qucs/qucs_init.cpp" line="701"/>
         <source>Ctrl+9</source>
         <translation>Ctrl+9</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="700"/>
+        <location filename="../qucs/qucs_init.cpp" line="702"/>
         <source>Starts Qucs-RFLayout</source>
         <translation>Avvia Qucs-RFLayout</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="706"/>
-        <location filename="../qucs/qucs_init.cpp" line="1154"/>
+        <location filename="../qucs/qucs_init.cpp" line="707"/>
+        <source>Smith Chart tool</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs_init.cpp" line="708"/>
+        <source>Starts interactive Smith Chart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs_init.cpp" line="710"/>
+        <source>Smith Chart Tool
+
+Starts Starts interactive Smith Chart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs_init.cpp" line="714"/>
+        <location filename="../qucs/qucs_init.cpp" line="1189"/>
         <source>Simulate</source>
         <translation>Simula</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="708"/>
+        <location filename="../qucs/qucs_init.cpp" line="716"/>
         <source>Simulates the current schematic</source>
         <translation>Simula lo schema corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="709"/>
+        <location filename="../qucs/qucs_init.cpp" line="717"/>
         <source>Simulate
 
 Simulates the current schematic</source>
@@ -15010,32 +15577,49 @@ Simulates the current schematic</source>
 Simula lo schema corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="712"/>
+        <location filename="../qucs/qucs_init.cpp" line="721"/>
+        <source>Stop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs_init.cpp" line="722"/>
+        <source>Stops the running simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs_init.cpp" line="724"/>
+        <source>Stop
+
+Stops the running SPICE simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs_init.cpp" line="729"/>
         <source>Tune</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="714"/>
+        <location filename="../qucs/qucs_init.cpp" line="731"/>
         <source>Tuner</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ottimizzatore</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="716"/>
+        <location filename="../qucs/qucs_init.cpp" line="733"/>
         <source>Allows to live tune variables and show the result in the dataview</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="721"/>
+        <location filename="../qucs/qucs_init.cpp" line="738"/>
         <source>View Data Display/Schematic</source>
         <translation>Commuta visualizzazione Grafici/Schema</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="723"/>
+        <location filename="../qucs/qucs_init.cpp" line="740"/>
         <source>Changes to data display or schematic page</source>
         <translation type="unfinished">Commuta la visualizzazione tra Grafici e Schema</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="724"/>
+        <location filename="../qucs/qucs_init.cpp" line="741"/>
         <source>View Data Display/Schematic
 
 Changes to data display or schematic page</source>
@@ -15044,17 +15628,17 @@ Changes to data display or schematic page</source>
 Commuta la visualizzazione tra Grafici e Schema</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="728"/>
+        <location filename="../qucs/qucs_init.cpp" line="745"/>
         <source>Calculate DC bias</source>
         <translation>Calcola polarizzazione DC</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="730"/>
+        <location filename="../qucs/qucs_init.cpp" line="747"/>
         <source>Calculates DC bias and shows it</source>
         <translation>CAlcola lapolarizzazione in DC e mostra i risultati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="732"/>
+        <location filename="../qucs/qucs_init.cpp" line="749"/>
         <source>Calculate DC bias
 
 Calculates DC bias and shows it</source>
@@ -15063,27 +15647,27 @@ Calculates DC bias and shows it</source>
 Calcola la polarizzazione in DC e ne mostra i risultati</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="752"/>
+        <location filename="../qucs/qucs_init.cpp" line="769"/>
         <source>CDL Settings...</source>
         <translation>Impostazioni CDL...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="753"/>
+        <location filename="../qucs/qucs_init.cpp" line="770"/>
         <source>CDL Settings</source>
         <translation>Impostazioni CDL</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="759"/>
+        <location filename="../qucs/qucs_init.cpp" line="776"/>
         <source>Set Marker on Graph</source>
         <translation>Inserisci Marcatore sul Grafico</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="761"/>
+        <location filename="../qucs/qucs_init.cpp" line="778"/>
         <source>Sets a marker on a diagram&apos;s graph</source>
         <translation>Imposta un marcatore sul grafico di un diagramma</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="763"/>
+        <location filename="../qucs/qucs_init.cpp" line="780"/>
         <source>Set Marker
 
 Sets a marker on a diagram&apos;s graph</source>
@@ -15092,61 +15676,61 @@ Sets a marker on a diagram&apos;s graph</source>
 Imposta un marcatore sul grafico di un diagramma</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="768"/>
+        <location filename="../qucs/qucs_init.cpp" line="785"/>
         <source>Set Diagram Limits</source>
         <translation>Imposta i Limiti del Diagramma</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="771"/>
+        <location filename="../qucs/qucs_init.cpp" line="788"/>
         <source>Pick the diagram limits using the mouse. Right click for default.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="773"/>
+        <location filename="../qucs/qucs_init.cpp" line="790"/>
         <source>Set Diagram Limits
 
 Pick the diagram limits using the mouse. Right click for default.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="779"/>
+        <location filename="../qucs/qucs_init.cpp" line="796"/>
         <source>Reset Diagram Limits</source>
         <translation>Azzera i Limiti del Diagramma</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="780"/>
+        <location filename="../qucs/qucs_init.cpp" line="797"/>
         <source>Ctrl+Shift+E</source>
         <translation>Ctrl+Shift+E</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="782"/>
+        <location filename="../qucs/qucs_init.cpp" line="799"/>
         <source>Resets the limits for all axis to auto.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="784"/>
+        <location filename="../qucs/qucs_init.cpp" line="801"/>
         <source>Reset Diagram Limits
 
 Resets the limits for all axis to auto.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="788"/>
+        <location filename="../qucs/qucs_init.cpp" line="805"/>
         <source>Show Grid (current document)</source>
         <translation>Mostra Griglia (documento corrente)</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="790"/>
+        <location filename="../qucs/qucs_init.cpp" line="807"/>
         <source>Alt+G</source>
         <translation>Alt+G</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="791"/>
+        <location filename="../qucs/qucs_init.cpp" line="808"/>
         <source>Show or hide the grid for the current document.</source>
         <translation>Mostra o nasconde la griglia per il documento corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="792"/>
+        <location filename="../qucs/qucs_init.cpp" line="809"/>
         <source>Show / Hide Grid
 
 Show or hide the grid for the current document.</source>
@@ -15155,17 +15739,34 @@ Show or hide the grid for the current document.</source>
 Mostra o nasconde la griglia per il documento corrente</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="796"/>
+        <location filename="../qucs/qucs_init.cpp" line="814"/>
+        <source>Show Net Names</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs_init.cpp" line="818"/>
+        <source>Show or hide the netlist node names of unlabeled nets.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs_init.cpp" line="819"/>
+        <source>Show / Hide Net Names
+
+Show or hide the netlist node names over the schematic. Only nets without a label are annotated, as _net0, _net1, ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs_init.cpp" line="825"/>
         <source>Show Last Messages</source>
         <translation>Mostra Ultimi Messaggi</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="798"/>
+        <location filename="../qucs/qucs_init.cpp" line="827"/>
         <source>Shows last simulation messages</source>
         <translation>Mostra i messaggi dell&apos;ultima simulazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="800"/>
+        <location filename="../qucs/qucs_init.cpp" line="829"/>
         <source>Show Last Messages
 
 Shows the messages of the last simulation</source>
@@ -15174,17 +15775,17 @@ Shows the messages of the last simulation</source>
 Mostra i messaggi dell&apos;ultima simulazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="803"/>
+        <location filename="../qucs/qucs_init.cpp" line="832"/>
         <source>Show Last Netlist</source>
         <translation>Mostra Ultima Netlist</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="805"/>
+        <location filename="../qucs/qucs_init.cpp" line="834"/>
         <source>Shows last simulation netlist</source>
         <translation>Mostra la netlist dell&apos;ultima simulazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="807"/>
+        <location filename="../qucs/qucs_init.cpp" line="836"/>
         <source>Show Last Netlist
 
 Shows the netlist of the last simulation</source>
@@ -15193,44 +15794,44 @@ Shows the netlist of the last simulation</source>
 Mostra la netlist dell&apos;ultima simulazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="810"/>
+        <location filename="../qucs/qucs_init.cpp" line="839"/>
         <source>Simulators Settings...</source>
         <translation>Impostazioni Simulatori...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="813"/>
+        <location filename="../qucs/qucs_init.cpp" line="842"/>
         <source>Build Verilog-A module from subcircuit</source>
         <translation>Costruisci modulo Verilog-A da un sottocircuito</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="818"/>
+        <location filename="../qucs/qucs_init.cpp" line="847"/>
         <source>&amp;Dock Window</source>
         <translation>&amp;Finestra laterale</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="820"/>
+        <location filename="../qucs/qucs_init.cpp" line="849"/>
         <source>Enables/disables the browse dock window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="822"/>
+        <location filename="../qucs/qucs_init.cpp" line="851"/>
         <source>Browse Window
 
 Enables/disables the browse dock window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="826"/>
+        <location filename="../qucs/qucs_init.cpp" line="855"/>
         <source>&amp;Octave Window</source>
         <translation>Finestra &amp;Octave</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="828"/>
+        <location filename="../qucs/qucs_init.cpp" line="857"/>
         <source>Shows/hides the Octave dock window</source>
         <translation>Mostra/Nasconde la finestra di Octave</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="830"/>
+        <location filename="../qucs/qucs_init.cpp" line="859"/>
         <source>Octave Window
 
 Shows/hides the Octave dock window</source>
@@ -15239,17 +15840,17 @@ Shows/hides the Octave dock window</source>
 Mostra/Nasconde la finestra di Octave</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="834"/>
+        <location filename="../qucs/qucs_init.cpp" line="863"/>
         <source>Help Index...</source>
         <translation>Indice dell&apos;Aiuto...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="836"/>
+        <location filename="../qucs/qucs_init.cpp" line="865"/>
         <source>Index of Qucs Help</source>
         <translation>Indice dell&apos;Aiuto di Qucs</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="837"/>
+        <location filename="../qucs/qucs_init.cpp" line="866"/>
         <source>Help Index
 
 Index of intern Qucs help</source>
@@ -15258,17 +15859,17 @@ Index of intern Qucs help</source>
 Indice dell&apos;aiuto interno di Qucs</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="845"/>
+        <location filename="../qucs/qucs_init.cpp" line="874"/>
         <source>Getting Started...</source>
         <translation>Come Iniziare...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="846"/>
+        <location filename="../qucs/qucs_init.cpp" line="875"/>
         <source>Getting Started with Qucs</source>
         <translation>Come Iniziare ad usare Qucs</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="848"/>
+        <location filename="../qucs/qucs_init.cpp" line="877"/>
         <source>Getting Started
 
 Short introduction into Qucs</source>
@@ -15277,17 +15878,17 @@ Short introduction into Qucs</source>
 Breve introduzione a Qucs</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="851"/>
+        <location filename="../qucs/qucs_init.cpp" line="880"/>
         <source>&amp;About Qucs-S</source>
         <translation>&amp;Informazioni su Qucs...</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="852"/>
+        <location filename="../qucs/qucs_init.cpp" line="881"/>
         <source>About the application</source>
         <translation>Informazioni sull&apos;applicazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="853"/>
+        <location filename="../qucs/qucs_init.cpp" line="882"/>
         <source>About
 
 About the application</source>
@@ -15296,17 +15897,17 @@ About the application</source>
 Informazioni sull&apos;applicazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="856"/>
+        <location filename="../qucs/qucs_init.cpp" line="885"/>
         <source>&amp;About Qt</source>
         <translation>Inform&amp;azioni su Qt</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="857"/>
+        <location filename="../qucs/qucs_init.cpp" line="886"/>
         <source>About Qt</source>
         <translation>Informazioni su Qt</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="858"/>
+        <location filename="../qucs/qucs_init.cpp" line="887"/>
         <source>About Qt
 
 About Qt by Trolltech</source>
@@ -15315,82 +15916,82 @@ About Qt by Trolltech</source>
 Informazioni su Qt by Trolltech</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="864"/>
+        <location filename="../qucs/qucs_init.cpp" line="893"/>
         <source>&amp;File</source>
         <translation>&amp;File</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="870"/>
+        <location filename="../qucs/qucs_init.cpp" line="899"/>
         <source>Close</source>
         <translation>Chiudi</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="878"/>
-        <location filename="../qucs/qucs_init.cpp" line="956"/>
+        <location filename="../qucs/qucs_init.cpp" line="907"/>
+        <location filename="../qucs/qucs_init.cpp" line="985"/>
         <source>Open Recent</source>
         <translation>Apri recenti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="904"/>
+        <location filename="../qucs/qucs_init.cpp" line="933"/>
         <source>&amp;Edit</source>
         <translation>&amp;Modifica</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="928"/>
+        <location filename="../qucs/qucs_init.cpp" line="957"/>
         <source>P&amp;ositioning</source>
         <translation>P&amp;osizionamento</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="943"/>
+        <location filename="../qucs/qucs_init.cpp" line="972"/>
         <source>&amp;Insert</source>
         <translation>&amp;Inserisci</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="952"/>
+        <location filename="../qucs/qucs_init.cpp" line="981"/>
         <source>&amp;Project</source>
         <translation>&amp;Progetto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="982"/>
+        <location filename="../qucs/qucs_init.cpp" line="1011"/>
         <source>&amp;Tools</source>
         <translation>Strumen&amp;ti</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="996"/>
+        <location filename="../qucs/qucs_init.cpp" line="1026"/>
         <source>Compact modelling</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1001"/>
+        <location filename="../qucs/qucs_init.cpp" line="1031"/>
         <source>&amp;Simulation</source>
         <translation>&amp;Simulazione</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1015"/>
+        <location filename="../qucs/qucs_init.cpp" line="1046"/>
         <source>&amp;View</source>
         <translation>&amp;Visualizza</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1029"/>
+        <location filename="../qucs/qucs_init.cpp" line="1062"/>
         <source>&amp;Help</source>
         <translation>&amp;Aiuto</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1039"/>
+        <location filename="../qucs/qucs_init.cpp" line="1072"/>
         <source>&amp;Technical Papers</source>
         <translation>Documentazione &amp;Tecnica</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1046"/>
-        <location filename="../qucs/qucs_init.cpp" line="1065"/>
-        <location filename="../qucs/qucs_init.cpp" line="1083"/>
+        <location filename="../qucs/qucs_init.cpp" line="1079"/>
+        <location filename="../qucs/qucs_init.cpp" line="1098"/>
+        <location filename="../qucs/qucs_init.cpp" line="1116"/>
         <source>Open </source>
         <translation>Apri</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1047"/>
-        <location filename="../qucs/qucs_init.cpp" line="1066"/>
-        <location filename="../qucs/qucs_init.cpp" line="1084"/>
+        <location filename="../qucs/qucs_init.cpp" line="1080"/>
+        <location filename="../qucs/qucs_init.cpp" line="1099"/>
+        <location filename="../qucs/qucs_init.cpp" line="1117"/>
         <source>
 
 Open </source>
@@ -15399,43 +16000,43 @@ Open </source>
 Apri </translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1058"/>
+        <location filename="../qucs/qucs_init.cpp" line="1091"/>
         <source>Technical &amp;Reports</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1076"/>
+        <location filename="../qucs/qucs_init.cpp" line="1109"/>
         <source>T&amp;utorials</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1110"/>
+        <location filename="../qucs/qucs_init.cpp" line="1143"/>
         <source>File</source>
         <translation>File</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1121"/>
+        <location filename="../qucs/qucs_init.cpp" line="1154"/>
         <source>Edit</source>
         <translation>Modifica</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1130"/>
+        <location filename="../qucs/qucs_init.cpp" line="1163"/>
         <source>View</source>
         <translation>Visualizza</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1138"/>
+        <location filename="../qucs/qucs_init.cpp" line="1173"/>
         <source>Work</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1174"/>
-        <location filename="../qucs/qucs_init.cpp" line="1215"/>
+        <location filename="../qucs/qucs_init.cpp" line="1209"/>
+        <location filename="../qucs/qucs_init.cpp" line="1250"/>
         <source>no warnings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="1194"/>
+        <location filename="../qucs/qucs_init.cpp" line="1229"/>
         <source>Warnings in last simulation! Press F5</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15852,536 +16453,556 @@ Programma di sintesi dei filtri
 <context>
     <name>QucsSettingsDialog</name>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="79"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="80"/>
         <source>Edit Qucs Properties</source>
         <translation>Modifica proprietà di Qucs</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="94"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="95"/>
         <source>system language</source>
         <translation>lingua di sistema (predefinita del sistema)</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="95"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="96"/>
         <source>English</source>
         <translation>Inglese</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="96"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="97"/>
         <source>Arabic</source>
         <translation>Arabo</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="97"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="98"/>
         <source>Catalan</source>
         <translation>Catalano</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="98"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="99"/>
         <source>Chinese</source>
         <translation>Cinese</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="99"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="100"/>
         <source>Czech</source>
         <translation>Ceco</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="100"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="101"/>
         <source>French</source>
         <translation>Francese</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="101"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="102"/>
         <source>German</source>
         <translation>Tedesco</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="102"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="103"/>
         <source>Hebrew</source>
         <translation>Ebreo</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="103"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="104"/>
         <source>Hungarian</source>
         <translation>Ungherese</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="104"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="105"/>
         <source>Italian</source>
         <translation>Italiano</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="105"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="106"/>
         <source>Japanese</source>
         <translation>Giapponese</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="106"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="107"/>
         <source>Kazakh</source>
         <translation>Kazako</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="107"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="108"/>
         <source>Polish</source>
         <translation>Polacco</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="108"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="109"/>
         <source>Portuguese-BR</source>
         <translation>Portoghese-BR</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="109"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="110"/>
         <source>Portuguese-PT</source>
         <translation>Portoghese-PT</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="110"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="111"/>
         <source>Romanian</source>
         <translation>Rumeno</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="111"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="112"/>
         <source>Russian</source>
         <translation>Russo</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="112"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="113"/>
         <source>Spanish</source>
         <translation>Spagnolo</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="113"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="114"/>
         <source>Swedish</source>
         <translation>Svedese</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="114"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="115"/>
         <source>Turkish</source>
         <translation>Turco</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="115"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="116"/>
         <source>Ukrainian</source>
         <translation>Ucraino</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="118"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="119"/>
         <source>Language (set after reload):</source>
         <translation>Lingua (effettiva dopo aver rilanciato l&apos;applicazione):</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="124"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="125"/>
         <source>Maximum undo operations:</source>
         <translation>Numero massimo di operazioni di annullamento:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="129"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="130"/>
         <source>Text editor:</source>
         <translation>Editor di testi:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="131"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="132"/>
         <source>Set to qucs, qucsedit or the path to your favorite text editor.</source>
         <translation>Editor interno qucsedit o il percorso al tuo editor di testi preferito.</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="134"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="135"/>
         <source>Start wiring when clicking open node:</source>
         <translation>Avvia automaticamente il cablaggio quando si seleziona un nodo non collegato:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="138"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="139"/>
         <source>Load documents from future versions:</source>
         <translation>Carica progetti da versioni più recenti:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="140"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="141"/>
         <source>Try to load also documents created with newer versions of Qucs.</source>
         <translation>Prova a caricare i progetti creati con versioni più recenti di Qucs.</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="144"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="145"/>
         <source>Show trace name prefix on diagrams:</source>
         <translation>Nei diagrammi mostra il prefisso del nome della traccia:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="146"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="147"/>
         <source>Show prefixes for trace names on diagrams like &quot;ngspice/&quot;</source>
         <translation>Nei diagrammi mostra i prefissi dei nomi delle tracce in stile &quot;ngspice/&quot;</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="150"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="151"/>
         <source>Always prefix the dataset with simulation label:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="152"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="153"/>
         <source>Always use the prefix for dataset, i.e. &quot;tr1.v(out)&quot; rather than &quot;v(out)&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="156"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="157"/>
         <source>Flexible wires (requires restart):</source>
         <translation>Cablaggi flessibil (richiede il riavvio):</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="160"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="161"/>
+        <source>Validate schematic before simulating:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="163"/>
+        <source>Check the schematic for common issues before running the simulation.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="167"/>
+        <source>Validate schematic after saving:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="169"/>
+        <source>Check the schematic for common issues after saving.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="174"/>
         <source>Settings</source>
         <translation>Impostazioni</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="162"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="176"/>
         <source>Set custom shortcut:</source>
         <translation>Imposta scorciatoia personalizzata:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="173"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="187"/>
         <source>Schematic font (set after reload):</source>
         <translation>Carattere nello schematico (attivo dopo il ricaricamento):</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="178"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="192"/>
         <source>Application font (set after reload):</source>
         <translation>Carattere dell&apos;applicazione (attivo dopo il ricaricamento):</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="183"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="197"/>
         <source>Text document font (set after reload):</source>
         <translation>Carattere del documento di testo (attivo dopo il ricaricamento):</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="189"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="203"/>
         <source>Large font size:</source>
         <translation>Dimensioni del carattere:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="194"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="208"/>
         <source>Document Background Color:</source>
         <translation>Colore di sfondo del documento:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="199"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="213"/>
         <source>Grid Color (set after reload):</source>
         <translation>Colore griglia (attivo dopo il ricaricamento):</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="204"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="218"/>
         <source>Draw diagrams with anti-aliasing feature:</source>
         <translation>Disegna diagrammi con funzione anti-aliasing:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="206"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="220"/>
         <source>Use anti-aliasing for graphs for a smoother appearance.</source>
         <translation>Utilizza l&apos;anti-aliasing per i grafici per un aspetto più fluido.</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="210"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="224"/>
         <source>Draw text with anti-aliasing feature:</source>
         <translation>Testo con funzione anti-aliasing:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="212"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="226"/>
         <source>Use anti-aliasing for text for a smoother appearance.</source>
         <translation>Utilizza l&apos;anti-aliasing per il testo per un aspetto più fluido.</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="216"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="230"/>
         <source>Default graph line thickness:</source>
         <translation>Spessore predefinito linee grafico:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="221"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="235"/>
         <source>App Style:</source>
         <translation>Stile Applicazione:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="235"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="249"/>
         <source>Appearance</source>
         <translation>Aspetto</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="242"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="256"/>
         <source>Colors for Syntax Highlighting:</source>
         <translation>Colori per l&apos;evidenziazione della sintassi:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="246"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="260"/>
         <source>Comment</source>
         <translation>Commento</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="254"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="268"/>
         <source>String</source>
         <translation>Stringa</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="262"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="276"/>
         <source>Integer Number</source>
         <translation>Numero Intero</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="270"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="284"/>
         <source>Real Number</source>
         <translation>Numero Reale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="278"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="292"/>
         <source>Character</source>
         <translation>Carattere</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="286"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="300"/>
         <source>Data Type</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="294"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="308"/>
         <source>Attribute</source>
         <translation>Attributo</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="302"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="316"/>
         <source>Directive</source>
         <translation>Direttiva</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="310"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="324"/>
         <source>Task</source>
         <translation>Compito</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="319"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="333"/>
         <source>Source Code Editor</source>
         <translation>Editor del Codice Sorgente</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="327"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="341"/>
         <source>Register filename extensions here in order to
 open files with an appropriate program.</source>
         <translation>Riporta qui le estensioni dei nomi dei file al fine
 di aprirli con il programma più appropriato.</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="340"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="354"/>
         <source>Suffix</source>
         <translation>Suffisso</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="341"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="355"/>
         <source>Program</source>
         <translation>Programma</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="365"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="379"/>
         <source>Suffix:</source>
         <translation>Suffisso:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="372"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="386"/>
         <source>Program:</source>
         <translation>Programma:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="377"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="391"/>
         <source>Set</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="380"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="394"/>
         <source>Remove</source>
         <translation>Rimuovi</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="385"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="399"/>
         <source>File Types</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="393"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="407"/>
         <source>Standard Paths and External Applications</source>
         <translation>Percorsi Standard e Applicazioni Esterne</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="396"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="410"/>
         <source>Qucs Home:</source>
         <translation>Qucs Home:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="399"/>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="406"/>
         <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="413"/>
         <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="420"/>
         <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="427"/>
         <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="434"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="441"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="448"/>
         <source>Browse</source>
         <translation>Sfoglia</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="403"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="417"/>
         <source>AdmsXml Path:</source>
         <translation>Percorso AdmsXml:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="410"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="424"/>
         <source>ASCO Path:</source>
         <translation>Percorso ASCO:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="417"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="431"/>
         <source>Octave Path:</source>
         <translation>Percorso Octave:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="424"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="438"/>
         <source>OpenVAF Path:</source>
         <translation>Percorso OpenVAF:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="431"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="445"/>
         <source>RF Layout Path:</source>
         <translation>Percorso RF Layout</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="442"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="456"/>
         <source>Subcircuit Search Paths</source>
         <translation>Percorsi di Ricerca per i Sottocircuiti</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="459"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="473"/>
         <source></source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="463"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="477"/>
         <source>Subcircuit Search Path List</source>
         <translation>Elenco dei Percorsi di Ricerca dei Sottocircuiti</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="474"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="488"/>
         <source>Add Path</source>
         <translation>Aggiungi percorso</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="478"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="492"/>
         <source>Add Path With SubFolders</source>
         <translation>Aggiungi Percorso con Sottocartelle</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="484"/>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1340"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="498"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1394"/>
         <source>Clear All Paths</source>
         <translation>Cancella tutti i percorsi</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="494"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="508"/>
         <source>Locations</source>
         <translation>Percorsi</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="504"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="518"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="507"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="521"/>
         <source>Apply</source>
         <translation>Applica</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="510"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="524"/>
         <source>Cancel</source>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="513"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="527"/>
         <source>Default Values</source>
         <translation>Valori Predefiniti</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="589"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="605"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="590"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="606"/>
         <source>This suffix is already registered!</source>
         <translation>Questo suffisso è già presente!</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1109"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1162"/>
         <source>Select the home directory</source>
         <translation>Seleziona la cartella home</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1120"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1173"/>
         <source>Select the admsXml bin directory</source>
         <translation>Seleziona la cartella dove è presente l&apos;eseguibile AdmsXml</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1131"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1184"/>
         <source>Select the ASCO bin directory</source>
         <translation>Seleziona la cartella dove è presente l&apos;eseguibile ASCO</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1141"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1194"/>
         <source>Select the octave executable</source>
         <translation>Seleziona la cartella dove è presente l&apos;eseguibile Octave</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1150"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1203"/>
         <source>Select the OpenVAF executable</source>
         <translation>Seleziona la cartella dove è presente l&apos;eseguibile OpenVAF</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1159"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1212"/>
         <source>Select the Qucs-RFLayout executable</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1169"/>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1188"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1222"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1241"/>
         <source>Select a directory</source>
         <translation>Seleziona una cartella</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1215"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1268"/>
         <source>Add Path With Subfolders</source>
         <translation>Aggiungi Percorso con Sottocartelle</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1221"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1274"/>
         <source>Select the paths to add to the search list:</source>
         <translation>Seleziona i Percorsi da Aggiungere all&apos;Elenco di Ricerca:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1225"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1278"/>
         <source>Select / Deselect all</source>
         <translation>Seleziona / Deseleziona tutto</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1231"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1284"/>
         <source>%1 of %1 paths selected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1268"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1322"/>
         <source>%1 of %2 paths selected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1319"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1373"/>
         <source>✕</source>
         <translation>x</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1320"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1374"/>
         <source>Remove this path</source>
         <translation>Rimuovi questo percorso</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1341"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="1395"/>
         <source>Are you sure you want to remove all %1 search paths?</source>
         <translation>Sei sicuro di voler rimuovere tutti i percorsi di ricerca %1?</translation>
     </message>
@@ -16779,9 +17400,9 @@ Si prega di assegnare un&apos;altra scorciatoia</translation>
     </message>
     <message>
         <location filename="../qucs-transcalc/qucstrans.cpp" line="430"/>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1022"/>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1193"/>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1212"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1052"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1270"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1289"/>
         <source>Ready.</source>
         <translation>Pronto.</translation>
     </message>
@@ -17065,116 +17686,126 @@ Si prega di assegnare un&apos;altra scorciatoia</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="980"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="798"/>
+        <source>Material</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="803"/>
+        <source>Custom</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1000"/>
         <source>About...</source>
         <translation>A proposito di...</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="982"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1002"/>
         <source>Transmission Line Calculator for Qucs
 </source>
         <translation>Calcolatore linee di trasmissione di Qucs
 </translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="983"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1003"/>
         <source>Copyright (C) 2001 by Gopal Narayanan
 </source>
         <translation>Copyright (C) 2001 by Gopal Narayanan
 </translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="984"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1004"/>
         <source>Copyright (C) 2002 by Claudio Girardi
 </source>
         <translation>Copyright (C) 2002 by Claudio Girardi
 </translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="985"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1005"/>
         <source>Copyright (C) 2005 by Stefan Jahn
 </source>
         <translation>Copyright (C) 2005 by Stefan Jahn
 </translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="986"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1006"/>
         <source>Copyright (C) 2008 by Michael Margraf
 </source>
         <translation>Copyright (C) 2008 by Michael Margraf
 </translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1029"/>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1040"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1059"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1070"/>
         <source>Values are consistent.</source>
         <translation>I valori sono consistenti.</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1042"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1072"/>
         <source>Failed to converge!</source>
         <translation>Covergenza di calcolo fallita!</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1047"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1077"/>
         <source>Values are inconsistent.</source>
         <translation>I valori sono inconsistenti.</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1179"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1256"/>
         <source>Loading file...</source>
         <translation>Carico file...</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1181"/>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1200"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1258"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1277"/>
         <source>Enter a Filename</source>
         <translation>Inserisci nome del file</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1183"/>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1202"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1260"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1279"/>
         <source>Transcalc File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1187"/>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1206"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1264"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1283"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1188"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1265"/>
         <source>Cannot load file:</source>
         <translation>Impossibile caricare il file:</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1191"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1268"/>
         <source>Loading aborted.</source>
         <translation>Caricamento annullato.</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1198"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1275"/>
         <source>Saving file...</source>
         <translation>Salvataggio file in corso...</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1207"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1284"/>
         <source>Cannot save file:</source>
         <translation>Impossibile salvare il file:</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1210"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1287"/>
         <source>Saving aborted.</source>
         <translation>Salvataggio annullato.</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1508"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1585"/>
         <source>Schematic copied into clipboard.</source>
         <translation>Schema copiato negli appunti.</translation>
     </message>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="1510"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="1587"/>
         <source>Transmission line type not available.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -17182,730 +17813,302 @@ Si prega di assegnare un&apos;altra scorciatoia</translation>
 <context>
     <name>Qucs_S_SPAR_Viewer</name>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/calculators_management.cpp" line="25"/>
         <source>Calculators</source>
-        <translation>Calcolatori</translation>
+        <translation type="vanished">Calcolatori</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/calculators_management.cpp" line="28"/>
         <source>RF</source>
-        <translation>RF</translation>
+        <translation type="vanished">RF</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/calculators_management.cpp" line="31"/>
         <source>Reflection Coefficient</source>
-        <translation>Coefficiente di Riflessione</translation>
+        <translation type="vanished">Coefficiente di Riflessione</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/calculators_management.cpp" line="81"/>
         <source>Frequency Planning</source>
-        <translation>Impostazione Frequenze</translation>
+        <translation type="vanished">Impostazione Frequenze</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/calculators_management.cpp" line="104"/>
         <source>General</source>
-        <translation>Varie</translation>
+        <translation type="vanished">Varie</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/calculators_management.cpp" line="114"/>
         <source>Equivalent Calculators</source>
-        <translation>Calcolo Valori Equivalenti</translation>
+        <translation type="vanished">Calcolo Valori Equivalenti</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/dataset_management.cpp" line="83"/>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="31"/>
         <source>Error</source>
-        <translation>Errore</translation>
+        <translation type="vanished">Errore</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/dataset_management.cpp" line="84"/>
         <source>The file or directory does not exist.</source>
-        <translation>Il file o la cartella non esiste</translation>
+        <translation type="vanished">Il file o la cartella non esiste</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/dataset_management.cpp" line="91"/>
         <source>S-Parameter Files (*.s1p *.s2p *.s3p *.s4p);;Data Files (*.dat *.ngspice.dat);;All Files (*.*)</source>
-        <translation>File Parametri S (*.s1p *.s2p *.s3p *.s4p);;File Dati (*.dat *.ngspice.dat);;Tutti i File (*.*)</translation>
+        <translation type="vanished">File Parametri S (*.s1p *.s2p *.s3p *.s4p);;File Dati (*.dat *.ngspice.dat);;Tutti i File (*.*)</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/dataset_management.cpp" line="133"/>
-        <location filename="../qucs-s-spar-viewer/src/UI/limits.cpp" line="16"/>
-        <location filename="../qucs-s-spar-viewer/src/UI/markers.cpp" line="386"/>
-        <location filename="../qucs-s-spar-viewer/src/UI/trace_management.cpp" line="195"/>
         <source>Warning</source>
-        <translation>Attenzione</translation>
+        <translation type="vanished">Attenzione</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/dataset_management.cpp" line="134"/>
         <source>This file is already in the dataset.</source>
-        <translation>Questo file è già presente nell&apos;insiemedei dati.</translation>
+        <translation type="vanished">Questo file è già presente nell&apos;insiemedei dati.</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/limits.cpp" line="17"/>
-        <location filename="../qucs-s-spar-viewer/src/UI/markers.cpp" line="387"/>
         <source>The display contains no traces.</source>
-        <translation>Il visualizzatore non contiene tracce.</translation>
+        <translation type="vanished">Il visualizzatore non contiene tracce.</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="85"/>
         <source>&amp;File</source>
-        <translation>&amp;File</translation>
+        <translation type="vanished">&amp;File</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="86"/>
         <source>&amp;Quit</source>
-        <translation>&amp;Esci</translation>
+        <translation type="vanished">&amp;Esci</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="89"/>
-        <source>&amp;Open session file</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="93"/>
         <source>&amp;Save session as ...</source>
-        <translation>&amp;Salva Sessione con nome ...</translation>
+        <translation type="vanished">&amp;Salva Sessione con nome ...</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="97"/>
         <source>&amp;Save session</source>
-        <translation>&amp;Salva Sessione</translation>
+        <translation type="vanished">&amp;Salva Sessione</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="110"/>
         <source>&amp;View</source>
-        <translation>&amp;Visualizza</translation>
+        <translation type="vanished">&amp;Visualizza</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="113"/>
         <source>&amp;Theme</source>
-        <translation>&amp;Tema</translation>
+        <translation type="vanished">&amp;Tema</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="115"/>
         <source>&amp;Light Theme</source>
-        <translation>Tema &amp;Chiaro</translation>
+        <translation type="vanished">Tema &amp;Chiaro</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="121"/>
         <source>&amp;Dark Theme</source>
-        <translation>Tema &amp;scuro</translation>
+        <translation type="vanished">Tema &amp;scuro</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="129"/>
-        <source>&amp;Custom Theme...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="138"/>
         <source>&amp;Help</source>
-        <translation>&amp;Aiuto</translation>
+        <translation type="vanished">&amp;Aiuto</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="139"/>
-        <source>&amp;User Docs</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="144"/>
         <source>&amp;About</source>
-        <translation>&amp;Informazioni</translation>
+        <translation type="vanished">&amp;Informazioni</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.cpp" line="149"/>
         <source>About Qt...</source>
-        <translation>A proposito di Qt...</translation>
+        <translation type="vanished">A proposito di Qt...</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/qucs-s-spar-viewer.h" line="202"/>
         <source>About Qt</source>
-        <translation>Informazioni su Qt</translation>
+        <translation type="vanished">Informazioni su Qt</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="32"/>
-        <source>Nothing to save: No data was loaded.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="38"/>
         <source>Save session</source>
-        <translation>Salva sessione</translation>
+        <translation type="vanished">Salva sessione</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="39"/>
-        <source>Qucs-S snp viewer session (*.spar);</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="50"/>
-        <source>Open S-parameter Viewer Session</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="51"/>
-        <source>Qucs-S snp viewer session (*.spar)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="59"/>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="259"/>
         <source>Load Session</source>
-        <translation>Carica sessione</translation>
+        <translation type="vanished">Carica sessione</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="60"/>
-        <source>Could not open file for reading.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="260"/>
-        <source>Error parsing XML: </source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="277"/>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="418"/>
         <source>Save Session</source>
-        <translation>Salva Sessione</translation>
+        <translation type="vanished">Salva Sessione</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="278"/>
-        <source>Could not open file for writing.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/session_management.cpp" line="419"/>
-        <source>Error writing file: </source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/theme_management.cpp" line="16"/>
-        <location filename="../qucs-s-spar-viewer/src/UI/theme_management.cpp" line="30"/>
-        <source>Theme Error</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/theme_management.cpp" line="17"/>
-        <source>Custom theme file is invalid or does not exist.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/theme_management.cpp" line="31"/>
-        <source>Failed to load theme: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/theme_management.cpp" line="68"/>
-        <source>Select Custom Theme File</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/theme_management.cpp" line="70"/>
-        <source>Stylesheet Files (*.qss *.css);;All Files (*)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/UI/trace_management.cpp" line="196"/>
         <source>This trace is already shown</source>
-        <translation>Questa traccia è già presente</translation>
-    </message>
-</context>
-<context>
-    <name>RFPowerConverterDialog</name>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/RFPowerConverter/RF_power_converter.cpp" line="22"/>
-        <source>RF Power Converter</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Questa traccia è già presente</translation>
     </message>
 </context>
 <context>
     <name>RxCalcApp</name>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="37"/>
         <source>File</source>
-        <translation>File</translation>
+        <translation type="vanished">File</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="39"/>
         <source>New</source>
-        <translation>Nuovo</translation>
+        <translation type="vanished">Nuovo</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="45"/>
         <source>Open</source>
-        <translation>Apri</translation>
+        <translation type="vanished">Apri</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="51"/>
         <source>Save</source>
-        <translation>Salva</translation>
+        <translation type="vanished">Salva</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="57"/>
         <source>Save as...</source>
-        <translation>Salva con nome...</translation>
+        <translation type="vanished">Salva con nome...</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="63"/>
         <source>Print</source>
-        <translation>Stampa</translation>
+        <translation type="vanished">Stampa</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="69"/>
         <source>Exit</source>
-        <translation>Esci</translation>
+        <translation type="vanished">Esci</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="86"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="88"/>
         <source>Help</source>
-        <translation>Aiuto</translation>
+        <translation type="vanished">Aiuto</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="94"/>
         <source>About %1...</source>
-        <translation>A proposito %1...</translation>
+        <translation type="vanished">A proposito %1...</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="100"/>
         <source>About Qt...</source>
-        <translation>A proposito di Qt...</translation>
+        <translation type="vanished">A proposito di Qt...</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="132"/>
         <source>System Parametrs</source>
-        <translation>Parametri Sistema</translation>
+        <translation type="vanished">Parametri Sistema</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="143"/>
         <source>Input Power:</source>
-        <translation>Potenza d&apos;Ingresso:</translation>
+        <translation type="vanished">Potenza d&apos;Ingresso:</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="151"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="294"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="302"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="310"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="318"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="326"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="368"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="384"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="392"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="424"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="442"/>
         <source>dBm</source>
-        <translation>dBm</translation>
+        <translation type="vanished">dBm</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="156"/>
-        <source>Noise Bandwidth:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="165"/>
         <source>Hz</source>
-        <translation>Hz</translation>
+        <translation type="vanished">Hz</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="166"/>
         <source>kHz</source>
-        <translation>kHz</translation>
+        <translation type="vanished">kHz</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="167"/>
         <source>MHz</source>
-        <translation>MHz</translation>
+        <translation type="vanished">MHz</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="168"/>
         <source>GHz</source>
-        <translation>GHz</translation>
+        <translation type="vanished">GHz</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="172"/>
         <source>Min S/N for Demod:</source>
-        <translation>Min S/N per Demod:</translation>
+        <translation type="vanished">Min S/N per Demod:</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="180"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="213"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="276"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="286"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="376"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="458"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="466"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="474"/>
         <source>dB</source>
-        <translation>dB</translation>
+        <translation type="vanished">dB</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="183"/>
         <source>Temperature:</source>
-        <translation>Temperatura:</translation>
+        <translation type="vanished">Temperatura:</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="199"/>
         <source>°C</source>
-        <translation>°C</translation>
+        <translation type="vanished">°C</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="200"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="400"/>
         <source>°K</source>
-        <translation>°K</translation>
+        <translation type="vanished">°K</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="205"/>
-        <source>PER-to-RMS ratio:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="221"/>
         <source>Number of Stages:</source>
-        <translation>Numero di Stadi:</translation>
+        <translation type="vanished">Numero di Stadi:</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="231"/>
         <source>Calculate</source>
-        <translation>Calcola</translation>
+        <translation type="vanished">Calcola</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="244"/>
         <source>Comments of the project:</source>
-        <translation>Commenti per il progetto:</translation>
+        <translation type="vanished">Commenti per il progetto:</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="260"/>
-        <source>System Analysis</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="271"/>
         <source>Gain:</source>
-        <translation>Guadagno:</translation>
+        <translation type="vanished">Guadagno:</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="281"/>
         <source>Noise Figure:</source>
-        <translation>Figura di Rumore:</translation>
+        <translation type="vanished">Figura di Rumore:</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="289"/>
-        <source>Input IP3:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="297"/>
-        <source>Output IP3:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="305"/>
-        <source>Input P1dB:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="313"/>
-        <source>Output P1dB:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="321"/>
         <source>Output power:</source>
-        <translation>Potenza d&apos;Uscita:</translation>
+        <translation type="vanished">Potenza d&apos;Uscita:</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="334"/>
         <source>Noise Analysis</source>
-        <translation>Analisi Rumore</translation>
+        <translation type="vanished">Analisi Rumore</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="345"/>
-        <source>Noise Floor:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="350"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="360"/>
         <source>dBm/Hz</source>
-        <translation>dBm/Hz</translation>
+        <translation type="vanished">dBm/Hz</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="355"/>
-        <source>Output NSD:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="363"/>
-        <source>Output Noise Floor:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="371"/>
         <source>SNR:</source>
-        <translation>SNR:</translation>
+        <translation type="vanished">SNR:</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="379"/>
         <source>MDS:</source>
-        <translation>MDS:</translation>
+        <translation type="vanished">MDS:</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="387"/>
-        <source>Sensivity:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="395"/>
-        <source>Noise Temperature:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="408"/>
-        <source>Dynamic Analysis</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="419"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="429"/>
-        <source>Output IM Level:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="434"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="450"/>
-        <source>dBc</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="437"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="445"/>
-        <source>Input IM Level:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="453"/>
-        <source>IMD:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="461"/>
-        <source>SFDR:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="469"/>
-        <source>BRD:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="561"/>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="661"/>
         <source>Select file</source>
-        <translation>Seleziona file</translation>
+        <translation type="vanished">Seleziona file</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="585"/>
-        <source>This does not file RxCalc</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="769"/>
         <source>About </source>
-        <translation>A proposito di </translation>
+        <translation type="vanished">A proposito di </translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="770"/>
         <source> version </source>
-        <translation>versione </translation>
+        <translation type="vanished">versione </translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="771"/>
         <source>Copyright (C)</source>
-        <translation>Copyright (C)</translation>
+        <translation type="vanished">Copyright (C)</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="771"/>
         <source>by Verkhovin Vyacheslav</source>
-        <translation>by Verkhovin Vyacheslav</translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="776"/>
-        <source>RxCalc is a calculator for the analysis of multi-stage receiver. The software can calculate cascaded and system parameters: gain, noise, sensitivity, input and output IP1 and IP3, noise floor, spur-free dynamic range, MDS, SNR, and others.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxcalc.cpp" line="780"/>
-        <source>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">by Verkhovin Vyacheslav</translation>
     </message>
 </context>
 <context>
     <name>RxTable</name>
     <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="37"/>
-        <source>Enable stage</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="42"/>
-        <source>Disable stage</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="47"/>
-        <source>Move stage left</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="52"/>
-        <source>Move stage right</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="57"/>
-        <source>Add stage (left)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="62"/>
-        <source>Remove stage</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="79"/>
-        <source>Other</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="82"/>
         <source>Ampl</source>
-        <translation>Ampli</translation>
+        <translation type="vanished">Ampli</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="85"/>
         <source>Filter</source>
-        <translation>Filtro</translation>
+        <translation type="vanished">Filtro</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="88"/>
         <source>Mixer</source>
-        <translation>Mixer</translation>
+        <translation type="vanished">Mixer</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="91"/>
         <source>Atten</source>
-        <translation>Atten</translation>
+        <translation type="vanished">Atten</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="97"/>
-        <source>Stage type</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="98"/>
         <source>Disable/Enable</source>
-        <translation>Disabilita/Abilita</translation>
+        <translation type="vanished">Disabilita/Abilita</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="100"/>
-        <source>Stage Name</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="102"/>
         <source>Name</source>
-        <translation>Nome</translation>
+        <translation type="vanished">Nome</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="104"/>
         <source>Gain (dB)</source>
-        <translation>Guadagno (dB)</translation>
+        <translation type="vanished">Guadagno (dB)</translation>
     </message>
     <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="108"/>
-        <source>System Gain (dB)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="111"/>
         <source>Noise Figure (dB)</source>
-        <translation>Figura di rumore (dB)</translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="115"/>
-        <source>Input P1dB (dBm)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="119"/>
-        <source>Output P1dB (dBm)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="123"/>
-        <source>System NF (dB)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="126"/>
-        <source>Output IP3 (dBm)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="130"/>
-        <source>Input IP3 (dBm)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="134"/>
-        <source>Input Power (dBm)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="137"/>
-        <source>Output Power (dBm)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="140"/>
-        <source>Stage NF / Full NF</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="143"/>
-        <source>System IIP3 (dBm)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="146"/>
-        <source>System OIP3 (dBm)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="149"/>
-        <source>System IP1dB (dBm)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="152"/>
-        <source>System OP1dB (dBm)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="155"/>
-        <source>Stage IIP3 / Full IIP3</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="161"/>
-        <source>Pout backoff (dB)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../rxcalc/sources/rxtable.cpp" line="164"/>
-        <source>Peak backoff (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Figura di rumore (dB)</translation>
     </message>
 </context>
 <context>
@@ -17949,54 +18152,54 @@ Si prega di assegnare un&apos;altra scorciatoia</translation>
 <context>
     <name>Schematic</name>
     <message>
-        <location filename="../qucs/schematic.cpp" line="77"/>
+        <location filename="../qucs/schematic.cpp" line="82"/>
         <source>Title</source>
         <translation>Titolo</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="78"/>
+        <location filename="../qucs/schematic.cpp" line="83"/>
         <source>Drawn By:</source>
         <translation>Disegnato da:</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="79"/>
+        <location filename="../qucs/schematic.cpp" line="84"/>
         <source>Date:</source>
         <translation>Data:</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="80"/>
+        <location filename="../qucs/schematic.cpp" line="85"/>
         <source>Revision:</source>
         <translation>Revisione:</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="180"/>
+        <location filename="../qucs/schematic.cpp" line="185"/>
         <source>Edit Schematic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="181"/>
+        <location filename="../qucs/schematic.cpp" line="186"/>
         <source>Edits the schematic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="182"/>
+        <location filename="../qucs/schematic.cpp" line="187"/>
         <source>Edit Schematic
 
 Edits the schematic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="184"/>
+        <location filename="../qucs/schematic.cpp" line="189"/>
         <source>Edit Circuit Symbol</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="185"/>
+        <location filename="../qucs/schematic.cpp" line="190"/>
         <source>Edits the symbol for this schematic</source>
         <translation>Modifica il simbolo per questo schema</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="187"/>
+        <location filename="../qucs/schematic.cpp" line="192"/>
         <source>Edit Circuit Symbol
 
 Edits the symbol for this schematic</source>
@@ -18005,13 +18208,16 @@ Edits the symbol for this schematic</source>
 Modifica il simbolo per questo schema</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="1481"/>
+        <location filename="../qucs/schematic.cpp" line="1644"/>
         <source>generic</source>
         <translation>generico</translation>
     </message>
     <message>
         <location filename="../qucs/schematic_file.cpp" line="799"/>
         <location filename="../qucs/schematic_file.cpp" line="821"/>
+        <location filename="../qucs/schematic_file.cpp" line="837"/>
+        <location filename="../qucs/schematic_file.cpp" line="843"/>
+        <location filename="../qucs/schematic_file.cpp" line="858"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
@@ -18030,17 +18236,28 @@ Impostane il percorso in Impostazioni Applicazione, menù File.</translation>
         <translation>Stato</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1705"/>
+        <location filename="../qucs/schematic_file.cpp" line="838"/>
+        <location filename="../qucs/schematic_file.cpp" line="844"/>
+        <source>Cannot open %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematic_file.cpp" line="859"/>
+        <source>Cannot write %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematic_file.cpp" line="1757"/>
         <source>Netlist error</source>
         <translation>Errore netlist</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1708"/>
+        <location filename="../qucs/schematic_file.cpp" line="1760"/>
         <source>S2Spice warning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="1862"/>
+        <location filename="../qucs/schematic_file.cpp" line="1913"/>
         <source>ERROR: Cannot create library file &quot;%s&quot;.</source>
         <translation>ERRORE: Impossibile creare il file di libreria &quot;%s&quot;.</translation>
     </message>
@@ -18147,14 +18364,6 @@ Impostane il percorso in Impostazioni Applicazione, menù File.</translation>
     </message>
 </context>
 <context>
-    <name>SeriesCapacitorsDialog</name>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/General/EquivalentCalculators/SeriesCapacitors/series_capacitors.cpp" line="25"/>
-        <source>Equivalent Capacitance of Series Capacitors</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>SettingsDialog</name>
     <message>
         <location filename="../qucs/dialogs/settingsdialog.cpp" line="51"/>
@@ -18225,71 +18434,101 @@ Impostane il percorso in Impostazioni Applicazione, menù File.</translation>
     </message>
     <message>
         <location filename="../qucs/dialogs/settingsdialog.cpp" line="140"/>
+        <source>DIN A0 landscape</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="141"/>
+        <source>DIN A0 portrait</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="142"/>
+        <source>DIN A1 landscape</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="143"/>
+        <source>DIN A1 portrait</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="144"/>
+        <source>DIN A2 landscape</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="145"/>
+        <source>DIN A2 portrait</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="146"/>
         <source>DIN A3 landscape</source>
         <translation>DIN A3 orizzontale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="141"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="147"/>
         <source>DIN A3 portrait</source>
         <translation>DIN A3 verticale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="142"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="148"/>
         <source>DIN A4 landscape</source>
         <translation>DIN A4 orizzontale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="143"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="149"/>
         <source>DIN A4 portrait</source>
         <translation>DIN A4 verticale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="144"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="150"/>
         <source>DIN A5 landscape</source>
         <translation>DIN A5 orizzontale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="145"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="151"/>
         <source>DIN A5 portrait</source>
         <translation>DIN A5 verticale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="146"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="152"/>
         <source>DIN A6 landscape</source>
         <translation>DIN A6 orizzontale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="147"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="153"/>
         <source>DIN A6 portrait</source>
         <translation>DIN A6 verticale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="150"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="156"/>
         <source>Letter landscape</source>
         <translation>Formato lettera orizzontale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="151"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="157"/>
         <source>Letter portrait</source>
         <translation>Formato lettera verticale</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="168"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="174"/>
         <source>Frame</source>
         <translation>Cornice</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="177"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="183"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="180"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="186"/>
         <source>Apply</source>
         <translation>Applica</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="183"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="189"/>
         <source>Cancel</source>
         <translation>Annulla</translation>
     </message>
@@ -18303,153 +18542,178 @@ Impostane il percorso in Impostazioni Applicazione, menù File.</translation>
     </message>
     <message>
         <location filename="../qucs/dialogs/simmessage.cpp" line="88"/>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="106"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="107"/>
         <source>Progress:</source>
         <translation>Progresso:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="113"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="114"/>
         <source>Errors and Warnings:</source>
         <translation>Errori e Avvertimenti:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="127"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="128"/>
         <source>Goto display page</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="132"/>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="154"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="133"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="155"/>
         <source>Abort simulation</source>
         <translation>Annulla simulazione</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="160"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="161"/>
         <source>Starting new simulation on %1 at %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="169"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="170"/>
         <source>ERROR: Simulator is still running!</source>
         <translation>Errore: il simulatore è ancora in esecuzione!</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="175"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="176"/>
         <source>creating netlist... </source>
         <translation>creazione netlist... </translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="178"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="179"/>
         <source>ERROR: Cannot write netlist file!</source>
         <translation>ERRORE: impossibile scrivere il file della netlist!</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="190"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="191"/>
         <source>ERROR: Cannot simulate a text file!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="253"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="254"/>
         <source>ERROR: Cannot open SPICE file &quot;%1&quot;.</source>
         <translation>ERRORE: Impossibile aprire file SPICE &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="273"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="274"/>
         <source>SIM ERROR: Cannot start QucsConv!</source>
         <translation>ERRORE SIMULAZIONE: Impossibile avviare QucsConv!</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="378"/>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="481"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="360"/>
+        <source>ERROR: Cannot remove temporary file &quot;%1&quot;!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="371"/>
+        <source>ERROR: Cannot create temporary HDL file &quot;%1&quot;!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="438"/>
+        <source>ERROR: Digital simulation executable is not configured.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="463"/>
+        <source>ERROR: Digital simulation stage &quot;%1&quot; crashed!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="472"/>
+        <source>ERROR: Digital simulation stage &quot;%1&quot; exited with code %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="513"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="594"/>
         <source>done.
 </source>
         <translation>terminato.
 </translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="421"/>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="428"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="534"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="541"/>
         <source>ERROR: Cannot create VHDL directory &quot;%1&quot;!</source>
         <translation>ERRORE: Impossibile creare la cartella VHDL &quot;%1&quot;!</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="436"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="549"/>
         <source>ERROR: Cannot create &quot;%1&quot;!</source>
         <translation>ERRORE: non posso creare &quot;%1&quot;!</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="501"/>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="525"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="614"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="638"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="501"/>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="525"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="614"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="638"/>
         <source>Cannot read netlist!</source>
         <translation>Impossibile leggere la netlist!</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="741"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="842"/>
         <source>ERROR: Cannot start </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="765"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="870"/>
         <source>Starting </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="796"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="901"/>
         <source>ERROR: Simulator crashed!</source>
         <translation>ERRORE: il simulatore si è fermato inaspettatamente!</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="797"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="902"/>
         <source>Please report this error to qucs-bugs@lists.sourceforge.net</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="811"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="916"/>
         <source>Close window</source>
         <translation>Chiudi finestra</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="819"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="924"/>
         <source>Simulation ended on %1 at %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="822"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="927"/>
         <source>Ready.</source>
         <translation>Pronto.</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="825"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="930"/>
         <source>Errors occurred during simulation on %1 at %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="828"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="933"/>
         <source>Aborted.</source>
         <translation>Annullato.</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="834"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="939"/>
         <source>Output:
 -------</source>
         <translation>Uscita:
 -------</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="838"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="943"/>
         <source>Errors and Warnings:
 --------------------</source>
         <translation>Errori e Avvisi:
 --------------------</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/simmessage.cpp" line="884"/>
+        <location filename="../qucs/dialogs/simmessage.cpp" line="989"/>
         <source>Simulation aborted by the user!</source>
         <translation>Simulazione terminata dall&apos;utente!</translation>
     </message>
@@ -18478,76 +18742,103 @@ Impostane il percorso in Impostazioni Applicazione, menù File.</translation>
     </message>
     <message>
         <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="33"/>
+        <source>Icarus Verilog executable location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="34"/>
+        <source>GHDL executable location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="35"/>
         <source>Ngspice CLI parameters</source>
         <translation>Parametri CLI per Ngspice</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="34"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="36"/>
         <source>Xyce CLI parameters</source>
         <translation>Parametri CLI per Xyce</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="35"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="37"/>
         <source>SpiceOpus CLI parameters</source>
         <translation>Parametri CLI per SpiceOpus</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="36"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="38"/>
         <source>Ngspice compatibility mode</source>
         <translation>Compatibilità Ngspice</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="45"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="49"/>
         <source>Apply changes</source>
         <translation>Applica le scelte</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="46"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="50"/>
         <source>Cancel</source>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="47"/>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="48"/>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="49"/>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="50"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="51"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="52"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="53"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="54"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="55"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="56"/>
         <source>Select ...</source>
         <translation>Seleziona ...</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="76"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="84"/>
         <source>SPICE settings</source>
         <translation>Impostazioni per i simulatori utilizzabili</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="111"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="119"/>
         <source>Qucsator settings</source>
         <translation>Impostazioni Qucsator</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="130"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="131"/>
+        <source>Digital simulation settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="154"/>
         <source>Setup simulators executable location</source>
         <translation>Imposta il percorso agli eseguibili dei simulatori</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="157"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="183"/>
         <source>Select Ngspice executable location</source>
         <translation>Seleziona il percorso all&apos;eseguibile Ngspice</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="165"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="191"/>
         <source>Select Xyce executable location</source>
         <translation>Seleziona il percorso all&apos;eseguibile Xyce</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="178"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="204"/>
         <source>Select SpiceOpus executable location</source>
         <translation>Seleziona il percorso all&apos;eseguibile SpiceOpus</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="186"/>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="212"/>
         <source>Select Qucsator executable location</source>
         <translation>Seleziona il percorso all&apos;eseguibile Qucsator</translation>
+    </message>
+    <message>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="220"/>
+        <source>Select Icarus Verilog executable location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/extsimkernels/simsettingsdialog.cpp" line="228"/>
+        <source>Select GHDL executable location</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -18777,8 +19068,8 @@ Verifica la tua installazione!
     </message>
     <message>
         <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="87"/>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="541"/>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="551"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="544"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="554"/>
         <source>Warning</source>
         <translation>Attenzione</translation>
     </message>
@@ -18812,8 +19103,8 @@ No SUBCKT directive found in library </source>
         <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="250"/>
         <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="289"/>
         <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="418"/>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="594"/>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="609"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="597"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="612"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
@@ -18833,51 +19124,80 @@ No SUBCKT directive found in library </source>
         <translation>Impossibile caricare il file del simbolo!</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="507"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="510"/>
         <source>Open SPICE library</source>
         <translation>Apri libreria SPICE</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="509"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="512"/>
         <source>SPICE files (*.cir *.ckt *.sp *.lib)</source>
         <translation>File SPICE (*.cir *.ckt *.sp *.lib)</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="519"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="522"/>
         <source>Open symbol file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="521"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="524"/>
         <source>Schematic symbol (*.sym)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="541"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="544"/>
         <source>All pins must be assigned</source>
         <translation>Tutti i pin devono essere assegnati</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="551"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="554"/>
         <source>Set a valid symbol file name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="595"/>
-        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="610"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="598"/>
+        <location filename="../qucs/extsimkernels/spicelibcompdialog.cpp" line="613"/>
         <source>There were library file parse error! Cannot apply changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>SvgGalleryDialog</name>
+    <message>
+        <location filename="../qucs/paintings/SVGGalleryDialog.cpp" line="15"/>
+        <source>SVG Symbol Gallery</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/paintings/SVGGalleryDialog.cpp" line="21"/>
+        <source>Search symbols...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/paintings/SVGGalleryDialog.cpp" line="28"/>
+        <source>Set Library Path...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/paintings/SVGGalleryDialog.cpp" line="74"/>
+        <location filename="../qucs/paintings/SVGGalleryDialog.cpp" line="207"/>
+        <source>User library: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/paintings/SVGGalleryDialog.cpp" line="200"/>
+        <source>Select SVG Library Folder</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>SweepDialog</name>
     <message>
-        <location filename="../qucs/dialogs/sweepdialog.cpp" line="94"/>
+        <location filename="../qucs/dialogs/sweepdialog.cpp" line="93"/>
         <source>Bias Points</source>
         <translation>Punti di Lavoro</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/sweepdialog.cpp" line="124"/>
+        <location filename="../qucs/dialogs/sweepdialog.cpp" line="123"/>
         <source>Close</source>
         <translation>Chiudi</translation>
     </message>
@@ -18885,82 +19205,67 @@ No SUBCKT directive found in library </source>
 <context>
     <name>SwrS11CalculatorDialog</name>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="167"/>
         <source>&lt;b&gt;VSWR:&lt;/b&gt;</source>
-        <translation>&lt;b&gt;VSWR:&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;VSWR:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="176"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="190"/>
         <source>|Γ|</source>
-        <translation>|Γ|</translation>
+        <translation type="vanished">|Γ|</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="177"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="204"/>
         <source>S₁₁ (dB)</source>
-        <translation>S₁₁ (dB)</translation>
+        <translation type="vanished">S₁₁ (dB)</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="181"/>
         <source>&lt;b&gt;S₁₁ (dB):&lt;/b&gt;</source>
-        <translation>&lt;b&gt;S₁₁ (dB):&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;S₁₁ (dB):&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="191"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="205"/>
         <source>VSWR</source>
-        <translation>VSWR</translation>
+        <translation type="vanished">VSWR</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="195"/>
         <source>&lt;b&gt;|Γ|:&lt;/b&gt;</source>
-        <translation>&lt;b&gt;|Γ|:&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;|Γ|:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="249"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="250"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="277"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="278"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="306"/>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/RF/ReflectionCalculators/SWR_S11_calculator/swr_s11_calculator.cpp" line="307"/>
         <source>Invalid</source>
-        <translation>Non valido</translation>
+        <translation type="vanished">Non valido</translation>
     </message>
 </context>
 <context>
     <name>SymbolWidget</name>
     <message>
-        <location filename="../qucs/symbolwidget.cpp" line="53"/>
+        <location filename="../qucs/symbolwidget.cpp" line="54"/>
         <source>Symbol:</source>
         <translation>Simbolo:</translation>
     </message>
     <message>
-        <location filename="../qucs/symbolwidget.cpp" line="58"/>
-        <location filename="../qucs/symbolwidget.cpp" line="76"/>
+        <location filename="../qucs/symbolwidget.cpp" line="59"/>
+        <location filename="../qucs/symbolwidget.cpp" line="77"/>
         <source>! Drag n&apos;Drop me !</source>
         <translation>! Trascinami e Rilasciami !</translation>
     </message>
     <message>
-        <location filename="../qucs/symbolwidget.cpp" line="402"/>
+        <location filename="../qucs/symbolwidget.cpp" line="415"/>
         <source>Warning: Symbol &apos;%1&apos; missing in Qucs Library.
 Drag and Drop may still work.
 Please contact the developers.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/symbolwidget.cpp" line="454"/>
-        <location filename="../qucs/symbolwidget.cpp" line="458"/>
+        <location filename="../qucs/symbolwidget.cpp" line="467"/>
+        <location filename="../qucs/symbolwidget.cpp" line="471"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
     <message>
-        <location filename="../qucs/symbolwidget.cpp" line="454"/>
+        <location filename="../qucs/symbolwidget.cpp" line="467"/>
         <source>Cannot open &quot;%1&quot;.</source>
         <translation>Impossibile aprire &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location filename="../qucs/symbolwidget.cpp" line="458"/>
+        <location filename="../qucs/symbolwidget.cpp" line="471"/>
         <source>Library is corrupt.</source>
         <translation>La Libreria è danneggiata.</translation>
     </message>
@@ -19127,38 +19432,38 @@ Inserts the skeleton of a Octave function</source>
 <context>
     <name>TunerDialog</name>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="666"/>
-        <location filename="../qucs/dialogs/tuner.cpp" line="667"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="709"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="710"/>
         <source>Tuner</source>
         <translation>Ottimizzatore</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="676"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="719"/>
         <source>Close</source>
         <translation>Chiudi</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="677"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="720"/>
         <source>Update Values</source>
         <translation>Aggiorna Valori</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="679"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="722"/>
         <source>Reset Values</source>
         <translation>Azzera Valori</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="703"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="747"/>
         <source>Please select a component to tune</source>
         <translation>Seleziona un componente da ottimizzare</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="740"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="790"/>
         <source>Add component</source>
         <translation>Aggiungi componente</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="741"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="791"/>
         <source>Adding components from different schematics is not supported!</source>
         <translation>L&apos;aggiunta di componenti da schemi differenti non è supportato!</translation>
     </message>
@@ -19257,14 +19562,6 @@ Inserts the skeleton of a Octave function</source>
     </message>
 </context>
 <context>
-    <name>VoltageDividerDialog</name>
-    <message>
-        <location filename="../qucs-s-spar-viewer/src/Tools/Calculators/General/VoltageDivider/voltage_divider.cpp" line="25"/>
-        <source>Voltage Divider Design</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>fillFromSpiceDialog</name>
     <message>
         <location filename="../qucs/dialogs/fillfromspicedialog.cpp" line="21"/>
@@ -19340,77 +19637,77 @@ Allowed LEVELS are: 1,2,3,4,5,6,9</source>
 <context>
     <name>main</name>
     <message>
-        <location filename="../qucs/main.cpp" line="1057"/>
+        <location filename="../qucs/main.cpp" line="1070"/>
         <source>display this help and exit</source>
         <translation>Mostra questo suggerimento e esce</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1058"/>
+        <location filename="../qucs/main.cpp" line="1071"/>
         <source>convert Qucs schematic into netlist</source>
         <translation>Converte lo schema di Qucs in una Netlist</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1059"/>
+        <location filename="../qucs/main.cpp" line="1072"/>
         <source>print Qucs schematic to file (eps needs inkscape)</source>
         <translation>Stampa lo schema su file (per il formato eps occorre Inkscape)</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1060"/>
+        <location filename="../qucs/main.cpp" line="1073"/>
         <source>set print page size (default A4)</source>
         <translation>Imposta le dimensioni della pagina (predefinite A4)</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1061"/>
+        <location filename="../qucs/main.cpp" line="1074"/>
         <source>set dpi value (default 96)</source>
         <translation>Imposta il dpi (predefinito 96)</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1062"/>
+        <location filename="../qucs/main.cpp" line="1075"/>
         <source>set color mode (default RGB)</source>
         <translation>Imposta la modalità colore (predefinito RGB)</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1063"/>
+        <location filename="../qucs/main.cpp" line="1076"/>
         <source>set orientation (default portraid)</source>
         <translation>Imposta orientamento (predefinito orientamento verticale)</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1064"/>
+        <location filename="../qucs/main.cpp" line="1077"/>
         <source>use file as input schematic</source>
         <translation>utilizzare il file come schema di ingresso</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1065"/>
+        <location filename="../qucs/main.cpp" line="1078"/>
         <source>use file as output netlist</source>
         <translation>utilizzare il file come netlist di uscita</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1066"/>
+        <location filename="../qucs/main.cpp" line="1079"/>
         <source>create Ngspice netlist</source>
         <translation>Crea Netlist Ngspice</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1067"/>
+        <location filename="../qucs/main.cpp" line="1080"/>
         <source>create CDL netlist</source>
         <translation>Crea Netlist CDL</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1068"/>
+        <location filename="../qucs/main.cpp" line="1081"/>
         <source>Xyce netlist</source>
         <translation>Netlist Xyce</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1069"/>
+        <location filename="../qucs/main.cpp" line="1082"/>
         <source>execute Ngspice/Xyce immediately</source>
         <translation>eseguire immediatamente Ngspice/Xyce</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1070"/>
+        <location filename="../qucs/main.cpp" line="1083"/>
         <source>create component icons under ./bitmaps_generated</source>
         <translation>crea icone dei componenti in ./bitmaps_generated</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1071"/>
+        <location filename="../qucs/main.cpp" line="1084"/>
         <source>dump data for documentation:
 * file with of categories: categories.txt
 * one directory per category (e.g. ./lumped
@@ -19422,17 +19719,17 @@ Allowed LEVELS are: 1,2,3,4,5,6,9</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1083"/>
+        <location filename="../qucs/main.cpp" line="1096"/>
         <source>list component entry formats for schematic and netlist</source>
         <translation>Elenca i formati dei componenti per lo schema elettrico e la netlist</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1084"/>
+        <location filename="../qucs/main.cpp" line="1097"/>
         <source>write netlist to console</source>
         <translation>Scrivi netlist in console</translation>
     </message>
     <message>
-        <location filename="../qucs/main.cpp" line="1085"/>
+        <location filename="../qucs/main.cpp" line="1098"/>
         <source>resolve spice prefix during netlist CDL</source>
         <translation type="unfinished"></translation>
     </message>
@@ -19440,38 +19737,38 @@ Allowed LEVELS are: 1,2,3,4,5,6,9</source>
 <context>
     <name>tunerElement</name>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="164"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="178"/>
         <source>Max.:</source>
         <translation>Max.:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="183"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="197"/>
         <source>Min.:</source>
         <translation>Min.:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="198"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="212"/>
         <source>Val.:</source>
         <translation>Val.:</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="211"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="225"/>
         <source>Step</source>
         <translation>Passo</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="453"/>
-        <location filename="../qucs/dialogs/tuner.cpp" line="510"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="489"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="547"/>
         <source>ERROR</source>
         <translation>ERRORE</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="453"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="489"/>
         <source>Entered step is not correct</source>
         <translation>Il valore del Passo inserito non è corretto</translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="510"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="547"/>
         <source>Value not correct</source>
         <translation>Valore non corretto</translation>
     </message>

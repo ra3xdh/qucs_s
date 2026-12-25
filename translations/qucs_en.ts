@@ -4,7 +4,7 @@
 <context>
     <name>AboutDialog</name>
     <message>
-        <location filename="../qucs/dialogs/aboutdialog.cpp" line="+121"/>
+        <location filename="../qucs/dialogs/aboutdialog.cpp" line="+123"/>
         <source>About Qucs</source>
         <translation type="unfinished"></translation>
     </message>
@@ -21,12 +21,12 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-82"/>
+        <location line="-83"/>
         <source>GUI programmer, Verilog-A dynamic loader</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-15"/>
         <source>project maintainer, simulator interface and GUI design</source>
         <translation type="unfinished"></translation>
     </message>
@@ -61,12 +61,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
-        <source>testing, general bugfixes</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+4"/>
+        <location line="+8"/>
         <source>testing, modelling and documentation, tutorial contributor</source>
         <translation type="unfinished"></translation>
     </message>
@@ -101,13 +96,13 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-14"/>
-        <location line="+15"/>
+        <location line="-15"/>
+        <location line="+16"/>
         <source>RF design tools</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-16"/>
+        <location line="-17"/>
         <source>Schematic rendering engine, refactoring</source>
         <translation type="unfinished"></translation>
     </message>
@@ -122,7 +117,17 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+1"/>
+        <source>Microelectronics PDK support</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>General improvements</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+15"/>
         <source>founder of the project, GUI programmer</source>
         <translation type="unfinished"></translation>
     </message>
@@ -178,7 +183,12 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+2"/>
+        <source>Qucs-S testing, general bugfixes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
         <source>German by</source>
         <translation type="unfinished"></translation>
     </message>
@@ -341,7 +351,7 @@
 <context>
     <name>AbstractSpiceKernel</name>
     <message>
-        <location filename="../qucs/extsimkernels/abstractspicekernel.cpp" line="+1389"/>
+        <location filename="../qucs/extsimkernels/abstractspicekernel.cpp" line="+1670"/>
         <source>Simulate</source>
         <translation type="unfinished"></translation>
     </message>
@@ -442,13 +452,41 @@
 <context>
     <name>AuxFilesDialog</name>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="+360"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="+410"/>
         <source>Select</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CdlSettingsDialog</name>
+    <message>
+        <location filename="../qucs/extsimkernels/CdlSettingsDialog.cpp" line="+31"/>
+        <source>Apply changes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Resolve spice prefix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>CDL netlist settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>CDL Settings</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -550,39 +588,80 @@
 <context>
     <name>ComponentDialog</name>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="+334"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="+338"/>
         <source>Edit Component Properties</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+148"/>
         <source>Equation Editor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+47"/>
         <source>Put result in dataset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>Sweep</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+41"/>
         <location line="+12"/>
         <source>Properties</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-103"/>
-        <location line="+124"/>
+        <location line="-250"/>
+        <location line="+276"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-55"/>
+        <location line="-246"/>
+        <source>Xyce Option Package</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Xyce option package (e.g., DEVICE, DIAGNOSTIC)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Only available when using Xyce as simulator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
+        <source>&apos;%1&apos; is not a recognized Xyce option package.
+Xyce will silently skip invalid options.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+71"/>
+        <source>Open console window</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Keep terminal open after execution</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Terminal emulator:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Leave empty for auto-detection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
         <source>Simulation</source>
         <translation type="unfinished"></translation>
     </message>
@@ -622,12 +701,17 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+50"/>
         <source>Populate parameters from SPICE file...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+3"/>
+        <source>Select model from Library</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
         <source>Value</source>
         <translation type="unfinished"></translation>
     </message>
@@ -642,7 +726,12 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+427"/>
+        <location line="+324"/>
+        <source>Xyce option package</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+183"/>
         <source>Select a file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -678,9 +767,22 @@
     </message>
 </context>
 <context>
+    <name>ContextMenuTabWidget</name>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="+4535"/>
+        <source>Info</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Please save the document first before renaming it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>CustomSimDialog</name>
     <message>
-        <location filename="../qucs/extsimkernels/customsimdialog.cpp" line="+52"/>
+        <location filename="../qucs/extsimkernels/customsimdialog.cpp" line="+53"/>
         <location line="+46"/>
         <source>Edit SPICE code</source>
         <translation type="unfinished"></translation>
@@ -754,31 +856,32 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location line="+3"/>
-        <location line="+11"/>
+        <location line="+2"/>
+        <location line="+2"/>
+        <location line="+8"/>
+        <location line="+245"/>
         <source>y-Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-8"/>
-        <location line="+5"/>
+        <location line="-251"/>
+        <location line="+4"/>
         <source>smith Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-4"/>
-        <location line="+3"/>
+        <location line="-3"/>
+        <location line="+2"/>
         <source>polar Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+4"/>
         <source>z-Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+25"/>
         <source>Graph Input</source>
         <translation type="unfinished"></translation>
     </message>
@@ -788,7 +891,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+25"/>
         <source>Number Notation: </source>
         <translation type="unfinished"></translation>
     </message>
@@ -808,80 +911,109 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+6"/>
         <source>Precision:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
-        <source>Color:</source>
+        <location line="+13"/>
+        <source></source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+2"/>
+        <location line="+161"/>
+        <source>Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-149"/>
+        <source>Solid color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Gradient along curve</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Color by sweep curve</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Sweep curves are colored from blue (first) to red (last).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Style:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+164"/>
+        <location line="+242"/>
         <source>solid line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-163"/>
-        <location line="+164"/>
+        <location line="-241"/>
+        <location line="+242"/>
         <source>dash line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-163"/>
-        <location line="+164"/>
+        <location line="-241"/>
+        <location line="+242"/>
         <source>dot line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-162"/>
+        <location line="-240"/>
         <source>long dash line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
+        <location line="+2039"/>
         <source>stars</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="-2038"/>
+        <location line="+2041"/>
         <source>circles</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="-2040"/>
+        <location line="+2043"/>
         <source>arrows</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-2034"/>
         <source>Thickness:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+14"/>
         <source>y-Axis:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+34"/>
         <source>Dataset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+21"/>
         <source>Data from simulator:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+22"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
@@ -896,43 +1028,59 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+6"/>
         <source>Graph</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+18"/>
+        <location line="+7"/>
+        <source>Variable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-7"/>
+        <source>Style</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Thick</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
         <source>New Graph</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>Delete Graph</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
         <source>Data</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+9"/>
         <source>x-Axis Label:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+6"/>
         <location line="+7"/>
-        <location line="+8"/>
         <source>Label:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+7"/>
         <source>&lt;b&gt;Label text&lt;/b&gt;: Use LaTeX style for special characters, e.g. \tau</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+7"/>
         <source>show Grid</source>
         <translation type="unfinished"></translation>
     </message>
@@ -942,7 +1090,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+9"/>
         <source>Grid Style: </source>
         <translation type="unfinished"></translation>
     </message>
@@ -957,7 +1105,17 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+18"/>
+        <source>white background</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>show legend</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>Number notation: </source>
         <translation type="unfinished"></translation>
     </message>
@@ -972,24 +1130,24 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+15"/>
         <source>logarithmic X Axis Grid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
-        <location line="+11"/>
+        <location line="+8"/>
+        <location line="+15"/>
         <source>Grid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-11"/>
-        <location line="+11"/>
+        <location line="-15"/>
+        <location line="+15"/>
         <source>logarithmic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+21"/>
         <source>hide invisible lines</source>
         <translation type="unfinished"></translation>
     </message>
@@ -999,71 +1157,71 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+22"/>
         <source>Rotation around y-Axis:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+25"/>
         <source>Rotation around z-Axis:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+24"/>
         <source>2D-projection:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+15"/>
         <source>Properties</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+7"/>
         <source>x-Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+7"/>
-        <location line="+43"/>
-        <location line="+45"/>
+        <location line="+44"/>
+        <location line="+49"/>
         <source>manual</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-80"/>
-        <location line="+43"/>
+        <location line="-84"/>
         <location line="+45"/>
+        <location line="+49"/>
         <source>start</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-79"/>
-        <location line="+45"/>
-        <location line="+44"/>
+        <location line="-85"/>
+        <location line="+49"/>
+        <location line="+48"/>
         <source>step</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-80"/>
-        <location line="+45"/>
-        <location line="+44"/>
+        <location line="-88"/>
+        <location line="+49"/>
+        <location line="+48"/>
         <source>stop</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-54"/>
-        <location line="+44"/>
+        <location line="-59"/>
+        <location line="+48"/>
         <source>number</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+24"/>
         <source>Limits</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+55"/>
+        <location line="+61"/>
         <source>OK</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1075,6 +1233,56 @@
     <message>
         <location line="+3"/>
         <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1382"/>
+        <source>solid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>dash</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>dot</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>long dash</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>smith</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>polar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>y</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>z</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -1158,12 +1366,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
-        <source>Save to file (Graphics format by extension)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+2"/>
+        <location line="+12"/>
         <source>Height in pixels</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1193,7 +1396,12 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-1"/>
+        <source>Save to file (Supported: .png, .jpg, .svg, .pdf, .pdf_tex, .eps)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Browse</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1228,7 +1436,12 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+20"/>
+        <source>&lt;small&gt;&lt;i&gt;Vector formats (.pdf, .pdf_tex, .eps) require Inkscape installed.&lt;/i&gt;&lt;/small&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>Export schematic to raster or vector image</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1246,33 +1459,12 @@
 <context>
     <name>ExternSimDialog</name>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="+31"/>
-        <source>Stop</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <location line="+274"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="+336"/>
         <source>Save netlist</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-273"/>
-        <source>Exit</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+34"/>
-        <source>Simulation console</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-19"/>
-        <source>Simulate with external simulator</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+143"/>
+        <location line="-164"/>
         <source>There were simulation errors. Please check log.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1292,7 +1484,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+38"/>
         <source> started...
 </source>
         <translation type="unfinished"></translation>
@@ -1308,7 +1500,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>Simulator crashed!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1320,6 +1512,11 @@
     <message>
         <location line="+7"/>
         <source> error...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+74"/>
+        <source>Simulation aborted: the document was closed.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -1611,23 +1808,23 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+9"/>
         <location line="+106"/>
         <location line="+37"/>
         <location line="+49"/>
-        <location line="+47"/>
+        <location line="+40"/>
         <source>yes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-239"/>
+        <location line="-232"/>
         <location line="+143"/>
-        <location line="+96"/>
+        <location line="+89"/>
         <source>no</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-221"/>
+        <location line="-214"/>
         <source>display in schematic</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1934,61 +2131,9 @@
     </message>
 </context>
 <context>
-    <name>LabelDialog</name>
-    <message>
-        <location filename="../qucs/dialogs/labeldialog.cpp" line="+33"/>
-        <source>Insert Nodename</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
-        <source>Enter the label:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+11"/>
-        <source>Initial node voltage:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <location line="+35"/>
-        <source>Less...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-33"/>
-        <source>Ok</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>Cancel</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <location line="+29"/>
-        <source>More...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+16"/>
-        <source>SPICE checker</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Node name &quot;%1&quot; is Nutmeg reserved keyword!
-Please select another node name!
-Node name will not be changed.</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>LibraryDialog</name>
     <message>
-        <location filename="../qucs/dialogs/librarydialog.cpp" line="+58"/>
+        <location filename="../qucs/dialogs/librarydialog.cpp" line="+57"/>
         <source>Create Library</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2160,7 +2305,7 @@ Node name will not be changed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+50"/>
         <source>Error creating library.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2246,6 +2391,197 @@ Node name will not be changed.</source>
     <message>
         <location line="+1"/>
         <source>File not found: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>MagCoreDialog</name>
+    <message>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="+22"/>
+        <source>Core model</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Select used magnetic core model:
+
+Jiles-Atherton - full model taking into account hysteresis;
+Ideal - ideal core without hysteresis and saturation B=mu0*mu*H;
+Saturated - saturated core wihtout hysteresis;
+mu and Bm parameters
+may be taken from material datasheet;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Model parameters table</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Enter model parameters in this table</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>H and B probe pins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Show B and H probe pins terminals if selected;
+Otherwise connection of core and winding by device name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Select model from library</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Select Jiles-Atherton core model from library
+Not supported for other models</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Select core configuration here:
+
+generic -- define PATH and AREA manually
+ring, E-type, U-type -- enter dimensions in input fields
+in the right side and caclulate PATH and AREA automatically
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Core drawing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Core configuration type:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Core preview</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Core dimensions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Enter core dimensions in this area</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <location line="+7"/>
+        <location line="+7"/>
+        <location line="+7"/>
+        <location line="+7"/>
+        <location line="+7"/>
+        <source>Ring diameter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>OK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Apply</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+28"/>
+        <source>Dimension A (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dimension B (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dimension C (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dimension D (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dimension E (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dimension F (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Ring outer diameter D (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Ring inner diameter d (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Ring height H (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
+        <source>Dimension 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dimension 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dimension 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dimension 4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dimension 5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dimension 6</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Core dimension calculation error! Check input data</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -2575,7 +2911,7 @@ but is %1 !</source>
 <context>
     <name>MessageDock</name>
     <message>
-        <location filename="../qucs/messagedock.cpp" line="+51"/>
+        <location filename="../qucs/messagedock.cpp" line="+53"/>
         <source>admsXml</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2585,8 +2921,87 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+7"/>
+        <source>Simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location line="+2"/>
-        <source>admsXml Dock</source>
+        <source>Messages</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>NetPropertiesDialog</name>
+    <message>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="+30"/>
+        <source>Net Properties</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Net info</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Netlist name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>(auto)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Label</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Initial voltage:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Style</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Net color:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Line width:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Default Style</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+26"/>
+        <source>Select Net Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <source>SPICE checker</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Node name &quot;%1&quot; is Nutmeg reserved keyword!
+Please select another node name!</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -2621,7 +3036,7 @@ but is %1 !</source>
 <context>
     <name>Ngspice</name>
     <message>
-        <location filename="../qucs/extsimkernels/ngspice.cpp" line="+620"/>
+        <location filename="../qucs/extsimkernels/ngspice.cpp" line="+629"/>
         <source>Problem with SaveNetlist</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2763,82 +3178,82 @@ but is %1 !</source>
     </message>
     <message>
         <location line="+10"/>
-        <location line="+184"/>
-        <location line="+362"/>
+        <location line="+183"/>
+        <location line="+364"/>
         <source>linear double</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-545"/>
-        <location line="+185"/>
-        <location line="+362"/>
+        <location line="-546"/>
+        <location line="+184"/>
+        <location line="+364"/>
         <source>logarithmic double</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-546"/>
-        <location line="+186"/>
-        <location line="+362"/>
+        <location line="-547"/>
+        <location line="+185"/>
+        <location line="+364"/>
         <source>linear integer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-547"/>
-        <location line="+201"/>
+        <location line="-548"/>
+        <location line="+200"/>
         <source>logarithmic integer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-200"/>
-        <location line="+186"/>
-        <location line="+362"/>
+        <location line="-199"/>
+        <location line="+185"/>
+        <location line="+364"/>
         <source>E3 series</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-547"/>
-        <location line="+187"/>
-        <location line="+362"/>
+        <location line="-548"/>
+        <location line="+186"/>
+        <location line="+364"/>
         <source>E6 series</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-548"/>
-        <location line="+188"/>
-        <location line="+362"/>
+        <location line="-549"/>
+        <location line="+187"/>
+        <location line="+364"/>
         <source>E12 series</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-549"/>
-        <location line="+189"/>
-        <location line="+362"/>
+        <location line="-550"/>
+        <location line="+188"/>
+        <location line="+364"/>
         <source>E24 series</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-550"/>
-        <location line="+190"/>
-        <location line="+362"/>
+        <location line="-551"/>
+        <location line="+189"/>
+        <location line="+364"/>
         <source>E48 series</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-551"/>
-        <location line="+191"/>
-        <location line="+362"/>
+        <location line="-552"/>
+        <location line="+190"/>
+        <location line="+364"/>
         <source>E96 series</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-552"/>
-        <location line="+192"/>
-        <location line="+362"/>
+        <location line="-553"/>
+        <location line="+191"/>
+        <location line="+364"/>
         <source>E192 series</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-550"/>
+        <location line="-551"/>
         <location line="+69"/>
         <source>Add</source>
         <translation type="unfinished"></translation>
@@ -2876,47 +3291,47 @@ but is %1 !</source>
     </message>
     <message>
         <location line="+4"/>
-        <location line="+147"/>
-        <location line="+373"/>
+        <location line="+146"/>
+        <location line="+375"/>
         <source>minimize</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-519"/>
-        <location line="+148"/>
-        <location line="+373"/>
+        <location line="-520"/>
+        <location line="+147"/>
+        <location line="+375"/>
         <source>maximize</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-520"/>
-        <location line="+149"/>
-        <location line="+373"/>
+        <location line="-521"/>
+        <location line="+148"/>
+        <location line="+375"/>
         <source>less</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-521"/>
-        <location line="+150"/>
-        <location line="+373"/>
+        <location line="-522"/>
+        <location line="+149"/>
+        <location line="+375"/>
         <source>greater</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-522"/>
-        <location line="+151"/>
-        <location line="+373"/>
+        <location line="-523"/>
+        <location line="+150"/>
+        <location line="+375"/>
         <source>equal</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-523"/>
-        <location line="+152"/>
+        <location line="-524"/>
+        <location line="+151"/>
         <source>monitor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-135"/>
+        <location line="-134"/>
         <source>Goals</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2936,16 +3351,16 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+59"/>
+        <location line="+58"/>
         <location line="+105"/>
         <location line="+34"/>
         <location line="+37"/>
-        <location line="+199"/>
+        <location line="+201"/>
         <source>yes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-375"/>
+        <location line="-377"/>
         <location line="+139"/>
         <location line="+37"/>
         <source>no</source>
@@ -2976,7 +3391,7 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+263"/>
+        <location line="+265"/>
         <source>Set precision</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3032,7 +3447,7 @@ but is %1 !</source>
 <context>
     <name>ProjectView</name>
     <message>
-        <location filename="../qucs/projectView.cpp" line="+77"/>
+        <location filename="../qucs/projectView.cpp" line="+78"/>
         <source>Content of %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3092,7 +3507,7 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+48"/>
         <source>-port</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3121,7 +3536,7 @@ but is %1 !</source>
         <location line="+2"/>
         <location filename="../qucs/spicecomponents/sp_noise.cpp" line="+35"/>
         <location filename="../qucs/spicecomponents/sp_disto.cpp" line="+34"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+33"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="+36"/>
         <location filename="../qucs/components/sp_sim.cpp" line="+34"/>
         <location filename="../qucs/components/param_sweep.cpp" line="+36"/>
         <location filename="../qucs/components/ac_sim.cpp" line="-23"/>
@@ -3190,6 +3605,7 @@ but is %1 !</source>
     </message>
     <message>
         <location line="+2"/>
+        <location filename="../qucs/components/source_ac.cpp" line="+2"/>
         <location filename="../qucs/components/pm_modulator.cpp" line="+2"/>
         <location filename="../qucs/components/ampere_ac.cpp" line="+2"/>
         <location filename="../qucs/components/am_modulator.cpp" line="+2"/>
@@ -3254,12 +3670,12 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+35"/>
         <source>dc Current Source</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/ampere_noise.cpp" line="+25"/>
+        <location filename="../qucs/components/ampere_noise.cpp" line="+26"/>
         <source>noise current source</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3351,7 +3767,7 @@ but is %1 !</source>
         <location filename="../qucs/components/dmux2to4.cpp" line="+28"/>
         <location filename="../qucs/components/comp_4bit.cpp" line="+28"/>
         <location filename="../qucs/components/comp_2bit.cpp" line="+28"/>
-        <location filename="../qucs/components/comp_1bit.cpp" line="+28"/>
+        <location filename="../qucs/components/comp_1bit.cpp" line="+29"/>
         <location filename="../qucs/components/andor4x4.cpp" line="+28"/>
         <location filename="../qucs/components/andor4x3.cpp" line="+28"/>
         <location filename="../qucs/components/andor4x2.cpp" line="+3"/>
@@ -3459,36 +3875,37 @@ but is %1 !</source>
     <message>
         <location filename="../qucs/components/phaseshifter.cpp" line="+51"/>
         <location filename="../qucs/components/hybrid.cpp" line="+60"/>
-        <location filename="../qucs/components/gyrator.cpp" line="+61"/>
+        <location filename="../qucs/components/gyrator.cpp" line="+62"/>
         <location filename="../qucs/components/coupler.cpp" line="+70"/>
         <location filename="../qucs/components/attenuator.cpp" line="+2"/>
         <source>reference impedance</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/vdmos.cpp" line="+133"/>
         <location filename="../qucs/components/twistedpair.cpp" line="+75"/>
         <location filename="../qucs/components/tunneldiode.cpp" line="+54"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+25"/>
-        <location filename="../qucs/components/tline_4port.cpp" line="+61"/>
-        <location filename="../qucs/components/tline.cpp" line="+57"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="+27"/>
+        <location filename="../qucs/components/tline_4port.cpp" line="+63"/>
+        <location filename="../qucs/components/tline.cpp" line="+59"/>
         <location filename="../qucs/components/taperedline.cpp" line="+67"/>
         <location filename="../qucs/components/spiralinductor.cpp" line="+68"/>
-        <location filename="../qucs/components/source_ac.cpp" line="+2"/>
+        <location filename="../qucs/components/source_ac.cpp" line="+3"/>
         <location filename="../qucs/components/rlcg.cpp" line="+75"/>
-        <location filename="../qucs/components/relais.cpp" line="+76"/>
+        <location filename="../qucs/components/relais.cpp" line="+42"/>
         <location filename="../qucs/components/rectline.cpp" line="+66"/>
         <location filename="../qucs/components/msvia.cpp" line="+51"/>
-        <location filename="../qucs/components/msline.cpp" line="+58"/>
+        <location filename="../qucs/components/msline.cpp" line="+61"/>
         <location filename="../qucs/components/mslange.cpp" line="+64"/>
-        <location filename="../qucs/components/mscoupled.cpp" line="+72"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="+73"/>
         <location filename="../qucs/components/mosfet_sub.cpp" line="+121"/>
         <location filename="../qucs/components/jfet.cpp" line="+64"/>
         <location filename="../qucs/components/isolator.cpp" line="+2"/>
         <location filename="../qucs/components/etr_sim.cpp" line="+46"/>
         <location filename="../qucs/components/diode.cpp" line="+62"/>
         <location filename="../qucs/components/dc_sim.cpp" line="+29"/>
-        <location filename="../qucs/components/ctline.cpp" line="+71"/>
-        <location filename="../qucs/components/coaxialline.cpp" line="+61"/>
+        <location filename="../qucs/components/ctline.cpp" line="+73"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="+63"/>
         <location filename="../qucs/components/circularloop.cpp" line="+57"/>
         <location filename="../qucs/components/bondwire.cpp" line="+60"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+97"/>
@@ -3533,7 +3950,7 @@ but is %1 !</source>
         <location filename="../qucs/components/logical_buf.cpp" line="+34"/>
         <location filename="../qucs/components/hpribin4bit.cpp" line="-3"/>
         <location filename="../qucs/components/greytobinary4bit.cpp" line="-3"/>
-        <location filename="../qucs/components/component.cpp" line="+1522"/>
+        <location filename="../qucs/components/component.cpp" line="+1561"/>
         <location filename="../qucs/components/binarytogrey4bit.cpp" line="+3"/>
         <source>transfer function scaling factor</source>
         <translation type="unfinished"></translation>
@@ -3549,7 +3966,7 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="+54"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+58"/>
         <location filename="../qucs/components/bjt.cpp" line="+62"/>
         <source>npn transistor</source>
         <translation type="unfinished"></translation>
@@ -3561,9 +3978,10 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/vdmos.cpp" line="-104"/>
         <location filename="../qucs/components/mosfet_sub.cpp" line="-94"/>
         <location filename="../qucs/components/jfet.cpp" line="-36"/>
-        <location filename="../qucs/components/bjtsub.cpp" line="-134"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="-138"/>
         <source>polarity</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3761,7 +4179,58 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location filename="../qucs/components/vdmos.cpp" line="-5"/>
+        <source>VDMOS power transistor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Device multiplier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Zero-bias threshold voltage (V)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Transconductance parameter (A/V^2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Surface potential (V)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Channel length modulation (1/V)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Vgs influence on mobility (1/V)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>drain ohmic resistance (Ohm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>source ohmic resistance (Ohm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>gate ohmic resistance (Ohm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="+21"/>
         <location line="+2"/>
         <location filename="../qucs/components/photodiode.cpp" line="+24"/>
         <location filename="../qucs/components/mosfet_sub.cpp" line="+88"/>
@@ -3774,6 +4243,7 @@ but is %1 !</source>
     </message>
     <message>
         <location line="+2"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="+2"/>
         <location filename="../qucs/components/photodiode.cpp" line="+2"/>
         <location filename="../qucs/components/mosfet_sub.cpp" line="+2"/>
         <location filename="../qucs/components/jfet.cpp" line="+2"/>
@@ -3781,6 +4251,216 @@ but is %1 !</source>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <location filename="../qucs/components/MESFET.cpp" line="-2"/>
         <source>flicker noise exponent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Quasi saturation resistance fitting parameter (Ohm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Quasi saturation voltage fitting parameter (V)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Conductance multiplier in triode region</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>shift along gate voltage axis in the dual parameter subthreshold model (V)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>slope in the single parameter subthreshold model (V)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Vds breakdown voltage (V)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Current at Vds=bv (A)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Vds breakdown emission coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Drain-source shunt resistance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Body diode ohmic resistance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Body diode emission coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Body diode transit time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Body diode activation energy for temperature effect on Is</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Body diode saturation current temperature exponent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Body diode saturation current</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Body diode junction potential</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Body diode coefficient for forward-bias depletion capacitance formula</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Zero-bias body diode junction capacitance (F)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Body diode grading coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Minimum non-linear G-D capacitance (F)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Maximum non-linear G-D capacitance (F)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Non-linear Cgd capacitance parameter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Gate-source capacitance (F)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Linear Vth0 temperature coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Exponent of gain temperature dependency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Drain resistance rd0 temperature exponent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Drain resistance rd1 temperature exponent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Drain resistance linear temperature coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Drain resistance quadratic temperature coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Gate resistance linear temperature coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Gate resistance quadratic temperature coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Source resistance linear temperature coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Source resistance quadratic temperature coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Body resistance linear temperature coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Body resistance quadratic temperature coefficient</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Linear temperature coefficient of ksubthres</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Quadratic temperature coefficient of ksubthres</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Thermal resistance junction-case</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Thermal resistance case-ambient (w/o heatsink)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Thermal model</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+66"/>
+        <source>n-VDMOS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>p-VDMOS</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3844,7 +4524,7 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+13"/>
         <source>bipolar junction transistor with substrate</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3914,7 +4594,7 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/capacitor.cpp" line="+25"/>
+        <location filename="../qucs/components/capacitor.cpp" line="+26"/>
         <source>capacitor</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3929,7 +4609,7 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/resistor.cpp" line="+39"/>
+        <location filename="../qucs/components/resistor.cpp" line="+50"/>
         <location filename="../qucs/components/logical_inv.cpp" line="+4"/>
         <location filename="../qucs/components/logical_buf.cpp" line="+4"/>
         <location filename="../qucs/components/diode.cpp" line="+4"/>
@@ -3944,22 +4624,22 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/cccs.cpp" line="+25"/>
+        <location filename="../qucs/components/cccs.cpp" line="+26"/>
         <source>current controlled current source</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/vcvs.cpp" line="+67"/>
-        <location filename="../qucs/components/ccvs.cpp" line="+62"/>
-        <location filename="../qucs/components/cccs.cpp" line="+37"/>
+        <location filename="../qucs/components/vcvs.cpp" line="+75"/>
+        <location filename="../qucs/components/ccvs.cpp" line="+65"/>
+        <location filename="../qucs/components/cccs.cpp" line="+39"/>
         <source>forward transfer factor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location filename="../qucs/components/vccs.cpp" line="+65"/>
-        <location filename="../qucs/components/ccvs.cpp" line="+1"/>
-        <location filename="../qucs/components/cccs.cpp" line="+1"/>
+        <location line="+2"/>
+        <location filename="../qucs/components/vccs.cpp" line="+70"/>
+        <location filename="../qucs/components/ccvs.cpp" line="+2"/>
+        <location filename="../qucs/components/cccs.cpp" line="+3"/>
         <source>delay time (Qucsator only)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3968,7 +4648,7 @@ but is %1 !</source>
         <location filename="../qucs/components/rs_flipflop.cpp" line="+26"/>
         <location filename="../qucs/components/logical_inv.cpp" line="-6"/>
         <location filename="../qucs/components/logical_buf.cpp" line="-6"/>
-        <location filename="../qucs/components/jk_flipflop.cpp" line="+26"/>
+        <location filename="../qucs/components/jk_flipflop.cpp" line="+28"/>
         <location filename="../qucs/components/ifile.cpp" line="+62"/>
         <location filename="../qucs/components/d_flipflop.cpp" line="+27"/>
         <location filename="../qucs/components/component.cpp" line="-6"/>
@@ -3981,12 +4661,12 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/ccvs.cpp" line="-39"/>
+        <location filename="../qucs/components/ccvs.cpp" line="-42"/>
         <source>current controlled voltage source</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+53"/>
+        <location line="+56"/>
         <source>Current Controlled Voltage Source</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4016,13 +4696,13 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/coaxialline.cpp" line="-37"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="-38"/>
         <source>coaxial transmission line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qucs/components/rectline.cpp" line="-8"/>
-        <location filename="../qucs/components/coaxialline.cpp" line="+23"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="+24"/>
         <source>relative permittivity of dielectric</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4058,7 +4738,7 @@ but is %1 !</source>
     </message>
     <message>
         <location filename="../qucs/components/twistedpair.cpp" line="+4"/>
-        <location filename="../qucs/components/substrate.cpp" line="+68"/>
+        <location filename="../qucs/components/substrate.cpp" line="+69"/>
         <location filename="../qucs/components/rectline.cpp" line="+6"/>
         <location filename="../qucs/components/coaxialline.cpp" line="+2"/>
         <source>loss tangent</source>
@@ -4113,56 +4793,56 @@ but is %1 !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="+143"/>
-        <location line="+18"/>
-        <location line="+21"/>
-        <location line="+24"/>
-        <location line="+17"/>
+        <location filename="../qucs/schematic_file.cpp" line="+123"/>
+        <location line="+115"/>
+        <location line="+20"/>
+        <location line="+22"/>
+        <location line="+30"/>
         <location line="+74"/>
         <location line="+38"/>
         <location line="+37"/>
         <location line="+83"/>
         <location line="+46"/>
-        <location line="+80"/>
-        <location line="+208"/>
+        <location line="+79"/>
+        <location line="+225"/>
         <location line="+5"/>
-        <location line="+39"/>
+        <location line="+45"/>
         <location line="+5"/>
         <location line="+6"/>
-        <location line="+68"/>
-        <location line="+59"/>
-        <location line="+18"/>
+        <location line="+49"/>
+        <location line="+41"/>
+        <location line="+38"/>
         <location line="+29"/>
         <location line="+6"/>
         <location line="+8"/>
         <location line="+19"/>
-        <location line="+16"/>
+        <location line="+17"/>
         <location line="+6"/>
         <location line="+8"/>
         <location line="+15"/>
         <location line="+26"/>
-        <location line="+62"/>
-        <location filename="../qucs/qucs_actions.cpp" line="+1430"/>
+        <location line="+56"/>
+        <location filename="../qucs/qucs_actions.cpp" line="+1540"/>
         <location filename="../qucs/dialogs/matchdialog.cpp" line="+581"/>
         <location line="+34"/>
         <location line="+97"/>
-        <location filename="../qucs/components/vacomponent.cpp" line="+334"/>
+        <location filename="../qucs/components/vacomponent.cpp" line="+331"/>
         <location line="+24"/>
         <location filename="../qucs/components/component.cpp" line="+259"/>
-        <location line="+46"/>
+        <location line="+54"/>
         <location filename="../qucs-powercombining/qucspowercombiningtool.cpp" line="+789"/>
         <location filename="../qucs-filter/quarterwave_filter.cpp" line="+46"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/component.cpp" line="-45"/>
+        <location filename="../qucs/components/component.cpp" line="-53"/>
         <source>Format Error:
 Wrong line start!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+29"/>
         <source>Format Error:
 Unknown component!
 %1
@@ -4185,7 +4865,7 @@ Wrong &apos;component&apos; line format!</source>
     </message>
     <message>
         <location filename="../qucs/components/msrstub.cpp" line="+44"/>
-        <location filename="../qucs/components/msopen.cpp" line="+45"/>
+        <location filename="../qucs/components/msopen.cpp" line="+48"/>
         <location filename="../qucs/components/msline.cpp" line="-12"/>
         <location filename="../qucs/components/mslange.cpp" line="-13"/>
         <location filename="../qucs/components/msgap.cpp" line="+53"/>
@@ -4334,12 +5014,12 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/ctline.cpp" line="-51"/>
+        <location filename="../qucs/components/ctline.cpp" line="-52"/>
         <source>coupled transmission lines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+38"/>
         <source>characteristic impedance of even mode</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4550,7 +5230,7 @@ Wrong &apos;component&apos; line format!</source>
     </message>
     <message>
         <location filename="../qucs/components/digi_sim.cpp" line="+23"/>
-        <location line="+28"/>
+        <location line="+29"/>
         <source>digital simulation</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4576,7 +5256,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/source_ac.cpp" line="-8"/>
+        <location filename="../qucs/components/source_ac.cpp" line="-11"/>
         <location filename="../qucs/components/digi_source.cpp" line="-23"/>
         <source>number of the port</source>
         <translation type="unfinished"></translation>
@@ -4697,7 +5377,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/diode.cpp" line="+89"/>
+        <location filename="../qucs/components/diode.cpp" line="+90"/>
         <source>Diode</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5418,12 +6098,13 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/vdmos.cpp" line="-86"/>
+        <location filename="../qucs/components/hic2_full.cpp" line="+2"/>
         <source>Thermal capacitance</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qucs/components/hic2_full.cpp" line="+1"/>
         <source>J/W</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5528,6 +6209,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/vdmos.cpp" line="+6"/>
         <location filename="../qucs/components/potentiometer.cpp" line="+5"/>
         <location filename="../qucs/components/photodiode.cpp" line="+2"/>
         <location filename="../qucs/components/nigbt.cpp" line="+8"/>
@@ -5538,7 +6220,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qucs/components/potentiometer.cpp" line="+1"/>
         <location filename="../qucs/components/photodiode.cpp" line="+1"/>
         <location filename="../qucs/components/nigbt.cpp" line="+1"/>
         <location line="+3"/>
@@ -5548,7 +6230,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/eqndefined.cpp" line="+32"/>
+        <location filename="../qucs/components/eqndefined.cpp" line="+33"/>
         <source>equation defined device</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5564,23 +6246,23 @@ Wrong &apos;component&apos; line format!</source>
     </message>
     <message>
         <location line="+4"/>
-        <location line="+234"/>
+        <location line="+233"/>
         <source>current equation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-232"/>
-        <location line="+234"/>
+        <location line="-231"/>
+        <location line="+233"/>
         <source>charge equation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-216"/>
+        <location line="-215"/>
         <source>Equation Defined Device</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/equation.cpp" line="+29"/>
+        <location filename="../qucs/components/equation.cpp" line="+30"/>
         <source>equation</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5592,7 +6274,7 @@ Wrong &apos;component&apos; line format!</source>
     </message>
     <message>
         <location line="+13"/>
-        <location filename="../qucs/components/componentdialog.cpp" line="-162"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="-165"/>
         <source>put result into dataset</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5661,7 +6343,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/tr_sim.cpp" line="+4"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="+6"/>
         <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <source>maximum step size in seconds</source>
         <translation type="unfinished"></translation>
@@ -5842,6 +6524,7 @@ Wrong &apos;component&apos; line format!</source>
     </message>
     <message>
         <location line="+2"/>
+        <location filename="../qucs/components/spdeembed.cpp" line="+32"/>
         <location filename="../qucs/components/sparamfile.cpp" line="+40"/>
         <location filename="../qucs/components/ifile.cpp" line="+2"/>
         <source>interpolation type</source>
@@ -5864,7 +6547,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/inductor.cpp" line="+25"/>
+        <location filename="../qucs/components/inductor.cpp" line="+26"/>
         <source>inductor</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5879,7 +6562,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+56"/>
         <source>Inductor</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6071,7 +6754,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+80"/>
         <source>n-JFET</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6727,7 +7410,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="+105"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="+102"/>
         <location filename="../qucs/components/mosfet.cpp" line="+23"/>
         <source>n-MOSFET</source>
         <translation type="unfinished"></translation>
@@ -6745,7 +7428,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-227"/>
+        <location line="-224"/>
         <source>zero-bias threshold voltage</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6935,15 +7618,32 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+12"/>
-        <location filename="../qucs/components/jfet.cpp" line="-84"/>
-        <location filename="../qucs/components/diode.cpp" line="-85"/>
-        <location filename="../qucs/components/bjtsub.cpp" line="-7"/>
+        <location line="+14"/>
+        <location filename="../qucs/components/jfet.cpp" line="-86"/>
+        <location filename="../qucs/components/diode.cpp" line="-84"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="-9"/>
+        <source>Library name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <location filename="../qucs/components/jfet.cpp" line="+2"/>
+        <location filename="../qucs/components/diode.cpp" line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
+        <source>Component name in library</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/vdmos.cpp" line="+2"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="-4"/>
+        <location filename="../qucs/components/jfet.cpp" line="-4"/>
+        <location filename="../qucs/components/diode.cpp" line="-4"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="-4"/>
         <source>Use global SPICE temperature</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="+12"/>
         <source>MOS field-effect transistor with substrate</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6964,13 +7664,13 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/mscoupled.cpp" line="-39"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="-40"/>
         <source>coupled microstrip line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qucs/components/mslange.cpp" line="+2"/>
-        <location filename="../qucs/components/mscoupled.cpp" line="+41"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="+42"/>
         <source>spacing between the lines</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6993,7 +7693,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/mscoupled.cpp" line="+17"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="+20"/>
         <source>Coupled Microstrip Line</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7070,12 +7770,18 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/msline.cpp" line="-28"/>
+        <location filename="../qucs/components/msline.cpp" line="-29"/>
         <source>microstrip line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+48"/>
+        <location line="+37"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="-15"/>
+        <source>Transisent model</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+15"/>
         <source>Microstrip Line</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7090,12 +7796,12 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/msopen.cpp" line="-25"/>
+        <location filename="../qucs/components/msopen.cpp" line="-26"/>
         <source>microstrip open</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+32"/>
         <source>microstrip open end model</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7804,7 +8510,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+32"/>
+        <location line="+35"/>
         <source>Characteristic impedance</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7844,7 +8550,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+14"/>
         <location filename="../qucs/components/potentiometer.cpp" line="+1"/>
         <source>T</source>
         <translation type="unfinished"></translation>
@@ -7871,12 +8577,12 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/relais.cpp" line="-50"/>
+        <location filename="../qucs/components/relais.cpp" line="-16"/>
         <source>relay</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+42"/>
+        <location line="+8"/>
         <source>threshold voltage in Volts</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7896,22 +8602,27 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+54"/>
-        <source>Relay</source>
+        <location line="+124"/>
+        <source>Relay SPST</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/resistor.cpp" line="-15"/>
+        <location line="+9"/>
+        <source>Relay SPDT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/resistor.cpp" line="-25"/>
         <source>resistor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+6"/>
         <source>ohmic resistance in Ohms</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+8"/>
         <source>first order temperature coefficient</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7921,12 +8632,12 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+4"/>
         <source>temperature at which parameters were extracted (Qucsator only)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+107"/>
         <source>Resistor</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7947,6 +8658,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../qucs/components/spdeembed.cpp" line="+7"/>
         <location filename="../qucs/components/sparamfile.cpp" line="+7"/>
         <location filename="../qucs/components/rfedd.cpp" line="+2"/>
         <source>number of ports</source>
@@ -7954,6 +8666,7 @@ Wrong &apos;component&apos; line format!</source>
     </message>
     <message>
         <location line="-5"/>
+        <location filename="../qucs/components/sparamfile.cpp" line="-5"/>
         <location filename="../qucs/components/rfedd2p.cpp" line="+2"/>
         <location filename="../qucs/components/rfedd.cpp" line="+2"/>
         <source>representation during DC analysis</source>
@@ -8070,8 +8783,13 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+9"/>
         <source>enable transient model as sine source [true,false]</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>disable as a source (AC and transient), passive termination only [true,false]</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -8120,17 +8838,41 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location filename="../qucs/components/spdeembed.cpp" line="-13"/>
+        <source>S parameter file de-embedding</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <location filename="../qucs/components/sparamfile.cpp" line="+9"/>
         <source>name of the s parameter file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
+        <location filename="../qucs/components/sparamfile.cpp" line="+2"/>
         <source>data type</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+25"/>
+        <source>de-embedding n-port S parameter file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+165"/>
+        <source>Invalid port count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The file &quot;%1&quot; specifies %2 port(s).
+
+De-embedding requires an even number of ports.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/sparamfile.cpp" line="+26"/>
         <source>n-port S parameter file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8145,7 +8887,8 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location filename="../qucs/components/spdeembed.cpp" line="-87"/>
+        <location filename="../qucs/components/sparamfile.cpp" line="+75"/>
         <source>file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8170,7 +8913,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="+443"/>
+        <location filename="../qucs/schematic_file.cpp" line="+455"/>
         <location filename="../qucs/components/spicefile.cpp" line="+68"/>
         <source>ERROR: No file name in SPICE component &quot;%1&quot;.</source>
         <translation type="unfinished"></translation>
@@ -8191,7 +8934,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="+1010"/>
+        <location filename="../qucs/mouseactions.cpp" line="+892"/>
         <location filename="../qucs/components/spicefile.cpp" line="+81"/>
         <source>Info</source>
         <translation type="unfinished"></translation>
@@ -8222,7 +8965,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/subcircuit.cpp" line="+30"/>
+        <location filename="../qucs/components/subcircuit.cpp" line="+31"/>
         <source>subcircuit</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8257,12 +9000,12 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/substrate.cpp" line="-44"/>
+        <location filename="../qucs/components/substrate.cpp" line="-45"/>
         <source>substrate definition</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+39"/>
         <source>relative permittivity</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8299,7 +9042,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+6"/>
         <source>initial state</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8319,30 +9062,41 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/resistor.cpp" line="-122"/>
-        <location filename="../qucs/components/indq.cpp" line="+75"/>
-        <location filename="../qucs/components/capq.cpp" line="+74"/>
+        <location line="+4"/>
+        <location filename="../qucs/components/resistor.cpp" line="-127"/>
+        <location filename="../qucs/components/indq.cpp" line="+82"/>
+        <location filename="../qucs/components/capq.cpp" line="+75"/>
         <source>simulation temperature in degree Celsius (Qucsator only)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+4"/>
         <source>Max possible switch transition time (transition time 1/100 smallest value in &apos;time&apos;, or this number)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+4"/>
         <source>Resistance transition shape (Qucsator only)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
-        <source>Switch</source>
+        <location line="+2"/>
+        <location filename="../qucs/components/relais.cpp" line="-129"/>
+        <source>Switch type)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/symtrafo.cpp" line="+27"/>
+        <location line="+22"/>
+        <source>Switch SPST</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Swtich SPDT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/symtrafo.cpp" line="+28"/>
         <source>ideal symmetrical transformer</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8392,13 +9146,13 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/tline.cpp" line="-29"/>
+        <location filename="../qucs/components/tline.cpp" line="-30"/>
         <source>ideal transmission line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qucs/components/tline_4port.cpp" line="-2"/>
-        <location filename="../qucs/components/tline.cpp" line="+27"/>
+        <location filename="../qucs/components/tline.cpp" line="+28"/>
         <source>characteristic impedance</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8415,17 +9169,17 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/tline_4port.cpp" line="-35"/>
+        <location filename="../qucs/components/tline_4port.cpp" line="-36"/>
         <source>ideal 4-terminal transmission line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+52"/>
         <source>4-Terminal Transmission Line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/tr_sim.cpp" line="-48"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="-55"/>
         <source>transient simulation</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8441,7 +9195,7 @@ Wrong &apos;component&apos; line format!</source>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+10"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="+13"/>
         <source>start time in seconds</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8467,22 +9221,23 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+32"/>
+        <location filename="../qucs/spicecomponents/sp_spectrum.cpp" line="+40"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="+36"/>
         <source>perform initial DC (set &quot;no&quot; to activate UIC)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="+16"/>
         <source>Transient simulation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/transformer.cpp" line="+24"/>
+        <location filename="../qucs/components/transformer.cpp" line="+27"/>
         <source>ideal transformer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+40"/>
         <source>voltage transformation ratio</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8618,12 +9373,12 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/vccs.cpp" line="-41"/>
+        <location filename="../qucs/components/vccs.cpp" line="-45"/>
         <source>voltage controlled current source</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+44"/>
         <source>forward transconductance</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8633,7 +9388,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/vcvs.cpp" line="-43"/>
+        <location filename="../qucs/components/vcvs.cpp" line="-51"/>
         <source>voltage controlled voltage source</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8653,7 +9408,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/vcvs.cpp" line="+57"/>
+        <location filename="../qucs/components/vcvs.cpp" line="+65"/>
         <source>Voltage Controlled Voltage Source</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8815,7 +9570,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+59"/>
+        <location line="+49"/>
         <source>Voltage Pulse</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8845,13 +9600,13 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/diagram.h" line="+29"/>
+        <location filename="../qucs/diagrams/diagram.h" line="+30"/>
         <source> &lt;invalid&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qucs/diagrams/tabdiagram.cpp" line="+264"/>
-        <location filename="../qucs/diagrams/marker.cpp" line="+278"/>
+        <location filename="../qucs/diagrams/marker.cpp" line="+300"/>
         <source>invalid</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8881,7 +9636,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/smithdiagram.cpp" line="+113"/>
+        <location filename="../qucs/diagrams/smithdiagram.cpp" line="+114"/>
         <source>Smith Chart</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8929,7 +9684,7 @@ Wrong &apos;component&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/dialogs/librarydialog.cpp" line="-304"/>
+        <location filename="../qucs/dialogs/librarydialog.cpp" line="-303"/>
         <source>ERROR: Cannot open file &quot;%1&quot;.
 </source>
         <translation type="unfinished"></translation>
@@ -8970,33 +9725,33 @@ Overwrite ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="+3450"/>
+        <location line="+18"/>
+        <source>Unsupported format of graphics file. 
+Supported formats: PNG, JPEG, SVG, PDF, PDF_TEX, EPS!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="-803"/>
         <source>Successfully exported</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/imagewriter.cpp" line="+13"/>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="+67"/>
+        <location filename="../qucs/imagewriter.cpp" line="-5"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="+42"/>
         <source>Disk write error!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
-        <source>Unsupported format of graphics file. 
-Use PNG, JPEG or SVG graphics!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs/misc.cpp" line="+420"/>
+        <location filename="../qucs/misc.cpp" line="+452"/>
         <location line="+64"/>
         <source>Error: Wrong time format in &quot;%1&quot;. Use positive number with units</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="+128"/>
-        <location line="+20"/>
-        <location filename="../qucs/qucs.cpp" line="-2552"/>
-        <location filename="../qucs/module.cpp" line="+128"/>
+        <location filename="../qucs/qucs_actions.cpp" line="+154"/>
+        <location line="+21"/>
+        <location filename="../qucs/qucs.cpp" line="-2815"/>
+        <location filename="../qucs/module.cpp" line="+149"/>
         <source>verilog-a user devices</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9063,11 +9818,12 @@ Use PNG, JPEG or SVG graphics!</source>
     </message>
     <message>
         <location line="+4"/>
+        <location line="+340"/>
         <source>equations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-330"/>
         <source>SPICE components</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9088,22 +9844,27 @@ Use PNG, JPEG or SVG graphics!</source>
     </message>
     <message>
         <location line="+2"/>
+        <source>magnetic cores</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <location line="+2"/>
         <location line="+2"/>
         <source>Qucs legacy devices</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="+1776"/>
-        <location line="+91"/>
-        <location line="+862"/>
-        <location filename="../qucs/module.cpp" line="-24"/>
+        <location filename="../qucs/qucs.cpp" line="+1948"/>
+        <location line="+103"/>
+        <location line="+1121"/>
+        <location filename="../qucs/module.cpp" line="-26"/>
         <location line="+4"/>
         <source>diagrams</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-2861"/>
+        <location line="-3323"/>
         <location filename="../qucs/module.cpp" line="+2"/>
         <location line="+2"/>
         <source>paintings</source>
@@ -9115,17 +9876,32 @@ Use PNG, JPEG or SVG graphics!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="-142"/>
+        <location filename="../qucs/mouseactions.cpp" line="-168"/>
+        <source>Set Net Properties...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Edit Properties</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+42"/>
+        <location line="+43"/>
+        <source>Show Legend</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Export as image</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+7"/>
+        <source>Copy as Image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+15"/>
         <source>power matching</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9140,67 +9916,67 @@ Use PNG, JPEG or SVG graphics!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+77"/>
         <source>The ground potential cannot be labeled!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/arrow.cpp" line="+111"/>
+        <location filename="../qucs/paintings/arrow.cpp" line="+89"/>
         <source>Arrow</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/ellipse.cpp" line="+99"/>
+        <location filename="../qucs/paintings/ellipse.cpp" line="+81"/>
         <source>Ellipse</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+9"/>
         <source>filled Ellipse</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+269"/>
+        <location line="+246"/>
         <source>Edit Ellipse Properties</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/ellipsearc.cpp" line="+93"/>
+        <location filename="../qucs/paintings/ellipsearc.cpp" line="+67"/>
         <source>Elliptic Arc</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+304"/>
+        <location line="+308"/>
         <source>Edit Arc Properties</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/graphicline.cpp" line="+91"/>
+        <location filename="../qucs/paintings/graphicline.cpp" line="+67"/>
         <source>Line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="+191"/>
         <source>Edit Line Properties</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/graphictext.cpp" line="+110"/>
+        <location filename="../qucs/paintings/graphictext.cpp" line="+73"/>
         <source>Text</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/rectangle.cpp" line="+100"/>
+        <location filename="../qucs/paintings/rectangle.cpp" line="+80"/>
         <source>Rectangle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+9"/>
         <source>filled Rectangle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+272"/>
+        <location line="+258"/>
         <source>Edit Rectangle Properties</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9210,31 +9986,31 @@ Use PNG, JPEG or SVG graphics!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="-147"/>
+        <location filename="../qucs/qucs_actions.cpp" line="-174"/>
         <source>Cannot create output file!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="-1530"/>
-        <location line="+938"/>
+        <location filename="../qucs/schematic_file.cpp" line="-1649"/>
+        <location line="+1051"/>
         <source>Format Error:
 &apos;Painting&apos; field is not closed!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-920"/>
+        <location line="-936"/>
         <source>Wrong document version: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
-        <location line="+24"/>
+        <location line="+20"/>
+        <location line="+22"/>
         <source>Clipboard Format Error:
 Unknown field!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+30"/>
         <source>Cannot save C++ file &quot;%1&quot;!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9260,19 +10036,19 @@ Unknown field!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+80"/>
+        <location line="+79"/>
         <source>Cannot save document!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+208"/>
+        <location line="+225"/>
         <location line="+5"/>
         <source>Format Error:
 Wrong property field limiter!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+45"/>
         <source>Format Error:
 Unknown property: </source>
         <translation type="unfinished"></translation>
@@ -9290,19 +10066,19 @@ Number expected in property field!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+49"/>
         <source>Format Error:
 &apos;Component&apos; field is not closed!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+59"/>
+        <location line="+41"/>
         <source>Format Error:
 Wrong &apos;wire&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+38"/>
         <source>Format Error:
 &apos;Wire&apos; field is not closed!</source>
         <translation type="unfinished"></translation>
@@ -9332,7 +10108,7 @@ Wrong &apos;painting&apos; line delimiter!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+17"/>
         <source>Format Error:
 Unknown painting!</source>
         <translation type="unfinished"></translation>
@@ -9359,7 +10135,7 @@ Wrong &apos;painting&apos; line format!</source>
         <location filename="../qucs/dialogs/matchdialog.cpp" line="-125"/>
         <location line="+131"/>
         <location filename="../qucs/components/component.cpp" line="-26"/>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="+1134"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="+1211"/>
         <location filename="../qucs-filter/stepz_filter.cpp" line="+45"/>
         <source>Warning</source>
         <translation type="unfinished"></translation>
@@ -9376,13 +10152,18 @@ Wrong &apos;painting&apos; line format!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+44"/>
         <source>File Format Error:
 Unknown field!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+316"/>
+        <location line="+315"/>
+        <source>ERROR: Component &quot;%1&quot; (%2) is not compatible with the selected simulator &quot;%3&quot;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>ERROR: Component &quot;%1&quot; has no analog model.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9407,12 +10188,12 @@ Unknown field!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+214"/>
+        <location line="+212"/>
         <source>WARNING: Ignore simulation component in subcircuit &quot;%1&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+217"/>
+        <location line="+213"/>
         <source>WARNING: Equations in &quot;%1&quot; are &apos;time&apos; typed.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9669,7 +10450,7 @@ Leave continuation lines blank when NOT in use. </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/src_eqndef.cpp" line="+8"/>
+        <location filename="../qucs/spicecomponents/src_eqndef.cpp" line="+9"/>
         <source>SPICE B (V type):
 Multiple line ngspice or Xyce B specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.  </source>
@@ -9758,8 +10539,8 @@ Leave continuation lines blank when NOT in use.  </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/sp_spectrum.cpp" line="+25"/>
-        <location line="+28"/>
+        <location filename="../qucs/spicecomponents/sp_spectrum.cpp" line="-15"/>
+        <location line="+29"/>
         <source>Spectrum analysis</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9871,6 +10652,106 @@ Leave continuation lines blank when NOT in use.  </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+31"/>
+        <source>Device Model</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Diagnostic Simulation Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Time Integration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Nonlinear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Transient Nonlinear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>HB Nonlinear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Continuation/Bifurcation Tracking</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Linear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>HB Linear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>AC Linear Solver</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Restart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Sampling analysis and non-intrusive Polynomial Chaos (PCE)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>EmbeddedSampling and non-intrusive Polynomial Chaos (PCE)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Fully intrusive Polynomial Chaos (PCE)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Direct and Adjoint sensitivities</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Harmonic Balance (HB)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Distribution</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Measure</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Parsing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../qucs/spicecomponents/sp_nutmeg.cpp" line="+28"/>
         <source>Nutmeg equation</source>
         <translation type="unfinished"></translation>
@@ -9888,18 +10769,23 @@ Leave continuation lines blank when NOT in use.  </source>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_noise.cpp" line="-15"/>
-        <location line="+34"/>
+        <location line="+36"/>
         <source>Noise simulation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-17"/>
+        <location line="-19"/>
         <source>Node at which the total output is desired</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Independent source to which input noise is referred.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>If specified, the noise contributions are produced every PtsPerSummary frequency points</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -10066,7 +10952,7 @@ Leave continuation lines blank when NOT in use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/incl_script.cpp" line="+27"/>
+        <location filename="../qucs/spicecomponents/incl_script.cpp" line="+28"/>
         <source>Include script before simulation</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10219,7 +11105,7 @@ Leave continuation lines blank when NOT in use.  </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/S4Q_Ieqndef.cpp" line="+25"/>
+        <location filename="../qucs/spicecomponents/S4Q_Ieqndef.cpp" line="+26"/>
         <source>SPICE B (I type):
 Multiple line ngspice or Xyce B specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.  </source>
@@ -10503,7 +11389,7 @@ Leave continuation lines blank when NOT in use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="+2679"/>
+        <location filename="../qucs/schematic.cpp" line="+2405"/>
         <source>The schematic name and dataset/display file name is not matching! This may happen if schematic was copied using the file manager instead of using File-&gt;SaveAs. Correct dataset and display names automatically?
 
 </source>
@@ -10530,7 +11416,7 @@ Leave continuation lines blank when NOT in use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="+394"/>
+        <location filename="../qucs/extsimkernels/spicecompat.cpp" line="+393"/>
         <source>Not Specified</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10561,12 +11447,12 @@ Leave continuation lines blank when NOT in use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/indq.cpp" line="-45"/>
+        <location filename="../qucs/components/indq.cpp" line="-52"/>
         <source>Lossy inductor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+39"/>
         <source>Inductance</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10577,34 +11463,34 @@ Leave continuation lines blank when NOT in use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/capq.cpp" line="+2"/>
+        <location line="+4"/>
+        <location filename="../qucs/components/capq.cpp" line="+3"/>
         <source>Frequency at which Q is measured</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/capq.cpp" line="+2"/>
+        <location filename="../qucs/components/capq.cpp" line="+1"/>
         <source>Q frequency profile</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+18"/>
         <source>Inductor with Q</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/components/capq.cpp" line="-42"/>
+        <location filename="../qucs/components/capq.cpp" line="-43"/>
         <source>Lossy capacitor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+38"/>
         <source>Capacitance</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+21"/>
         <source>Capacitor with Q</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10723,7 +11609,7 @@ Leave continuation lines blank when NOT in use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/paintings/portsymbol.cpp" line="+241"/>
+        <location filename="../qucs/paintings/portsymbol.cpp" line="+269"/>
         <location line="+35"/>
         <source>Port name</source>
         <translation type="unfinished"></translation>
@@ -10761,12 +11647,29 @@ Leave continuation lines blank when NOT in use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/magnetics/winding.cpp" line="+29"/>
+        <location line="+57"/>
+        <source>Winding</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-17"/>
+        <source>CORE component name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <location filename="../qucs/components/spiralinductor.cpp" line="+2"/>
         <source>Number of turns</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+1"/>
+        <source>Series resistance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/spiralinductor.cpp" line="+17"/>
         <source>Spiral inductor</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10784,6 +11687,351 @@ Leave continuation lines blank when NOT in use.</source>
     <message>
         <location line="+25"/>
         <source>.CSPARAM Section</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/schematicvalidator.cpp" line="+77"/>
+        <source>Missing subcircuit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Cannot load subcircuit file &apos;%1&apos;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Check that the subcircuit file exists and is a valid schematic.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>[in subcircuit &apos;%1&apos;] %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Wrong sweep</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>%1 uses a &apos;list&apos; frequency sweep, which %2 does not support.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Use lin or log frequency sweep in %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+23"/>
+        <source>Wrong Monte Carlo runs count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>%1 uses a malformed or negative runs count</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Set Runs property as positive integer number at component %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+27"/>
+        <location line="+25"/>
+        <source>Monte Carlo simulation conflict</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-23"/>
+        <source>Two Monte Carlo simulations points to the same simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Delete one of conflictiing Monte Carlo simulation blocks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Monte Carlo and Parameter sweep simulations attached to the same block</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Delete one of simulation blocks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>Wrong S-parameter simulation setup</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The schematic has %1 AC power source. Ngspice requires at least 2 for S-parameter analysis.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>If this is a 1-port SP simulation, add another AC Power souce component with the negative port connected to GND</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Missing simulation block</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The schematic does not contain any active simulation block.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Add a simulation block (e.g. .AC, .SP, .TR, .DC) to the schematic.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <location line="+15"/>
+        <location line="+11"/>
+        <source>Dangling wire</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-25"/>
+        <source>Wire is not connected to anything at either end (near (%1, %2) and (%3, %4)).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Remove the wire.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <location line="+11"/>
+        <source>Wire has an unconnected end near (%1, %2).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-9"/>
+        <location line="+11"/>
+        <source>Terminate the open end or remove the dangling wire.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+27"/>
+        <source>%1 component at (%2, %3)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Disconnected port</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Port of %1 is not connected to anything.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Connect this pin to the intended net, or check for a typo in the net label.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucsshortcutmanager.cpp" line="+270"/>
+        <source>Shortcut &apos;%1&apos; is reserved and cannot be used</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Invalid key sequence</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/paintings/imagepainting.cpp" line="+288"/>
+        <source>Image Properties</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Image Path:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Browse...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Gallery...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Image embedded in schematic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <location line="+187"/>
+        <source>External image file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-184"/>
+        <source>No image loaded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Width:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Height:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Keep aspect ratio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Reset to original dimensions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+63"/>
+        <source>Image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+71"/>
+        <source>Images (*.bmp *.gif *.jpg *.jpeg *.png *.svg)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Select Image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/magnetics/ja_core.cpp" line="+31"/>
+        <source>Magnetic core
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Domains wall density (A/m)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Domains pinning (A/m)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Magnetization reversibility</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Saturation magnetization (A/m)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Interdomain coupling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Magnetic path length (m)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Core cross section area (m^2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Air gap length (m)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+57"/>
+        <source>Magnetic core</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/systemcommand.cpp" line="+19"/>
+        <location line="+6"/>
+        <location line="+6"/>
+        <source>System Command</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
+        <source>Command</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/components/monte_carlo.cpp" line="+22"/>
+        <location line="+34"/>
+        <source>Monte Carlo simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-23"/>
+        <source>simulation to run the Monte Carlo analysis on</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>number of Monte Carlo runs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Variable name defined in .PARAM block to apply variation; or semicolon separated list of variables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Initial value or semicolon separated list of values</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Variable relative variance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Sigmas number for Gauss distribution</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Distribution function [unif,gauss]</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/diagrams/legend.cpp" line="+64"/>
+        <source> [%1 curves]</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -11105,13 +12353,13 @@ Active Filter synthesis program
 <context>
     <name>QucsApp</name>
     <message>
-        <location filename="../qucs/qucs.cpp" line="-651"/>
-        <location line="+1729"/>
+        <location filename="../qucs/qucs.cpp" line="-654"/>
+        <location line="+1846"/>
         <source>Schematic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1727"/>
+        <location line="-1844"/>
         <source>Data Display</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11122,47 +12370,47 @@ Active Filter synthesis program
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1697"/>
+        <location line="+1814"/>
         <source>VHDL Sources</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1696"/>
-        <location line="+1697"/>
+        <location line="-1813"/>
+        <location line="+1814"/>
         <source>Verilog Sources</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1696"/>
-        <location line="+1697"/>
+        <location line="-1813"/>
+        <location line="+1814"/>
         <source>Verilog-A Sources</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1696"/>
-        <location line="+1697"/>
+        <location line="-1813"/>
+        <location line="+1814"/>
         <source>Octave Scripts</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1696"/>
+        <location line="-1813"/>
         <source>Spice Files</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="-19"/>
+        <location filename="../qucs/qucs_actions.cpp" line="-20"/>
         <location filename="../qucs/qucs.cpp" line="+1"/>
-        <location line="+1699"/>
+        <location line="+1816"/>
         <source>Any File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="+361"/>
+        <location filename="../qucs/qucs.cpp" line="+424"/>
         <source>The schematic search path has been refreshed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+705"/>
+        <location line="+789"/>
         <source>Verilog</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11172,7 +12420,7 @@ Active Filter synthesis program
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1201"/>
+        <location line="-1355"/>
         <source>Open file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11182,34 +12430,38 @@ Active Filter synthesis program
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+852"/>
-        <location line="+951"/>
-        <location line="+30"/>
+        <location line="-940"/>
+        <location line="+1867"/>
+        <location line="+177"/>
+        <location line="+844"/>
+        <location line="+42"/>
+        <location line="+36"/>
+        <location line="+43"/>
         <source>Simulate schematic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-980"/>
+        <location line="-1141"/>
         <source>DC bias simulation mode is not supported for digital schematic!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+343"/>
+        <location line="+422"/>
         <source>Schematics</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-2546"/>
+        <location line="-2807"/>
         <source>New</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-221"/>
+        <location line="-224"/>
         <source>Symbol only</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+107"/>
+        <location line="+110"/>
         <location line="+33"/>
         <source>QucsatorRF found at: </source>
         <translation type="unfinished"></translation>
@@ -11310,39 +12562,39 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="-654"/>
-        <location line="+154"/>
-        <location line="+12"/>
-        <location line="+17"/>
+        <location filename="../qucs/qucs_actions.cpp" line="-676"/>
+        <location line="+167"/>
+        <location line="+13"/>
+        <location line="+15"/>
         <location line="+11"/>
         <location line="+8"/>
-        <location line="+7"/>
+        <location line="+8"/>
         <location line="+17"/>
-        <location line="+59"/>
+        <location line="+55"/>
         <location line="+32"/>
-        <location line="+16"/>
-        <location line="+10"/>
-        <location line="+5"/>
-        <location line="+245"/>
-        <location line="+51"/>
-        <location line="+120"/>
+        <location line="+17"/>
+        <location line="+11"/>
+        <location line="+6"/>
+        <location line="+253"/>
+        <location line="+50"/>
+        <location line="+150"/>
         <location filename="../qucs/qucs.cpp" line="+106"/>
         <location line="+4"/>
-        <location line="+613"/>
-        <location line="+25"/>
-        <location line="+20"/>
-        <location line="+19"/>
-        <location line="+10"/>
+        <location line="+134"/>
+        <location line="+506"/>
+        <location line="+73"/>
+        <location line="+5"/>
+        <location line="+63"/>
         <location line="+79"/>
         <location line="+6"/>
         <location line="+111"/>
-        <location line="+870"/>
+        <location line="+957"/>
         <location line="+5"/>
         <location line="+4"/>
-        <location line="+311"/>
+        <location line="+333"/>
         <location line="+28"/>
-        <location line="+75"/>
-        <location line="+109"/>
+        <location line="+127"/>
+        <location line="+115"/>
         <location line="+23"/>
         <location line="+130"/>
         <location line="+101"/>
@@ -11354,65 +12606,67 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="-2570"/>
+        <location filename="../qucs/qucs.cpp" line="-2831"/>
         <source>Cannot open &quot;%1&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+4"/>
-        <location line="+2285"/>
+        <location line="+2546"/>
         <location line="+23"/>
         <source>Library is corrupt.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="-955"/>
-        <location line="+13"/>
-        <location line="+13"/>
-        <location line="+13"/>
-        <location line="+35"/>
-        <location line="+13"/>
-        <location line="+770"/>
-        <location filename="../qucs/qucs.cpp" line="-2057"/>
-        <location line="+497"/>
-        <location line="+73"/>
+        <location filename="../qucs/qucs_actions.cpp" line="-989"/>
+        <location line="+12"/>
+        <location line="+12"/>
+        <location line="+12"/>
+        <location line="+32"/>
+        <location line="+12"/>
+        <location line="+785"/>
+        <location filename="../qucs/qucs.cpp" line="-2299"/>
+        <location line="+470"/>
+        <location line="+99"/>
+        <location line="+76"/>
         <location line="+70"/>
         <location line="+11"/>
         <location line="+26"/>
-        <location line="+273"/>
+        <location line="+299"/>
         <source>Info</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="-949"/>
+        <location filename="../qucs/qucs.cpp" line="-1050"/>
         <source>Default icon not found:
  %1.png</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+270"/>
+        <location line="+273"/>
         <source>-port</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+53"/>
+        <location line="+58"/>
         <source>Copying Qucs document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
-        <location line="+740"/>
+        <location line="+833"/>
+        <location line="+2242"/>
         <source>The document contains unsaved changes!
 </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-739"/>
+        <location line="-3074"/>
         <source>Do you want to save the changes before copying?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="+74"/>
+        <location filename="../qucs/qucs_init.cpp" line="+78"/>
         <source>&amp;Save</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11432,37 +12686,22 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+31"/>
-        <source>Cannot rename an open file!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+11"/>
+        <location line="+46"/>
         <source>Rename file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+27"/>
-        <source>Cannot delete an open file!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-760"/>
-        <location line="+765"/>
-        <location line="+215"/>
-        <location line="+293"/>
-        <location line="+708"/>
-        <location line="+544"/>
+        <location line="-764"/>
+        <location line="+834"/>
+        <location line="+240"/>
+        <location line="+319"/>
+        <location line="+777"/>
+        <location line="+616"/>
         <source>Warning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1759"/>
-        <source>This will delete the file permanently! Continue ?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-152"/>
+        <location line="-2145"/>
         <source>unknown</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11512,17 +12751,17 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-631"/>
+        <location line="-658"/>
         <source>Cannot create work directory !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+831"/>
+        <location line="+922"/>
         <source>Cannot create project directory !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+56"/>
+        <location line="+59"/>
         <source>Choose Project Directory for Opening</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11532,12 +12771,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-134"/>
-        <source>Cannot delete file: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-494"/>
+        <location line="-703"/>
         <location line="+108"/>
         <location line="+3"/>
         <location line="+94"/>
@@ -11546,7 +12780,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-654"/>
+        <location line="-673"/>
         <source>Search Lib Components</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11566,12 +12800,32 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+534"/>
+        <location line="+285"/>
+        <source>No simulation backend found! Simulaiton not possible.
+This may happen by the following reasons:
+
+1. You are using portable version and have moved installation directory.
+2. The simulators were removed from system or the paths configured wrong.
+
+Please configure simulator paths in Simulation-&gt;Simulator settings menu.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <location line="+2044"/>
+        <location line="+844"/>
+        <location line="+42"/>
+        <source>A simulation is already running. Please wait until it has finished.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-2706"/>
         <source>verilog-a user devices</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+224"/>
+        <location line="+232"/>
         <source>Cannot copy file to identical name: %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11581,17 +12835,48 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+41"/>
         <source>Enter new filename:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+33"/>
+        <source>A file named &apos;%1&apos; already exists!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
         <source>Cannot rename file: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+109"/>
+        <location line="+21"/>
+        <source>No files selected for deletion!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>This will delete %1 files permanently! Continue?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>This will delete the file permanently! Continue?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+19"/>
+        <source>file is open</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Could not delete the following files:
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+82"/>
         <source>Cannot access project directory: %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11642,35 +12927,35 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="+916"/>
-        <location filename="../qucs/qucs_actions.cpp" line="-1087"/>
-        <location line="+15"/>
-        <location line="+364"/>
-        <location line="+402"/>
+        <location filename="../qucs/qucs_init.cpp" line="+1140"/>
+        <location filename="../qucs/qucs_actions.cpp" line="-1081"/>
+        <location line="+14"/>
+        <location line="+339"/>
+        <location line="+412"/>
         <location filename="../qucs/qucs.cpp" line="-5"/>
         <location line="+13"/>
         <location line="+12"/>
-        <location line="+87"/>
-        <location line="+37"/>
+        <location line="+100"/>
+        <location line="+44"/>
         <location line="+5"/>
-        <location line="+133"/>
+        <location line="+139"/>
         <location line="+5"/>
         <location line="+35"/>
         <location line="+57"/>
-        <location line="+42"/>
-        <location line="+220"/>
+        <location line="+99"/>
+        <location line="+224"/>
         <location line="+30"/>
         <source>Ready.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="-657"/>
+        <location filename="../qucs/qucs.cpp" line="-744"/>
         <source>Creating new text editor...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="-411"/>
-        <location filename="../qucs/qucs.cpp" line="+80"/>
+        <location filename="../qucs/qucs_actions.cpp" line="-421"/>
+        <location filename="../qucs/qucs.cpp" line="+93"/>
         <source>Opening file...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11685,18 +12970,18 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+44"/>
         <source>Saving file...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+138"/>
+        <location line="+144"/>
         <source>Saving aborted</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-93"/>
+        <location line="-99"/>
         <source>Qucs Netlist</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11722,7 +13007,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+25"/>
         <source>The file &apos;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11768,7 +13053,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+304"/>
         <source>untitled</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11798,7 +13083,7 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+677"/>
+        <location line="+757"/>
         <source>Symbol editing supported only for schematics and Verilog-A documents!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11808,28 +13093,73 @@ NOTE: Only QucsatorRF found. This simulator is not recommended for general purpo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+372"/>
+        <location line="+441"/>
         <source>Schematic not saved! Simulation of unsaved schematic not possible. Save schematic first!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+43"/>
         <source>Simulation of text document is not possible!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+43"/>
+        <source>Issues found</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Schematic issues found</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>The schematic contains %1 issue(s)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+28"/>
+        <source>Issue</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Ok</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Go back to the schematic and fix the issues</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Simulate Anyway</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Run the simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>OK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+23"/>
         <source>This action is supported only for SPICE simulators!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+32"/>
+        <location line="+38"/>
         <location line="+31"/>
         <source>Save CDL netlist failed!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+58"/>
+        <location line="+70"/>
         <source>Save Verilog-A module</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11845,12 +13175,40 @@ Use subcircuit to crete Verilog-A module!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1089"/>
+        <location line="+193"/>
+        <location line="+5"/>
+        <source>System Command</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-4"/>
+        <source>Could not launch the specified terminal emulator &apos;%1&apos;.
+Check the &apos;terminal&apos; property or leave it empty for auto-detection.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Could not find a terminal emulator. Tried: xterm, konsole, gnome-terminal, qterminal.
+Install one or run without console mode.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>Renaming Qucs-S document</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Do you want to save and rename?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-1591"/>
         <source>The document was modified by another program !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-534"/>
+        <location line="-546"/>
         <source>Open example…</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11865,12 +13223,12 @@ Use subcircuit to crete Verilog-A module!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+528"/>
+        <location line="+540"/>
         <source>Do you want to reload or keep this version ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+173"/>
+        <location line="+187"/>
         <source>Cannot create </source>
         <translation type="unfinished"></translation>
     </message>
@@ -11880,12 +13238,12 @@ Use subcircuit to crete Verilog-A module!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+128"/>
         <source>Cannot start &quot;%1&quot;!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+362"/>
+        <location line="+368"/>
         <source>Could not load S[1,1].</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11910,39 +13268,39 @@ Use subcircuit to crete Verilog-A module!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_actions.cpp" line="-380"/>
+        <location filename="../qucs/qucs_actions.cpp" line="-354"/>
         <source>Cutting selection...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+15"/>
         <source>Copying selection to clipboard...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+225"/>
-        <location line="+13"/>
-        <location line="+13"/>
-        <location line="+13"/>
-        <location line="+35"/>
-        <location line="+13"/>
+        <location line="+212"/>
+        <location line="+12"/>
+        <location line="+12"/>
+        <location line="+12"/>
+        <location line="+32"/>
+        <location line="+12"/>
         <source>At least two elements must be selected !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+52"/>
         <source>Opening aborted, file not found.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+46"/>
+        <location line="+44"/>
         <source>Cannot start text editor! 
 
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+27"/>
         <source>Show netlist</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11952,21 +13310,21 @@ Use subcircuit to crete Verilog-A module!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+125"/>
+        <location line="+139"/>
         <source>Executable %1 not found! 
 
 (%2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+13"/>
         <source>Cannot start %1 program! 
 
 (%2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+15"/>
         <source>Layouting of display pages is not supported!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11976,7 +13334,7 @@ Use subcircuit to crete Verilog-A module!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+9"/>
         <source>Digital schematic not supported!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11992,7 +13350,7 @@ Use subcircuit to crete Verilog-A module!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+58"/>
+        <location line="+54"/>
         <source>No project open!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12007,12 +13365,12 @@ Use subcircuit to crete Verilog-A module!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Cannot open &quot;%1&quot; !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+7"/>
         <source>Overwrite</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12028,37 +13386,37 @@ Overwrite ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+11"/>
         <source>Cannot read &quot;%1&quot; !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+6"/>
         <source>Cannot write &quot;%1&quot; !</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+245"/>
+        <location line="+253"/>
         <source>Please open project with subcircuits!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+50"/>
         <source>Please select a diagram graph!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Enter an Output File Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>CSV file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+14"/>
         <source>Output file already exists!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12068,7 +13426,7 @@ Overwrite ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location line="+124"/>
         <source>Symbol files not found in: %1
 
 Is the project open?
@@ -12076,7 +13434,7 @@ Have you saved the Verilog-A symbols?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+92"/>
+        <location line="+90"/>
         <source>admsXml</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12086,22 +13444,12 @@ Have you saved the Verilog-A symbols?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>admsXml Dock</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location line="+107"/>
         <source>OpenVAF</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>OpenVAF Dock</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../qucs/qucs_init.cpp" line="-941"/>
+        <location filename="../qucs/qucs_init.cpp" line="-1168"/>
         <source>&amp;New</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12118,7 +13466,7 @@ Creates a new schematic or data display document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>New &amp;Text</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12140,7 +13488,7 @@ Creates a new text document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>&amp;Open...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12157,7 +13505,7 @@ Opens an existing document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+6"/>
         <source>Saves the current document</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12174,19 +13522,19 @@ Saves the current document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Saves the current document under a new filename</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Save As
 
 Saves the current document under a new filename</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>Save &amp;All</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12208,7 +13556,7 @@ Saves all open documents</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>&amp;Close</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12225,6 +13573,74 @@ Closes the current document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+4"/>
+        <source>Close all but current</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Closes all documents except the current one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Close all but current
+
+Closes all documents except the current one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Close all left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Closes all documents to the left of the current one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Close all left
+
+Closes all documents to the left of the current one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Close all right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Closes all documents to the right of the current one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Close all right
+
+Closes all documents to the right of the current one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Close &amp;All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Closes all documents</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Close All
+
+Closes all documents</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location line="+9"/>
         <source>Clear Recent</source>
         <translation type="unfinished"></translation>
@@ -12235,7 +13651,7 @@ Closes the current document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+26"/>
         <source>&amp;Edit Circuit Symbol</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12274,7 +13690,7 @@ Sets properties of the file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+9"/>
         <source>&amp;Print...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12306,7 +13722,7 @@ Prints the current document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+1"/>
         <source>Print Fit to Page
 
 Print and fit content to the page size</source>
@@ -12401,7 +13817,7 @@ Align selected elements to their upper edge</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Align bottom
 
 Align selected elements to their lower edge</source>
@@ -12418,7 +13834,7 @@ Align selected elements to their lower edge</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Align left
 
 Align selected elements to their left edge</source>
@@ -12583,19 +13999,19 @@ text in VHDL code</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Cuts out the selection and puts it into the clipboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Cut
 
 Cuts out the selection and puts it into the clipboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>&amp;Copy</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12612,29 +14028,29 @@ Copies the selection into the clipboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>&amp;Paste</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Pastes the clipboard contents to the cursor position</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Paste
 
 Pastes the clipboard contents to the cursor position</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
         <source>&amp;Delete</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+7"/>
         <source>Deletes the selected components</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12668,12 +14084,12 @@ Searches for a piece of text</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+4"/>
         <source>Exports the current document to an image file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Export as image
 
 Exports the current document to an image file</source>
@@ -12758,7 +14174,12 @@ Opens an existing project</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+10"/>
+        <source>Clear recent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
         <source>&amp;Delete Project...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12817,7 +14238,7 @@ Closes the current project</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Add Files to Project
 
 Copies files to project directory</source>
@@ -12846,24 +14267,36 @@ Create Library from Subcircuits</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+198"/>
-        <source>S-parameter Viewer</source>
+        <location line="+113"/>
+        <source>Rotates the selected component by 90<byte value="x0"/>B0</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Starts S-parameter viewer</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>S-parameter Viewer
+        <source>Rotate
 
-Starts S-parameter viewer</source>
+Rotates the selected component by 90<byte value="x0"/>B0 counter-clockwise</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+170"/>
+        <source>Smith Chart tool</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Starts interactive Smith Chart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Smith Chart Tool
+
+Starts Starts interactive Smith Chart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+19"/>
         <source>Tune</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12873,21 +14306,21 @@ Starts S-parameter viewer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Allows to live tune variables and show the result in the dataview</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+27"/>
         <location line="+1"/>
-        <location filename="../qucs/qucs.cpp" line="+321"/>
+        <location filename="../qucs/qucs.cpp" line="+516"/>
         <location line="+13"/>
         <location line="+18"/>
         <source>Save CDL netlist</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+44"/>
         <source>Show Grid (current document)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12909,29 +14342,29 @@ Show or hide the grid for the current document.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+55"/>
+        <location line="+76"/>
         <source>&amp;About Qt</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-124"/>
+        <location line="-190"/>
         <source>Convert data file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Import/Export Data
 
 Convert data file to various file formats</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-203"/>
+        <location line="-271"/>
         <source>Export to &amp;CSV...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-276"/>
+        <location line="-361"/>
         <source>New symbol</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12948,19 +14381,19 @@ Creates a new schematic symbol document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+44"/>
+        <location line="+81"/>
         <source>Starts file chooser dialog to open one of example schematics</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+1"/>
         <source>Examples
 
 Start file chooser dialog and open one of example schematics</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+229"/>
+        <location line="+278"/>
         <source>Ctrl+Shift+C</source>
         <translation type="unfinished"></translation>
     </message>
@@ -12970,7 +14403,7 @@ Start file chooser dialog and open one of example schematics</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Export to CSV
 
 Convert graph data to CSV file</source>
@@ -12987,7 +14420,7 @@ Convert graph data to CSV file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Build Verilog-A module
 Runs amdsXml and C++ compiler</source>
         <translation type="unfinished"></translation>
@@ -13003,7 +14436,7 @@ Runs amdsXml and C++ compiler</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Load Verilog-A module
 Let the user select and load symbols</source>
         <translation type="unfinished"></translation>
@@ -13014,7 +14447,7 @@ Let the user select and load symbols</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Show the whole page</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13026,7 +14459,7 @@ Shows the whole page content</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>Zoom to selection</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13048,7 +14481,7 @@ Zoom to selected components</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>View 1:1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13058,14 +14491,14 @@ Zoom to selected components</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>View 1:1
 
 Shows the page content without magnification</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>Zoom in</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13082,7 +14515,7 @@ Zooms the current view</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
         <source>Zoom out</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13099,7 +14532,7 @@ Zooms out the current view</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+9"/>
         <source>Select</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13131,7 +14564,7 @@ Activates select mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Select All
 
 Selects all elements of the document</source>
@@ -13153,14 +14586,14 @@ Selects all elements of the document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Select Markers
 
 Selects all diagram markers of the document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+29"/>
         <source>Rotate</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13170,24 +14603,12 @@ Selects all diagram markers of the document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Rotates the selected component by 90�</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Rotate
-
-Rotates the selected component by 90� counter-clockwise</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+60"/>
+        <location line="+75"/>
         <source>Ctrl+W</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+56"/>
+        <location line="+61"/>
         <source>Power combining</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13202,15 +14623,15 @@ Rotates the selected component by 90� counter-clockwise</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+17"/>
+        <location line="+2"/>
+        <location line="+29"/>
         <source>Power combining
 
 Starts power combining calculation program</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-9"/>
+        <location line="-11"/>
         <source>Data files converter</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13220,7 +14641,7 @@ Starts power combining calculation program</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+6"/>
         <source>RF Layout</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13235,31 +14656,31 @@ Starts power combining calculation program</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+39"/>
         <source>View Data Display/Schematic
 
 Changes to data display or schematic page</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+44"/>
         <source>Set Diagram Limits</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+3"/>
         <source>Pick the diagram limits using the mouse. Right click for default.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Set Diagram Limits
 
 Pick the diagram limits using the mouse. Right click for default.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+6"/>
         <source>Reset Diagram Limits</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13269,29 +14690,73 @@ Pick the diagram limits using the mouse. Right click for default.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Resets the limits for all axis to auto.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Reset Diagram Limits
 
 Resets the limits for all axis to auto.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+38"/>
         <source>Simulators Settings...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-209"/>
+        <location line="-296"/>
         <source>Mirror about X Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="-34"/>
+        <source>Move and Stretch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location line="+1"/>
+        <source>M</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Move the selected components and stretch the connected wiring</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Move selection (Stretching Wires)
+
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Move</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Shift+M</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Move the selected components and disconnect wiring</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Move selection (Disconnecting Wires)
+
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+17"/>
         <source>Ctrl+J</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13301,14 +14766,14 @@ Resets the limits for all axis to auto.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Mirror about X Axis
 
 Mirrors the selected item about X Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
         <source>Mirror about Y Axis</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13323,14 +14788,14 @@ Mirrors the selected item about X Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Mirror about Y Axis
 
 Mirrors the selected item about Y Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
         <source>Go into Subcircuit</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13367,14 +14832,14 @@ Goes inside the selected subcircuit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Pop out
 
 Goes up one hierarchy level, i.e. leaves subcircuit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
         <source>Deactivate/Activate</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13389,14 +14854,14 @@ Goes up one hierarchy level, i.e. leaves subcircuit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Deactivate/Activate
 
 Deactivate/Activate the selected components</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
         <source>Insert Equation</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13411,14 +14876,14 @@ Deactivate/Activate the selected components</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Insert Equation
 
 Inserts a user defined equation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
         <source>Insert Ground</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13440,7 +14905,7 @@ Inserts a ground symbol</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
         <source>Insert Port</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13474,7 +14939,7 @@ Inserts a wire</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
         <source>Wire Label</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13577,7 +15042,7 @@ Starts QucsFilter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Active filter synthesis
 
 Starts QucsActiveFilter</source>
@@ -13599,7 +15064,7 @@ Starts QucsActiveFilter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Line calculation
 
 Starts transmission line calculator</source>
@@ -13621,7 +15086,7 @@ Starts transmission line calculator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Matching Circuit
 
 Dialog for Creating Matching Circuit</source>
@@ -13643,20 +15108,54 @@ Dialog for Creating Matching Circuit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Attenuator synthesis
 
 Starts attenuator calculation program</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+26"/>
-        <location line="+411"/>
+        <location line="+11"/>
+        <source>S-parameter Viewer &amp;&amp; RF Circuit Synthesis</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Starts the S-parameter Viewer &amp;&amp; RF Circuit Synthesis Tool</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>S-parameter Viewer &amp;&amp; RF Circuit Synthesis
+
+Starts the S-parameter Viewer &amp;&amp; RF Circuit Synthesis Tool</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Receiver calculator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Starts receiver calculator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Receiver calculator
+
+Starts receiver calculator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+24"/>
+        <location line="+475"/>
         <source>Simulate</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-409"/>
+        <location line="-473"/>
         <source>Simulates the current schematic</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13668,7 +15167,24 @@ Simulates the current schematic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+4"/>
+        <source>Stop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Stops the running simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Stop
+
+Stops the running SPICE simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
         <source>View Data Display/Schematic</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13678,7 +15194,7 @@ Simulates the current schematic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
         <source>Calculate DC bias</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13688,7 +15204,7 @@ Simulates the current schematic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Calculate DC bias
 
 Calculates DC bias and shows it</source>
@@ -13697,12 +15213,22 @@ Calculates DC bias and shows it</source>
     <message>
         <location line="+3"/>
         <location line="+1"/>
-        <location filename="../qucs/qucs.cpp" line="-63"/>
+        <location filename="../qucs/qucs.cpp" line="-69"/>
         <source>Save netlist</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+16"/>
+        <source>CDL Settings...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>CDL Settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Set Marker on Graph</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13712,14 +15238,31 @@ Calculates DC bias and shows it</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Set Marker
 
 Sets a marker on a diagram&apos;s graph</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+34"/>
+        <source>Show Net Names</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Show or hide the netlist node names of unlabeled nets.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show / Hide Net Names
+
+Show or hide the netlist node names over the schematic. Only nets without a label are annotated, as _net0, _net1, ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Show Last Messages</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13729,7 +15272,7 @@ Sets a marker on a diagram&apos;s graph</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Show Last Messages
 
 Shows the messages of the last simulation</source>
@@ -13746,14 +15289,14 @@ Shows the messages of the last simulation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Show Last Netlist
 
 Shows the netlist of the last simulation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+6"/>
         <source>Build Verilog-A module from subcircuit</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13768,14 +15311,14 @@ Shows the netlist of the last simulation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Browse Window
 
 Enables/disables the browse dock window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>&amp;Octave Window</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13785,14 +15328,14 @@ Enables/disables the browse dock window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Octave Window
 
 Shows/hides the Octave dock window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>Help Index...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13819,7 +15362,7 @@ Index of intern Qucs help</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Getting Started
 
 Short introduction into Qucs</source>
@@ -13855,17 +15398,23 @@ About Qt by Trolltech</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
         <source>&amp;File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
+        <source>Close</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <location line="+78"/>
         <source>Open Recent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="-52"/>
         <source>&amp;Edit</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13875,212 +15424,208 @@ About Qt by Trolltech</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+15"/>
         <source>&amp;Insert</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+9"/>
         <source>&amp;Project</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+30"/>
         <source>&amp;Tools</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+15"/>
         <source>Compact modelling</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+5"/>
         <source>&amp;Simulation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+15"/>
         <source>&amp;View</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+16"/>
         <source>&amp;Help</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+10"/>
         <source>&amp;Technical Papers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+8"/>
-        <location line="+20"/>
+        <location line="+7"/>
         <location line="+19"/>
+        <location line="+18"/>
         <source>Open </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-38"/>
-        <location line="+20"/>
+        <location line="-36"/>
         <location line="+19"/>
+        <location line="+18"/>
         <source>
 
 Open </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-28"/>
+        <location line="-26"/>
         <source>Technical &amp;Reports</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+18"/>
         <source>T&amp;utorials</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+34"/>
         <source>File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+11"/>
         <source>Edit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+9"/>
         <source>View</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+10"/>
         <source>Work</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+36"/>
-        <location line="+43"/>
+        <location line="+41"/>
         <source>no warnings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-22"/>
+        <location line="-21"/>
         <source>Warnings in last simulation! Press F5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/mouseactions.cpp" line="-822"/>
+        <source>Wiring mode: free. RMB to switch to orthogonal.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Wiring mode: orthogonal. RMB to switch to free.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Wiring mode: orthogonal. RMB to cycle through variants.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>QucsAttenuator</name>
     <message>
-        <location filename="../qucs-s-spar-viewer/qucsattenuator.cpp" line="+48"/>
         <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+48"/>
         <source>&amp;File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+2"/>
         <source>&amp;Quit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+2"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+6"/>
-        <location line="+2"/>
         <source>&amp;Help</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+5"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+5"/>
         <source>&amp;About</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+7"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+7"/>
         <source>About Qt...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+12"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+12"/>
         <source>Topology</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+34"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+35"/>
+        <location line="+35"/>
         <source>Input</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+11"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+9"/>
+        <location line="+9"/>
         <source>Attenuation:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+39"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+37"/>
+        <location line="+37"/>
         <source>Pin:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+25"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+25"/>
         <source>Freq:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+39"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+39"/>
         <source>Put into Clipboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+76"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+76"/>
         <source>R4:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+92"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+92"/>
         <source>Copyright (C) 2024 by</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-262"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="-260"/>
+        <location line="-260"/>
         <source>dB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+3"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+3"/>
         <source>Zin:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+14"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+13"/>
+        <location line="+13"/>
         <source>Zout:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+82"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+81"/>
+        <location line="+81"/>
         <source>Output</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+11"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+11"/>
         <source>R1:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14093,56 +15638,47 @@ Open </source>
         <location line="+7"/>
         <location line="+13"/>
         <location line="+7"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+2"/>
-        <location line="+7"/>
-        <location line="+13"/>
-        <location line="+7"/>
-        <location line="+13"/>
-        <location line="+7"/>
-        <location line="+13"/>
-        <location line="+7"/>
         <source>--</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="-49"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="-49"/>
         <source>R2:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+20"/>
         <source>R3:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+85"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+85"/>
+        <location line="+64"/>
+        <location line="+347"/>
+        <source></source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-326"/>
         <source>Qucs Attenuator Help</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+1"/>
         <source>QucsAttenuator is an attenuator synthesis program. To create a attenuator, simply enter all the input parameters and press the calculation button. Immediately, the schematic of the attenuator is calculated and put into the clipboard. Now go to Qucs, open an schematic and press CTRL-V (paste from clipboard). The attenuator schematic can now be inserted. Have lots of fun!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+14"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+14"/>
         <source>About Qt</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+5"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+5"/>
         <source>About...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+2"/>
         <source>
 Attenuator synthesis program
 </source>
@@ -14151,14 +15687,11 @@ Attenuator synthesis program
     <message>
         <location line="+1"/>
         <location line="+2"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+1"/>
-        <location line="+2"/>
         <source>Copyright (C) 2006 by</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+316"/>
-        <location filename="../qucs-attenuator/qucsattenuator.cpp" line="+321"/>
+        <location line="+321"/>
         <source>Error: Set Attenuation less than %1 dB</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14411,12 +15944,12 @@ Filter synthesis program
 <context>
     <name>QucsSettingsDialog</name>
     <message>
-        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="+79"/>
+        <location filename="../qucs/dialogs/qucssettingsdialog.cpp" line="+80"/>
         <source>Edit Qucs Properties</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+94"/>
+        <location line="+123"/>
         <source>Large font size:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14426,7 +15959,7 @@ Filter synthesis program
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-60"/>
+        <location line="-89"/>
         <source>Language (set after reload):</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14536,7 +16069,7 @@ Filter synthesis program
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+59"/>
+        <location line="+88"/>
         <source>Schematic font (set after reload):</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14546,7 +16079,7 @@ Filter synthesis program
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-56"/>
+        <location line="-85"/>
         <source>Kazakh</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14581,7 +16114,7 @@ Filter synthesis program
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+48"/>
+        <location line="+77"/>
         <source>Draw diagrams with anti-aliasing feature:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14606,7 +16139,7 @@ Filter synthesis program
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-52"/>
+        <location line="-81"/>
         <source>Show trace name prefix on diagrams:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14617,11 +16150,51 @@ Filter synthesis program
     </message>
     <message>
         <location line="+4"/>
+        <source>Always prefix the dataset with simulation label:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Always use the prefix for dataset, i.e. &quot;tr1.v(out)&quot; rather than &quot;v(out)&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Flexible wires (requires restart):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Validate schematic before simulating:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Check the schematic for common issues before running the simulation.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Validate schematic after saving:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Check the schematic for common issues after saving.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
         <source>Settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+2"/>
+        <source>Set custom shortcut:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
         <source>Grid Color (set after reload):</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14738,11 +16311,57 @@ open files with an appropriate program.</source>
     </message>
     <message>
         <location line="+8"/>
-        <source>Edit the standard paths and external applications</source>
+        <source>Standard Paths and External Applications</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+91"/>
+        <location line="+896"/>
+        <source>Clear All Paths</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-126"/>
+        <source>Add Path With Subfolders</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Select the paths to add to the search list:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Select / Deselect all</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>%1 of %1 paths selected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>%1 of %2 paths selected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+51"/>
+        <source>✕</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Remove this path</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+21"/>
+        <source>Are you sure you want to remove all %1 search paths?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-985"/>
         <source>Qucs Home:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14782,12 +16401,22 @@ open files with an appropriate program.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+11"/>
+        <source>Subcircuit Search Paths</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source></source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
         <source>Subcircuit Search Path List</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+11"/>
         <source>Add Path</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14797,12 +16426,7 @@ open files with an appropriate program.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+4"/>
-        <source>Remove Path</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
+        <location line="+16"/>
         <source>Locations</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14827,7 +16451,7 @@ open files with an appropriate program.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+73"/>
+        <location line="+78"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14837,7 +16461,7 @@ open files with an appropriate program.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+510"/>
+        <location line="+556"/>
         <source>Select the home directory</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14867,16 +16491,238 @@ open files with an appropriate program.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+28"/>
-        <location line="+20"/>
+        <location line="+10"/>
+        <location line="+19"/>
         <source>Select a directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>QucsShortcutDialog</name>
+    <message>
+        <location filename="../qucs/dialogs/qucsshortcutdialog.cpp" line="+49"/>
+        <source>Edit Qucs-S Shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Action</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Shortcut Key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Search shortcuts...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Remove shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <location line="+193"/>
+        <source>Reset Category</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-192"/>
+        <source>Reset All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>OK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Import</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Export</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+19"/>
+        <source>Categories:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>&lt;b&gt;Note:&lt;/b&gt; Double-click a shortcut to change it</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+106"/>
+        <location line="+396"/>
+        <source>Modified from default: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-377"/>
+        <location line="+400"/>
+        <source>Info</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-399"/>
+        <source>Please select an action first!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>✓ Shortcut removed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Reset all shortcuts in &apos;%1&apos; to defaults?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Reset All Shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Reset ALL shortcuts to factory defaults?
+
+This cannot be undone!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <location line="+32"/>
+        <location line="+31"/>
+        <source>Success</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-62"/>
+        <source>All shortcuts have been reset to defaults.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Import Shortcut Map</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Shortcuts imported successfully from:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <location line="+32"/>
+        <location line="+269"/>
+        <source>Error</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-300"/>
+        <source>Failed to import shortcuts from:
+%1
+
+Please check that the file is a valid Qucs-S shortcut file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Export Shortcut Map</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Shortcuts exported successfully to:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Failed to export shortcuts to:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+144"/>
+        <source>⌨ Press key combination...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>ℹ️ Press your desired key combination (or ESC to cancel)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <location line="+62"/>
+        <source>❌ Cancelled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-30"/>
+        <source>Invalid Shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>❌ Invalid shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>This shortcut is already used by:
+
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>
+Please assign other shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Conflict Detected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>✓ Shortcut set to: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Failed to set shortcut!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>❌ Failed to set shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Please select an action first to set a shortcut!</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>QucsTranscalc</name>
     <message>
-        <location filename="../qucs-transcalc/qucstrans.cpp" line="-846"/>
+        <location filename="../qucs-transcalc/qucstrans.cpp" line="-923"/>
         <source>&amp;File</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15033,14 +16879,14 @@ open files with an appropriate program.</source>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+592"/>
-        <location line="+171"/>
+        <location line="+622"/>
+        <location line="+218"/>
         <location line="+19"/>
         <source>Ready.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-731"/>
+        <location line="-808"/>
         <location line="+6"/>
         <location line="+6"/>
         <location line="+6"/>
@@ -15319,7 +17165,17 @@ open files with an appropriate program.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+216"/>
+        <location line="+34"/>
+        <source>Material</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Custom</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+197"/>
         <source>About...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15354,7 +17210,7 @@ open files with an appropriate program.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+43"/>
+        <location line="+53"/>
         <location line="+11"/>
         <source>Values are consistent.</source>
         <translation type="unfinished"></translation>
@@ -15370,7 +17226,7 @@ open files with an appropriate program.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+132"/>
+        <location line="+179"/>
         <source>Loading file...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15429,134 +17285,6 @@ open files with an appropriate program.</source>
     </message>
 </context>
 <context>
-    <name>Qucs_S_SPAR_Viewer</name>
-    <message>
-        <location filename="../qucs-s-spar-viewer/qucs-s-spar-viewer.cpp" line="+56"/>
-        <source>&amp;File</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>&amp;Quit</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+4"/>
-        <source>&amp;Open session file</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+4"/>
-        <source>&amp;Save session as ...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+4"/>
-        <source>&amp;Save session</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+13"/>
-        <location line="+2"/>
-        <source>&amp;Help</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+5"/>
-        <source>&amp;About</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+6"/>
-        <source>About Qt...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+464"/>
-        <source>Qucs-S S-parameter Help</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>This is a simple viewer for S-parameter data.
-It can show several .snp files at a time in the same diagram. Trace markers can also be added so that the user can read the trace value at at an specific frequency.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+9"/>
-        <source>About Qt</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+5"/>
-        <source>About...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>
-Copyright (C) 2024 by</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+16"/>
-        <source>S-Parameter Files (*.s1p *.s2p *.s3p *.s4p);;All Files (*.*)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+41"/>
-        <location line="+565"/>
-        <location line="+800"/>
-        <location line="+569"/>
-        <source>Warning</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-1933"/>
-        <source>This file is already in the dataset.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+565"/>
-        <source>This trace is already shown</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+800"/>
-        <location line="+569"/>
-        <source>The display contains no traces.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+220"/>
-        <location line="+24"/>
-        <source>Error</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-23"/>
-        <location line="+24"/>
-        <source>Nothing to save: No data was loaded.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-18"/>
-        <source>Save session</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <location line="+201"/>
-        <source>Qucs-S snp viewer session (*.spar);</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-2"/>
-        <source>Open S-parameter Viewer Session</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
     <name>SaveDialog</name>
     <message>
         <location filename="../qucs/dialogs/savedialog.cpp" line="+39"/>
@@ -15597,7 +17325,7 @@ Copyright (C) 2024 by</source>
 <context>
     <name>Schematic</name>
     <message>
-        <location filename="../qucs/schematic.cpp" line="-2582"/>
+        <location filename="../qucs/schematic.cpp" line="-2332"/>
         <source>Title</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15617,7 +17345,7 @@ Copyright (C) 2024 by</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+104"/>
+        <location line="+100"/>
         <source>Edit Schematic</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15651,18 +17379,21 @@ Edits the symbol for this schematic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1621"/>
+        <location line="+1452"/>
         <source>generic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="-1474"/>
+        <location filename="../qucs/schematic_file.cpp" line="-1482"/>
         <location line="+22"/>
+        <location line="+16"/>
+        <location line="+6"/>
+        <location line="+15"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-21"/>
+        <location line="-58"/>
         <source>Program admsXml not found: %1
 
 Set the admsXml location on the application settings.</source>
@@ -15674,7 +17405,18 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+917"/>
+        <location line="+12"/>
+        <location line="+6"/>
+        <source>Cannot open %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+15"/>
+        <source>Cannot write %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+898"/>
         <source>Netlist error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15684,7 +17426,7 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+155"/>
+        <location line="+153"/>
         <source>ERROR: Cannot create library file &quot;%s&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15748,9 +17490,52 @@ Set the admsXml location on the application settings.</source>
     </message>
 </context>
 <context>
+    <name>SelFromLibDialog</name>
+    <message>
+        <location filename="../qucs/dialogs/selfromlibdialog.cpp" line="+22"/>
+        <source>Library</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Component</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Description</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>OK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Apply</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <source>Select model</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>No model selected from list</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>SettingsDialog</name>
     <message>
-        <location filename="../qucs/dialogs/settingsdialog.cpp" line="-312"/>
+        <location filename="../qucs/dialogs/settingsdialog.cpp" line="-362"/>
         <source>Edit File Properties</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15812,12 +17597,42 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+22"/>
         <source>no Frame</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+3"/>
+        <source>DIN A0 landscape</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location line="+1"/>
+        <source>DIN A0 portrait</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>DIN A1 landscape</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>DIN A1 portrait</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>DIN A2 landscape</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>DIN A2 portrait</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
         <source>DIN A5 landscape</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15827,7 +17642,7 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="-3"/>
         <source>DIN A4 landscape</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15837,7 +17652,7 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="-3"/>
         <source>DIN A3 landscape</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15847,7 +17662,17 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+5"/>
+        <source>DIN A6 landscape</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location line="+1"/>
+        <source>DIN A6 portrait</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
         <source>Letter landscape</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15857,7 +17682,7 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+17"/>
         <source>Frame</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15886,7 +17711,7 @@ Set the admsXml location on the application settings.</source>
     </message>
     <message>
         <location line="+21"/>
-        <location line="+18"/>
+        <location line="+19"/>
         <source>Progress:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15917,7 +17742,7 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+326"/>
+        <location line="+438"/>
         <location line="+24"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
@@ -15929,7 +17754,7 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-356"/>
+        <location line="-468"/>
         <source>ERROR: Simulator is still running!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15954,8 +17779,33 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+105"/>
-        <location line="+103"/>
+        <location line="+86"/>
+        <source>ERROR: Cannot remove temporary file &quot;%1&quot;!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>ERROR: Cannot create temporary HDL file &quot;%1&quot;!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+67"/>
+        <source>ERROR: Digital simulation executable is not configured.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>ERROR: Digital simulation stage &quot;%1&quot; crashed!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>ERROR: Digital simulation stage &quot;%1&quot; exited with code %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
+        <location line="+81"/>
         <source>done.
 </source>
         <translation type="unfinished"></translation>
@@ -15972,12 +17822,12 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+306"/>
+        <location line="+293"/>
         <source>ERROR: Cannot start </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+28"/>
         <source>Starting </source>
         <translation type="unfinished"></translation>
     </message>
@@ -16057,7 +17907,7 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+17"/>
         <source>Apply changes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16071,16 +17921,28 @@ Set the admsXml location on the application settings.</source>
         <location line="+1"/>
         <location line="+1"/>
         <location line="+1"/>
+        <location line="+1"/>
+        <location line="+1"/>
         <source>Select ...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-18"/>
         <source>Ngspice compatibility mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-3"/>
+        <location line="-5"/>
+        <source>Icarus Verilog executable location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>GHDL executable location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Ngspice CLI parameters</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16095,7 +17957,7 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+41"/>
+        <location line="+47"/>
         <source>SPICE settings</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16105,12 +17967,17 @@ Set the admsXml location on the application settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+12"/>
+        <source>Digital simulation settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+23"/>
         <source>Setup simulators executable location</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+29"/>
         <source>Select Ngspice executable location</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16127,6 +17994,16 @@ Set the admsXml location on the application settings.</source>
     <message>
         <location line="+8"/>
         <source>Select Qucsator executable location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Select Icarus Verilog executable location</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Select GHDL executable location</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -16225,7 +18102,7 @@ V0=1.0 I0=2.0</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+170"/>
         <source>Select a file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16361,7 +18238,7 @@ Check you installation!
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+46"/>
+        <location line="+53"/>
         <source>Failed open file: </source>
         <translation type="unfinished"></translation>
     </message>
@@ -16378,15 +18255,15 @@ No SUBCKT directive found in library </source>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+36"/>
+        <location line="+39"/>
         <location line="+129"/>
-        <location line="+155"/>
+        <location line="+179"/>
         <location line="+15"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-299"/>
+        <location line="-323"/>
         <source>Failed to open file: </source>
         <translation type="unfinished"></translation>
     </message>
@@ -16401,17 +18278,12 @@ No SUBCKT directive found in library </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+92"/>
         <source>Open SPICE library</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+2"/>
-        <source>SPICE files (*.cir +.ckt *.sp *.lib)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
+        <location line="+12"/>
         <source>Open symbol file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16421,14 +18293,19 @@ No SUBCKT directive found in library </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-403"/>
-        <location line="+423"/>
+        <location line="-437"/>
+        <location line="+457"/>
         <location line="+10"/>
         <source>Warning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-10"/>
+        <location line="-42"/>
+        <source>SPICE files (*.cir *.ckt *.sp *.lib)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+32"/>
         <source>All pins must be assigned</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16445,9 +18322,38 @@ No SUBCKT directive found in library </source>
     </message>
 </context>
 <context>
+    <name>SvgGalleryDialog</name>
+    <message>
+        <location filename="../qucs/paintings/SVGGalleryDialog.cpp" line="+15"/>
+        <source>SVG Symbol Gallery</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Search symbols...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Set Library Path...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+46"/>
+        <location line="+133"/>
+        <source>User library: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-7"/>
+        <source>Select SVG Library Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>SweepDialog</name>
     <message>
-        <location filename="../qucs/dialogs/sweepdialog.cpp" line="+92"/>
+        <location filename="../qucs/dialogs/sweepdialog.cpp" line="+93"/>
         <source>Bias Points</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16460,7 +18366,7 @@ No SUBCKT directive found in library </source>
 <context>
     <name>SymbolWidget</name>
     <message>
-        <location filename="../qucs/symbolwidget.cpp" line="+53"/>
+        <location filename="../qucs/symbolwidget.cpp" line="+54"/>
         <source>Symbol:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16471,7 +18377,7 @@ No SUBCKT directive found in library </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+274"/>
+        <location line="+338"/>
         <source>Warning: Symbol &apos;%1&apos; missing in Qucs Library.
 Drag and Drop may still work.
 Please contact the developers.</source>
@@ -16525,7 +18431,7 @@ Please contact the developers.</source>
 <context>
     <name>TextDoc</name>
     <message>
-        <location filename="../qucs/textdoc.cpp" line="+225"/>
+        <location filename="../qucs/textdoc.cpp" line="+242"/>
         <source>Edit Text Symbol</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16654,7 +18560,7 @@ Inserts the skeleton of a Octave function</source>
 <context>
     <name>TunerDialog</name>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="+666"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="+709"/>
         <location line="+1"/>
         <source>Tuner</source>
         <translation type="unfinished"></translation>
@@ -16675,12 +18581,12 @@ Inserts the skeleton of a Octave function</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+25"/>
         <source>Please select a component to tune</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+43"/>
         <source>Add component</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16858,7 +18764,7 @@ Allowed LEVELS are: 1,2,3,4,5,6,9</source>
 <context>
     <name>main</name>
     <message>
-        <location filename="../qucs/main.cpp" line="+1048"/>
+        <location filename="../qucs/main.cpp" line="+1070"/>
         <source>display this help and exit</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16949,11 +18855,16 @@ Allowed LEVELS are: 1,2,3,4,5,6,9</source>
         <source>write netlist to console</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>resolve spice prefix during netlist CDL</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>tunerElement</name>
     <message>
-        <location filename="../qucs/dialogs/tuner.cpp" line="-577"/>
+        <location filename="../qucs/dialogs/tuner.cpp" line="-613"/>
         <source>Max.:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16973,18 +18884,18 @@ Allowed LEVELS are: 1,2,3,4,5,6,9</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+242"/>
-        <location line="+57"/>
+        <location line="+264"/>
+        <location line="+58"/>
         <source>ERROR</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-57"/>
+        <location line="-58"/>
         <source>Entered step is not correct</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+58"/>
         <source>Value not correct</source>
         <translation type="unfinished"></translation>
     </message>
