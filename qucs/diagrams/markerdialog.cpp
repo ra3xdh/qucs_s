@@ -104,7 +104,7 @@ MarkerDialog::MarkerDialog(Marker *pm_, QWidget *parent)
   b->setSpacing(5);
   b->addWidget(ButtOK);
   b->addWidget(ButtCancel);
-  g->addLayout(b,5,0,1,2);
+  g->addLayout(b, 6, 0, 1, 2);
 
   this->setLayout(g);
 }
