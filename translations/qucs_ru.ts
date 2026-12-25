@@ -127,12 +127,12 @@
     <message>
         <location line="+1"/>
         <source>Microelectronics PDK support</source>
-        <translation type="unfinished">Поддержка PDK для микроэлектроники</translation>
+        <translation>Поддержка PDK для микроэлектроники</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>General improvements</source>
-        <translation type="unfinished"></translation>
+        <translation>Общие улучшения</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -193,7 +193,7 @@
     <message>
         <location line="+2"/>
         <source>Qucs-S testing, general bugfixes</source>
-        <translation type="unfinished"></translation>
+        <translation>Тестирование Qucs-S, общие исправления ошибок</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -507,27 +507,27 @@
     <message>
         <location filename="../qucs/extsimkernels/CdlSettingsDialog.cpp" line="+31"/>
         <source>Apply changes</source>
-        <translation type="unfinished">Применить изменения</translation>
+        <translation>Применить изменения</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel</source>
-        <translation type="unfinished">Отменить</translation>
+        <translation>Отменить</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Resolve spice prefix</source>
-        <translation type="unfinished">Разрешить префикс spice</translation>
+        <translation>Разрешить префикс spice</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>CDL netlist settings</source>
-        <translation type="unfinished">Натсройки списка соединений CDL</translation>
+        <translation>Настройки списка соединений CDL</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>CDL Settings</source>
-        <translation type="unfinished">Настройки CDL</translation>
+        <translation>Настройки CDL</translation>
     </message>
 </context>
 <context>
@@ -719,43 +719,44 @@
     <message>
         <location line="-246"/>
         <source>Xyce Option Package</source>
-        <translation type="unfinished"></translation>
+        <translation>Пакет параметров Xyce</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Xyce option package (e.g., DEVICE, DIAGNOSTIC)</source>
-        <translation type="unfinished"></translation>
+        <translation>Пакет параметров Xyce (например, DEVICE, DIAGNOSTIC)</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Only available when using Xyce as simulator</source>
-        <translation type="unfinished"></translation>
+        <translation>Доступно только при использовании симулятора Xyce</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>&apos;%1&apos; is not a recognized Xyce option package.
 Xyce will silently skip invalid options.</source>
-        <translation type="unfinished"></translation>
+        <translation>«%1» не является распознанным пакетом параметров Xyce.
+Xyce проигнорирует недопустимые параметры без вывода предупреждения.</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>Open console window</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть окно консоли</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Keep terminal open after execution</source>
-        <translation type="unfinished"></translation>
+        <translation>Не закрывать терминал после выполнения</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Terminal emulator:</source>
-        <translation type="unfinished"></translation>
+        <translation>Эмулятор терминала:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Leave empty for auto-detection</source>
-        <translation type="unfinished"></translation>
+        <translation>Оставьте пустым для автоопределения</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -805,7 +806,7 @@ Xyce will silently skip invalid options.</source>
     <message>
         <location line="+3"/>
         <source>Select model from Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбрать модель из библиотеки</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -820,7 +821,7 @@ Xyce will silently skip invalid options.</source>
     <message>
         <location line="+324"/>
         <source>Xyce option package</source>
-        <translation type="unfinished"></translation>
+        <translation>Пакет параметров Xyce</translation>
     </message>
     <message>
         <source>display</source>
@@ -924,12 +925,12 @@ Xyce will silently skip invalid options.</source>
     <message>
         <location filename="../qucs/qucs.cpp" line="+4535"/>
         <source>Info</source>
-        <translation type="unfinished">Информация</translation>
+        <translation>Информация</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Please save the document first before renaming it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Пожалуйста, сначала сохраните документ, прежде чем переименовывать его.</translation>
     </message>
 </context>
 <context>
@@ -1045,7 +1046,7 @@ Xyce will silently skip invalid options.</source>
     <message>
         <location line="+5"/>
         <source>Plot Vs.</source>
-        <translation>График зависимости от</translation>
+        <translation>График зависимости.</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -1079,33 +1080,37 @@ Xyce will silently skip invalid options.</source>
     <message>
         <location line="+13"/>
         <source></source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+161"/>
         <source>Color</source>
-        <translation type="unfinished"></translation>
+        <translation>Цвет</translation>
+    </message>
+    <message>
+        <source>Gradient</source>
+        <translation type="vanished">Градиент</translation>
     </message>
     <message>
         <location line="-149"/>
         <source>Solid color</source>
-        <translation type="unfinished"></translation>
+        <translation>Сплошной цвет</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Gradient along curve</source>
-        <translation type="unfinished"></translation>
+        <translation>Градиент вдоль кривой</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Color by sweep curve</source>
-        <translation type="unfinished"></translation>
+        <translation>Цвет по кривой развёртки</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Sweep curves are colored from blue (first) to red (last).</source>
-        <translation type="unfinished"></translation>
+        <translation>Кривые развёртки окрашиваются от синего (первая) до красного (последняя).</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1197,17 +1202,17 @@ Xyce will silently skip invalid options.</source>
         <location line="+18"/>
         <location line="+7"/>
         <source>Variable</source>
-        <translation type="unfinished"></translation>
+        <translation>Переменная</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>Style</source>
-        <translation type="unfinished"></translation>
+        <translation>Стиль</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Thick</source>
-        <translation type="unfinished"></translation>
+        <translation>Толстая</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -1268,12 +1273,12 @@ Xyce will silently skip invalid options.</source>
     <message>
         <location line="+18"/>
         <source>white background</source>
-        <translation type="unfinished"></translation>
+        <translation>Белый фон</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>show legend</source>
-        <translation type="unfinished"></translation>
+        <translation>Показывать легенду</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -1298,52 +1303,52 @@ Xyce will silently skip invalid options.</source>
     <message>
         <location line="+1734"/>
         <source>solid</source>
-        <translation type="unfinished">сплошной</translation>
+        <translation>сплошной</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>dash</source>
-        <translation type="unfinished"></translation>
+        <translation>Штриховая</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>dot</source>
-        <translation type="unfinished"></translation>
+        <translation>Точка</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>long dash</source>
-        <translation type="unfinished"></translation>
+        <translation>Длинная штриховая</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>left</source>
-        <translation type="unfinished"></translation>
+        <translation>слева</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>right</source>
-        <translation type="unfinished"></translation>
+        <translation>справа</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>smith</source>
-        <translation type="unfinished"></translation>
+        <translation>Смит</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>polar</source>
-        <translation type="unfinished"></translation>
+        <translation>полярная</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>y</source>
-        <translation type="unfinished"></translation>
+        <translation>y</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>z</source>
-        <translation type="unfinished"></translation>
+        <translation>z</translation>
     </message>
     <message>
         <source>logarithmical X Axis Grid</source>
@@ -1583,7 +1588,7 @@ Xyce will silently skip invalid options.</source>
     <message>
         <location line="-1"/>
         <source>Save to file (Supported: .png, .jpg, .svg, .pdf, .pdf_tex, .eps)</source>
-        <translation type="unfinished"></translation>
+        <translation>Сохранить в файл (поддерживаются: .png, .jpg, .svg, .pdf, .pdf_tex, .eps)</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -1623,7 +1628,7 @@ Xyce will silently skip invalid options.</source>
     <message>
         <location line="+20"/>
         <source>&lt;small&gt;&lt;i&gt;Vector formats (.pdf, .pdf_tex, .eps) require Inkscape installed.&lt;/i&gt;&lt;/small&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;small&gt;&lt;i&gt;Для векторных форматов (.pdf, .pdf_tex, .eps) требуется установленный Inkscape.&lt;/i&gt;&lt;/small&gt;</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -1681,7 +1686,7 @@ Xyce will silently skip invalid options.</source>
     <message>
         <location line="+2"/>
         <source>Simulation finished. Now place diagram on schematic to plot the result.</source>
-        <translation>Моделировние завершено. Теперь поместите диаграмму на схему, чтобы отобразить результат.</translation>
+        <translation>Моделирование завершено. Теперь поместите диаграмму на схему, чтобы отобразить результат.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1718,7 +1723,7 @@ Xyce will silently skip invalid options.</source>
     <message>
         <location line="+81"/>
         <source>Simulation aborted: the document was closed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Моделирование прервано: документ был закрыт.</translation>
     </message>
     <message>
         <source>Simulate with SPICE</source>
@@ -2938,44 +2943,44 @@ Node name will not be changed.</source>
     <name>MagCoreDialog</name>
     <message>
         <source>Domains wall density, A (A/m)</source>
-        <translation type="obsolete">Толщина доменных стенок, А (А/м)</translation>
+        <translation type="vanished">Толщина доменных стенок, А (А/м)</translation>
     </message>
     <message>
         <source>Show</source>
-        <translation type="obsolete">Показать</translation>
+        <translation type="vanished">Показать</translation>
     </message>
     <message>
         <source>Domains pinning, K (A/m)</source>
-        <translation type="obsolete">Пиннинг доменной стенки, К (А/м)</translation>
+        <translation type="vanished">Пиннинг доменной стенки, К (А/м)</translation>
     </message>
     <message>
         <source>Magnetization reversibility, C</source>
-        <translation type="obsolete">Обратимость намагничивания, C</translation>
+        <translation type="vanished">Обратимость намагничивания, C</translation>
     </message>
     <message>
         <source>Saturation magnetization, MS (A/m)</source>
-        <translation type="obsolete">Намагниченность насыщения, MS (А/м)</translation>
+        <translation type="vanished">Намагниченность насыщения, MS (А/м)</translation>
     </message>
     <message>
         <source>Interdomain coupling, α</source>
-        <translation type="obsolete">Междоменное взаимодействие, α</translation>
+        <translation type="vanished">Междоменное взаимодействие, α</translation>
     </message>
     <message>
         <source>Magnetic path length (m)</source>
-        <translation type="obsolete">Длина магнитного пути (м)</translation>
+        <translation type="vanished">Длина магнитного пути (м)</translation>
     </message>
     <message>
         <source>Core cross section area (m^2)</source>
-        <translation type="obsolete">Площадь поперечного сечения сердечника (м^2)</translation>
+        <translation type="vanished">Площадь поперечного сечения сердечника (м^2)</translation>
     </message>
     <message>
         <source>Air gap length (m)</source>
-        <translation type="obsolete">Длина воздушного зазора (м)</translation>
+        <translation type="vanished">Длина воздушного зазора (м)</translation>
     </message>
     <message>
         <location filename="../qucs/magnetics/magcoredialog.cpp" line="+22"/>
         <source>Core model</source>
-        <translation type="unfinished"></translation>
+        <translation>Модель сердечника</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2986,39 +2991,47 @@ Ideal - ideal core without hysteresis and saturation B=mu0*mu*H;
 Saturated - saturated core wihtout hysteresis;
 mu and Bm parameters
 may be taken from material datasheet;</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите используемую модель магнитного сердечника:
+
+Jiles-Atherton — полная модель с учётом гистерезиса;
+Ideal — идеальный сердечник без гистерезиса и насыщения, B=mu0*mu*H;
+Saturated — сердечник с насыщением без гистерезиса;
+параметры mu и Bm
+можно взять из технического описания (datasheet) материала;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Model parameters table</source>
-        <translation type="unfinished"></translation>
+        <translation>Таблица параметров модели</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enter model parameters in this table</source>
-        <translation type="unfinished"></translation>
+        <translation>Введите параметры модели в эту таблицу</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>H and B probe pins</source>
-        <translation type="unfinished">Пины зонда H и B</translation>
+        <translation>Пины зонда H и B</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Show B and H probe pins terminals if selected;
 Otherwise connection of core and winding by device name</source>
-        <translation type="unfinished"></translation>
+        <translation>Показывать выводы пробников B и H, если выбрано;
+В противном случае связь сердечника и обмотки осуществляется по имени компонента</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Select model from library</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбрать модель из библиотеки</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Select Jiles-Atherton core model from library
 Not supported for other models</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбрать модель сердечника Джилса — Атертона из библиотеки
+Не поддерживается для других моделей</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -3028,32 +3041,37 @@ generic -- define PATH and AREA manually
 ring, E-type, U-type -- enter dimensions in input fields
 in the right side and caclulate PATH and AREA automatically
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите конфигурацию сердечника здесь:
+
+generic — задать PATH и AREA вручную
+ring, E-type, U-type — ввести размеры в полях ввода
+справа и рассчитать PATH и AREA автоматически
+</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Core drawing</source>
-        <translation type="unfinished">Чертеж сердечника</translation>
+        <translation>Чертеж сердечника</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Core configuration type:</source>
-        <translation type="unfinished">Тип конфигурации сердечник:</translation>
+        <translation>Тип конфигурации сердечника:</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Core preview</source>
-        <translation type="unfinished"></translation>
+        <translation>Предпросмотр сердечника</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Core dimensions</source>
-        <translation type="unfinished">Размер сердечника</translation>
+        <translation>Размер сердечника</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Enter core dimensions in this area</source>
-        <translation type="unfinished"></translation>
+        <translation>Введите размеры сердечника в этой области</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -3063,102 +3081,102 @@ in the right side and caclulate PATH and AREA automatically
         <location line="+7"/>
         <location line="+7"/>
         <source>Ring diameter</source>
-        <translation type="unfinished">Диаметро кольца</translation>
+        <translation>Диаметр кольца</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Cancel</source>
-        <translation type="unfinished">Отменить</translation>
+        <translation>Отменить</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Apply</source>
-        <translation type="unfinished">Применить</translation>
+        <translation>Применить</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Dimension A (mm)</source>
-        <translation type="unfinished">Размер A (мм)</translation>
+        <translation>Размер A (мм)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dimension B (mm)</source>
-        <translation type="unfinished">Размер B (мм)</translation>
+        <translation>Размер B (мм)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dimension C (mm)</source>
-        <translation type="unfinished">Размер С (мм)</translation>
+        <translation>Размер С (мм)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dimension D (mm)</source>
-        <translation type="unfinished">Размер D (мм)</translation>
+        <translation>Размер D (мм)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dimension E (mm)</source>
-        <translation type="unfinished">Размер E (мм)</translation>
+        <translation>Размер E (мм)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dimension F (mm)</source>
-        <translation type="unfinished">Размер F (мм)</translation>
+        <translation>Размер F (мм)</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Ring outer diameter D (mm)</source>
-        <translation type="unfinished">Диаметр внешнего кольца D (мм)</translation>
+        <translation>Диаметр внешнего кольца D (мм)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ring inner diameter d (mm)</source>
-        <translation type="unfinished">Диаметр внутреннего кольца D (мм)</translation>
+        <translation>Диаметр внутреннего кольца d (мм)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ring height H (mm)</source>
-        <translation type="unfinished">Высота кольца H (мм)</translation>
+        <translation>Высота кольца H (мм)</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Dimension 1</source>
-        <translation type="unfinished">Размер 1</translation>
+        <translation>Размер 1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dimension 2</source>
-        <translation type="unfinished">Размер 2</translation>
+        <translation>Размер 2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dimension 3</source>
-        <translation type="unfinished">Размер 3</translation>
+        <translation>Размер 3</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dimension 4</source>
-        <translation type="unfinished">Размер 4</translation>
+        <translation>Размер 4</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dimension 5</source>
-        <translation type="unfinished">Размер 5</translation>
+        <translation>Размер 5</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dimension 6</source>
-        <translation type="unfinished">Размер 6</translation>
+        <translation>Размер 6</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Core dimension calculation error! Check input data</source>
-        <translation type="unfinished">Ошибка при вычислении размеров сердечника! Проверьте входные данные</translation>
+        <translation>Ошибка при вычислении размеров сердечника! Проверьте входные данные</translation>
     </message>
 </context>
 <context>
@@ -3523,12 +3541,12 @@ but is %1 !</source>
     <message>
         <location line="+7"/>
         <source>Simulation</source>
-        <translation type="unfinished">Моделирование</translation>
+        <translation>Моделирование</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Messages</source>
-        <translation type="unfinished">Сообщения</translation>
+        <translation>Сообщения</translation>
     </message>
     <message>
         <source>admsXml Dock</source>
@@ -3585,73 +3603,74 @@ Resistor color code computation program
     <message>
         <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="+30"/>
         <source>Net Properties</source>
-        <translation type="unfinished"></translation>
+        <translation>Свойства цепи</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Net info</source>
-        <translation type="unfinished"></translation>
+        <translation>Сведения о цепи</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Netlist name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Имя в списке цепей:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>(auto)</source>
-        <translation type="unfinished"></translation>
+        <translation>(авто)</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Label</source>
-        <translation type="unfinished"></translation>
+        <translation>Метка</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Name:</source>
-        <translation type="unfinished">Имя:</translation>
+        <translation>Имя:</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Initial voltage:</source>
-        <translation type="unfinished"></translation>
+        <translation>Начальное напряжение:</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Style</source>
-        <translation type="unfinished"></translation>
+        <translation>Стиль</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Net color:</source>
-        <translation type="unfinished"></translation>
+        <translation>Цвет цепи:</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Line width:</source>
-        <translation type="unfinished"></translation>
+        <translation>Толщина линии:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Default Style</source>
-        <translation type="unfinished"></translation>
+        <translation>Стиль по умолчанию</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Select Net Color</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбрать цвет цепи</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>SPICE checker</source>
-        <translation type="unfinished">Проверка SPICE</translation>
+        <translation>Проверка SPICE</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Node name &quot;%1&quot; is Nutmeg reserved keyword!
 Please select another node name!</source>
-        <translation type="unfinished"></translation>
+        <translation>Имя узла «%1» является зарезервированным ключевым словом Nutmeg!
+Пожалуйста, выберите другое имя узла!</translation>
     </message>
 </context>
 <context>
@@ -4727,7 +4746,7 @@ Please select another node name!</source>
         <location filename="../qucs/components/bjtsub.cpp" line="+97"/>
         <location filename="../qucs/components/attenuator.cpp" line="+2"/>
         <source>simulation temperature in degree Celsius</source>
-        <translation>температура моделирования в °C</translation>
+        <translation>температура моделирования в градусах Цельсия</translation>
     </message>
     <message>
         <location filename="../qucs/components/attenuator.cpp" line="+14"/>
@@ -4997,52 +5016,52 @@ Please select another node name!</source>
     <message>
         <location filename="../qucs/components/vdmos.cpp" line="-5"/>
         <source>VDMOS power transistor</source>
-        <translation type="unfinished">Силовой транзистор VDMOS</translation>
+        <translation>Силовой транзистор VDMOS</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Device multiplier</source>
-        <translation type="unfinished">Умножитель</translation>
+        <translation>Умножитель</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Zero-bias threshold voltage (V)</source>
-        <translation type="unfinished">Пороговое напряжение нулевого смещения (В)</translation>
+        <translation>Пороговое напряжение нулевого смещения (В)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Transconductance parameter (A/V^2)</source>
-        <translation type="unfinished">Параметр транскондуктанса (А/В^2)</translation>
+        <translation>Параметр транскондуктанса (А/В^2)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Surface potential (V)</source>
-        <translation type="unfinished">Поверхностный потенциал (В)</translation>
+        <translation>Поверхностный потенциал (В)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Channel length modulation (1/V)</source>
-        <translation type="unfinished">Модуляция длины канала (1/В)</translation>
+        <translation>Модуляция длины канала (1/В)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Vgs influence on mobility (1/V)</source>
-        <translation type="unfinished">Влияние на подвижность Vgs (1/V)</translation>
+        <translation>Влияние на подвижность Vgs (1/V)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>drain ohmic resistance (Ohm)</source>
-        <translation type="unfinished">омическое сопротивление стока (Ом)</translation>
+        <translation>омическое сопротивление стока (Ом)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>source ohmic resistance (Ohm)</source>
-        <translation type="unfinished">омическое сопротивление истока</translation>
+        <translation>омическое сопротивление истока</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>gate ohmic resistance (Ohm)</source>
-        <translation type="unfinished">омическое сопротивление затвора (Ом)</translation>
+        <translation>омическое сопротивление затвора (Ом)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5072,212 +5091,212 @@ Please select another node name!</source>
     <message>
         <location line="+2"/>
         <source>Quasi saturation resistance fitting parameter (Ohm)</source>
-        <translation type="unfinished">Параметр подгонки сопротивления квазинасыщения (Ом)</translation>
+        <translation>Параметр подгонки сопротивления квазинасыщения (Ом)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Quasi saturation voltage fitting parameter (V)</source>
-        <translation type="unfinished">Параметр аппроксимации напряжения квазинасыщения (В)</translation>
+        <translation>Параметр аппроксимации напряжения квазинасыщения (В)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Conductance multiplier in triode region</source>
-        <translation type="unfinished">Умножитель проводимости в триодной области</translation>
+        <translation>Умножитель проводимости в триодной области</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>shift along gate voltage axis in the dual parameter subthreshold model (V)</source>
-        <translation type="unfinished">сдвиг вдоль оси напряжения затвора в двухпараметрической подпороговой модели (V)</translation>
+        <translation>сдвиг вдоль оси напряжения затвора в двухпараметрической подпороговой модели (V)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>slope in the single parameter subthreshold model (V)</source>
-        <translation type="unfinished">Наклон в однопараметрической подпороговой модели (V)</translation>
+        <translation>Наклон в однопараметрической подпороговой модели (V)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Vds breakdown voltage (V)</source>
-        <translation type="unfinished">Напряжение пробоя Vds (В)</translation>
+        <translation>Напряжение пробоя Vds (В)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Current at Vds=bv (A)</source>
-        <translation type="unfinished">Ток при Vds=bv (A)</translation>
+        <translation>Ток при Vds=bv (A)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Vds breakdown emission coefficient</source>
-        <translation type="unfinished">Коэффициент эмиссии пробоя Vds</translation>
+        <translation>Коэффициент эмиссии пробоя Vds</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Drain-source shunt resistance</source>
-        <translation type="unfinished">Сопротивление шунта сток-исток</translation>
+        <translation>Сопротивление шунта сток-исток</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Body diode ohmic resistance</source>
-        <translation type="unfinished">Омическое сопротивление внутреннего диода</translation>
+        <translation>Омическое сопротивление внутреннего диода</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Body diode emission coefficient</source>
-        <translation type="unfinished">Коэффициент эмиссии body-диода</translation>
+        <translation>Коэффициент эмиссии body-диода</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Body diode transit time</source>
-        <translation type="unfinished">Время восстановления внутреннего диода</translation>
+        <translation>Время восстановления внутреннего диода</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Body diode activation energy for temperature effect on Is</source>
-        <translation type="unfinished">Энергия активации внутреннего диода при температурном воздействии на Is</translation>
+        <translation>Энергия активации внутреннего диода при температурном воздействии на Is</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Body diode saturation current temperature exponent</source>
-        <translation type="unfinished">Экспонента температуры тока насыщения внутреннего диода</translation>
+        <translation>Экспонента температуры тока насыщения внутреннего диода</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Body diode saturation current</source>
-        <translation type="unfinished">Ток насыщения внутреннего диода</translation>
+        <translation>Ток насыщения внутреннего диода</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Body diode junction potential</source>
-        <translation type="unfinished">Потенциал перехода внутреннего диода</translation>
+        <translation>Потенциал перехода внутреннего диода</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Body diode coefficient for forward-bias depletion capacitance formula</source>
-        <translation type="unfinished">Коэффициент внутреннего диода для формулы обедненной ёмкости прямого смещения</translation>
+        <translation>Коэффициент внутреннего диода для формулы обедненной ёмкости прямого смещения</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Zero-bias body diode junction capacitance (F)</source>
-        <translation type="unfinished">Коэффициент емкости обедненной области внутреннего диода при прямом смещении</translation>
+        <translation>Коэффициент емкости обедненной области внутреннего диода при прямом смещении</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Body diode grading coefficient</source>
-        <translation type="unfinished">Коэффициент градуировки внутреннего диода</translation>
+        <translation>Коэффициент градуировки внутреннего диода</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Minimum non-linear G-D capacitance (F)</source>
-        <translation type="unfinished">Минимальная нелинейная емкость G-D (Ф)</translation>
+        <translation>Минимальная нелинейная емкость G-D (Ф)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Maximum non-linear G-D capacitance (F)</source>
-        <translation type="unfinished">Максимальная нелинейная емкость G-D (Ф)</translation>
+        <translation>Максимальная нелинейная емкость G-D (Ф)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Non-linear Cgd capacitance parameter</source>
-        <translation type="unfinished">Нелинейный параметр емкости Cgd</translation>
+        <translation>Нелинейный параметр емкости Cgd</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Gate-source capacitance (F)</source>
-        <translation type="unfinished">Емкость затвор-исток (Ф)</translation>
+        <translation>Емкость затвор-исток (Ф)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Linear Vth0 temperature coefficient</source>
-        <translation type="unfinished">Линейный температурный коэффициент Vth0</translation>
+        <translation>Линейный температурный коэффициент Vth0</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Exponent of gain temperature dependency</source>
-        <translation type="unfinished">Показатель зависимости коэффициента усиления от температуры</translation>
+        <translation>Показатель зависимости коэффициента усиления от температуры</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Drain resistance rd0 temperature exponent</source>
-        <translation type="unfinished">Экспонента температуры сопротивления стока rd0</translation>
+        <translation>Экспонента температуры сопротивления стока rd0</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Drain resistance rd1 temperature exponent</source>
-        <translation type="unfinished">Температурный показатель сопротивления стока rd1</translation>
+        <translation>Температурный показатель сопротивления стока rd1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Drain resistance linear temperature coefficient</source>
-        <translation type="unfinished">Линейный температурный коэффициент сопротивления стока</translation>
+        <translation>Линейный температурный коэффициент сопротивления стока</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Drain resistance quadratic temperature coefficient</source>
-        <translation type="unfinished">Квадратичный температурный коэффициент сопротивления стока</translation>
+        <translation>Квадратичный температурный коэффициент сопротивления стока</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Gate resistance linear temperature coefficient</source>
-        <translation type="unfinished">Линейный температурный коэффициент сопротивления затвора</translation>
+        <translation>Линейный температурный коэффициент сопротивления затвора</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Gate resistance quadratic temperature coefficient</source>
-        <translation type="unfinished">Квадратичный температурный коэффициент сопротивления затвора</translation>
+        <translation>Квадратичный температурный коэффициент сопротивления затвора</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Source resistance linear temperature coefficient</source>
-        <translation type="unfinished">Линейный температурный коэффициент сопротивления истока</translation>
+        <translation>Линейный температурный коэффициент сопротивления истока</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Source resistance quadratic temperature coefficient</source>
-        <translation type="unfinished">Квадратичный температурный коэффициент сопротивления истока</translation>
+        <translation>Квадратичный температурный коэффициент сопротивления истока</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Body resistance linear temperature coefficient</source>
-        <translation type="unfinished">Линейный температурный коэффициент внутреннего сопротивления</translation>
+        <translation>Линейный температурный коэффициент внутреннего сопротивления</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Body resistance quadratic temperature coefficient</source>
-        <translation type="unfinished">Квадратичный температурный коэффициент внутреннего сопротивления</translation>
+        <translation>Квадратичный температурный коэффициент внутреннего сопротивления</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Linear temperature coefficient of ksubthres</source>
-        <translation type="unfinished">Линейный температурный коэффициент ksubthres</translation>
+        <translation>Линейный температурный коэффициент ksubthres</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Quadratic temperature coefficient of ksubthres</source>
-        <translation type="unfinished">Квадратичный температурный коэффициент ksubthres</translation>
+        <translation>Квадратичный температурный коэффициент ksubthres</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Thermal resistance junction-case</source>
-        <translation type="unfinished">Тепловое сопротивление между корпусом и переходом</translation>
+        <translation>Тепловое сопротивление между корпусом и переходом</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Thermal resistance case-ambient (w/o heatsink)</source>
-        <translation type="unfinished">Тепловое сопротивление корпус-окружающая среда (без радиатора)</translation>
+        <translation>Тепловое сопротивление корпус-окружающая среда (без радиатора)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Thermal model</source>
-        <translation type="unfinished">Тепловая модель</translation>
+        <translation>Тепловая модель</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>n-VDMOS</source>
-        <translation type="unfinished">n-VDMOS</translation>
+        <translation>n-VDMOS</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>p-VDMOS</source>
-        <translation type="unfinished">p-VDMOS</translation>
+        <translation>p-VDMOS</translation>
     </message>
     <message>
         <location filename="../qucs/components/photodiode.cpp" line="+2"/>
@@ -5609,7 +5628,12 @@ Unknown component!
 Do you want to load schematic anyway?
 Unknown components will be replaced 
 by dummy subcircuit placeholders.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ошибка формата:
+Неизвестный компонент!
+%1
+Всё равно загрузить схему?
+Неизвестные компоненты будут заменены
+заглушками подсхем.</translation>
     </message>
     <message>
         <location filename="../qucs/components/logical_inv.cpp" line="-2"/>
@@ -7910,7 +7934,7 @@ Wrong &apos;component&apos; line format!</source>
     <message>
         <location line="+3"/>
         <source>amplifier 3dB frequency</source>
-        <translation>полоса пропускания усилителя на уровне 3Дб</translation>
+        <translation>полоса пропускания усилителя на уровне 3 дБ</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8380,7 +8404,7 @@ Wrong &apos;component&apos; line format!</source>
     <message>
         <location line="+2"/>
         <source>Open-loop differential gain at DC (dB)</source>
-        <translation>Дифференциальное усиление при разомкнутой ОС на постоянном токе (Дб)</translation>
+        <translation>Дифференциальное усиление при разомкнутой ОС на постоянном токе (дБ)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -8420,7 +8444,7 @@ Wrong &apos;component&apos; line format!</source>
     <message>
         <location line="+2"/>
         <source>Common-mode rejection ratio at DC (dB)</source>
-        <translation>Коэффициент ослабления синфазного сигнала по постоянному току (Дб)</translation>
+        <translation>Коэффициент ослабления синфазного сигнала по постоянному току (дБ)</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -8681,7 +8705,7 @@ Wrong &apos;component&apos; line format!</source>
         <location filename="../qucs/components/diode.cpp" line="-84"/>
         <location filename="../qucs/components/bjtsub.cpp" line="-9"/>
         <source>Library name</source>
-        <translation type="unfinished"></translation>
+        <translation>Имя библиотеки</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -8689,7 +8713,7 @@ Wrong &apos;component&apos; line format!</source>
         <location filename="../qucs/components/diode.cpp" line="+2"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>Component name in library</source>
-        <translation type="unfinished"></translation>
+        <translation>Имя компонента в библиотеке</translation>
     </message>
     <message>
         <location filename="../qucs/components/vdmos.cpp" line="+2"/>
@@ -8836,7 +8860,7 @@ Wrong &apos;component&apos; line format!</source>
         <location line="+37"/>
         <location filename="../qucs/components/mscoupled.cpp" line="-15"/>
         <source>Transisent model</source>
-        <translation type="unfinished"></translation>
+        <translation>Модель переходного процесса</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -9224,7 +9248,7 @@ Wrong &apos;component&apos; line format!</source>
         <location filename="../qucs/components/noise_iv.cpp" line="+20"/>
         <location filename="../qucs/components/noise_ii.cpp" line="+20"/>
         <source>Correlated Noise Sources</source>
-        <translation>Коррелированнные источники шума</translation>
+        <translation>Коррелированные источники шума</translation>
     </message>
     <message>
         <location line="-22"/>
@@ -9550,7 +9574,7 @@ Wrong &apos;component&apos; line format!</source>
     <message>
         <location line="+1"/>
         <source>PPM/Celsius</source>
-        <translation>пик-пик/°C</translation>
+        <translation>PPM/°C</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -9662,12 +9686,12 @@ Wrong &apos;component&apos; line format!</source>
     <message>
         <location line="+124"/>
         <source>Relay SPST</source>
-        <translation type="unfinished"></translation>
+        <translation>Реле SPST</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Relay SPDT</source>
-        <translation type="unfinished"></translation>
+        <translation>Реле SPDT</translation>
     </message>
     <message>
         <source>Relay</source>
@@ -9856,7 +9880,7 @@ Wrong &apos;component&apos; line format!</source>
     <message>
         <location line="+2"/>
         <source>disable as a source (AC and transient), passive termination only [true,false]</source>
-        <translation type="unfinished"></translation>
+        <translation>отключить как источник (AC и переходный анализ), только пассивная нагрузка [true, false]</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -9906,7 +9930,7 @@ Wrong &apos;component&apos; line format!</source>
     <message>
         <location filename="../qucs/components/spdeembed.cpp" line="-13"/>
         <source>S parameter file de-embedding</source>
-        <translation type="unfinished"></translation>
+        <translation>Деэмбеддинг файла S-параметров</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9923,19 +9947,21 @@ Wrong &apos;component&apos; line format!</source>
     <message>
         <location line="+25"/>
         <source>de-embedding n-port S parameter file</source>
-        <translation type="unfinished"></translation>
+        <translation>деэмбеддинг n-портового файла S-параметров</translation>
     </message>
     <message>
         <location line="+165"/>
         <source>Invalid port count</source>
-        <translation type="unfinished"></translation>
+        <translation>Недопустимое количество портов</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The file &quot;%1&quot; specifies %2 port(s).
 
 De-embedding requires an even number of ports.</source>
-        <translation type="unfinished"></translation>
+        <translation>В файле «%1» указано %2 порт(а/ов).
+
+Для деэмбеддинга требуется чётное количество портов.</translation>
     </message>
     <message>
         <location filename="../qucs/components/sparamfile.cpp" line="+26"/>
@@ -10137,8 +10163,7 @@ De-embedding requires an even number of ports.</source>
         <location filename="../qucs/components/indq.cpp" line="+82"/>
         <location filename="../qucs/components/capq.cpp" line="+75"/>
         <source>simulation temperature in degree Celsius (Qucsator only)</source>
-        <translatorcomment>температура моделирования в градусах Цельсия (только Qucsator)</translatorcomment>
-        <translation>simulation temperature in degree Celsius (Qucsator only)</translation>
+        <translation>температура моделирования в градусах Цельсия (только Qucsator)</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -10154,17 +10179,17 @@ De-embedding requires an even number of ports.</source>
         <location line="+2"/>
         <location filename="../qucs/components/relais.cpp" line="-129"/>
         <source>Switch type)</source>
-        <translation type="unfinished"></translation>
+        <translation>Тип переключателя)</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Switch SPST</source>
-        <translation type="unfinished"></translation>
+        <translation>Переключатель SPST</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Swtich SPDT</source>
-        <translation type="unfinished"></translation>
+        <translation>Переключатель SPDT</translation>
     </message>
     <message>
         <source>Resistance transition shape</source>
@@ -10811,7 +10836,14 @@ Overwrite ?</source>
         <location line="+18"/>
         <source>Unsupported format of graphics file. 
 Supported formats: PNG, JPEG, SVG, PDF, PDF_TEX, EPS!</source>
-        <translation type="unfinished"></translation>
+        <translation>Неподдерживаемый формат графического файла.
+Поддерживаемые форматы: PNG, JPEG, SVG, PDF, PDF_TEX, EPS!</translation>
+    </message>
+    <message>
+        <source>Unsupported format of graphics file. 
+Use PNG, JPEG or SVG graphics!</source>
+        <translation type="vanished">Неподдерживаемый формат графического файла.
+Используйте изображения в формате PNG, JPEG или SVG!</translation>
     </message>
     <message>
         <location filename="../qucs/qucs.cpp" line="-803"/>
@@ -10938,7 +10970,7 @@ Use PNG, JPEG or SVG graphics!</source>
     <message>
         <location line="+2"/>
         <source>magnetic cores</source>
-        <translation type="unfinished"></translation>
+        <translation>магнитные сердечники</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -10971,7 +11003,7 @@ Use PNG, JPEG or SVG graphics!</source>
     <message>
         <location filename="../qucs/mouseactions.cpp" line="-168"/>
         <source>Set Net Properties...</source>
-        <translation type="unfinished"></translation>
+        <translation>Задать свойства цепи...</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -10981,7 +11013,7 @@ Use PNG, JPEG or SVG graphics!</source>
     <message>
         <location line="+43"/>
         <source>Show Legend</source>
-        <translation type="unfinished"></translation>
+        <translation>Показывать легенду</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -10991,7 +11023,7 @@ Use PNG, JPEG or SVG graphics!</source>
     <message>
         <location line="+7"/>
         <source>Copy as Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Копировать как изображение</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -11089,7 +11121,7 @@ Set the Octave location on the application settings.</source>
     <message>
         <location filename="../qucs/qucs_actions.cpp" line="-174"/>
         <source>Cannot create output file!</source>
-        <translation>Не удаежётся создать выходной файл!</translation>
+        <translation>Не удаётся создать выходной файл!</translation>
     </message>
     <message>
         <source>untitled</source>
@@ -11264,7 +11296,8 @@ Wrong &apos;painting&apos; line format!</source>
         <location line="+1"/>
         <source>Wrong document version 
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Неверная версия документа 
+</translation>
     </message>
     <message>
         <source>Wrong document version
@@ -11287,7 +11320,7 @@ Unknown field!</source>
     <message>
         <location line="+315"/>
         <source>ERROR: Component &quot;%1&quot; (%2) is not compatible with the selected simulator &quot;%3&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>ОШИБКА: Компонент «%1» (%2) несовместим с выбранным симулятором «%3».</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -11504,19 +11537,19 @@ a substrate with lower permittivity and larger height.
         <location filename="../qucs/spicecomponents/xsp_cmlib.cpp" line="+27"/>
         <source>XSPICE precompiled CodeModel library
 </source>
-        <translation>Предкомплированная библиотека CodeModel XSPICE
+        <translation>Предкомпилированная библиотека CodeModel XSPICE
 </translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+6"/>
         <source>Precompiled CM-library</source>
-        <translation>Предкомплированная CM-библиотека</translation>
+        <translation>Предкомпилированная CM-библиотека</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>XSPICE precompiled CM-library</source>
-        <translation>Предкомплированная CM-библиотека XSPICE</translation>
+        <translation>Предкомпилированная CM-библиотека XSPICE</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/vTRRANDOM.cpp" line="+28"/>
@@ -11866,102 +11899,102 @@ Leave continuation lines blank when NOT in use.  </source>
     <message>
         <location line="+31"/>
         <source>Device Model</source>
-        <translation type="unfinished"></translation>
+        <translation>Модель компонента</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Diagnostic Simulation Output</source>
-        <translation type="unfinished"></translation>
+        <translation>Диагностический вывод при моделировании</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Time Integration</source>
-        <translation type="unfinished"></translation>
+        <translation>Интегрирование по времени</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Nonlinear Solver</source>
-        <translation type="unfinished"></translation>
+        <translation>Нелинейный решатель</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transient Nonlinear Solver</source>
-        <translation type="unfinished"></translation>
+        <translation>Нелинейный решатель переходных процессов</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>HB Nonlinear Solver</source>
-        <translation type="unfinished"></translation>
+        <translation>Нелинейный решатель HB</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Continuation/Bifurcation Tracking</source>
-        <translation type="unfinished"></translation>
+        <translation>Продолжение по параметру / отслеживание бифуркаций</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Linear Solver</source>
-        <translation type="unfinished"></translation>
+        <translation>Линейный решатель</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>HB Linear Solver</source>
-        <translation type="unfinished"></translation>
+        <translation>Линейный решатель HB</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>AC Linear Solver</source>
-        <translation type="unfinished"></translation>
+        <translation>Линейный решатель AC</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Output</source>
-        <translation type="unfinished">Вывод</translation>
+        <translation>Вывод</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Перезапуск</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Sampling analysis and non-intrusive Polynomial Chaos (PCE)</source>
-        <translation type="unfinished"></translation>
+        <translation>Выборочный анализ и неинтрузивное полиномиальное хаотическое разложение (PCE)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>EmbeddedSampling and non-intrusive Polynomial Chaos (PCE)</source>
-        <translation type="unfinished"></translation>
+        <translation>Встроенная выборка неинтрузивное полиномиальное хаотическое разложение (PCE)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Fully intrusive Polynomial Chaos (PCE)</source>
-        <translation type="unfinished"></translation>
+        <translation>Полностью интрузивное полиномиальное хаотическое разложение (PCE)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Direct and Adjoint sensitivities</source>
-        <translation type="unfinished"></translation>
+        <translation>Прямая и сопряжённая чувствительность</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Harmonic Balance (HB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Гармонический баланс (HB)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Distribution</source>
-        <translation type="unfinished"></translation>
+        <translation>Распределение</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Measure</source>
-        <translation type="unfinished"></translation>
+        <translation>Измерение</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Parsing</source>
-        <translation type="unfinished"></translation>
+        <translation>Парсинг</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_nutmeg.cpp" line="+28"/>
@@ -11998,7 +12031,7 @@ Leave continuation lines blank when NOT in use.  </source>
     <message>
         <location line="+2"/>
         <source>If specified, the noise contributions are produced every PtsPerSummary frequency points</source>
-        <translation type="unfinished"></translation>
+        <translation>Если указано, вклады шумов формируются через каждые PtsPerSummary точек частоты</translation>
     </message>
     <message>
         <location filename="../qucs/spicecomponents/sp_nodeset.cpp" line="+27"/>
@@ -12925,12 +12958,12 @@ Leave continuation lines blank when NOT in use.</source>
         <location filename="../qucs/magnetics/winding.cpp" line="+29"/>
         <location line="+57"/>
         <source>Winding</source>
-        <translation type="unfinished">Намотка</translation>
+        <translation>Намотка</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>CORE component name</source>
-        <translation type="unfinished">Название компонента CORE</translation>
+        <translation>Название компонента CORE</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -12941,7 +12974,7 @@ Leave continuation lines blank when NOT in use.</source>
     <message>
         <location line="+1"/>
         <source>Series resistance</source>
-        <translation type="unfinished">Последовательное сопротивление</translation>
+        <translation>Последовательное сопротивление</translation>
     </message>
     <message>
         <location filename="../qucs/components/spiralinductor.cpp" line="+17"/>
@@ -12971,348 +13004,348 @@ Leave continuation lines blank when NOT in use.</source>
     <message>
         <location filename="../qucs/paintings/imagepainting.cpp" line="+483"/>
         <source>Select Image</source>
-        <translation type="unfinished">Выбрать изображение</translation>
+        <translation>Выбрать изображение</translation>
     </message>
     <message>
         <location line="-195"/>
         <source>Image Properties</source>
-        <translation type="unfinished">Настройки изображения</translation>
+        <translation>Настройки изображения</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Image Path:</source>
-        <translation type="unfinished">Путь до изображения:</translation>
+        <translation>Путь до изображения:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Browse...</source>
-        <translation type="unfinished">Обзор...</translation>
+        <translation>Обзор...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Gallery...</source>
-        <translation type="unfinished"></translation>
+        <translation>Галерея...</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Image embedded in schematic</source>
-        <translation type="unfinished">Изображение, встроенное в схему</translation>
+        <translation>Изображение, встроенное в схему</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+187"/>
         <source>External image file</source>
-        <translation type="unfinished">Внешний файл изображения</translation>
+        <translation>Внешний файл изображения</translation>
     </message>
     <message>
         <location line="-184"/>
         <source>No image loaded</source>
-        <translation type="unfinished">Изображение не загружено</translation>
+        <translation>Изображение не загружено</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Width:</source>
-        <translation type="unfinished">Ширина:</translation>
+        <translation>Ширина:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Height:</source>
-        <translation type="unfinished">Высота:</translation>
+        <translation>Высота:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Keep aspect ratio</source>
-        <translation type="unfinished">Сохранять пропорции</translation>
+        <translation>Сохранять пропорции</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Reset to original dimensions</source>
-        <translation type="unfinished">Сбросить до исходных размеров</translation>
+        <translation>Сбросить до исходных размеров</translation>
     </message>
     <message>
         <location line="+63"/>
         <source>Image</source>
-        <translation type="unfinished">Изображение</translation>
+        <translation>Изображение</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>Images (*.bmp *.gif *.jpg *.jpeg *.png *.svg)</source>
-        <translation type="unfinished"></translation>
+        <translation>Изображения (*.bmp *.gif *.jpg *.jpeg *.png *.svg)</translation>
     </message>
     <message>
         <location filename="../qucs/magnetics/ja_core.cpp" line="+31"/>
         <source>Magnetic core
 </source>
-        <translation type="unfinished">Магнитный сердечник
+        <translation>Магнитный сердечник
 </translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Domains wall density (A/m)</source>
-        <translation type="unfinished">Плотность доменных стенок (А/м)</translation>
+        <translation>Плотность доменных стенок (А/м)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Domains pinning (A/m)</source>
-        <translation type="unfinished">Доменный пиннинг (А/м)</translation>
+        <translation>Доменный пиннинг (А/м)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Magnetization reversibility</source>
-        <translation type="unfinished">Обратимость намагничивания</translation>
+        <translation>Обратимость намагничивания</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Saturation magnetization (A/m)</source>
-        <translation type="unfinished">Намагниченность насыщения (А/м)</translation>
+        <translation>Намагниченность насыщения (А/м)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Interdomain coupling</source>
-        <translation type="unfinished">Междоменное сцепление</translation>
+        <translation>Междоменное сцепление</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Magnetic path length (m)</source>
-        <translation type="unfinished">Длина магнитного пути (м)</translation>
+        <translation>Длина магнитного пути (м)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Core cross section area (m^2)</source>
-        <translation type="unfinished">Площадь поперечного сечения сердечника (м^2)</translation>
+        <translation>Площадь поперечного сечения сердечника (м^2)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Air gap length (m)</source>
-        <translation type="unfinished">Длина воздушного зазора (м)</translation>
+        <translation>Длина воздушного зазора (м)</translation>
     </message>
     <message>
         <location line="+57"/>
         <source>Magnetic core</source>
-        <translation type="unfinished">Магнитный сердечник</translation>
+        <translation>Магнитный сердечник</translation>
     </message>
     <message>
         <location filename="../qucs/schematicvalidator.cpp" line="+77"/>
         <source>Missing subcircuit</source>
-        <translation type="unfinished"></translation>
+        <translation>Отсутствует подсхема</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cannot load subcircuit file &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удаётся загрузить файл подсхемы «%1».</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Check that the subcircuit file exists and is a valid schematic.</source>
-        <translation type="unfinished"></translation>
+        <translation>Убедитесь, что файл подсхемы существует и является корректной схемой.</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>[in subcircuit &apos;%1&apos;] %2</source>
-        <translation type="unfinished"></translation>
+        <translation>[в подсхеме «%1»] %2</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Wrong sweep</source>
-        <translation type="unfinished"></translation>
+        <translation>Неверная развёртка</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 uses a &apos;list&apos; frequency sweep, which %2 does not support.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 использует развёртку по частоте типа «list» (список), которую %2 не поддерживает.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Use lin or log frequency sweep in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Используйте линейную (lin) или логарифмическую (log) развёртку по частоте в %1</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Wrong Monte Carlo runs count</source>
-        <translation type="unfinished"></translation>
+        <translation>Неверное количество запусков Монте-Карло</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 uses a malformed or negative runs count</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 использует некорректное или отрицательное количество запусков</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Set Runs property as positive integer number at component %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Задайте свойство Runs как положительное целое число для компонента %1</translation>
     </message>
     <message>
         <location line="+27"/>
         <location line="+25"/>
         <source>Monte Carlo simulation conflict</source>
-        <translation type="unfinished"></translation>
+        <translation>Конфликт моделирования Монте-Карло</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Two Monte Carlo simulations points to the same simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Два блока моделирования Монте-Карло указывают на одно и то же моделирование</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Delete one of conflictiing Monte Carlo simulation blocks</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалите один из конфликтующих блоков моделирования Монте-Карло</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Monte Carlo and Parameter sweep simulations attached to the same block</source>
-        <translation type="unfinished"></translation>
+        <translation>Моделирование Монте-Карло и развёртка по параметру привязаны к одному и тому же блоку</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Delete one of simulation blocks</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалите один из блоков моделирования</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Wrong S-parameter simulation setup</source>
-        <translation type="unfinished"></translation>
+        <translation>Неверная настройка моделирования S-параметров</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The schematic has %1 AC power source. Ngspice requires at least 2 for S-parameter analysis.</source>
-        <translation type="unfinished"></translation>
+        <translation>На схеме %1 источник питания переменного тока. Для анализа S-параметров в Ngspice требуется не менее 2.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>If this is a 1-port SP simulation, add another AC Power souce component with the negative port connected to GND</source>
-        <translation type="unfinished"></translation>
+        <translation>Если это 1-портовое SP моделирование, добавьте ещё один источник питания переменного тока, подключив его отрицательный вывод к GND</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Missing simulation block</source>
-        <translation type="unfinished"></translation>
+        <translation>Отсутствует блок моделирования</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The schematic does not contain any active simulation block.</source>
-        <translation type="unfinished"></translation>
+        <translation>На схеме нет ни одного активного блока моделирования.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Add a simulation block (e.g. .AC, .SP, .TR, .DC) to the schematic.</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавьте на схему блок моделирования (например, .AC, .SP, .TR, .DC).</translation>
     </message>
     <message>
         <location line="+30"/>
         <location line="+15"/>
         <location line="+11"/>
         <source>Dangling wire</source>
-        <translation type="unfinished"></translation>
+        <translation>Неподключённый проводник</translation>
     </message>
     <message>
         <location line="-25"/>
         <source>Wire is not connected to anything at either end (near (%1, %2) and (%3, %4)).</source>
-        <translation type="unfinished"></translation>
+        <translation>Проводник не подключён ни к чему ни с одного конца (рядом с (%1, %2) и (%3, %4)).</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Remove the wire.</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалите проводник.</translation>
     </message>
     <message>
         <location line="+9"/>
         <location line="+11"/>
         <source>Wire has an unconnected end near (%1, %2).</source>
-        <translation type="unfinished"></translation>
+        <translation>Проводник имеет неподключённый конец рядом с (%1, %2).</translation>
     </message>
     <message>
         <location line="-9"/>
         <location line="+11"/>
         <source>Terminate the open end or remove the dangling wire.</source>
-        <translation type="unfinished"></translation>
+        <translation>Подключите свободный конец или удалите висящий проводник.</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>%1 component at (%2, %3)</source>
-        <translation type="unfinished"></translation>
+        <translation>Компонент %1 в (%2, %3)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Disconnected port</source>
-        <translation type="unfinished"></translation>
+        <translation>Неподключённый порт</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Port of %1 is not connected to anything.</source>
-        <translation type="unfinished"></translation>
+        <translation>Порт %1 ни к чему не подключён.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Connect this pin to the intended net, or check for a typo in the net label.</source>
-        <translation type="unfinished"></translation>
+        <translation>Подключите этот вывод к нужной цепи или проверьте, нет ли опечатки в метке цепи.</translation>
     </message>
     <message>
         <location filename="../qucs/qucsshortcutmanager.cpp" line="+270"/>
         <source>Shortcut &apos;%1&apos; is reserved and cannot be used</source>
-        <translation type="unfinished"></translation>
+        <translation>Сочетание клавиш «%1» зарезервировано и не может быть использовано</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Invalid key sequence</source>
-        <translation type="unfinished"></translation>
+        <translation>Недопустимая комбинация клавиш</translation>
     </message>
     <message>
         <location filename="../qucs/components/systemcommand.cpp" line="+19"/>
         <location line="+6"/>
         <location line="+6"/>
         <source>System Command</source>
-        <translation type="unfinished"></translation>
+        <translation>Системная команда</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Command</source>
-        <translation type="unfinished"></translation>
+        <translation>Команда</translation>
     </message>
     <message>
         <location filename="../qucs/components/monte_carlo.cpp" line="+22"/>
         <location line="+34"/>
         <source>Monte Carlo simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Моделирование Монте-Карло</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>simulation to run the Monte Carlo analysis on</source>
-        <translation type="unfinished"></translation>
+        <translation>базовый расчёт для анализа Монте-Карло</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>number of Monte Carlo runs</source>
-        <translation type="unfinished"></translation>
+        <translation>количество запусков Монте-Карло</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Variable name defined in .PARAM block to apply variation; or semicolon separated list of variables</source>
-        <translation type="unfinished"></translation>
+        <translation>имя переменной из блока .PARAM для задания разброса или список переменных, разделённый точкой с запятой</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Initial value or semicolon separated list of values</source>
-        <translation type="unfinished"></translation>
+        <translation>начальное значение или список значений, разделённый точкой с запятой</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Variable relative variance</source>
-        <translation type="unfinished"></translation>
+        <translation>относительное отклонение переменной</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Sigmas number for Gauss distribution</source>
-        <translation type="unfinished"></translation>
+        <translation>число сигм для распределения Гаусса</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Distribution function [unif,gauss]</source>
-        <translation type="unfinished"></translation>
+        <translation>функция распределения [unif, gauss]</translation>
     </message>
     <message>
         <location filename="../qucs/diagrams/legend.cpp" line="+64"/>
         <source> [%1 curves]</source>
-        <translation type="unfinished"></translation>
+        <translation> [кривых: %1]</translation>
     </message>
 </context>
 <context>
@@ -13475,19 +13508,22 @@ Enables/disables the filter calculation console</source>
         <location line="+21"/>
         <source>Unable to implement filter with such parameters and topology 
 Change parameters and/or topology and try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Невозможно реализовать фильтр с такими параметрами и топологией.
+Измените параметры и/или топологию и повторите попытку!</translation>
     </message>
     <message>
         <location line="-40"/>
         <source>Unable to use Cauer section for Chebyshev or Butterworth 
 frequency response. Try to use another topology.</source>
-        <translation type="unfinished"></translation>
+        <translation>Невозможно использовать звено Кауэра для амплитудно-частотной характеристики (АЧХ) Чебышёва или Баттерворта.
+Попробуйте выбрать другую топологию.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Unable to use MFB filter for Cauer or Inverse Chebyshev 
 frequency response. Try to use another topology.</source>
-        <translation type="unfinished"></translation>
+        <translation>Невозможно использовать MFB-фильтр для АЧХ Кауэра или инверсного
+Чебышёва. Попробуйте выбрать другую топологию.</translation>
     </message>
     <message>
         <source>Unable to implement filter with such parameters and topology
@@ -13761,7 +13797,7 @@ This may happen by the following reasons:
 
 Please configure simulator paths in Simulation-&gt;Simulator settings menu.
 </source>
-        <translation type="unfinished">Бэкэнд симуляции не найден! Симуляция невозможна.
+        <translation>Бэкэнд симуляции не найден! Симуляция невозможна.
 Это может произойти по следующим причинам:
 
 1. Вы используете портативную версию и переместили каталог установки.
@@ -13776,38 +13812,38 @@ Please configure simulator paths in Simulation-&gt;Simulator settings menu.
         <location line="+844"/>
         <location line="+42"/>
         <source>A simulation is already running. Please wait until it has finished.</source>
-        <translation type="unfinished"></translation>
+        <translation>Моделирование уже запущено. Пожалуйста, дождитесь его завершения.</translation>
     </message>
     <message>
         <location line="-2395"/>
         <source>A file named &apos;%1&apos; already exists!</source>
-        <translation type="unfinished"></translation>
+        <translation>Файл с именем «%1» уже существует!</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>No files selected for deletion!</source>
-        <translation type="unfinished">Не выбраны файлы для удаления!</translation>
+        <translation>Не выбраны файлы для удаления!</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>This will delete %1 files permanently! Continue?</source>
-        <translation type="unfinished">Это приведет к безвозвратному удалению %1 файлов! Продолжить?</translation>
+        <translation>Это приведет к безвозвратному удалению %1 файлов! Продолжить?</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>This will delete the file permanently! Continue?</source>
-        <translation type="unfinished">Это приведет к безвозвратному удалению файла! Продолжить?</translation>
+        <translation>Это приведет к безвозвратному удалению файла! Продолжить?</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>file is open</source>
-        <translation type="unfinished">файл открыт</translation>
+        <translation>файл открыт</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Could not delete the following files:
 </source>
-        <translation type="unfinished">Не удалось удалить следующие файлы:
+        <translation>Не удалось удалить следующие файлы:
 </translation>
     </message>
     <message>
@@ -14522,47 +14558,47 @@ and simple press Apply button</source>
     <message>
         <location line="+43"/>
         <source>Issues found</source>
-        <translation type="unfinished"></translation>
+        <translation>Найдена ошибка</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Schematic issues found</source>
-        <translation type="unfinished"></translation>
+        <translation>На схеме обнаружены ошибки</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The schematic contains %1 issue(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>На схеме обнаружено ошибок: %1</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Issue</source>
-        <translation type="unfinished"></translation>
+        <translation>Ошибка</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Ok</source>
-        <translation type="unfinished"></translation>
+        <translation>Ok</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Go back to the schematic and fix the issues</source>
-        <translation type="unfinished"></translation>
+        <translation>Вернуться к схеме и исправить ошибки</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Simulate Anyway</source>
-        <translation type="unfinished"></translation>
+        <translation>Всё равно выполнить моделирование</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Run the simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Запуск моделирования</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -14596,29 +14632,31 @@ Use subcircuit to crete Verilog-A module!</source>
         <location line="+193"/>
         <location line="+5"/>
         <source>System Command</source>
-        <translation type="unfinished"></translation>
+        <translation>Системная команда</translation>
     </message>
     <message>
         <location line="-4"/>
         <source>Could not launch the specified terminal emulator &apos;%1&apos;.
 Check the &apos;terminal&apos; property or leave it empty for auto-detection.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось запустить указанный эмулятор терминала «%1».
+Проверьте свойство «terminal» или оставьте его пустым для автоопределения.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Could not find a terminal emulator. Tried: xterm, konsole, gnome-terminal, qterminal.
 Install one or run without console mode.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось найти эмулятор терминала. Проверены: xterm, konsole, gnome-terminal, qterminal.
+Установите один из них или запустите без консольного режима.</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Renaming Qucs-S document</source>
-        <translation type="unfinished"></translation>
+        <translation>Переименование документа Qucs-S</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Do you want to save and rename?</source>
-        <translation type="unfinished"></translation>
+        <translation>Вы хотите сохранить и переименовать?</translation>
     </message>
     <message>
         <source>Quit...</source>
@@ -14776,27 +14814,34 @@ Install one or run without console mode.</source>
         <source>Cannot start text editor! 
 
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удаётся запустить текстовый редактор!
+
+%1</translation>
     </message>
     <message>
         <location line="+167"/>
         <source>Executable %1 not found! 
 
 (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Исполняемый файл %1 не найден!
+
+(%2)</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Cannot start %1 program! 
 
 (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удаётся запустить программу %1!
+
+(%2)</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Cannot start Qucs-RFLayout: 
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удаётся запустить Qucs-RFLayout:
+%1</translation>
     </message>
     <message>
         <location line="+54"/>
@@ -15657,7 +15702,7 @@ Opens an existing project</source>
     <message>
         <location line="+10"/>
         <source>Clear recent</source>
-        <translation type="unfinished">Очистить недавние</translation>
+        <translation>Очистить недавние</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -15757,25 +15802,15 @@ Create Library from Subcircuits</source>
     </message>
     <message>
         <location line="+113"/>
-        <source>Rotates the selected component by 90<byte value="x0"/>B0</source>
-        <translation type="unfinished"></translation>
+        <source>Rotates the selected component by 90B0</source>
+        <translation>Поворачивает выбранный компонент на 90°</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Rotate
 
-Rotates the selected component by 90<byte value="x0"/>B0 counter-clockwise</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Rotates the selected component by 90B0</source>
-        <translation type="obsolete">Поворачивает выбранный компонент на 90B0</translation>
-    </message>
-    <message>
-        <source>Rotate
-
 Rotates the selected component by 90B0 counter-clockwise</source>
-        <translation type="obsolete">Повернуть
+        <translation>Повернуть
 
 Поворачивает выбранный компонент на 90B0 против часовой стрелки</translation>
     </message>
@@ -15822,12 +15857,12 @@ Starts S-parameter viewer</source>
     <message>
         <location line="+8"/>
         <source>CDL Settings...</source>
-        <translation type="unfinished">CDL настройки...</translation>
+        <translation>CDL настройки...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>CDL Settings</source>
-        <translation type="unfinished">CDL настройки</translation>
+        <translation>CDL настройки</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -15952,76 +15987,76 @@ Creates a new schematic symbol document</source>
     <message>
         <location line="+40"/>
         <source>Close all but current</source>
-        <translation type="unfinished">Закрыть все, кроме текущего</translation>
+        <translation>Закрыть все, кроме текущего</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Closes all documents except the current one</source>
-        <translation type="unfinished">Закрывает все документы, кроме текущего</translation>
+        <translation>Закрывает все документы, кроме текущего</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Close all but current
 
 Closes all documents except the current one</source>
-        <translation type="unfinished">Закрыть все, кроме текущего
+        <translation>Закрыть все, кроме текущего
 
 Закрывает все документы, кроме текущего</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Close all left</source>
-        <translation type="unfinished">Закрыть всё слева</translation>
+        <translation>Закрыть всё слева</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Closes all documents to the left of the current one</source>
-        <translation type="unfinished">Закрывает все документы слева от текущего</translation>
+        <translation>Закрывает все документы слева от текущего</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Close all left
 
 Closes all documents to the left of the current one</source>
-        <translation type="unfinished">Закрыть все документы слева
+        <translation>Закрыть все документы слева
 
 Закрывает все документы слева от текущего</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Close all right</source>
-        <translation type="unfinished">Закрыть всё справа</translation>
+        <translation>Закрыть всё справа</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Closes all documents to the right of the current one</source>
-        <translation type="unfinished">Закрывает все документы справа от текущего</translation>
+        <translation>Закрывает все документы справа от текущего</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Close all right
 
 Closes all documents to the right of the current one</source>
-        <translation type="unfinished">Закрыть все справа
+        <translation>Закрыть все справа
 
 Закрывает все документы справа от текущего</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Close &amp;All</source>
-        <translation type="unfinished">Закрыть &amp;всё</translation>
+        <translation>Закрыть &amp;всё</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Closes all documents</source>
-        <translation type="unfinished">Закрыть все документы</translation>
+        <translation>Закрыть все документы</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Close All
 
 Closes all documents</source>
-        <translation type="unfinished">Закрыть всё
+        <translation>Закрыть всё
 
 Закрыть все документы</translation>
     </message>
@@ -16262,46 +16297,50 @@ Selects all diagram markers of the document</source>
     <message>
         <location line="+4"/>
         <source>Move and Stretch</source>
-        <translation type="unfinished"></translation>
+        <translation>Переместить и растянуть</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>M</source>
-        <translation type="unfinished"></translation>
+        <translation>M</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Move the selected components and stretch the connected wiring</source>
-        <translation type="unfinished"></translation>
+        <translation>Переместить выбранные компоненты и растянуть подключённые проводники</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Move selection (Stretching Wires)
 
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Переместить выделенное (с удлинением проводников)
+
+</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Move</source>
-        <translation type="unfinished"></translation>
+        <translation>Переместить</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Shift+M</source>
-        <translation type="unfinished"></translation>
+        <translation>Shift+M</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Move the selected components and disconnect wiring</source>
-        <translation type="unfinished"></translation>
+        <translation>Переместить выбранные компоненты и отсоединить проводники</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Move selection (Disconnecting Wires)
 
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Переместить выделение (с разрывом проводников)
+
+</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16358,36 +16397,40 @@ Starts power combining calculation program</source>
     <message>
         <location line="-25"/>
         <source>S-parameter Viewer &amp;&amp; RF Circuit Synthesis</source>
-        <translation type="unfinished"></translation>
+        <translation>Просмотр S-параметров &amp;&amp; синтез ВЧ-цепей</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Starts the S-parameter Viewer &amp;&amp; RF Circuit Synthesis Tool</source>
-        <translation type="unfinished"></translation>
+        <translation>Запускает инструмент просмотра S-параметров &amp;&amp; синтеза ВЧ-цепей</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>S-parameter Viewer &amp;&amp; RF Circuit Synthesis
 
 Starts the S-parameter Viewer &amp;&amp; RF Circuit Synthesis Tool</source>
-        <translation type="unfinished"></translation>
+        <translation>Просмотр S-параметров &amp;&amp; синтез ВЧ-цепей
+
+Запускает инструмент просмотра S-параметров &amp;&amp; синтеза ВЧ-цепей</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Receiver calculator</source>
-        <translation type="unfinished"></translation>
+        <translation>Калькулятор ресивера</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starts receiver calculator</source>
-        <translation type="unfinished"></translation>
+        <translation>Запускает калькулятор ресивера</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Receiver calculator
 
 Starts receiver calculator</source>
-        <translation type="unfinished"></translation>
+        <translation>Калькулятор ресивера
+
+Запускает калькулятор ресивера</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16417,36 +16460,40 @@ Starts receiver calculator</source>
     <message>
         <location line="+5"/>
         <source>Smith Chart tool</source>
-        <translation type="unfinished"></translation>
+        <translation>Инструмент «Диаграмма Смита»</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Starts interactive Smith Chart</source>
-        <translation type="unfinished"></translation>
+        <translation>Запускает интерактивную диаграмму Смита</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Smith Chart Tool
 
 Starts Starts interactive Smith Chart</source>
-        <translation type="unfinished"></translation>
+        <translation>Инструмент «Диаграмма Смита»
+
+Запускает интерактивную диаграмму Смита</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Stop</source>
-        <translation type="unfinished">Остановить</translation>
+        <translation>Остановить</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Stops the running simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Останавливает запущенное моделирование</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Stop
 
 Stops the running SPICE simulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Остановить
+
+Останавливает запущенное моделирование SPICE</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -16503,19 +16550,21 @@ Resets the limits for all axis to auto.</source>
     <message>
         <location line="+13"/>
         <source>Show Net Names</source>
-        <translation type="unfinished"></translation>
+        <translation>Показать имена цепей</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Show or hide the netlist node names of unlabeled nets.</source>
-        <translation type="unfinished"></translation>
+        <translation>Показать или скрыть имена узлов списка цепей для неподписанных цепей.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Show / Hide Net Names
 
 Show or hide the netlist node names over the schematic. Only nets without a label are annotated, as _net0, _net1, ...</source>
-        <translation type="unfinished"></translation>
+        <translation>Показать / скрыть имена цепей
+
+Показать или скрыть имена узлов списка цепей на схеме. Подписываются только цепи без пользовательских меток в виде _net0, _net1, ...</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -16952,7 +17001,7 @@ Dialog for Creating Matching Circuit</source>
         <source>Attenuator synthesis
 
 Starts attenuator calculation program</source>
-        <translation>Синтез аттеньюатора
+        <translation>Синтез аттенюатора
 
 Запускает программу расчёта аттенюатора</translation>
     </message>
@@ -17258,7 +17307,7 @@ About Qt by Trolltech</source>
     <message>
         <location line="+6"/>
         <source>Close</source>
-        <translation type="unfinished">Закрыть</translation>
+        <translation>Закрыть</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -17378,17 +17427,17 @@ Open </source>
     <message>
         <location filename="../qucs/mouseactions.cpp" line="-822"/>
         <source>Wiring mode: free. RMB to switch to orthogonal.</source>
-        <translation type="unfinished">Режим подключения: свободный. ПКМ для переключения в ортогональный.</translation>
+        <translation>Режим подключения: свободный. ПКМ для переключения в ортогональный.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Wiring mode: orthogonal. RMB to switch to free.</source>
-        <translation type="unfinished">Режим подключения: ортогональный. ПКМ для переключения в свободный.</translation>
+        <translation>Режим подключения: ортогональный. ПКМ для переключения в свободный.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wiring mode: orthogonal. RMB to cycle through variants.</source>
-        <translation type="unfinished">Режим подключения: ортогональный. ПКМ — циклический переход между вариантами.</translation>
+        <translation>Режим подключения: ортогональный. ПКМ — циклический переход между вариантами.</translation>
     </message>
 </context>
 <context>
@@ -17458,7 +17507,7 @@ Open </source>
         <location line="+44"/>
         <location line="+347"/>
         <source></source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location line="-299"/>
@@ -18283,37 +18332,37 @@ Enables/disables the table of contents</source>
     <message>
         <location line="+10"/>
         <source>Always prefix the dataset with simulation label:</source>
-        <translation type="unfinished">Всегда добавляйте к набору данных метку моделирования:</translation>
+        <translation>Всегда добавляйте к набору данных метку моделирования:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Always use the prefix for dataset, i.e. &quot;tr1.v(out)&quot; rather than &quot;v(out)&quot;</source>
-        <translation type="unfinished">Всегда используйте префикс для набора данных, например «tr1.v(out)», а не «v(out)»</translation>
+        <translation>Всегда используйте префикс для набора данных, например «tr1.v(out)», а не «v(out)»</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Flexible wires (requires restart):</source>
-        <translation type="unfinished">Гибкие провода (требуется перезагрузка):</translation>
+        <translation>Гибкие провода (требуется перезагрузка):</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Validate schematic before simulating:</source>
-        <translation type="unfinished"></translation>
+        <translation>Проверять схему перед моделированием:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Check the schematic for common issues before running the simulation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Проверять схему на наличие распространённых ошибок перед запуском моделирования.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Validate schematic after saving:</source>
-        <translation type="unfinished"></translation>
+        <translation>Проверять схему после сохранения:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Check the schematic for common issues after saving.</source>
-        <translation type="unfinished"></translation>
+        <translation>Проверять схему на наличие распространённых ошибок после сохранения.</translation>
     </message>
     <message>
         <location line="+49"/>
@@ -18369,7 +18418,7 @@ Enables/disables the table of contents</source>
     <message>
         <location line="+2"/>
         <source>Set custom shortcut:</source>
-        <translation type="unfinished"></translation>
+        <translation>Задать пользовательское сочетание клавиш:</translation>
     </message>
     <message>
         <location line="+37"/>
@@ -18424,7 +18473,7 @@ Enables/disables the table of contents</source>
     <message>
         <location line="+8"/>
         <source>Data Type</source>
-        <translation>тип данных</translation>
+        <translation>Тип данных</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -18490,53 +18539,53 @@ open files with an appropriate program.</source>
     <message>
         <location line="+8"/>
         <source>Standard Paths and External Applications</source>
-        <translation type="unfinished"></translation>
+        <translation>Стандартные пути и внешние приложения</translation>
     </message>
     <message>
         <location line="+91"/>
         <location line="+896"/>
         <source>Clear All Paths</source>
-        <translation type="unfinished"></translation>
+        <translation>Очистить все пути</translation>
     </message>
     <message>
         <location line="-126"/>
         <source>Add Path With Subfolders</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавить путь с подпапками</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Select the paths to add to the search list:</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите пути для добавления в список поиска:</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Select / Deselect all</source>
-        <translation type="unfinished"></translation>
+        <translation>Выделить / снять выделение со всех</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>%1 of %1 paths selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбрано %1 из %1 путей</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>%1 of %2 paths selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбрано путей: %1 из %2</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>✕</source>
-        <translation type="unfinished"></translation>
+        <translation>✕</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remove this path</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить путь</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Are you sure you want to remove all %1 search paths?</source>
-        <translation type="unfinished"></translation>
+        <translation>Вы уверены, что хотите удалить все пути поиска (%1)?</translation>
     </message>
     <message>
         <source>Edit the standard paths and external applications</source>
@@ -18585,12 +18634,12 @@ open files with an appropriate program.</source>
     <message>
         <location line="+11"/>
         <source>Subcircuit Search Paths</source>
-        <translation type="unfinished"></translation>
+        <translation>Пути поиска подсхем</translation>
     </message>
     <message>
         <location line="+17"/>
         <source></source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location line="+4"/>
@@ -18692,132 +18741,135 @@ open files with an appropriate program.</source>
     <message>
         <location filename="../qucs/dialogs/qucsshortcutdialog.cpp" line="+49"/>
         <source>Edit Qucs-S Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Настройка сочетаний клавиш Qucs-S</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Действие</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Shortcut Key</source>
-        <translation type="unfinished"></translation>
+        <translation>Сочетание клавиш</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Search shortcuts...</source>
-        <translation type="unfinished"></translation>
+        <translation>Поиск сочетаний клавиш...</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Remove shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить сочетание клавиш</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+193"/>
         <source>Reset Category</source>
-        <translation type="unfinished"></translation>
+        <translation>Сбросить категорию</translation>
     </message>
     <message>
         <location line="-192"/>
         <source>Reset All</source>
-        <translation type="unfinished"></translation>
+        <translation>Сбросить всё</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Import</source>
-        <translation type="unfinished"></translation>
+        <translation>Импорт</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Export</source>
-        <translation type="unfinished">Экспортировать</translation>
+        <translation>Экспортировать</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Categories:</source>
-        <translation type="unfinished"></translation>
+        <translation>Категории:</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>&lt;b&gt;Note:&lt;/b&gt; Double-click a shortcut to change it</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Примечание:&lt;/b&gt; дважды щёлкните по сочетанию клавиш, чтобы изменить его</translation>
     </message>
     <message>
         <location line="+106"/>
         <location line="+396"/>
         <source>Modified from default: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Изменено по сравнению со значением по умолчанию: %1</translation>
     </message>
     <message>
         <location line="-377"/>
         <location line="+400"/>
         <source>Info</source>
-        <translation type="unfinished">Информация</translation>
+        <translation>Информация</translation>
     </message>
     <message>
         <location line="-399"/>
         <source>Please select an action first!</source>
-        <translation type="unfinished"></translation>
+        <translation>Сначала выберите действие!</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>✓ Shortcut removed</source>
-        <translation type="unfinished"></translation>
+        <translation>✓ Сочетание клавиш удалено</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Reset all shortcuts in &apos;%1&apos; to defaults?</source>
-        <translation type="unfinished"></translation>
+        <translation>Сбросить все сочетания клавиш в категории «%1» к значениям по умолчанию?</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Reset All Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Сбросить все сочетания клавиш</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Reset ALL shortcuts to factory defaults?
 
 This cannot be undone!</source>
-        <translation type="unfinished"></translation>
+        <translation>Сбросить ВСЕ сочетания клавиш к исходным значениям по умолчанию?
+
+Это действие нельзя отменить!</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+32"/>
         <location line="+31"/>
         <source>Success</source>
-        <translation type="unfinished"></translation>
+        <translation>Успешно</translation>
     </message>
     <message>
         <location line="-62"/>
         <source>All shortcuts have been reset to defaults.</source>
-        <translation type="unfinished"></translation>
+        <translation>Все сочетания клавиш сброшены к значениям по умолчанию.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Import Shortcut Map</source>
-        <translation type="unfinished"></translation>
+        <translation>Импорт карты сочетаний клавиш</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Shortcuts imported successfully from:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Сочетания клавиш успешно импортированы из:
+%1</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+32"/>
         <location line="+269"/>
         <source>Error</source>
-        <translation type="unfinished">Ошибка</translation>
+        <translation>Ошибка</translation>
     </message>
     <message>
         <location line="-300"/>
@@ -18825,88 +18877,95 @@ This cannot be undone!</source>
 %1
 
 Please check that the file is a valid Qucs-S shortcut file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось импортировать сочетания клавиш из:
+%1
+Пожалуйста, убедитесь, что этот файл является корректным файлом сочетаний клавиш Qucs-S.</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Export Shortcut Map</source>
-        <translation type="unfinished"></translation>
+        <translation>Экспорт карты сочетаний клавиш</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Shortcuts exported successfully to:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Сочетания клавиш успешно экспортированы в:
+%1</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Failed to export shortcuts to:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось экспортировать сочетания клавиш в:
+%1</translation>
     </message>
     <message>
         <location line="+144"/>
         <source>⌨ Press key combination...</source>
-        <translation type="unfinished"></translation>
+        <translation>⌨ Нажмите комбинацию клавиш...</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>ℹ️ Press your desired key combination (or ESC to cancel)</source>
-        <translation type="unfinished"></translation>
+        <translation>ℹ️ Нажмите желаемую комбинацию клавиш (или ESC для отмены)</translation>
     </message>
     <message>
         <location line="+31"/>
         <location line="+62"/>
         <source>❌ Cancelled</source>
-        <translation type="unfinished"></translation>
+        <translation>❌ Отменено</translation>
     </message>
     <message>
         <location line="-30"/>
         <source>Invalid Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>Недопустимое сочетание клавиш</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>❌ Invalid shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>❌ Недопустимое сочетание клавиш</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This shortcut is already used by:
 
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Это сочетание клавиш уже используется для:
+
+</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>
 Please assign other shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>
+Пожалуйста, назначьте другое сочетание клавиш</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Conflict Detected</source>
-        <translation type="unfinished"></translation>
+        <translation>Обнаружен конфликт</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>✓ Shortcut set to: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>✓ Назначено сочетание клавиш: %1</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Failed to set shortcut!</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось назначить сочетание клавиш!</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>❌ Failed to set shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>❌ Не удалось назначить сочетание клавиш</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Please select an action first to set a shortcut!</source>
-        <translation type="unfinished"></translation>
+        <translation>Сначала выберите действие, чтобы назначить сочетание клавиш!</translation>
     </message>
 </context>
 <context>
@@ -19357,12 +19416,12 @@ Please assign other shortcut</source>
     <message>
         <location line="+34"/>
         <source>Material</source>
-        <translation type="unfinished"></translation>
+        <translation>Материал</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Custom</source>
-        <translation type="unfinished"></translation>
+        <translation>Настраиваемый</translation>
     </message>
     <message>
         <location line="+197"/>
@@ -19765,12 +19824,12 @@ Set the admsXml location on the application settings.</source>
         <location line="+12"/>
         <location line="+6"/>
         <source>Cannot open %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удаётся открыть %1</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Cannot write %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удаётся записать %1</translation>
     </message>
     <message>
         <location line="+898"/>
@@ -19851,42 +19910,42 @@ Set the admsXml location on the application settings.</source>
     <message>
         <location filename="../qucs/dialogs/selfromlibdialog.cpp" line="+22"/>
         <source>Library</source>
-        <translation type="unfinished"></translation>
+        <translation>Библиотека</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Component</source>
-        <translation type="unfinished">Компонент</translation>
+        <translation>Компонент</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Description</source>
-        <translation type="unfinished">Описание</translation>
+        <translation>Описание</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Apply</source>
-        <translation type="unfinished">Применить</translation>
+        <translation>Применить</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Cancel</source>
-        <translation type="unfinished">Отменить</translation>
+        <translation>Отменить</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Select model</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбрать модель</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>No model selected from list</source>
-        <translation type="unfinished"></translation>
+        <translation>Не выбрана модель из списка</translation>
     </message>
 </context>
 <context>
@@ -19961,72 +20020,72 @@ Set the admsXml location on the application settings.</source>
     <message>
         <location line="+3"/>
         <source>DIN A0 landscape</source>
-        <translation type="unfinished"></translation>
+        <translation>A0 альбомный</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DIN A0 portrait</source>
-        <translation type="unfinished"></translation>
+        <translation>A0 портретный</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DIN A1 landscape</source>
-        <translation type="unfinished"></translation>
+        <translation>A1 альбомный</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DIN A1 portrait</source>
-        <translation type="unfinished"></translation>
+        <translation>A1 портретный</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DIN A2 landscape</source>
-        <translation type="unfinished"></translation>
+        <translation>A2 альбомный</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DIN A2 portrait</source>
-        <translation type="unfinished"></translation>
+        <translation>A2 портретный</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>DIN A5 landscape</source>
-        <translation>A5 ландшафт</translation>
+        <translation>A5 альбомный</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DIN A5 portrait</source>
-        <translation>A5 портрет</translation>
+        <translation>A5 портретный</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>DIN A4 landscape</source>
-        <translation>A4 ландшафт</translation>
+        <translation>A4 альбомный</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DIN A4 portrait</source>
-        <translation>A4 портрет</translation>
+        <translation>A4 портретный</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>DIN A3 landscape</source>
-        <translation>A3 ландшафт</translation>
+        <translation>A3 альбомный</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DIN A3 portrait</source>
-        <translation>A3 портрет</translation>
+        <translation>A3 портретный</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>DIN A6 landscape</source>
-        <translation type="unfinished"></translation>
+        <translation>A6 альбомный</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DIN A6 portrait</source>
-        <translation type="unfinished"></translation>
+        <translation>A6 портретный</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -20138,27 +20197,27 @@ Set the admsXml location on the application settings.</source>
     <message>
         <location line="+86"/>
         <source>ERROR: Cannot remove temporary file &quot;%1&quot;!</source>
-        <translation type="unfinished"></translation>
+        <translation>ОШИБКА: Не удаётся удалить временный файл «%1»!</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>ERROR: Cannot create temporary HDL file &quot;%1&quot;!</source>
-        <translation type="unfinished"></translation>
+        <translation>ОШИБКА: Не удаётся создать временный файл HDL «%1»!</translation>
     </message>
     <message>
         <location line="+67"/>
         <source>ERROR: Digital simulation executable is not configured.</source>
-        <translation type="unfinished"></translation>
+        <translation>ОШИБКА: Не задан исполняемый файл для цифрового моделирования.</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>ERROR: Digital simulation stage &quot;%1&quot; crashed!</source>
-        <translation type="unfinished"></translation>
+        <translation>ОШИБКА: Этап цифрового моделирования «%1» завершился аварийно!</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>ERROR: Digital simulation stage &quot;%1&quot; exited with code %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>ОШИБКА: Этап цифрового моделирования «%1» завершился с кодом %2.</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -20314,12 +20373,12 @@ Set the admsXml location on the application settings.</source>
     <message>
         <location line="-5"/>
         <source>Icarus Verilog executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Расположение исполняемого файла Icarus Verilog</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GHDL executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Расположение исполняемого файла GHDL</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -20349,7 +20408,7 @@ Set the admsXml location on the application settings.</source>
     <message>
         <location line="+12"/>
         <source>Digital simulation settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Параметры цифрового моделирования</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -20359,12 +20418,12 @@ Set the admsXml location on the application settings.</source>
     <message>
         <location line="+66"/>
         <source>Select Icarus Verilog executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбрать расположение исполняемого файла Icarus Verilog</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Select GHDL executable location</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбрать расположение исполняемого файла GHDL</translation>
     </message>
     <message>
         <source>Simulator settings</source>
@@ -20710,7 +20769,7 @@ No SUBCKT directive found in library </source>
     <message>
         <location line="-42"/>
         <source>SPICE files (*.cir *.ckt *.sp *.lib)</source>
-        <translation type="unfinished">SPICE файлы (*.cir *.ckt *.sp *.lib)</translation>
+        <translation>SPICE файлы (*.cir *.ckt *.sp *.lib)</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -20734,28 +20793,28 @@ No SUBCKT directive found in library </source>
     <message>
         <location filename="../qucs/paintings/SVGGalleryDialog.cpp" line="+15"/>
         <source>SVG Symbol Gallery</source>
-        <translation type="unfinished"></translation>
+        <translation>Галерея символов SVG</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Search symbols...</source>
-        <translation type="unfinished"></translation>
+        <translation>Поиск символов...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Set Library Path...</source>
-        <translation type="unfinished"></translation>
+        <translation>Задать путь к библиотеке...</translation>
     </message>
     <message>
         <location line="+46"/>
         <location line="+133"/>
         <source>User library: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Пользовательская библиотека: %1</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>Select SVG Library Folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбрать папку библиотеки SVG</translation>
     </message>
 </context>
 <context>
@@ -21143,7 +21202,8 @@ Inserts the skeleton of a Octave function</source>
         <location line="+3"/>
         <source>Device type doesn&apos;t match the model type. 
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Тип элемента не соответствует типу модели. 
+</translation>
     </message>
     <message>
         <source>Device type doesn&apos;t match the model type.
@@ -21292,7 +21352,7 @@ components/)
     <message>
         <location line="+1"/>
         <source>resolve spice prefix during netlist CDL</source>
-        <translation type="unfinished">разрешить префикс spice во время списка соединений CDL</translation>
+        <translation>разрешить префикс spice во время списка соединений CDL</translation>
     </message>
 </context>
 <context>
