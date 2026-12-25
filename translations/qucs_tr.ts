@@ -355,7 +355,7 @@
 <context>
     <name>AbstractSpiceKernel</name>
     <message>
-        <location filename="../qucs/extsimkernels/abstractspicekernel.cpp" line="+1664"/>
+        <location filename="../qucs/extsimkernels/abstractspicekernel.cpp" line="+1670"/>
         <source>Simulate</source>
         <translation>Benzetimi Başlat</translation>
     </message>
@@ -593,7 +593,7 @@
 <context>
     <name>ComponentDialog</name>
     <message>
-        <location filename="../qucs/components/componentdialog.cpp" line="+337"/>
+        <location filename="../qucs/components/componentdialog.cpp" line="+338"/>
         <source>Edit Component Properties</source>
         <translation>Bileşen Özelliklerini Değiştir</translation>
     </message>
@@ -783,7 +783,7 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <translation>Göster</translation>
     </message>
     <message>
-        <location line="+323"/>
+        <location line="+324"/>
         <source>Xyce option package</source>
         <translation>Xyce seçenek paketi</translation>
     </message>
@@ -792,7 +792,7 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <translation type="vanished">gösterge</translation>
     </message>
     <message>
-        <location line="-323"/>
+        <location line="-324"/>
         <source>Description</source>
         <translation>Açıklama</translation>
     </message>
@@ -845,7 +845,7 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <translation type="vanished">hayır</translation>
     </message>
     <message>
-        <location line="+506"/>
+        <location line="+507"/>
         <source>Select a file</source>
         <translation>Dosya seç</translation>
     </message>
@@ -887,7 +887,7 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
 <context>
     <name>ContextMenuTabWidget</name>
     <message>
-        <location filename="../qucs/qucs.cpp" line="+4464"/>
+        <location filename="../qucs/qucs.cpp" line="+4535"/>
         <source>Info</source>
         <translation>Bilgi</translation>
     </message>
@@ -977,12 +977,12 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <location line="+2"/>
         <location line="+2"/>
         <location line="+8"/>
-        <location line="+239"/>
+        <location line="+245"/>
         <source>y-Axis</source>
         <translation>y-Ekseni</translation>
     </message>
     <message>
-        <location line="-245"/>
+        <location line="-251"/>
         <location line="+4"/>
         <source>smith Axis</source>
         <translation>smith Ekseni</translation>
@@ -1038,18 +1038,42 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <translation type="vanished">Renk:</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+155"/>
+        <location line="+13"/>
+        <source></source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <location line="+161"/>
         <source>Color</source>
         <translation>Renk</translation>
     </message>
     <message>
-        <location line="-144"/>
         <source>Gradient</source>
-        <translation>Renk geçişi</translation>
+        <translation type="vanished">Renk geçişi</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="-149"/>
+        <source>Solid color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Gradient along curve</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Color by sweep curve</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Sweep curves are colored from blue (first) to red (last).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Style:</source>
         <translation>Biçim:</translation>
     </message>
@@ -1488,12 +1512,11 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <translation>Grafikleri dışa aktarma</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Save to file (Graphics format by extension)</source>
-        <translation>Dosyaya kaydet (Uzantıya göre grafik formatı)</translation>
+        <translation type="vanished">Dosyaya kaydet (Uzantıya göre grafik formatı)</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+12"/>
         <source>Height in pixels</source>
         <translation>Piksel cinsinden yükseklik</translation>
     </message>
@@ -1523,7 +1546,12 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <translation>Piksel cinsinden genişlik</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-1"/>
+        <source>Save to file (Supported: .png, .jpg, .svg, .pdf, .pdf_tex, .eps)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>Browse</source>
         <translation>Gözat</translation>
     </message>
@@ -1558,7 +1586,12 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <translation>Seçilileri dışa aktar</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+20"/>
+        <source>&lt;small&gt;&lt;i&gt;Vector formats (.pdf, .pdf_tex, .eps) require Inkscape installed.&lt;/i&gt;&lt;/small&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>Export schematic to raster or vector image</source>
         <translation>Şemayı raster veya vektör görüntüsüne aktarma</translation>
     </message>
@@ -1580,33 +1613,28 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <translation type="obsolete">Benzetimi Başlat</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="+29"/>
         <source>Stop</source>
-        <translation>Dur</translation>
+        <translation type="vanished">Dur</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+274"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="+336"/>
         <source>Save netlist</source>
         <translation>Net listesini kaydet</translation>
     </message>
     <message>
-        <location line="-273"/>
         <source>Exit</source>
-        <translation>Çıkış</translation>
+        <translation type="vanished">Çıkış</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Simulation console</source>
-        <translation>Simülasyon uçbirimi</translation>
+        <translation type="vanished">Simülasyon uçbirimi</translation>
     </message>
     <message>
-        <location line="-19"/>
         <source>Simulate with external simulator</source>
-        <translation>Harici simülatör ile simüle edin</translation>
+        <translation type="vanished">Harici simülatör ile simüle edin</translation>
     </message>
     <message>
-        <location line="+143"/>
+        <location line="-164"/>
         <source>There were simulation errors. Please check log.</source>
         <translation>Simülasyon hataları oluştu. Lütfen günlüğü kontrol edin.</translation>
     </message>
@@ -1626,7 +1654,7 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <translation>Simülasyon başarılı. Şimdi sonucu çizmek için diyagramı şematik üzerine yerleştirin.</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+38"/>
         <source> started...
 </source>
         <translation> başladı...
@@ -1643,7 +1671,7 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <translation>Simülatör başlatılamadı!</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>Simulator crashed!</source>
         <translation>Simülatör çöktü!</translation>
     </message>
@@ -1656,6 +1684,11 @@ Xyce geçersiz seçenekleri sessizce atlar.</translation>
         <location line="+7"/>
         <source> error...</source>
         <translation> Hata.</translation>
+    </message>
+    <message>
+        <location line="+74"/>
+        <source>Simulation aborted: the document was closed.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1927,8 +1960,8 @@ Süzgeç tasarım yazılımı
         <translation>QucsFilter bir filtre sentez programıdır. Bir filtre oluşturmak için tüm parametreleri girmeniz ve ana pencerenin altındaki büyük düğmeye basmanız yeterlidir. Hemen, filtrenin şeması hesaplanır ve panoya yerleştirilir. Şimdi Qucs&apos;a gidin, boş bir şema açın ve CTRL-V&apos;ye (panodan yapıştır) basın. Filtre şeması artık eklenebilir ve simüle edilebilir. İyi eğlenceler!</translation>
     </message>
     <message>
+        <location line="+29"/>
         <location filename="../qucs-activefilter/helpdialog.cpp" line="+69"/>
-        <location filename="../qucs-filter/helpdialog.cpp" line="+29"/>
         <source>Close</source>
         <translation>Kapat</translation>
     </message>
@@ -2724,69 +2757,101 @@ Düğüm adı değiştirilmeyecektir.</translation>
 <context>
     <name>MagCoreDialog</name>
     <message>
-        <location filename="../qucs/magnetics/magcoredialog.cpp" line="+21"/>
         <source>Domains wall density, A (A/m)</source>
-        <translation>Domen duvarı yoğunluğu, A (A/m)</translation>
+        <translation type="vanished">Domen duvarı yoğunluğu, A (A/m)</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location line="+8"/>
-        <location line="+8"/>
-        <location line="+8"/>
-        <location line="+8"/>
-        <location line="+8"/>
-        <location line="+8"/>
-        <location line="+8"/>
         <source>Show</source>
-        <translation>Göster</translation>
+        <translation type="vanished">Göster</translation>
     </message>
     <message>
-        <location line="-52"/>
         <source>Domains pinning, K (A/m)</source>
-        <translation>Domen sabitlenmesi, K (A/m)</translation>
+        <translation type="vanished">Domen sabitlenmesi, K (A/m)</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Magnetization reversibility, C</source>
-        <translation>Mıknatıslanma tersinirliği, C</translation>
+        <translation type="vanished">Mıknatıslanma tersinirliği, C</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Saturation magnetization, MS (A/m)</source>
-        <translation>Doyum mıknatıslanması, MS (A/m)</translation>
+        <translation type="vanished">Doyum mıknatıslanması, MS (A/m)</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Interdomain coupling, α</source>
-        <translation>Domenler arası bağlaşım, α</translation>
+        <translation type="vanished">Domenler arası bağlaşım, α</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Magnetic path length (m)</source>
-        <translation>Manyetik yol uzunluğu (m)</translation>
+        <translation type="vanished">Manyetik yol uzunluğu (m)</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Core cross section area (m^2)</source>
-        <translation>Nüve kesit alanı (m^2)</translation>
+        <translation type="vanished">Nüve kesit alanı (m^2)</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Air gap length (m)</source>
-        <translation>Hava aralığı uzunluğu (m)</translation>
+        <translation type="vanished">Hava aralığı uzunluğu (m)</translation>
+    </message>
+    <message>
+        <location filename="../qucs/magnetics/magcoredialog.cpp" line="+22"/>
+        <source>Core model</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Select used magnetic core model:
+
+Jiles-Atherton - full model taking into account hysteresis;
+Ideal - ideal core without hysteresis and saturation B=mu0*mu*H;
+Saturated - saturated core wihtout hysteresis;
+mu and Bm parameters
+may be taken from material datasheet;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Model parameters table</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+8"/>
+        <source>Enter model parameters in this table</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>H and B probe pins</source>
         <translation>H ve B ölçüm uçları</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+6"/>
+        <source>Show B and H probe pins terminals if selected;
+Otherwise connection of core and winding by device name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
         <source>Select model from library</source>
         <translation>Kütüphaneden model seç</translation>
     </message>
     <message>
+        <location line="+3"/>
+        <source>Select Jiles-Atherton core model from library
+Not supported for other models</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location line="+14"/>
+        <source>Select core configuration here:
+
+generic -- define PATH and AREA manually
+ring, E-type, U-type -- enter dimensions in input fields
+in the right side and caclulate PATH and AREA automatically
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Core drawing</source>
         <translation>Nüve çizimi</translation>
     </message>
@@ -2796,12 +2861,22 @@ Düğüm adı değiştirilmeyecektir.</translation>
         <translation>Nüve yapılandırma türü:</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+9"/>
+        <source>Core preview</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
         <source>Core dimensions</source>
         <translation>Nüve boyutları</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="+1"/>
+        <source>Enter core dimensions in this area</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
         <location line="+7"/>
         <location line="+7"/>
         <location line="+7"/>
@@ -2826,7 +2901,7 @@ Düğüm adı değiştirilmeyecektir.</translation>
         <translation>Uygula</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+28"/>
         <source>Dimension A (mm)</source>
         <translation>A boyutu (mm)</translation>
     </message>
@@ -3256,7 +3331,7 @@ olmalı fakat şu anda %1 !</translation>
 <context>
     <name>MessageDock</name>
     <message>
-        <location filename="../qucs/messagedock.cpp" line="+51"/>
+        <location filename="../qucs/messagedock.cpp" line="+53"/>
         <source>admsXml</source>
         <translation>admsXml</translation>
     </message>
@@ -3266,9 +3341,18 @@ olmalı fakat şu anda %1 !</translation>
         <translation>Derleyici</translation>
     </message>
     <message>
+        <location line="+7"/>
+        <source>Simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location line="+2"/>
+        <source>Messages</source>
+        <translation type="unfinished">iletiler</translation>
+    </message>
+    <message>
         <source>admsXml Dock</source>
-        <translation>admsXml Dock</translation>
+        <translation type="vanished">admsXml Dock</translation>
     </message>
 </context>
 <context>
@@ -3301,12 +3385,27 @@ olmalı fakat şu anda %1 !</translation>
 <context>
     <name>NetPropertiesDialog</name>
     <message>
-        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="+29"/>
+        <location filename="../qucs/dialogs/netpropertiesdialog.cpp" line="+30"/>
         <source>Net Properties</source>
         <translation>Net Özellikleri</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+5"/>
+        <source>Net info</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Netlist name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>(auto)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>Label</source>
         <translation>Etiket</translation>
     </message>
@@ -3341,7 +3440,7 @@ olmalı fakat şu anda %1 !</translation>
         <translation>Varsayılan Stil</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+26"/>
         <source>Select Net Color</source>
         <translation>Net Rengini Seç</translation>
     </message>
@@ -3389,7 +3488,7 @@ Lütfen başka bir düğüm adı seçin!</translation>
 <context>
     <name>Ngspice</name>
     <message>
-        <location filename="../qucs/extsimkernels/ngspice.cpp" line="+634"/>
+        <location filename="../qucs/extsimkernels/ngspice.cpp" line="+629"/>
         <source>Problem with SaveNetlist</source>
         <translation>SaveNetlist ile ilgili sorun</translation>
     </message>
@@ -4039,52 +4138,52 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>AC duyarlılık simülasyonu</translation>
     </message>
     <message>
+        <location line="-22"/>
         <location filename="../qucs/spicecomponents/sp_sens.cpp" line="+33"/>
-        <location filename="../qucs/spicecomponents/sp_sens_ac.cpp" line="-22"/>
         <source>Output variable</source>
         <translation>Çıktı değişkeni</translation>
     </message>
     <message>
-        <location filename="../qucs/components/ac_sim.cpp" line="-23"/>
-        <location filename="../qucs/components/param_sweep.cpp" line="+36"/>
-        <location filename="../qucs/components/sp_sim.cpp" line="+34"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+36"/>
-        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="+34"/>
+        <location line="+2"/>
         <location filename="../qucs/spicecomponents/sp_noise.cpp" line="+35"/>
-        <location filename="../qucs/spicecomponents/sp_sens_ac.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="+34"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="+36"/>
+        <location filename="../qucs/components/sp_sim.cpp" line="+34"/>
+        <location filename="../qucs/components/param_sweep.cpp" line="+36"/>
+        <location filename="../qucs/components/ac_sim.cpp" line="-23"/>
         <source>sweep type</source>
         <translation>süpürüm çeşidi</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/sp_sim.cpp" line="+2"/>
-        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="+2"/>
         <location filename="../qucs/spicecomponents/sp_noise.cpp" line="+2"/>
-        <location filename="../qucs/spicecomponents/sp_sens_ac.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="+2"/>
+        <location filename="../qucs/components/sp_sim.cpp" line="+2"/>
+        <location filename="../qucs/components/ac_sim.cpp" line="+2"/>
         <source>start frequency in Hertz</source>
         <translation>Hertz cinsinden başlangıç sıklığı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/sp_sim.cpp" line="+2"/>
-        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="+2"/>
         <location filename="../qucs/spicecomponents/sp_noise.cpp" line="+2"/>
-        <location filename="../qucs/spicecomponents/sp_sens_ac.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="+2"/>
+        <location filename="../qucs/components/sp_sim.cpp" line="+2"/>
+        <location filename="../qucs/components/ac_sim.cpp" line="+2"/>
         <source>stop frequency in Hertz</source>
         <translation>Hertz cinsinden bitiş sıklığı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/param_sweep.cpp" line="+8"/>
-        <location filename="../qucs/components/sp_sim.cpp" line="+2"/>
-        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="+2"/>
         <location filename="../qucs/spicecomponents/sp_noise.cpp" line="+2"/>
-        <location filename="../qucs/spicecomponents/sp_sens_ac.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/sp_disto.cpp" line="+2"/>
+        <location filename="../qucs/components/sp_sim.cpp" line="+2"/>
+        <location filename="../qucs/components/param_sweep.cpp" line="+8"/>
+        <location filename="../qucs/components/ac_sim.cpp" line="+2"/>
         <source>number of simulation steps</source>
         <translation>benzetim adım sayısı</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/ac_sim.cpp" line="+2"/>
         <source>calculate noise voltages</source>
         <translation>gürültü gerilimini hesapla</translation>
     </message>
@@ -4099,39 +4198,39 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>GM (AM)</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location filename="../qucs/components/pm_modulator.cpp" line="+58"/>
         <location filename="../qucs/components/volt_ac.cpp" line="+53"/>
+        <location filename="../qucs/components/pm_modulator.cpp" line="+58"/>
+        <location filename="../qucs/components/am_modulator.cpp" line="+15"/>
         <source>peak voltage in Volts</source>
         <translation>Volt cinsinden en yüksek gerilim değeri</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/ampere_ac.cpp" line="+53"/>
-        <location filename="../qucs/components/hb_sim.cpp" line="+35"/>
-        <location filename="../qucs/components/pm_modulator.cpp" line="+2"/>
         <location filename="../qucs/components/source_ac.cpp" line="+69"/>
-        <location filename="../qucs/components/volt_ac.cpp" line="+2"/>
+        <location filename="../qucs/components/pm_modulator.cpp" line="+2"/>
+        <location filename="../qucs/components/hb_sim.cpp" line="+35"/>
+        <location filename="../qucs/components/ampere_ac.cpp" line="+53"/>
+        <location filename="../qucs/components/am_modulator.cpp" line="+2"/>
         <source>frequency in Hertz</source>
         <translation>Hertz cinsinden sıklık</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/ampere_ac.cpp" line="+2"/>
-        <location filename="../qucs/components/pm_modulator.cpp" line="+2"/>
         <location filename="../qucs/components/source_ac.cpp" line="+2"/>
-        <location filename="../qucs/components/volt_ac.cpp" line="+2"/>
+        <location filename="../qucs/components/pm_modulator.cpp" line="+2"/>
+        <location filename="../qucs/components/ampere_ac.cpp" line="+2"/>
+        <location filename="../qucs/components/am_modulator.cpp" line="+2"/>
         <source>initial phase in degrees</source>
         <translation>derece cinsinden başlangıç açısı</translation>
     </message>
     <message>
-        <location filename="../qucs/components/volt_ac.cpp" line="+4"/>
+        <location line="+4"/>
         <source>offset voltage (SPICE only)</source>
         <translation>ofset gerilimi (yalnızca SPICE)</translation>
     </message>
     <message>
+        <location line="+2"/>
         <location filename="../qucs/components/ampere_ac.cpp" line="+6"/>
-        <location filename="../qucs/components/volt_ac.cpp" line="+2"/>
         <source>delay time (SPICE only)</source>
         <translation>gecikme süresi (yalnızca SPICE)</translation>
     </message>
@@ -4161,13 +4260,13 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>ofset akımı (yalnızca SPICE)</translation>
     </message>
     <message>
-        <location line="-2"/>
         <location filename="../qucs/components/volt_ac.cpp" line="-4"/>
+        <location filename="../qucs/components/ampere_ac.cpp" line="-2"/>
         <source>damping factor (transient simulation only)</source>
         <translation>sönüm çarpanı (sadece kalımsız benzetim)</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location filename="../qucs/components/ampere_ac.cpp" line="+20"/>
         <source>ac Current Source</source>
         <translation>ac Akım Kaynağı</translation>
     </message>
@@ -4197,34 +4296,34 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>akım gücü yelpaze yoğunluğu A^2/Hz</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/noise_ii.cpp" line="+83"/>
-        <location filename="../qucs/components/noise_iv.cpp" line="+77"/>
-        <location filename="../qucs/components/noise_vv.cpp" line="+71"/>
         <location filename="../qucs/components/volt_noise.cpp" line="+51"/>
+        <location filename="../qucs/components/noise_vv.cpp" line="+71"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="+77"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="+83"/>
+        <location filename="../qucs/components/ampere_noise.cpp" line="+2"/>
         <source>frequency exponent</source>
         <translation>sıklık üsteli</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/noise_ii.cpp" line="+2"/>
-        <location filename="../qucs/components/noise_iv.cpp" line="+2"/>
         <location filename="../qucs/components/noise_vv.cpp" line="+2"/>
-        <location filename="../qucs/components/volt_noise.cpp" line="+2"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="+2"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="+2"/>
+        <location filename="../qucs/components/ampere_noise.cpp" line="+2"/>
         <source>frequency coefficient</source>
         <translation>sıklık sabiti</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/noise_ii.cpp" line="+2"/>
-        <location filename="../qucs/components/noise_iv.cpp" line="+2"/>
         <location filename="../qucs/components/noise_vv.cpp" line="+2"/>
-        <location filename="../qucs/components/volt_noise.cpp" line="+2"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="+2"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="+2"/>
+        <location filename="../qucs/components/ampere_noise.cpp" line="+2"/>
         <source>additive frequency term</source>
         <translation>eklenecek sıklık terimi</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location filename="../qucs/components/ampere_noise.cpp" line="+16"/>
         <source>Noise Current Source</source>
         <translation>Gürültü Akım Kaynağı</translation>
     </message>
@@ -4234,26 +4333,26 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>fikirsel yükselteç</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <location filename="../qucs/components/opamp.cpp" line="+54"/>
         <location filename="../qucs/components/vfile.cpp" line="+64"/>
+        <location filename="../qucs/components/opamp.cpp" line="+54"/>
+        <location filename="../qucs/components/amplifier.cpp" line="+22"/>
         <source>voltage gain</source>
         <translation>gerilim kazancı</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/isolator.cpp" line="+51"/>
+        <location filename="../qucs/components/amplifier.cpp" line="+2"/>
         <source>reference impedance of input port</source>
         <translation>giriş ucu referans empedansı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/isolator.cpp" line="+2"/>
+        <location filename="../qucs/components/amplifier.cpp" line="+2"/>
         <source>reference impedance of output port</source>
         <translation>çıkış ucu referans empedansı</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/amplifier.cpp" line="+2"/>
         <source>noise figure</source>
         <translation>gürültü rakamı</translation>
     </message>
@@ -4268,65 +4367,57 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>4x2 andor verilog cihazı</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qucs/components/andor4x3.cpp" line="+28"/>
-        <location filename="../qucs/components/andor4x4.cpp" line="+28"/>
-        <location filename="../qucs/components/comp_1bit.cpp" line="+29"/>
-        <location filename="../qucs/components/comp_2bit.cpp" line="+28"/>
-        <location filename="../qucs/components/comp_4bit.cpp" line="+28"/>
-        <location filename="../qucs/components/dmux2to4.cpp" line="+28"/>
-        <location filename="../qucs/components/dmux3to8.cpp" line="+29"/>
-        <location filename="../qucs/components/dmux4to16.cpp" line="+28"/>
-        <location filename="../qucs/components/fa1b.cpp" line="+28"/>
-        <location filename="../qucs/components/fa2b.cpp" line="+28"/>
-        <location filename="../qucs/components/ha1b.cpp" line="+28"/>
-        <location filename="../qucs/components/mux2to1.cpp" line="+28"/>
-        <location filename="../qucs/components/mux4to1.cpp" line="+28"/>
         <location filename="../qucs/components/mux8to1.cpp" line="+28"/>
+        <location filename="../qucs/components/mux4to1.cpp" line="+28"/>
+        <location filename="../qucs/components/mux2to1.cpp" line="+28"/>
+        <location filename="../qucs/components/ha1b.cpp" line="+28"/>
+        <location filename="../qucs/components/fa2b.cpp" line="+28"/>
+        <location filename="../qucs/components/fa1b.cpp" line="+28"/>
+        <location filename="../qucs/components/dmux4to16.cpp" line="+28"/>
+        <location filename="../qucs/components/dmux3to8.cpp" line="+29"/>
+        <location filename="../qucs/components/dmux2to4.cpp" line="+28"/>
+        <location filename="../qucs/components/comp_4bit.cpp" line="+28"/>
+        <location filename="../qucs/components/comp_2bit.cpp" line="+28"/>
+        <location filename="../qucs/components/comp_1bit.cpp" line="+29"/>
+        <location filename="../qucs/components/andor4x4.cpp" line="+28"/>
+        <location filename="../qucs/components/andor4x3.cpp" line="+28"/>
+        <location filename="../qucs/components/andor4x2.cpp" line="+3"/>
         <source>transfer function high scaling factor</source>
         <translation>transfer fonksiyonu yüksek ölçekleme faktörü</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/andor4x3.cpp" line="+2"/>
-        <location filename="../qucs/components/andor4x4.cpp" line="+2"/>
-        <location filename="../qucs/components/binarytogrey4bit.cpp" line="+30"/>
-        <location filename="../qucs/components/comp_1bit.cpp" line="+2"/>
-        <location filename="../qucs/components/comp_2bit.cpp" line="+2"/>
-        <location filename="../qucs/components/comp_4bit.cpp" line="+2"/>
-        <location filename="../qucs/components/dmux2to4.cpp" line="+2"/>
-        <location filename="../qucs/components/dmux3to8.cpp" line="+2"/>
-        <location filename="../qucs/components/dmux4to16.cpp" line="+2"/>
-        <location filename="../qucs/components/fa1b.cpp" line="+2"/>
-        <location filename="../qucs/components/fa2b.cpp" line="+2"/>
-        <location filename="../qucs/components/greytobinary4bit.cpp" line="+30"/>
-        <location filename="../qucs/components/ha1b.cpp" line="+2"/>
-        <location filename="../qucs/components/hpribin4bit.cpp" line="+30"/>
-        <location filename="../qucs/components/mux2to1.cpp" line="+2"/>
         <location filename="../qucs/components/mux4to1.cpp" line="+2"/>
-        <location filename="../qucs/components/mux8to1.cpp" line="+2"/>
+        <location filename="../qucs/components/mux2to1.cpp" line="+2"/>
+        <location filename="../qucs/components/hpribin4bit.cpp" line="+30"/>
+        <location filename="../qucs/components/ha1b.cpp" line="+2"/>
+        <location filename="../qucs/components/greytobinary4bit.cpp" line="+30"/>
+        <location filename="../qucs/components/fa2b.cpp" line="+2"/>
+        <location filename="../qucs/components/fa1b.cpp" line="+2"/>
+        <location filename="../qucs/components/dmux4to16.cpp" line="+2"/>
+        <location filename="../qucs/components/dmux3to8.cpp" line="+2"/>
+        <location filename="../qucs/components/dmux2to4.cpp" line="+2"/>
+        <location filename="../qucs/components/comp_4bit.cpp" line="+2"/>
+        <location filename="../qucs/components/comp_2bit.cpp" line="+2"/>
+        <location filename="../qucs/components/comp_1bit.cpp" line="+2"/>
+        <location filename="../qucs/components/binarytogrey4bit.cpp" line="+30"/>
+        <location filename="../qucs/components/andor4x4.cpp" line="+2"/>
+        <location filename="../qucs/components/andor4x3.cpp" line="+2"/>
+        <location filename="../qucs/components/andor4x2.cpp" line="+2"/>
         <source>output delay</source>
         <translation>çıkış gecikmesi</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location filename="../qucs/components/andor4x3.cpp" line="+1"/>
-        <location filename="../qucs/components/andor4x4.cpp" line="+1"/>
-        <location filename="../qucs/components/binarytogrey4bit.cpp" line="+1"/>
-        <location filename="../qucs/components/comp_1bit.cpp" line="+1"/>
-        <location filename="../qucs/components/comp_2bit.cpp" line="+1"/>
-        <location filename="../qucs/components/comp_4bit.cpp" line="+1"/>
-        <location filename="../qucs/components/dff_SR.cpp" line="+34"/>
-        <location filename="../qucs/components/DLS_1ton.cpp" line="+21"/>
-        <location filename="../qucs/components/DLS_nto1.cpp" line="+22"/>
-        <location filename="../qucs/components/dmux2to4.cpp" line="+1"/>
-        <location filename="../qucs/components/dmux3to8.cpp" line="+1"/>
-        <location filename="../qucs/components/dmux4to16.cpp" line="+1"/>
-        <location filename="../qucs/components/fa1b.cpp" line="+1"/>
-        <location filename="../qucs/components/fa2b.cpp" line="+1"/>
-        <location filename="../qucs/components/gatedDlatch.cpp" line="+33"/>
-        <location filename="../qucs/components/greytobinary4bit.cpp" line="+1"/>
-        <location filename="../qucs/components/ha1b.cpp" line="+1"/>
+        <location filename="../qucs/components/tff_SR.cpp" line="+34"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="+54"/>
+        <location line="+3"/>
+        <location filename="../qucs/components/photodiode.cpp" line="+50"/>
+        <location filename="../qucs/components/nigbt.cpp" line="+30"/>
+        <location filename="../qucs/components/mux8to1.cpp" line="+1"/>
+        <location filename="../qucs/components/mux4to1.cpp" line="+1"/>
+        <location filename="../qucs/components/mux2to1.cpp" line="+1"/>
+        <location filename="../qucs/components/jkff_SR.cpp" line="+34"/>
+        <location filename="../qucs/components/hpribin4bit.cpp" line="+1"/>
         <location filename="../qucs/components/hic2_full.cpp" line="+58"/>
         <location line="+62"/>
         <location line="+66"/>
@@ -4335,22 +4426,30 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <location line="+3"/>
         <location line="+5"/>
         <location line="+19"/>
-        <location filename="../qucs/components/hpribin4bit.cpp" line="+1"/>
-        <location filename="../qucs/components/jkff_SR.cpp" line="+34"/>
+        <location filename="../qucs/components/ha1b.cpp" line="+1"/>
+        <location filename="../qucs/components/greytobinary4bit.cpp" line="+1"/>
+        <location filename="../qucs/components/gatedDlatch.cpp" line="+33"/>
+        <location filename="../qucs/components/fa2b.cpp" line="+1"/>
+        <location filename="../qucs/components/fa1b.cpp" line="+1"/>
+        <location filename="../qucs/components/dmux4to16.cpp" line="+1"/>
+        <location filename="../qucs/components/dmux3to8.cpp" line="+1"/>
+        <location filename="../qucs/components/dmux2to4.cpp" line="+1"/>
+        <location filename="../qucs/components/dff_SR.cpp" line="+34"/>
+        <location filename="../qucs/components/comp_4bit.cpp" line="+1"/>
+        <location filename="../qucs/components/comp_2bit.cpp" line="+1"/>
+        <location filename="../qucs/components/comp_1bit.cpp" line="+1"/>
+        <location filename="../qucs/components/binarytogrey4bit.cpp" line="+1"/>
+        <location filename="../qucs/components/andor4x4.cpp" line="+1"/>
+        <location filename="../qucs/components/andor4x3.cpp" line="+1"/>
+        <location filename="../qucs/components/andor4x2.cpp" line="+1"/>
         <location filename="../qucs/components/MESFET.cpp" line="+71"/>
-        <location filename="../qucs/components/mux2to1.cpp" line="+1"/>
-        <location filename="../qucs/components/mux4to1.cpp" line="+1"/>
-        <location filename="../qucs/components/mux8to1.cpp" line="+1"/>
-        <location filename="../qucs/components/nigbt.cpp" line="+30"/>
-        <location filename="../qucs/components/photodiode.cpp" line="+50"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="+54"/>
-        <location line="+3"/>
-        <location filename="../qucs/components/tff_SR.cpp" line="+34"/>
+        <location filename="../qucs/components/DLS_nto1.cpp" line="+22"/>
+        <location filename="../qucs/components/DLS_1ton.cpp" line="+21"/>
         <source>s</source>
         <translation>s</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location filename="../qucs/components/andor4x2.cpp" line="+19"/>
         <source>4x2 AndOr</source>
         <translation>4x2 VeYa</translation>
     </message>
@@ -4385,48 +4484,48 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>güç zayıflaması</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/coupler.cpp" line="+70"/>
-        <location filename="../qucs/components/gyrator.cpp" line="+62"/>
-        <location filename="../qucs/components/hybrid.cpp" line="+60"/>
         <location filename="../qucs/components/phaseshifter.cpp" line="+51"/>
+        <location filename="../qucs/components/hybrid.cpp" line="+60"/>
+        <location filename="../qucs/components/gyrator.cpp" line="+62"/>
+        <location filename="../qucs/components/coupler.cpp" line="+70"/>
+        <location filename="../qucs/components/attenuator.cpp" line="+2"/>
         <source>reference impedance</source>
         <translation>referans sanal direnci</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/bjtsub.cpp" line="+97"/>
-        <location filename="../qucs/components/bondwire.cpp" line="+60"/>
-        <location filename="../qucs/components/circularloop.cpp" line="+57"/>
-        <location filename="../qucs/components/coaxialline.cpp" line="+63"/>
-        <location filename="../qucs/components/ctline.cpp" line="+73"/>
-        <location filename="../qucs/components/dc_sim.cpp" line="+29"/>
-        <location filename="../qucs/components/diode.cpp" line="+62"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="+46"/>
-        <location filename="../qucs/components/isolator.cpp" line="+2"/>
-        <location filename="../qucs/components/jfet.cpp" line="+64"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="+121"/>
-        <location filename="../qucs/components/mscoupled.cpp" line="+73"/>
-        <location filename="../qucs/components/mslange.cpp" line="+64"/>
-        <location filename="../qucs/components/msline.cpp" line="+61"/>
-        <location filename="../qucs/components/msvia.cpp" line="+51"/>
-        <location filename="../qucs/components/rectline.cpp" line="+66"/>
-        <location filename="../qucs/components/relais.cpp" line="+42"/>
-        <location filename="../qucs/components/rlcg.cpp" line="+75"/>
-        <location filename="../qucs/components/source_ac.cpp" line="+3"/>
-        <location filename="../qucs/components/spiralinductor.cpp" line="+68"/>
-        <location filename="../qucs/components/taperedline.cpp" line="+67"/>
-        <location filename="../qucs/components/tline.cpp" line="+59"/>
-        <location filename="../qucs/components/tline_4port.cpp" line="+63"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+27"/>
-        <location filename="../qucs/components/tunneldiode.cpp" line="+54"/>
-        <location filename="../qucs/components/twistedpair.cpp" line="+75"/>
         <location filename="../qucs/components/vdmos.cpp" line="+133"/>
+        <location filename="../qucs/components/twistedpair.cpp" line="+75"/>
+        <location filename="../qucs/components/tunneldiode.cpp" line="+54"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="+27"/>
+        <location filename="../qucs/components/tline_4port.cpp" line="+63"/>
+        <location filename="../qucs/components/tline.cpp" line="+59"/>
+        <location filename="../qucs/components/taperedline.cpp" line="+67"/>
+        <location filename="../qucs/components/spiralinductor.cpp" line="+68"/>
+        <location filename="../qucs/components/source_ac.cpp" line="+3"/>
+        <location filename="../qucs/components/rlcg.cpp" line="+75"/>
+        <location filename="../qucs/components/relais.cpp" line="+42"/>
+        <location filename="../qucs/components/rectline.cpp" line="+66"/>
+        <location filename="../qucs/components/msvia.cpp" line="+51"/>
+        <location filename="../qucs/components/msline.cpp" line="+61"/>
+        <location filename="../qucs/components/mslange.cpp" line="+64"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="+73"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="+121"/>
+        <location filename="../qucs/components/jfet.cpp" line="+64"/>
+        <location filename="../qucs/components/isolator.cpp" line="+2"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+46"/>
+        <location filename="../qucs/components/diode.cpp" line="+62"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="+29"/>
+        <location filename="../qucs/components/ctline.cpp" line="+73"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="+63"/>
+        <location filename="../qucs/components/circularloop.cpp" line="+57"/>
+        <location filename="../qucs/components/bondwire.cpp" line="+60"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+97"/>
+        <location filename="../qucs/components/attenuator.cpp" line="+2"/>
         <source>simulation temperature in degree Celsius</source>
         <translation>Santigrad cinsinden benzetim sıcaklığı</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location filename="../qucs/components/attenuator.cpp" line="+14"/>
         <source>Attenuator</source>
         <translation>Zayıflatıcı</translation>
     </message>
@@ -4436,19 +4535,19 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>kutuplama t</translation>
     </message>
     <message>
-        <location line="+35"/>
         <location filename="../qucs/components/dcfeed.cpp" line="+51"/>
+        <location filename="../qucs/components/biast.cpp" line="+35"/>
         <source>for transient simulation: inductance in Henry</source>
         <translation>kalımsız benzetim için: Henri cinsinden sargı etkisi</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/dcblock.cpp" line="+50"/>
+        <location filename="../qucs/components/biast.cpp" line="+2"/>
         <source>for transient simulation: capacitance in Farad</source>
         <translation>kalımsız benzetim için: Farad cinsinden sığa</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location filename="../qucs/components/biast.cpp" line="+14"/>
         <source>Bias T</source>
         <translation>Kutuplama T</translation>
     </message>
@@ -4458,17 +4557,17 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>4bit ikiliden griye dönüştürücü verilog cihazı</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qucs/components/component.cpp" line="+1561"/>
-        <location filename="../qucs/components/greytobinary4bit.cpp" line="-3"/>
-        <location filename="../qucs/components/hpribin4bit.cpp" line="-3"/>
-        <location filename="../qucs/components/logical_buf.cpp" line="+34"/>
         <location filename="../qucs/components/logical_inv.cpp" line="+34"/>
+        <location filename="../qucs/components/logical_buf.cpp" line="+34"/>
+        <location filename="../qucs/components/hpribin4bit.cpp" line="-3"/>
+        <location filename="../qucs/components/greytobinary4bit.cpp" line="-3"/>
+        <location filename="../qucs/components/component.cpp" line="+1561"/>
+        <location filename="../qucs/components/binarytogrey4bit.cpp" line="+3"/>
         <source>transfer function scaling factor</source>
         <translation>transfer fonksiyonu ölçekleme faktörü</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location filename="../qucs/components/binarytogrey4bit.cpp" line="+23"/>
         <source>4Bit Bin2Gray</source>
         <translation>4Bit Bin2Gray</translation>
     </message>
@@ -4478,72 +4577,72 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>çift kutuplu eklem transistör (bjt)</translation>
     </message>
     <message>
-        <location line="+62"/>
         <location filename="../qucs/components/bjtsub.cpp" line="+58"/>
+        <location filename="../qucs/components/bjt.cpp" line="+62"/>
         <source>npn transistor</source>
         <translation>npn transistör</translation>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../qucs/components/bjtsub.cpp" line="+10"/>
+        <location filename="../qucs/components/bjt.cpp" line="+10"/>
         <source>pnp transistor</source>
         <translation>pnp transistör</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="-138"/>
-        <location filename="../qucs/components/jfet.cpp" line="-36"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="-94"/>
         <location filename="../qucs/components/vdmos.cpp" line="-104"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="-94"/>
+        <location filename="../qucs/components/jfet.cpp" line="-36"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="-138"/>
         <source>polarity</source>
         <translation>kutuplanma</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/diac.cpp" line="+55"/>
-        <location filename="../qucs/components/diode.cpp" line="-34"/>
-        <location filename="../qucs/components/thyristor.cpp" line="+55"/>
         <location filename="../qucs/components/triac.cpp" line="+59"/>
+        <location filename="../qucs/components/thyristor.cpp" line="+55"/>
+        <location filename="../qucs/components/diode.cpp" line="-34"/>
+        <location filename="../qucs/components/diac.cpp" line="+55"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>saturation current</source>
         <translation>doyum akımı</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/phototransistor.cpp" line="-30"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>forward emission coefficient</source>
         <translation>düz yayım katsayısı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>reverse emission coefficient</source>
         <translation>ters yayım katsayısı</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="+30"/>
+        <location line="+30"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>high current corner for forward beta</source>
         <translation>düz beta için yüksek akım köşesi</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="+3"/>
+        <location line="+3"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>high current corner for reverse beta</source>
         <translation>ters beta için yüksek akım köşesi</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="-31"/>
+        <location line="-31"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>forward early voltage</source>
         <translation>forward early voltage</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="+3"/>
+        <location line="+3"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>reverse early voltage</source>
         <translation>reverse early voltage</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-emitter leakage saturation current</source>
         <translation>baz-emetör kaçak akım doyumu</translation>
     </message>
@@ -4563,19 +4662,19 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>baz-emetör kaçak yayım sabiti</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/phototransistor.cpp" line="-14"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>forward beta</source>
         <translation>düz/ileri beta</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>reverse beta</source>
         <translation>ters/geri beta</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>minimum base resistance for high currents</source>
         <translation>yüksek akımlar için en küçük baz direnci</translation>
     </message>
@@ -4600,43 +4699,43 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>sıfır-kutuplama baz direnci (yüksek-akıma bağlı olabilir)</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/phototransistor.cpp" line="+20"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-emitter zero-bias depletion capacitance</source>
         <translation>baz-emetör sıfır-kutuplama tüketim sığası</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="-3"/>
+        <location line="-3"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-emitter junction built-in potential</source>
         <translation>baz-emetör eklem gerilimi</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="-2"/>
+        <location line="-2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-emitter junction exponential factor</source>
         <translation>baz-emetör eklemi üstel çarpanı</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="+13"/>
+        <location line="+13"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-collector zero-bias depletion capacitance</source>
         <translation>baz-kollektör sıfır-kutuplama tüketim sığası</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="-3"/>
+        <location line="-3"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-collector junction built-in potential</source>
         <translation>baz-kollektör eklem gerilimi</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="-2"/>
+        <location line="-2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>base-collector junction exponential factor</source>
         <translation>baz-kollektör eklemi üstel çarpanı</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>fraction of Cjc that goes to internal base pin</source>
         <translation>baz ucuna giden Cjc oranı</translation>
     </message>
@@ -4656,21 +4755,21 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>alttabaka eklem üstel çarpanı</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/diode.cpp" line="+10"/>
-        <location filename="../qucs/components/MESFET.cpp" line="-3"/>
         <location filename="../qucs/components/photodiode.cpp" line="-3"/>
+        <location filename="../qucs/components/diode.cpp" line="+10"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
+        <location filename="../qucs/components/MESFET.cpp" line="-3"/>
         <source>forward-bias depletion capacitance coefficient</source>
         <translation>düz-kutuplanma tüketim bölgesi sığa sabiti</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/phototransistor.cpp" line="+11"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>ideal forward transit time</source>
         <translation>fikirsel düz geçis zamanı</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>coefficient of bias-dependence for Tf</source>
         <translation>Tf için kutuplama-bağımlılığı sabiti</translation>
     </message>
@@ -4685,47 +4784,47 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>Tf üzerindeki yüksek gerilim etkisi</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/phototransistor.cpp" line="-3"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>ideal reverse transit time</source>
         <translation>fikirsel ters geçis zamanı</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qucs/components/diode.cpp" line="+14"/>
-        <location filename="../qucs/components/jfet.cpp" line="+30"/>
-        <location filename="../qucs/components/MESFET.cpp" line="+78"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="+88"/>
-        <location filename="../qucs/components/photodiode.cpp" line="+24"/>
+        <location filename="../qucs/components/vdmos.cpp" line="+20"/>
         <location filename="../qucs/components/phototransistor.cpp" line="+21"/>
         <location line="+2"/>
-        <location filename="../qucs/components/vdmos.cpp" line="+20"/>
+        <location filename="../qucs/components/photodiode.cpp" line="+24"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="+88"/>
+        <location filename="../qucs/components/jfet.cpp" line="+30"/>
+        <location filename="../qucs/components/diode.cpp" line="+14"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+4"/>
+        <location filename="../qucs/components/MESFET.cpp" line="+78"/>
         <source>flicker noise coefficient</source>
         <translation>flicker gürültü sabiti</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/diode.cpp" line="+2"/>
-        <location filename="../qucs/components/jfet.cpp" line="+2"/>
-        <location filename="../qucs/components/MESFET.cpp" line="-2"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="+2"/>
-        <location filename="../qucs/components/photodiode.cpp" line="+2"/>
         <location filename="../qucs/components/phototransistor.cpp" line="+2"/>
-        <location filename="../qucs/components/vdmos.cpp" line="+2"/>
+        <location filename="../qucs/components/photodiode.cpp" line="+2"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="+2"/>
+        <location filename="../qucs/components/jfet.cpp" line="+2"/>
+        <location filename="../qucs/components/diode.cpp" line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
+        <location filename="../qucs/components/MESFET.cpp" line="-2"/>
         <source>flicker noise exponent</source>
         <translation>flicker gürültü üsteli</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/diode.cpp" line="+2"/>
-        <location filename="../qucs/components/jfet.cpp" line="+2"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="+2"/>
         <location filename="../qucs/components/photodiode.cpp" line="+2"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="+2"/>
+        <location filename="../qucs/components/jfet.cpp" line="+2"/>
+        <location filename="../qucs/components/diode.cpp" line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>flicker noise frequency exponent</source>
         <translation>flicker gürültü sıklık üsteli</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>burst noise coefficient</source>
         <translation>ani gürültü sabiti</translation>
     </message>
@@ -4750,49 +4849,49 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>düz ve ters beta için sıcaklık üsteli</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/diode.cpp" line="+8"/>
-        <location filename="../qucs/components/jfet.cpp" line="+4"/>
         <location filename="../qucs/components/photodiode.cpp" line="-23"/>
+        <location filename="../qucs/components/jfet.cpp" line="+4"/>
+        <location filename="../qucs/components/diode.cpp" line="+8"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>saturation current temperature exponent</source>
         <translation>doyum akımı sıcaklık üsteli</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/diode.cpp" line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>energy bandgap in eV</source>
         <translation>eV cinsinden enerji aralığı</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/diode.cpp" line="+14"/>
         <location filename="../qucs/components/jfet.cpp" line="+6"/>
+        <location filename="../qucs/components/diode.cpp" line="+14"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>temperature at which parameters were extracted</source>
         <translation>değişkenlerin elde edildiği sıcaklık</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>default area for bipolar transistor</source>
         <translation>çift kutuplu eklem transistör (bjt) için varsayılan alan</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <location filename="../qucs/components/diode.cpp" line="+8"/>
-        <location filename="../qucs/components/jfet.cpp" line="+6"/>
         <location filename="../qucs/components/mosfet_sub.cpp" line="+8"/>
+        <location filename="../qucs/components/jfet.cpp" line="+6"/>
+        <location filename="../qucs/components/diode.cpp" line="+8"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+4"/>
         <source>Library name</source>
         <translation>Kütüphane adı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/diode.cpp" line="+2"/>
         <location filename="../qucs/components/jfet.cpp" line="+2"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="+2"/>
+        <location filename="../qucs/components/diode.cpp" line="+2"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+2"/>
         <source>Component name in library</source>
         <translation>Kütüphanedeki bileşen adı</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="+7"/>
         <source>bipolar junction transistor with substrate</source>
         <translation>alttabakalı çift kutuplu eklem transistör</translation>
     </message>
@@ -4832,32 +4931,32 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>lehim teli modeli</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/mscorner.cpp" line="+50"/>
-        <location filename="../qucs/components/mscross.cpp" line="+31"/>
-        <location filename="../qucs/components/msmbend.cpp" line="+51"/>
-        <location filename="../qucs/components/msstep.cpp" line="+52"/>
-        <location filename="../qucs/components/mstee.cpp" line="+39"/>
         <location filename="../qucs/components/msvia.cpp" line="-4"/>
+        <location filename="../qucs/components/mstee.cpp" line="+39"/>
+        <location filename="../qucs/components/msstep.cpp" line="+52"/>
+        <location filename="../qucs/components/msmbend.cpp" line="+51"/>
+        <location filename="../qucs/components/mscross.cpp" line="+31"/>
+        <location filename="../qucs/components/mscorner.cpp" line="+50"/>
+        <location filename="../qucs/components/bondwire.cpp" line="+2"/>
         <source>substrate</source>
         <translation>substrat (alt tabaka)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location filename="../qucs/components/bondwire.cpp" line="+12"/>
         <source>Bond Wire</source>
         <translation>Lehim Teli</translation>
     </message>
     <message>
-        <location filename="../qucs/components/diac.cpp" line="+6"/>
-        <location filename="../qucs/components/hic2_full.cpp" line="+86"/>
-        <location filename="../qucs/components/log_amp.cpp" line="+66"/>
-        <location filename="../qucs/components/MESFET.cpp" line="+9"/>
-        <location filename="../qucs/components/nigbt.cpp" line="+41"/>
-        <location filename="../qucs/components/photodiode.cpp" line="+25"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="+15"/>
-        <location filename="../qucs/components/potentiometer.cpp" line="+49"/>
-        <location filename="../qucs/components/thyristor.cpp" line="+8"/>
         <location filename="../qucs/components/triac.cpp" line="+8"/>
+        <location filename="../qucs/components/thyristor.cpp" line="+8"/>
+        <location filename="../qucs/components/potentiometer.cpp" line="+49"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="+15"/>
+        <location filename="../qucs/components/photodiode.cpp" line="+25"/>
+        <location filename="../qucs/components/nigbt.cpp" line="+41"/>
+        <location filename="../qucs/components/log_amp.cpp" line="+66"/>
+        <location filename="../qucs/components/hic2_full.cpp" line="+86"/>
+        <location filename="../qucs/components/diac.cpp" line="+6"/>
+        <location filename="../qucs/components/MESFET.cpp" line="+9"/>
         <source>simulation temperature</source>
         <translation>benzetim sıcaklığı</translation>
     </message>
@@ -4877,17 +4976,17 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>Kalımsız benzetim için ilk gerilim degeri</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/component.cpp" line="+4"/>
-        <location filename="../qucs/components/diode.cpp" line="-6"/>
-        <location filename="../qucs/components/logical_buf.cpp" line="+4"/>
-        <location filename="../qucs/components/logical_inv.cpp" line="+4"/>
         <location filename="../qucs/components/resistor.cpp" line="+50"/>
+        <location filename="../qucs/components/logical_inv.cpp" line="+4"/>
+        <location filename="../qucs/components/logical_buf.cpp" line="+4"/>
+        <location filename="../qucs/components/diode.cpp" line="-6"/>
+        <location filename="../qucs/components/component.cpp" line="+4"/>
+        <location filename="../qucs/components/capacitor.cpp" line="+2"/>
         <source>schematic symbol</source>
         <translation>şematik simgesi</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location filename="../qucs/components/capacitor.cpp" line="+17"/>
         <source>Capacitor</source>
         <translation>Kapasitör</translation>
     </message>
@@ -4897,29 +4996,29 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>akımla denetlenen akım kaynağı</translation>
     </message>
     <message>
-        <location line="+39"/>
-        <location filename="../qucs/components/ccvs.cpp" line="+65"/>
         <location filename="../qucs/components/vcvs.cpp" line="+75"/>
+        <location filename="../qucs/components/ccvs.cpp" line="+65"/>
+        <location filename="../qucs/components/cccs.cpp" line="+39"/>
         <source>forward transfer factor</source>
         <translation>düz geçirme çarpanı</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qucs/components/ccvs.cpp" line="+2"/>
+        <location line="+2"/>
         <location filename="../qucs/components/vccs.cpp" line="+70"/>
-        <location filename="../qucs/components/vcvs.cpp" line="+2"/>
+        <location filename="../qucs/components/ccvs.cpp" line="+2"/>
+        <location filename="../qucs/components/cccs.cpp" line="+3"/>
         <source>delay time (Qucsator only)</source>
         <translation>gecikme süresi (sadece Qucsator)</translation>
     </message>
     <message>
-        <location filename="../qucs/components/component.cpp" line="-6"/>
-        <location filename="../qucs/components/d_flipflop.cpp" line="+27"/>
-        <location filename="../qucs/components/ifile.cpp" line="+62"/>
-        <location filename="../qucs/components/jk_flipflop.cpp" line="+28"/>
-        <location filename="../qucs/components/logical_buf.cpp" line="-6"/>
-        <location filename="../qucs/components/logical_inv.cpp" line="-6"/>
-        <location filename="../qucs/components/rs_flipflop.cpp" line="+26"/>
         <location filename="../qucs/components/vfile.cpp" line="+1"/>
+        <location filename="../qucs/components/rs_flipflop.cpp" line="+26"/>
+        <location filename="../qucs/components/logical_inv.cpp" line="-6"/>
+        <location filename="../qucs/components/logical_buf.cpp" line="-6"/>
+        <location filename="../qucs/components/jk_flipflop.cpp" line="+28"/>
+        <location filename="../qucs/components/ifile.cpp" line="+62"/>
+        <location filename="../qucs/components/d_flipflop.cpp" line="+27"/>
+        <location filename="../qucs/components/component.cpp" line="-6"/>
         <source>delay time</source>
         <translation>gecikme zamanı</translation>
     </message>
@@ -4969,27 +5068,27 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>koaksiyel iletim hattı</translation>
     </message>
     <message>
-        <location line="+24"/>
         <location filename="../qucs/components/rectline.cpp" line="-8"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="+24"/>
         <source>relative permittivity of dielectric</source>
         <translation>dielektriğin bağıl geçirgenliği</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/rectline.cpp" line="+6"/>
         <location filename="../qucs/components/twistedpair.cpp" line="-4"/>
+        <location filename="../qucs/components/rectline.cpp" line="+6"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="+2"/>
         <source>specific resistance of conductor</source>
         <translation>iletkenin özgül direnci</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location line="-2"/>
         <location filename="../qucs/components/rectline.cpp" line="-4"/>
-        <location filename="../qucs/components/twistedpair.cpp" line="-2"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="+2"/>
         <source>relative permeability of conductor</source>
         <translation>iletkenin bağıl geçirgenliği</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="+2"/>
         <source>inner diameter of shield</source>
         <translation>kalkanın iç çapı</translation>
     </message>
@@ -4999,21 +5098,21 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>içteki iletkenin çapı</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/rectline.cpp" line="-4"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="+2"/>
         <source>mechanical length of the line</source>
         <translation>hattın mekanik uzunluğu</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/rectline.cpp" line="+6"/>
-        <location filename="../qucs/components/substrate.cpp" line="+69"/>
         <location filename="../qucs/components/twistedpair.cpp" line="+4"/>
+        <location filename="../qucs/components/substrate.cpp" line="+69"/>
+        <location filename="../qucs/components/rectline.cpp" line="+6"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="+2"/>
         <source>loss tangent</source>
         <translation>loss tangent</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location filename="../qucs/components/coaxialline.cpp" line="+16"/>
         <source>Coaxial Line</source>
         <translation>Eşeksenli Hat</translation>
     </message>
@@ -5053,22 +5152,14 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <translation>giriş uçlarının sayısı</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/digi_source.cpp" line="+60"/>
-        <location filename="../qucs/components/logical_buf.cpp" line="-2"/>
         <location filename="../qucs/components/logical_inv.cpp" line="-2"/>
+        <location filename="../qucs/components/logical_buf.cpp" line="-2"/>
+        <location filename="../qucs/components/digi_source.cpp" line="+60"/>
+        <location filename="../qucs/components/component.cpp" line="+2"/>
         <source>voltage of high level</source>
         <translation>yüksek seviyenin gerilimi</translation>
     </message>
     <message>
-        <location line="+259"/>
-        <location line="+54"/>
-        <location filename="../qucs/components/vacomponent.cpp" line="+331"/>
-        <location line="+24"/>
-        <location filename="../qucs/dialogs/matchdialog.cpp" line="+581"/>
-        <location line="+34"/>
-        <location line="+97"/>
-        <location filename="../qucs/qucs_actions.cpp" line="+1524"/>
         <location filename="../qucs/schematic_file.cpp" line="+123"/>
         <location line="+115"/>
         <location line="+20"/>
@@ -5098,13 +5189,21 @@ Lütfen başka bir düğüm adı seçin!</translation>
         <location line="+15"/>
         <location line="+26"/>
         <location line="+56"/>
-        <location filename="../qucs-filter/quarterwave_filter.cpp" line="+46"/>
+        <location filename="../qucs/qucs_actions.cpp" line="+1540"/>
+        <location filename="../qucs/dialogs/matchdialog.cpp" line="+581"/>
+        <location line="+34"/>
+        <location line="+97"/>
+        <location filename="../qucs/components/vacomponent.cpp" line="+331"/>
+        <location line="+24"/>
+        <location filename="../qucs/components/component.cpp" line="+259"/>
+        <location line="+54"/>
         <location filename="../qucs-powercombining/qucspowercombiningtool.cpp" line="+789"/>
+        <location filename="../qucs-filter/quarterwave_filter.cpp" line="+46"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location line="-53"/>
+        <location filename="../qucs/components/component.cpp" line="-53"/>
         <source>Format Error:
 Wrong line start!</source>
         <translation>Biçim Hatası:
@@ -5140,58 +5239,58 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>eşyüzey hattı</translation>
     </message>
     <message>
-        <location line="+38"/>
-        <location filename="../qucs/components/cpwgap.cpp" line="+66"/>
-        <location filename="../qucs/components/cpwopen.cpp" line="+65"/>
-        <location filename="../qucs/components/cpwshort.cpp" line="+64"/>
-        <location filename="../qucs/components/cpwstep.cpp" line="+68"/>
-        <location filename="../qucs/components/mscoupled.cpp" line="-13"/>
-        <location filename="../qucs/components/msgap.cpp" line="+53"/>
-        <location filename="../qucs/components/mslange.cpp" line="-13"/>
-        <location filename="../qucs/components/msline.cpp" line="-12"/>
-        <location filename="../qucs/components/msopen.cpp" line="+48"/>
         <location filename="../qucs/components/msrstub.cpp" line="+44"/>
+        <location filename="../qucs/components/msopen.cpp" line="+48"/>
+        <location filename="../qucs/components/msline.cpp" line="-12"/>
+        <location filename="../qucs/components/mslange.cpp" line="-13"/>
+        <location filename="../qucs/components/msgap.cpp" line="+53"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="-13"/>
+        <location filename="../qucs/components/cpwstep.cpp" line="+68"/>
+        <location filename="../qucs/components/cpwshort.cpp" line="+64"/>
+        <location filename="../qucs/components/cpwopen.cpp" line="+65"/>
+        <location filename="../qucs/components/cpwgap.cpp" line="+66"/>
+        <location filename="../qucs/components/coplanar.cpp" line="+38"/>
         <source>name of substrate definition</source>
         <translation>alttabaka tanımının adı</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/cpwgap.cpp" line="+2"/>
-        <location filename="../qucs/components/cpwopen.cpp" line="+2"/>
-        <location filename="../qucs/components/cpwshort.cpp" line="+2"/>
-        <location filename="../qucs/components/mscoupled.cpp" line="+2"/>
-        <location filename="../qucs/components/mslange.cpp" line="+2"/>
-        <location filename="../qucs/components/msline.cpp" line="+2"/>
         <location filename="../qucs/components/msopen.cpp" line="+2"/>
+        <location filename="../qucs/components/msline.cpp" line="+2"/>
+        <location filename="../qucs/components/mslange.cpp" line="+2"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="+2"/>
+        <location filename="../qucs/components/cpwshort.cpp" line="+2"/>
+        <location filename="../qucs/components/cpwopen.cpp" line="+2"/>
+        <location filename="../qucs/components/cpwgap.cpp" line="+2"/>
+        <location filename="../qucs/components/coplanar.cpp" line="+2"/>
         <source>width of the line</source>
         <translation>çizgi kalınlığı</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/cpwgap.cpp" line="+2"/>
-        <location filename="../qucs/components/cpwopen.cpp" line="+2"/>
         <location filename="../qucs/components/cpwshort.cpp" line="+2"/>
+        <location filename="../qucs/components/cpwopen.cpp" line="+2"/>
+        <location filename="../qucs/components/cpwgap.cpp" line="+2"/>
+        <location filename="../qucs/components/coplanar.cpp" line="+2"/>
         <source>width of a gap</source>
         <translation>aralığın genişliği</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/mscoupled.cpp" line="+2"/>
-        <location filename="../qucs/components/mslange.cpp" line="+2"/>
         <location filename="../qucs/components/msline.cpp" line="+2"/>
+        <location filename="../qucs/components/mslange.cpp" line="+2"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="+2"/>
+        <location filename="../qucs/components/coplanar.cpp" line="+2"/>
         <source>length of the line</source>
         <translation>çizgi uzunluğu</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/cpwopen.cpp" line="+4"/>
-        <location filename="../qucs/components/cpwshort.cpp" line="+2"/>
         <location filename="../qucs/components/cpwstep.cpp" line="+8"/>
+        <location filename="../qucs/components/cpwshort.cpp" line="+2"/>
+        <location filename="../qucs/components/cpwopen.cpp" line="+4"/>
+        <location filename="../qucs/components/coplanar.cpp" line="+2"/>
         <source>material at the backside of the substrate</source>
         <translation>alttabakanın arka yüzündeki malzeme</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location filename="../qucs/components/coplanar.cpp" line="+3"/>
         <source>use approximation instead of precise equation</source>
         <translation>hassas eşitlik yerine yaklaşım kullan</translation>
     </message>
@@ -5266,21 +5365,21 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>eşyüzey adım</translation>
     </message>
     <message>
-        <location line="+46"/>
-        <location filename="../qucs/components/mscross.cpp" line="+2"/>
         <location filename="../qucs/components/mstee.cpp" line="+2"/>
+        <location filename="../qucs/components/mscross.cpp" line="+2"/>
+        <location filename="../qucs/components/cpwstep.cpp" line="+46"/>
         <source>width of line 1</source>
         <translation>1. çizginin genişliği</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/mscross.cpp" line="+2"/>
-        <location filename="../qucs/components/mstee.cpp" line="+2"/>
+        <location filename="../qucs/components/cpwstep.cpp" line="+2"/>
         <source>width of line 2</source>
         <translation>2. çizginin genişliği</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/cpwstep.cpp" line="+2"/>
         <source>distance between ground planes</source>
         <translation>toprak yüzeyleri arasındaki mesafe</translation>
     </message>
@@ -5305,15 +5404,15 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>tek modun karakteristik empedansı</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/rlcg.cpp" line="-2"/>
-        <location filename="../qucs/components/tline.cpp" line="-4"/>
         <location filename="../qucs/components/tline_4port.cpp" line="-4"/>
+        <location filename="../qucs/components/tline.cpp" line="-4"/>
+        <location filename="../qucs/components/rlcg.cpp" line="-2"/>
+        <location filename="../qucs/components/ctline.cpp" line="+2"/>
         <source>electrical length of the line</source>
         <translation>hattın elektriksel uzunluğu</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/ctline.cpp" line="+2"/>
         <source>relative dielectric constant of even mode</source>
         <translation>çift modun bağıl dielektrik sabiti</translation>
     </message>
@@ -5358,44 +5457,44 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>dc benzetim</translation>
     </message>
     <message>
-        <location line="-32"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="-6"/>
-        <location filename="../qucs/components/hb_sim.cpp" line="+8"/>
         <location filename="../qucs/components/tr_sim.cpp" line="-6"/>
+        <location filename="../qucs/components/hb_sim.cpp" line="+8"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="-6"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="-32"/>
         <source>relative tolerance for convergence</source>
         <translation>yakınsama için göreli hoşgörü</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <location filename="../qucs/components/hb_sim.cpp" line="-4"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+2"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="+2"/>
         <source>absolute tolerance for currents</source>
         <translation>akımlar için mutlak hoşgörü</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <location filename="../qucs/components/hb_sim.cpp" line="+2"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+2"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="+2"/>
         <source>absolute tolerance for voltages</source>
         <translation>gerilimler için mutlak hoşgörü</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="+2"/>
         <source>put operating points into dataset</source>
         <translation>çalışma noktaları bilgisini veri topluluguna koy</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="-6"/>
-        <location filename="../qucs/components/hb_sim.cpp" line="+4"/>
         <location filename="../qucs/components/tr_sim.cpp" line="-6"/>
+        <location filename="../qucs/components/hb_sim.cpp" line="+4"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="-6"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="+3"/>
         <source>maximum number of iterations until error</source>
         <translation>hataya kadar en çok deneme sayısı</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="+2"/>
         <source>save subcircuit nodes into dataset</source>
         <translation>alt-devre düğümlerini veri topluluguna kaydet</translation>
     </message>
@@ -5405,9 +5504,9 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>tercih edilen yakınsama cebri</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qucs/components/etr_sim.cpp" line="+16"/>
         <location filename="../qucs/components/tr_sim.cpp" line="+16"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+16"/>
+        <location filename="../qucs/components/dc_sim.cpp" line="+3"/>
         <source>method for solving the circuit matrix</source>
         <translation>devre tablosu çözüm yöntemi</translation>
     </message>
@@ -5437,31 +5536,31 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>Set ve sıfırlamalı D flip flop verilog cihazı</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qucs/components/gatedDlatch.cpp" line="-5"/>
-        <location filename="../qucs/components/jkff_SR.cpp" line="-5"/>
         <location filename="../qucs/components/tff_SR.cpp" line="-5"/>
+        <location filename="../qucs/components/jkff_SR.cpp" line="-5"/>
+        <location filename="../qucs/components/gatedDlatch.cpp" line="-5"/>
+        <location filename="../qucs/components/dff_SR.cpp" line="+3"/>
         <source>cross coupled gate transfer function high scaling factor</source>
         <translation>çapraz bağlı kapı transfer fonksiyonu yüksek ölçekleme faktörü</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/gatedDlatch.cpp" line="+2"/>
         <location filename="../qucs/components/jkff_SR.cpp" line="+2"/>
-        <location filename="../qucs/components/tff_SR.cpp" line="+2"/>
+        <location filename="../qucs/components/gatedDlatch.cpp" line="+2"/>
+        <location filename="../qucs/components/dff_SR.cpp" line="+2"/>
         <source>cross coupled gate transfer function low scaling factor</source>
         <translation>çapraz bağlı kapı transfer fonksiyonu düşük ölçekleme faktörü</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/gatedDlatch.cpp" line="+2"/>
         <location filename="../qucs/components/jkff_SR.cpp" line="+2"/>
-        <location filename="../qucs/components/tff_SR.cpp" line="+2"/>
+        <location filename="../qucs/components/gatedDlatch.cpp" line="+2"/>
+        <location filename="../qucs/components/dff_SR.cpp" line="+2"/>
         <source>cross coupled gate delay</source>
         <translation>çapraz bağlı kapı gecikmesi</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location filename="../qucs/components/dff_SR.cpp" line="+22"/>
         <source>D-FlipFlop w/ SR</source>
         <translation>SR ile D-FlipFlop</translation>
     </message>
@@ -5471,40 +5570,40 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>diyak (çift-yön tetiklemeli diyot)</translation>
     </message>
     <message>
-        <location line="+25"/>
         <location filename="../qucs/components/triac.cpp" line="-14"/>
+        <location filename="../qucs/components/diac.cpp" line="+25"/>
         <source>(bidirectional) breakover voltage</source>
         <translation>(çift-yön) kɪrɪlma gerilimi</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/diac.cpp" line="+2"/>
         <source>(bidirectional) breakover current</source>
         <translation>(çift-yön) kɪrɪlma akɪmɪ</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/thyristor.cpp" line="-10"/>
         <location filename="../qucs/components/triac.cpp" line="+4"/>
+        <location filename="../qucs/components/thyristor.cpp" line="-10"/>
+        <location filename="../qucs/components/diac.cpp" line="+2"/>
         <source>parasitic capacitance</source>
         <translation>asalak sığa</translation>
     </message>
     <message>
         <location line="+4"/>
-        <location filename="../qucs/components/diode.cpp" line="-54"/>
         <location filename="../qucs/components/thyristor.cpp" line="+4"/>
-        <location filename="../qucs/components/triac.cpp" line="+4"/>
+        <location filename="../qucs/components/diode.cpp" line="-54"/>
+        <location filename="../qucs/components/diac.cpp" line="+4"/>
         <source>emission coefficient</source>
         <translation>yayım katsayısı</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/thyristor.cpp" line="+2"/>
-        <location filename="../qucs/components/triac.cpp" line="+2"/>
+        <location filename="../qucs/components/diac.cpp" line="+2"/>
         <source>intrinsic junction resistance</source>
         <translation>asıl eklem direnci</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location filename="../qucs/components/diac.cpp" line="+12"/>
         <source>Diac</source>
         <translation>Diyak</translation>
     </message>
@@ -5536,13 +5635,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>dijital kaynak</translation>
     </message>
     <message>
-        <location line="-23"/>
         <location filename="../qucs/components/source_ac.cpp" line="-11"/>
+        <location filename="../qucs/components/digi_source.cpp" line="-23"/>
         <source>number of the port</source>
         <translation>uç numarası</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/digi_source.cpp" line="+2"/>
         <source>initial output value</source>
         <translation>ilk çıkış değeri</translation>
     </message>
@@ -5557,28 +5656,28 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>diyot</translation>
     </message>
     <message>
-        <location line="+7"/>
         <location filename="../qucs/components/photodiode.cpp" line="-40"/>
+        <location filename="../qucs/components/diode.cpp" line="+7"/>
         <source>zero-bias junction capacitance</source>
         <translation>sıfır-kutuplama eklem sığası</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/MESFET.cpp" line="-72"/>
-        <location filename="../qucs/components/photodiode.cpp" line="+3"/>
         <location filename="../qucs/components/tunneldiode.cpp" line="-7"/>
+        <location filename="../qucs/components/photodiode.cpp" line="+3"/>
+        <location filename="../qucs/components/diode.cpp" line="+2"/>
+        <location filename="../qucs/components/MESFET.cpp" line="-72"/>
         <source>grading coefficient</source>
         <translation>değişim katsayısı</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../qucs/components/photodiode.cpp" line="-6"/>
-        <location filename="../qucs/components/tunneldiode.cpp" line="+2"/>
+        <location filename="../qucs/components/diode.cpp" line="+2"/>
         <source>junction potential</source>
         <translation>eklem gerilimi</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location filename="../qucs/components/diode.cpp" line="+4"/>
         <source>linear capacitance</source>
         <translation>doğrusal sığa</translation>
     </message>
@@ -5598,30 +5697,30 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>omik (Shotky etkisi yok) seri direnç</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/photodiode.cpp" line="+15"/>
+        <location filename="../qucs/components/diode.cpp" line="+2"/>
         <source>transit time</source>
         <translation>geçis süresi</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/diode.cpp" line="+2"/>
         <source>high-injection knee current (0=infinity)</source>
         <translation>yüksek-enjeksiyon bükülme akımı (0=sonsuz)</translation>
     </message>
     <message>
-        <location line="+8"/>
         <location filename="../qucs/components/photodiode.cpp" line="-21"/>
+        <location filename="../qucs/components/diode.cpp" line="+8"/>
         <source>reverse breakdown voltage</source>
         <translation>ters kırılma gerilimi</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/photodiode.cpp" line="+3"/>
+        <location line="+3"/>
+        <location filename="../qucs/components/diode.cpp" line="+2"/>
         <source>current at reverse breakdown voltage</source>
         <translation>ters kırılma geriliminde akım</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location filename="../qucs/components/diode.cpp" line="+8"/>
         <source>Bv linear temperature coefficient</source>
         <translation>Bv doğrusal sıcaklık katsayısı</translation>
     </message>
@@ -5651,13 +5750,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>M ikinci dereceden sıcaklık katsayısı</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../qucs/components/tunneldiode.cpp" line="+7"/>
+        <location filename="../qucs/components/diode.cpp" line="+4"/>
         <source>default area for diode</source>
         <translation>diyot için varsayılan alan</translation>
     </message>
     <message>
-        <location line="+90"/>
+        <location filename="../qucs/components/diode.cpp" line="+90"/>
         <source>Diode</source>
         <translation>Diyot</translation>
     </message>
@@ -5667,19 +5766,19 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>veri voltaj seviye kaydırıcı (dijitalden analoğa) verilog cihazı</translation>
     </message>
     <message>
-        <location line="+3"/>
         <location filename="../qucs/components/DLS_nto1.cpp" line="-4"/>
+        <location filename="../qucs/components/DLS_1ton.cpp" line="+3"/>
         <source>voltage level</source>
         <translation>voltaj seviyesi</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/DLS_nto1.cpp" line="+3"/>
+        <location line="+3"/>
+        <location filename="../qucs/components/DLS_1ton.cpp" line="+2"/>
         <source>time delay</source>
         <translation>zaman gecikmesi</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location filename="../qucs/components/DLS_1ton.cpp" line="+20"/>
         <source>D2A Level Shifter</source>
         <translation>D2A Seviye Değiştirici</translation>
     </message>
@@ -5689,7 +5788,17 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>veri voltaj seviye kaydırıcı (analogdan dijitale) verilog cihazı</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="-61"/>
+        <location line="+3"/>
+        <location line="+5"/>
+        <location line="+8"/>
+        <location filename="../qucs/components/photodiode.cpp" line="-2"/>
+        <location line="+6"/>
+        <location filename="../qucs/components/nigbt.cpp" line="-8"/>
+        <location line="+3"/>
+        <location filename="../qucs/components/logic_1.cpp" line="+28"/>
+        <location filename="../qucs/components/logic_0.cpp" line="+28"/>
+        <location filename="../qucs/components/log_amp.cpp" line="-29"/>
         <location filename="../qucs/components/hic2_full.cpp" line="-173"/>
         <location line="+10"/>
         <location line="+10"/>
@@ -5705,28 +5814,18 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <location line="+26"/>
         <location line="+3"/>
         <location line="+3"/>
-        <location filename="../qucs/components/log_amp.cpp" line="-29"/>
-        <location filename="../qucs/components/logic_0.cpp" line="+28"/>
-        <location filename="../qucs/components/logic_1.cpp" line="+28"/>
         <location filename="../qucs/components/MESFET.cpp" line="-58"/>
         <location line="+20"/>
         <location line="+3"/>
         <location line="+3"/>
         <location line="+12"/>
         <location line="+3"/>
-        <location filename="../qucs/components/nigbt.cpp" line="-8"/>
-        <location line="+3"/>
-        <location filename="../qucs/components/photodiode.cpp" line="-2"/>
-        <location line="+6"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="-61"/>
-        <location line="+3"/>
-        <location line="+5"/>
-        <location line="+8"/>
+        <location filename="../qucs/components/DLS_nto1.cpp" line="+4"/>
         <source>V</source>
         <translation>V</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location filename="../qucs/components/DLS_nto1.cpp" line="+22"/>
         <source>A2D Level Shifter</source>
         <translation>A2D Seviye Değiştirici</translation>
     </message>
@@ -5766,13 +5865,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>harici kontrollü gerilim kaynağı</translation>
     </message>
     <message>
-        <location line="+45"/>
         <location filename="../qucs/components/volt_dc.cpp" line="+48"/>
+        <location filename="../qucs/components/ecvs.cpp" line="+45"/>
         <source>voltage in Volts</source>
         <translation>Volt cinsinden gerilim</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location filename="../qucs/components/ecvs.cpp" line="+18"/>
         <source>Externally Controlled Voltage Source</source>
         <translation>Harici Kontrollü Voltaj Kaynağı</translation>
     </message>
@@ -5793,11 +5892,11 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>A/V**2</translation>
     </message>
     <message>
+        <location line="+33"/>
         <location filename="../qucs/components/hic2_full.cpp" line="-198"/>
         <location filename="../qucs/components/MESFET.cpp" line="+4"/>
         <location line="+3"/>
         <location line="+3"/>
-        <location filename="../qucs/components/nigbt.cpp" line="+33"/>
         <source>1/V</source>
         <translation>1/V</translation>
     </message>
@@ -5806,7 +5905,7 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation type="vanished">V/K</translation>
     </message>
     <message>
-        <location line="-63"/>
+        <location filename="../qucs/components/hic2_full.cpp" line="-63"/>
         <source>HICUM Level 2 v2.22 verilog device</source>
         <translation>HICUM Seviye 2 v2.22 verilog cihazı</translation>
     </message>
@@ -6382,13 +6481,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>K/W</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/vdmos.cpp" line="+78"/>
+        <location filename="../qucs/components/hic2_full.cpp" line="+2"/>
         <source>Thermal capacitance</source>
         <translation>Termal kapasitans</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qucs/components/hic2_full.cpp" line="+1"/>
         <source>J/W</source>
         <translation>J/W</translation>
     </message>
@@ -6423,22 +6522,22 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>HICUM L2 v2.22</translation>
     </message>
     <message>
-        <location line="-234"/>
+        <location filename="../qucs/components/potentiometer.cpp" line="-27"/>
+        <location line="+19"/>
+        <location filename="../qucs/components/phototransistor.cpp" line="+18"/>
+        <location line="+3"/>
+        <location line="+3"/>
+        <location filename="../qucs/components/photodiode.cpp" line="-12"/>
+        <location line="+38"/>
+        <location filename="../qucs/components/log_amp.cpp" line="+3"/>
+        <location line="+6"/>
+        <location filename="../qucs/components/hic2_full.cpp" line="-234"/>
         <location line="+3"/>
         <location line="+11"/>
         <location line="+3"/>
         <location line="+16"/>
         <location line="+84"/>
-        <location filename="../qucs/components/log_amp.cpp" line="+3"/>
-        <location line="+6"/>
         <location filename="../qucs/components/MESFET.cpp" line="+39"/>
-        <location filename="../qucs/components/photodiode.cpp" line="-12"/>
-        <location line="+38"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="+18"/>
-        <location line="+3"/>
-        <location line="+3"/>
-        <location filename="../qucs/components/potentiometer.cpp" line="-27"/>
-        <location line="+19"/>
         <source>Ohm</source>
         <translation>Ohm</translation>
     </message>
@@ -6448,6 +6547,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>F/m</translation>
     </message>
     <message>
+        <location filename="../qucs/components/phototransistor.cpp" line="-47"/>
+        <location line="+35"/>
+        <location line="+3"/>
+        <location filename="../qucs/components/photodiode.cpp" line="-35"/>
+        <location line="+6"/>
+        <location filename="../qucs/components/log_amp.cpp" line="-20"/>
+        <location line="+3"/>
         <location filename="../qucs/components/hic2_full.cpp" line="-182"/>
         <location line="+11"/>
         <location line="+5"/>
@@ -6458,19 +6564,15 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <location line="+5"/>
         <location line="+39"/>
         <location line="+5"/>
-        <location filename="../qucs/components/log_amp.cpp" line="-20"/>
-        <location line="+3"/>
         <location filename="../qucs/components/MESFET.cpp" line="+62"/>
-        <location filename="../qucs/components/photodiode.cpp" line="-35"/>
-        <location line="+6"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="-47"/>
-        <location line="+35"/>
-        <location line="+3"/>
         <source>A</source>
         <translation>A</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="-20"/>
+        <location line="+8"/>
+        <location filename="../qucs/components/photodiode.cpp" line="+6"/>
+        <location filename="../qucs/components/hic2_full.cpp" line="+11"/>
         <location line="+3"/>
         <location line="+10"/>
         <location line="+10"/>
@@ -6481,9 +6583,6 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <location filename="../qucs/components/MESFET.cpp" line="-52"/>
         <location line="+3"/>
         <location line="+3"/>
-        <location filename="../qucs/components/photodiode.cpp" line="+6"/>
-        <location filename="../qucs/components/phototransistor.cpp" line="-20"/>
-        <location line="+8"/>
         <source>F</source>
         <translation>F</translation>
     </message>
@@ -6493,23 +6592,23 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>diyot bağıl alanı</translation>
     </message>
     <message>
+        <location filename="../qucs/components/vdmos.cpp" line="+6"/>
+        <location filename="../qucs/components/potentiometer.cpp" line="+5"/>
+        <location filename="../qucs/components/photodiode.cpp" line="+2"/>
+        <location filename="../qucs/components/nigbt.cpp" line="+8"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="-6"/>
         <location filename="../qucs/components/log_amp.cpp" line="+34"/>
         <location filename="../qucs/components/MESFET.cpp" line="+60"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="-6"/>
-        <location filename="../qucs/components/nigbt.cpp" line="+8"/>
-        <location filename="../qucs/components/photodiode.cpp" line="+2"/>
-        <location filename="../qucs/components/potentiometer.cpp" line="+5"/>
-        <location filename="../qucs/components/vdmos.cpp" line="+6"/>
         <source>parameter measurement temperature</source>
         <translation>değişken ölçüm sıcaklığı</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location filename="../qucs/components/MESFET.cpp" line="+1"/>
+        <location filename="../qucs/components/potentiometer.cpp" line="+1"/>
+        <location filename="../qucs/components/photodiode.cpp" line="+1"/>
         <location filename="../qucs/components/nigbt.cpp" line="+1"/>
         <location line="+3"/>
-        <location filename="../qucs/components/photodiode.cpp" line="+1"/>
-        <location filename="../qucs/components/potentiometer.cpp" line="+1"/>
+        <location filename="../qucs/components/log_amp.cpp" line="+1"/>
+        <location filename="../qucs/components/MESFET.cpp" line="+1"/>
         <source>Celsius</source>
         <translation>Celsius</translation>
     </message>
@@ -6557,13 +6656,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>Eşitlik</translation>
     </message>
     <message>
+        <location line="+13"/>
         <location filename="../qucs/components/componentdialog.cpp" line="-165"/>
-        <location filename="../qucs/components/equation.cpp" line="+13"/>
         <source>put result into dataset</source>
         <translation>sonucu veri topluluğuna koy</translation>
     </message>
     <message>
-        <location filename="../qucs/components/equation.cpp" line="+36"/>
+        <location line="+36"/>
         <source>Qucsator equation</source>
         <translation>Qucsator denklemi</translation>
     </message>
@@ -6573,67 +6672,67 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>harici tahrikli geçici simülasyon</translation>
     </message>
     <message>
-        <location line="+7"/>
         <location filename="../qucs/components/tr_sim.cpp" line="-25"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+7"/>
         <source>integration method</source>
         <translation>sürekli toplam yöntemi</translation>
     </message>
     <message>
         <location line="+3"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+3"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+3"/>
         <source>order of integration method</source>
         <translation>sürekli toplam yönteminin mertebesi</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+2"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <source>initial step size in seconds</source>
         <translation>saniye cinsinden ilk adım</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+2"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <source>minimum step size in seconds</source>
         <translation>saniye cinsinden en küçük adım</translation>
     </message>
     <message>
         <location line="+12"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+12"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+12"/>
         <source>relative tolerance of local truncation error</source>
         <translation>yerel kesme hatasının göreli hoşgörüsü</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+2"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <source>absolute tolerance of local truncation error</source>
         <translation>yerel kesme hatasının mutlak hoşgörüsü</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+2"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <source>overestimation of local truncation error</source>
         <translation>yerel kesme hatasının abartısı</translation>
     </message>
     <message>
         <location line="+5"/>
-        <location filename="../qucs/components/tr_sim.cpp" line="+5"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+5"/>
         <source>relax time step raster</source>
         <translation>gevşeme zamanı adım uzunluğu</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="+45"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <source>perform an initial DC analysis</source>
         <translation>Baslangıç için bir DC çözümlemesi gerçeklestir</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/tr_sim.cpp" line="+6"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+2"/>
         <source>maximum step size in seconds</source>
         <translation>saniye cinsinden en büyük adım büyüklüğü</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location filename="../qucs/components/etr_sim.cpp" line="+14"/>
         <source>External transient simulation</source>
         <translation>Harici geçici simülasyon</translation>
     </message>
@@ -6743,13 +6842,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>hibrit (simetrik olmayan 3dB bağlayıcı)</translation>
     </message>
     <message>
-        <location line="+38"/>
         <location filename="../qucs/components/phaseshifter.cpp" line="-2"/>
+        <location filename="../qucs/components/hybrid.cpp" line="+38"/>
         <source>phase shift in degree</source>
         <translation>derece cinsinden açı kayması</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location filename="../qucs/components/hybrid.cpp" line="+13"/>
         <source>Hybrid</source>
         <translation>Hibrit</translation>
     </message>
@@ -6769,19 +6868,19 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>atma&apos; nın en yüksek akım değeri</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/vexp.cpp" line="+60"/>
+        <location filename="../qucs/components/iexp.cpp" line="+2"/>
         <source>start time of the exponentially rising edge</source>
         <translation>üstel olarak yükselen kenarın başlangıç zamanı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/vexp.cpp" line="+2"/>
+        <location filename="../qucs/components/iexp.cpp" line="+2"/>
         <source>start of exponential decay</source>
         <translation>üstel düşüşün başlangıcı</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/iexp.cpp" line="+2"/>
         <source>time constant of the rising edge</source>
         <translation>yükselen kenarın zaman sabiti</translation>
     </message>
@@ -6801,27 +6900,27 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>dosya tabanlı akım kaynağı</translation>
     </message>
     <message>
-        <location line="+30"/>
         <location filename="../qucs/components/vfile.cpp" line="-6"/>
+        <location filename="../qucs/components/ifile.cpp" line="+30"/>
         <source>name of the sample file</source>
         <translation>örnek dosyanın ismi</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/sparamfile.cpp" line="+40"/>
         <location filename="../qucs/components/spdeembed.cpp" line="+32"/>
-        <location filename="../qucs/components/vfile.cpp" line="+2"/>
+        <location filename="../qucs/components/sparamfile.cpp" line="+40"/>
+        <location filename="../qucs/components/ifile.cpp" line="+2"/>
         <source>interpolation type</source>
         <translation>interpolasyon çeşidi</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/vfile.cpp" line="+2"/>
+        <location filename="../qucs/components/ifile.cpp" line="+2"/>
         <source>repeat waveform</source>
         <translation>dalga şeklini tekrarla</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qucs/components/ifile.cpp" line="+1"/>
         <source>current gain</source>
         <translation>akım kazancı</translation>
     </message>
@@ -6876,35 +6975,35 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>darbe akımı</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/vpulse.cpp" line="+61"/>
+        <location filename="../qucs/components/ipulse.cpp" line="+2"/>
         <source>start time of the pulse</source>
         <translation>darbenin başlangıç zamanı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/vpulse.cpp" line="+2"/>
+        <location filename="../qucs/components/ipulse.cpp" line="+2"/>
         <source>ending time of the pulse</source>
         <translation>darbenin bitiş zamanı</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/irect.cpp" line="+70"/>
-        <location filename="../qucs/components/vpulse.cpp" line="+2"/>
         <location filename="../qucs/components/vrect.cpp" line="+62"/>
+        <location filename="../qucs/components/vpulse.cpp" line="+2"/>
+        <location filename="../qucs/components/irect.cpp" line="+70"/>
+        <location filename="../qucs/components/ipulse.cpp" line="+2"/>
         <source>rise time of the leading edge</source>
         <translation>yükselen kenarın yükselme zamanı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/irect.cpp" line="+2"/>
         <location filename="../qucs/components/vpulse.cpp" line="+2"/>
-        <location filename="../qucs/components/vrect.cpp" line="+2"/>
+        <location filename="../qucs/components/irect.cpp" line="+2"/>
+        <location filename="../qucs/components/ipulse.cpp" line="+2"/>
         <source>fall time of the trailing edge</source>
         <translation>düşen kenarın düşme süresi</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location filename="../qucs/components/ipulse.cpp" line="+16"/>
         <source>Current Pulse</source>
         <translation>Akım Darbesi</translation>
     </message>
@@ -6919,25 +7018,25 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>yüksek darbenin akımı</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/vrect.cpp" line="-6"/>
+        <location filename="../qucs/components/irect.cpp" line="+2"/>
         <source>duration of high pulses</source>
         <translation>yüksek darbelerin süresi</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/vrect.cpp" line="+2"/>
+        <location filename="../qucs/components/irect.cpp" line="+2"/>
         <source>duration of low pulses</source>
         <translation>düşük darbelerin süresi</translation>
     </message>
     <message>
         <location line="+6"/>
-        <location filename="../qucs/components/vrect.cpp" line="+6"/>
+        <location filename="../qucs/components/irect.cpp" line="+6"/>
         <source>initial delay time</source>
         <translation>başlangıç gecikme zamanı</translation>
     </message>
     <message>
-        <location line="+49"/>
+        <location filename="../qucs/components/irect.cpp" line="+49"/>
         <source>Rectangle Current</source>
         <translation>Diktörgen Akım</translation>
     </message>
@@ -6957,13 +7056,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>jonksiyon alan etkili transistör</translation>
     </message>
     <message>
-        <location line="+6"/>
         <location filename="../qucs/components/nigbt.cpp" line="-10"/>
+        <location filename="../qucs/components/jfet.cpp" line="+6"/>
         <source>threshold voltage</source>
         <translation>eşik gerilimi</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location filename="../qucs/components/jfet.cpp" line="+4"/>
         <source>channel-length modulation parameter</source>
         <translation>kanal uzunluğu modülasyon parametresi</translation>
     </message>
@@ -7102,16 +7201,16 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>boyutlama çarpan hatası</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+11"/>
-        <location filename="../qucs/components/photodiode.cpp" line="+19"/>
         <location filename="../qucs/components/potentiometer.cpp" line="-12"/>
         <location line="+3"/>
+        <location filename="../qucs/components/photodiode.cpp" line="+19"/>
+        <location filename="../qucs/components/log_amp.cpp" line="+1"/>
+        <location line="+11"/>
         <source>%</source>
         <translation>%</translation>
     </message>
     <message>
-        <location line="-9"/>
+        <location filename="../qucs/components/log_amp.cpp" line="-9"/>
         <source>input I1 bias current</source>
         <translation>I1 giriş kutuplama akımı</translation>
     </message>
@@ -7126,13 +7225,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>onluk sayısı</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/components/potentiometer.cpp" line="-4"/>
+        <location filename="../qucs/components/log_amp.cpp" line="+2"/>
         <source>conformity error</source>
         <translation>uygunluk hatası</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location filename="../qucs/components/log_amp.cpp" line="+3"/>
         <source>output offset error</source>
         <translation>çıkış fark (offset) hatası</translation>
     </message>
@@ -7448,19 +7547,19 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>kapı ters kırılma akımı</translation>
     </message>
     <message>
-        <location line="-57"/>
         <location filename="../qucs/components/photodiode.cpp" line="-10"/>
+        <location filename="../qucs/components/MESFET.cpp" line="-57"/>
         <source>energy gap</source>
         <translation>enerji boşluğu</translation>
     </message>
     <message>
         <location line="+1"/>
-        <location filename="../qucs/components/photodiode.cpp" line="+1"/>
+        <location filename="../qucs/components/MESFET.cpp" line="+1"/>
         <source>eV</source>
         <translation>eV</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location filename="../qucs/components/MESFET.cpp" line="+4"/>
         <source>zero bias gate-drain junction capacitance</source>
         <translation>sıfır öngerilim geçit-boşaltma bağlantı kapasitansı</translation>
     </message>
@@ -7530,14 +7629,14 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>Vto sıcaklık katsayısı</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/thyristor.cpp" line="+2"/>
         <location filename="../qucs/components/triac.cpp" line="+2"/>
+        <location filename="../qucs/components/thyristor.cpp" line="+2"/>
+        <location filename="../qucs/components/MESFET.cpp" line="+2"/>
         <source>gate resistance</source>
         <translation>kapı direnci</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qucs/components/MESFET.cpp" line="+1"/>
         <location line="+3"/>
         <location line="+3"/>
         <location line="+15"/>
@@ -7698,25 +7797,25 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>MOS alan etkili transistör</translation>
     </message>
     <message>
-        <location line="+23"/>
         <location filename="../qucs/components/mosfet_sub.cpp" line="+102"/>
+        <location filename="../qucs/components/mosfet.cpp" line="+23"/>
         <source>n-MOSFET</source>
         <translation>n-MOSFET</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="+11"/>
+        <location line="+11"/>
+        <location filename="../qucs/components/mosfet.cpp" line="+10"/>
         <source>p-MOSFET</source>
         <translation>p-MOSFET</translation>
     </message>
     <message>
-        <location line="+16"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="+17"/>
+        <location line="+17"/>
+        <location filename="../qucs/components/mosfet.cpp" line="+16"/>
         <source>depletion MOSFET</source>
         <translation>bosaltım MOSFET</translation>
     </message>
     <message>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="-224"/>
+        <location line="-224"/>
         <source>zero-bias threshold voltage</source>
         <translation>sıfır-kutuplama eşik gerilimi</translation>
     </message>
@@ -7906,11 +8005,11 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>kaynak eklemi çevresi</translation>
     </message>
     <message>
-        <location filename="../qucs/components/bjtsub.cpp" line="-11"/>
-        <location filename="../qucs/components/diode.cpp" line="-86"/>
-        <location filename="../qucs/components/jfet.cpp" line="-88"/>
-        <location filename="../qucs/components/mosfet_sub.cpp" line="+12"/>
         <location filename="../qucs/components/vdmos.cpp" line="+2"/>
+        <location filename="../qucs/components/mosfet_sub.cpp" line="+12"/>
+        <location filename="../qucs/components/jfet.cpp" line="-88"/>
+        <location filename="../qucs/components/diode.cpp" line="-86"/>
+        <location filename="../qucs/components/bjtsub.cpp" line="-11"/>
         <source>Use global SPICE temperature</source>
         <translation>Global SPICE sıcaklığı kullanın</translation>
     </message>
@@ -7925,13 +8024,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>mikrostrip köşe</translation>
     </message>
     <message>
-        <location line="+28"/>
         <location filename="../qucs/components/msmbend.cpp" line="+2"/>
+        <location filename="../qucs/components/mscorner.cpp" line="+28"/>
         <source>width of line</source>
         <translation>hattın kalınlığı</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location filename="../qucs/components/mscorner.cpp" line="+14"/>
         <source>Microstrip Corner</source>
         <translation>Mikrostrip Köşe</translation>
     </message>
@@ -7941,37 +8040,37 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>çiftlenmiş mikrostrip hat</translation>
     </message>
     <message>
-        <location line="+42"/>
         <location filename="../qucs/components/mslange.cpp" line="+2"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="+42"/>
         <source>spacing between the lines</source>
         <translation>hatlar arasındaki aralık</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/mslange.cpp" line="+2"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="+2"/>
         <source>microstrip model</source>
         <translation>mikrostrip modeli</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/mscross.cpp" line="+9"/>
-        <location filename="../qucs/components/msgap.cpp" line="+11"/>
-        <location filename="../qucs/components/mslange.cpp" line="+2"/>
-        <location filename="../qucs/components/msline.cpp" line="+5"/>
-        <location filename="../qucs/components/msopen.cpp" line="+5"/>
-        <location filename="../qucs/components/msstep.cpp" line="+9"/>
         <location filename="../qucs/components/mstee.cpp" line="+7"/>
+        <location filename="../qucs/components/msstep.cpp" line="+9"/>
+        <location filename="../qucs/components/msopen.cpp" line="+5"/>
+        <location filename="../qucs/components/msline.cpp" line="+5"/>
+        <location filename="../qucs/components/mslange.cpp" line="+2"/>
+        <location filename="../qucs/components/msgap.cpp" line="+11"/>
+        <location filename="../qucs/components/mscross.cpp" line="+9"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="+2"/>
         <source>microstrip dispersion model</source>
         <translation>mikrostrip dagılım (dispersiyon) modeli</translation>
     </message>
     <message>
-        <location line="+5"/>
         <location filename="../qucs/components/msline.cpp" line="+5"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="+5"/>
         <source>Transisent model</source>
         <translation>Geçici durum modeli</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location filename="../qucs/components/mscoupled.cpp" line="+15"/>
         <source>Coupled Microstrip Line</source>
         <translation>Çiftlenmiş Mikrostrip Hat</translation>
     </message>
@@ -7981,34 +8080,34 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>mikrostrip çapraz</translation>
     </message>
     <message>
-        <location line="+13"/>
         <location filename="../qucs/components/mstee.cpp" line="-5"/>
+        <location filename="../qucs/components/mscross.cpp" line="+13"/>
         <source>width of line 3</source>
         <translation>3. hattın genişliği</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/mscross.cpp" line="+2"/>
         <source>width of line 4</source>
         <translation>4. hattın genişliği</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/msgap.cpp" line="-3"/>
-        <location filename="../qucs/components/msline.cpp" line="-8"/>
-        <location filename="../qucs/components/msopen.cpp" line="-3"/>
-        <location filename="../qucs/components/msstep.cpp" line="-3"/>
         <location filename="../qucs/components/mstee.cpp" line="+2"/>
+        <location filename="../qucs/components/msstep.cpp" line="-3"/>
+        <location filename="../qucs/components/msopen.cpp" line="-3"/>
+        <location filename="../qucs/components/msline.cpp" line="-8"/>
+        <location filename="../qucs/components/msgap.cpp" line="-3"/>
+        <location filename="../qucs/components/mscross.cpp" line="+2"/>
         <source>quasi-static microstrip model</source>
         <translation>yarı-durgun mikrostrip model</translation>
     </message>
     <message>
-        <location line="+6"/>
-        <location filename="../qucs/components/mstee.cpp" line="+8"/>
+        <location line="+8"/>
+        <location filename="../qucs/components/mscross.cpp" line="+6"/>
         <source>show port numbers in symbol or not</source>
         <translation>simgede uç numaralarını göster ya da gösterme</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location filename="../qucs/components/mscross.cpp" line="+17"/>
         <source>Microstrip Cross</source>
         <translation>Mikrostrip Çapraz</translation>
     </message>
@@ -8118,14 +8217,14 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>Model</translation>
     </message>
     <message>
-        <location line="-4"/>
         <location filename="../qucs/components/potentiometer.cpp" line="-9"/>
         <location line="+7"/>
+        <location filename="../qucs/components/msrstub.cpp" line="-4"/>
         <source>degrees</source>
         <translation>derece</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location filename="../qucs/components/msrstub.cpp" line="+18"/>
         <source>Microstrip Radial Stub</source>
         <translation>Mikroşerit Radyal Saplama</translation>
     </message>
@@ -8185,25 +8284,25 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>karşılıklı iki sargı</translation>
     </message>
     <message>
-        <location line="+37"/>
         <location filename="../qucs/components/mutual2.cpp" line="+86"/>
+        <location filename="../qucs/components/mutual.cpp" line="+37"/>
         <source>inductance of coil 1</source>
         <translation>sargı 1&apos; in dogusturu etkisi (endüktans)</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/mutual2.cpp" line="+2"/>
+        <location filename="../qucs/components/mutual.cpp" line="+2"/>
         <source>inductance of coil 2</source>
         <translation>sargı 2&apos; nin dogusturu etkisi (endüktansı)</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/mutual2.cpp" line="+4"/>
+        <location line="+4"/>
+        <location filename="../qucs/components/mutual.cpp" line="+2"/>
         <source>coupling factor between coil 1 and 2</source>
         <translation>sargı 1 ve 2 arasındaki çiftlenim çarpanı</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location filename="../qucs/components/mutual.cpp" line="+14"/>
         <source>Mutual Inductors</source>
         <translation>Karşılıklı Sargılar</translation>
     </message>
@@ -8409,45 +8508,45 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>NIGBT</translation>
     </message>
     <message>
-        <location filename="../qucs/components/noise_ii.cpp" line="-63"/>
-        <location filename="../qucs/components/noise_iv.cpp" line="-57"/>
         <location filename="../qucs/components/noise_vv.cpp" line="-51"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="-57"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="-63"/>
         <source>correlated current sources</source>
         <translation>Bağlantılı/ilişkili akım kaynakları</translation>
     </message>
     <message>
-        <location line="+53"/>
         <location filename="../qucs/components/noise_iv.cpp" line="+47"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="+53"/>
         <source>current power spectral density of source 1</source>
         <translation>1. kaynağın akım gücü yelpaze yoğunluğu</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="+2"/>
         <source>current power spectral density of source 2</source>
         <translation>2. kaynağın akım gücü yelpaze yoğunluğu</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/noise_iv.cpp" line="+4"/>
         <location filename="../qucs/components/noise_vv.cpp" line="+45"/>
+        <location filename="../qucs/components/noise_iv.cpp" line="+4"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="+2"/>
         <source>normalized correlation coefficient</source>
         <translation>düzgeleme (normalize) ilişki sabiti</translation>
     </message>
     <message>
         <location line="+20"/>
         <location filename="../qucs/components/noise_iv.cpp" line="+20"/>
-        <location filename="../qucs/components/noise_vv.cpp" line="+20"/>
+        <location filename="../qucs/components/noise_ii.cpp" line="+20"/>
         <source>Correlated Noise Sources</source>
         <translation>Bağlantılı/ilişkili Gürültü Kaynakları</translation>
     </message>
     <message>
+        <location line="-22"/>
         <location filename="../qucs/components/noise_iv.cpp" line="-22"/>
-        <location filename="../qucs/components/noise_vv.cpp" line="-22"/>
         <source>voltage power spectral density of source 2</source>
         <translation>kaynak 2 deki gerilim gücü yelpaze yoğunluğu</translation>
     </message>
     <message>
-        <location filename="../qucs/components/noise_vv.cpp" line="-2"/>
+        <location line="-2"/>
         <source>voltage power spectral density of source 1</source>
         <translation>kaynak 1 deki gerilim gücü yelpaze yoğunluğu</translation>
     </message>
@@ -8482,14 +8581,14 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>2bit desen üreteci verilog cihazı</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qucs/components/pad3bit.cpp" line="+19"/>
         <location filename="../qucs/components/pad4bit.cpp" line="+19"/>
+        <location filename="../qucs/components/pad3bit.cpp" line="+19"/>
+        <location filename="../qucs/components/pad2bit.cpp" line="+3"/>
         <source>pad output value</source>
         <translation>ped çıkış değeri</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location filename="../qucs/components/pad2bit.cpp" line="+20"/>
         <source>2Bit Pattern</source>
         <translation>2Bit Desen</translation>
     </message>
@@ -8525,25 +8624,25 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>üzerinde değişken süpürümünün uygulanacağı benzetim</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../qucs/spicecomponents/sp_sens.cpp" line="+2"/>
+        <location filename="../qucs/components/param_sweep.cpp" line="+4"/>
         <source>parameter to sweep</source>
         <translation>süpürülecek değişken</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/sp_sens.cpp" line="+2"/>
+        <location filename="../qucs/components/param_sweep.cpp" line="+2"/>
         <source>start value for sweep</source>
         <translation>süpürüm için başlangıç değeri</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/sp_sens.cpp" line="+2"/>
+        <location filename="../qucs/components/param_sweep.cpp" line="+2"/>
         <source>stop value for sweep</source>
         <translation>süpürüm için başlangıç değeri</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/sp_sens.cpp" line="+2"/>
+        <location line="+2"/>
         <source>Simulation step</source>
         <translation>Simülasyon adımı</translation>
     </message>
@@ -8583,13 +8682,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>duyarlılık</translation>
     </message>
     <message>
-        <location line="+1"/>
         <location filename="../qucs/components/phototransistor.cpp" line="+30"/>
+        <location filename="../qucs/components/photodiode.cpp" line="+1"/>
         <source>A/W</source>
         <translation>A/W</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/components/photodiode.cpp" line="+2"/>
         <source>shunt resistance</source>
         <translation>şönt direnci</translation>
     </message>
@@ -8688,26 +8787,26 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>taşıyıcı genliği</translation>
     </message>
     <message>
+        <location line="+2"/>
         <location filename="../qucs/spicecomponents/isffm.cpp" line="+62"/>
-        <location filename="../qucs/spicecomponents/vsffm.cpp" line="+2"/>
         <source>carrier signal frequency</source>
         <translation>taşıyıcı sinyal frekansı</translation>
     </message>
     <message>
-        <location filename="../qucs/components/pm_modulator.cpp" line="+21"/>
+        <location line="+2"/>
         <location filename="../qucs/spicecomponents/isffm.cpp" line="+2"/>
-        <location filename="../qucs/spicecomponents/vsffm.cpp" line="+2"/>
+        <location filename="../qucs/components/pm_modulator.cpp" line="+21"/>
         <source>modulation index</source>
         <translation>değişim (modülasyon) indisi</translation>
     </message>
     <message>
+        <location line="+2"/>
         <location filename="../qucs/spicecomponents/isffm.cpp" line="+2"/>
-        <location filename="../qucs/spicecomponents/vsffm.cpp" line="+2"/>
         <source>modulating signal frequency</source>
         <translation>modüle edici sinyal frekansı</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/vsffm.cpp" line="+16"/>
+        <location line="+16"/>
         <source>V(SFFM)</source>
         <translation>V(SFFM)</translation>
     </message>
@@ -8822,8 +8921,8 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>Son 2&apos;deki ilk akım</translation>
     </message>
     <message>
+        <location line="+14"/>
         <location filename="../qucs/components/potentiometer.cpp" line="+1"/>
-        <location filename="../qucs/spicecomponents/LTL_SPICE.cpp" line="+14"/>
         <source>T</source>
         <translation>T</translation>
     </message>
@@ -8874,13 +8973,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>&quot;kapalı&quot; durumunun Ohm cinsinden direnci</translation>
     </message>
     <message>
-        <location line="+4"/>
         <location filename="../qucs/components/switch.cpp" line="+51"/>
+        <location filename="../qucs/components/relais.cpp" line="+4"/>
         <source>Switch type)</source>
         <translation>Anahtar türü</translation>
     </message>
     <message>
-        <location line="+116"/>
+        <location filename="../qucs/components/relais.cpp" line="+120"/>
         <source>Relay SPST</source>
         <translation>Röle SPST</translation>
     </message>
@@ -8934,43 +9033,43 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>eşitlikle tanımlanmış RF devre elemanı</translation>
     </message>
     <message>
-        <location line="+8"/>
         <location filename="../qucs/components/rfedd2p.cpp" line="+36"/>
+        <location filename="../qucs/components/rfedd.cpp" line="+8"/>
         <source>type of parameters</source>
         <translation>değişkenlerin çeşidi</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/sparamfile.cpp" line="+7"/>
         <location filename="../qucs/components/spdeembed.cpp" line="+7"/>
+        <location filename="../qucs/components/sparamfile.cpp" line="+7"/>
+        <location filename="../qucs/components/rfedd.cpp" line="+2"/>
         <source>number of ports</source>
         <translation>giriş/çıkış uç sayısı</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <location filename="../qucs/components/rfedd2p.cpp" line="+2"/>
+        <location line="-5"/>
         <location filename="../qucs/components/sparamfile.cpp" line="-5"/>
-        <location filename="../qucs/components/spdeembed.cpp" line="-5"/>
+        <location filename="../qucs/components/rfedd2p.cpp" line="+2"/>
+        <location filename="../qucs/components/rfedd.cpp" line="+2"/>
         <source>representation during DC analysis</source>
         <translation>DC hesabı süresince gösterim</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location filename="../qucs/components/rfedd2p.cpp" line="+5"/>
+        <location line="+2"/>
+        <location line="+2"/>
+        <location line="+2"/>
+        <location filename="../qucs/components/rfedd.cpp" line="+5"/>
         <location line="+2"/>
         <location line="+2"/>
         <location line="+2"/>
         <location line="+83"/>
         <location line="+5"/>
         <location line="+9"/>
-        <location filename="../qucs/components/rfedd2p.cpp" line="+5"/>
-        <location line="+2"/>
-        <location line="+2"/>
-        <location line="+2"/>
         <source>parameter equation</source>
         <translation>değişken eşitliği</translation>
     </message>
     <message>
-        <location line="-79"/>
+        <location filename="../qucs/components/rfedd.cpp" line="-79"/>
         <source>Equation Defined RF Device</source>
         <translation>Eşitlikle Tanımlanmış RF Devre Elemanı</translation>
     </message>
@@ -9124,19 +9223,19 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>S değişken dosyası</translation>
     </message>
     <message>
-        <location line="+9"/>
         <location filename="../qucs/components/spdeembed.cpp" line="-6"/>
+        <location filename="../qucs/components/sparamfile.cpp" line="+9"/>
         <source>name of the s parameter file</source>
         <translation>s değişken dosyasının ismi</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/components/spdeembed.cpp" line="+2"/>
+        <location filename="../qucs/components/sparamfile.cpp" line="+2"/>
         <source>data type</source>
         <translation>veri çeşidi</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location filename="../qucs/components/sparamfile.cpp" line="+26"/>
         <source>n-port S parameter file</source>
         <translation>n-uçlu S değişken dosyası</translation>
     </message>
@@ -9151,8 +9250,8 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>2 girişli S değişken dosyası</translation>
     </message>
     <message>
-        <location line="+75"/>
         <location filename="../qucs/components/spdeembed.cpp" line="+104"/>
+        <location filename="../qucs/components/sparamfile.cpp" line="+75"/>
         <source>file</source>
         <translation>dosya</translation>
     </message>
@@ -9177,13 +9276,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>spice</translation>
     </message>
     <message>
-        <location line="+68"/>
         <location filename="../qucs/schematic_file.cpp" line="+455"/>
+        <location filename="../qucs/components/spicefile.cpp" line="+68"/>
         <source>ERROR: No file name in SPICE component &quot;%1&quot;.</source>
         <translation>HATA: SPICE bileşeni &quot;%1&quot; de dosya ismi yok.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location filename="../qucs/components/spicefile.cpp" line="+10"/>
         <source>ERROR: Cannot open SPICE file &quot;%1&quot;.</source>
         <translation>HATA: SPICE dosyası &quot;%1&quot; açılamıyor.</translation>
     </message>
@@ -9198,13 +9297,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>HATA: Çevrilmiş SPICE dosyası &quot;%1&quot; açılamıyor.</translation>
     </message>
     <message>
-        <location line="+81"/>
-        <location filename="../qucs/mouseactions.cpp" line="+886"/>
+        <location filename="../qucs/mouseactions.cpp" line="+892"/>
+        <location filename="../qucs/components/spicefile.cpp" line="+81"/>
         <source>Info</source>
         <translation>Bilgi</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location filename="../qucs/components/spicefile.cpp" line="+1"/>
         <source>Preprocessing SPICE file &quot;%1&quot;.</source>
         <translation>&quot;%1&quot; SPICE dosyası işleniyor.</translation>
     </message>
@@ -9298,9 +9397,9 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>rms alttabaka kabalığı/pürüzlülügü</translation>
     </message>
     <message>
-        <location filename="../qucs/components/circularloop.cpp" line="-6"/>
+        <location line="+14"/>
         <location filename="../qucs/components/spiralinductor.cpp" line="-13"/>
-        <location filename="../qucs/components/substrate.cpp" line="+14"/>
+        <location filename="../qucs/components/circularloop.cpp" line="-6"/>
         <source>Substrate</source>
         <translation>Substrat (alt tabaka)</translation>
     </message>
@@ -9340,15 +9439,15 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>Anahtar SPDT</translation>
     </message>
     <message>
-        <location filename="../qucs/components/capq.cpp" line="+75"/>
-        <location filename="../qucs/components/indq.cpp" line="+82"/>
+        <location line="-41"/>
         <location filename="../qucs/components/resistor.cpp" line="-127"/>
-        <location filename="../qucs/components/switch.cpp" line="-41"/>
+        <location filename="../qucs/components/indq.cpp" line="+82"/>
+        <location filename="../qucs/components/capq.cpp" line="+75"/>
         <source>simulation temperature in degree Celsius (Qucsator only)</source>
         <translation>Santigrat derece cinsinden simülasyon sıcaklığı (yalnızca Qucsator)</translation>
     </message>
     <message>
-        <location filename="../qucs/components/switch.cpp" line="+4"/>
+        <location line="+4"/>
         <source>Max possible switch transition time (transition time 1/100 smallest value in &apos;time&apos;, or this number)</source>
         <translation>Mümkün olan maksimum anahtar geçiş süresi (geçiş süresi 1/100 &apos;zaman&apos;daki en küçük değer veya bu sayı)</translation>
     </message>
@@ -9417,15 +9516,15 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>fikirsel iletim hattı</translation>
     </message>
     <message>
-        <location line="+28"/>
         <location filename="../qucs/components/tline_4port.cpp" line="-2"/>
+        <location filename="../qucs/components/tline.cpp" line="+28"/>
         <source>characteristic impedance</source>
         <translation>kendine has (karakteristik) özdirenç</translation>
     </message>
     <message>
-        <location filename="../qucs/components/taperedline.cpp" line="-2"/>
+        <location line="+4"/>
         <location filename="../qucs/components/tline.cpp" line="+4"/>
-        <location filename="../qucs/components/tline_4port.cpp" line="+4"/>
+        <location filename="../qucs/components/taperedline.cpp" line="-2"/>
         <source>attenuation factor per length in 1/m</source>
         <translation>1/m cinsinden uzunluk başına zayıflama katsayısı</translation>
     </message>
@@ -9460,19 +9559,19 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>Analiz modu</translation>
     </message>
     <message>
+        <location line="+2"/>
         <location filename="../qucs/components/tr_sim.cpp" line="+13"/>
-        <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="+2"/>
         <source>start time in seconds</source>
         <translation>saniye cinsinden başlangıç zamanı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="+2"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="+2"/>
         <source>stop time in seconds</source>
         <translation>saniye cinsinden durma zamanı</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="+2"/>
+        <location line="+2"/>
         <source>simulation time step</source>
         <translation>simülasyon zaman adımı</translation>
     </message>
@@ -9487,13 +9586,13 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>benzetim zaman adımlarının sayısı</translation>
     </message>
     <message>
-        <location line="+36"/>
         <location filename="../qucs/spicecomponents/sp_spectrum.cpp" line="+40"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="+36"/>
         <source>perform initial DC (set &quot;no&quot; to activate UIC)</source>
         <translation>ilk DC&apos;yi gerçekleştirin (UIC&apos;yi etkinleştirmek için &quot;hayır&quot; olarak ayarlayın)</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location filename="../qucs/components/tr_sim.cpp" line="+16"/>
         <source>Transient simulation</source>
         <translation>Kalımsız benzetim</translation>
     </message>
@@ -9695,15 +9794,15 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>verilog</translation>
     </message>
     <message>
-        <location line="+45"/>
-        <location filename="../qucs/components/vhdlfile.cpp" line="+221"/>
         <location filename="../qucs/schematic_file.cpp" line="+47"/>
+        <location filename="../qucs/components/vhdlfile.cpp" line="+221"/>
+        <location filename="../qucs/components/verilogfile.cpp" line="+45"/>
         <source>ERROR: No file name in %1 component &quot;%2&quot;.</source>
         <translation>HATA: %1 bileşeni &quot;%2&quot; de dosya ismi yok.</translation>
     </message>
     <message>
-        <location line="+11"/>
         <location filename="../qucs/components/vhdlfile.cpp" line="+11"/>
+        <location filename="../qucs/components/verilogfile.cpp" line="+11"/>
         <source>ERROR: Cannot open %1 file &quot;%2&quot;.</source>
         <translation>HATA: %1 dosyası &quot;%2&quot; açılamıyor.
 </translation>
@@ -9781,8 +9880,8 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>AC gerilim kaynağı (SPICE)</translation>
     </message>
     <message>
+        <location line="+44"/>
         <location filename="../qucs/components/volt_ac.cpp" line="+54"/>
-        <location filename="../qucs/spicecomponents/volt_ac_SPICE.cpp" line="+44"/>
         <source>ac Voltage Source</source>
         <translation>ac Gerilim Kaynağı</translation>
     </message>
@@ -9872,8 +9971,8 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation> &lt;geçersiz&gt;</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/marker.cpp" line="+300"/>
         <location filename="../qucs/diagrams/tabdiagram.cpp" line="+264"/>
+        <location filename="../qucs/diagrams/marker.cpp" line="+300"/>
         <source>invalid</source>
         <translation>geçersiz</translation>
     </message>
@@ -9903,7 +10002,7 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>Kartezyen</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/smithdiagram.cpp" line="+113"/>
+        <location filename="../qucs/diagrams/smithdiagram.cpp" line="+114"/>
         <source>Smith Chart</source>
         <translation>Smith Çartı</translation>
     </message>
@@ -9913,17 +10012,17 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <translation>Smith Geçirgenlik</translation>
     </message>
     <message>
-        <location filename="../qucs/diagrams/tabdiagram.cpp" line="-95"/>
-        <location filename="../qucs/diagrams/timingdiagram.cpp" line="+165"/>
         <location filename="../qucs/diagrams/truthdiagram.cpp" line="+88"/>
+        <location filename="../qucs/diagrams/timingdiagram.cpp" line="+165"/>
+        <location filename="../qucs/diagrams/tabdiagram.cpp" line="-95"/>
         <source>no variables</source>
         <translation>değişken yok</translation>
     </message>
     <message>
-        <location line="+144"/>
+        <location line="+133"/>
         <location filename="../qucs/diagrams/timingdiagram.cpp" line="+49"/>
         <location line="+89"/>
-        <location filename="../qucs/diagrams/truthdiagram.cpp" line="+133"/>
+        <location filename="../qucs/diagrams/tabdiagram.cpp" line="+144"/>
         <source>wrong dependency</source>
         <translation>hatalı bağımlılık</translation>
     </message>
@@ -9931,12 +10030,12 @@ Yanlış &quot;bileşen-component&quot; satır biçimi!</translation>
         <location line="+7"/>
         <location filename="../qucs/diagrams/timingdiagram.cpp" line="-122"/>
         <location line="+113"/>
-        <location filename="../qucs/diagrams/truthdiagram.cpp" line="+7"/>
+        <location filename="../qucs/diagrams/tabdiagram.cpp" line="+7"/>
         <source>no data</source>
         <translation>veri yok</translation>
     </message>
     <message>
-        <location line="+98"/>
+        <location filename="../qucs/diagrams/tabdiagram.cpp" line="+98"/>
         <source>Tabular</source>
         <translation>Tablo</translation>
     </message>
@@ -9996,21 +10095,26 @@ Overwrite ?</source>
         <translation>Inkscape başlatma hatası!</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="-752"/>
+        <location line="+18"/>
+        <source>Unsupported format of graphics file. 
+Supported formats: PNG, JPEG, SVG, PDF, PDF_TEX, EPS!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qucs/qucs.cpp" line="-803"/>
         <source>Successfully exported</source>
         <translation>Başarıyla dışa aktarıldı</translation>
     </message>
     <message>
-        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="+67"/>
-        <location filename="../qucs/imagewriter.cpp" line="+13"/>
+        <location filename="../qucs/imagewriter.cpp" line="-5"/>
+        <location filename="../qucs/extsimkernels/externsimdialog.cpp" line="+42"/>
         <source>Disk write error!</source>
         <translation>Disk yazma hatası!</translation>
     </message>
     <message>
-        <location filename="../qucs/imagewriter.cpp" line="+5"/>
         <source>Unsupported format of graphics file. 
 Use PNG, JPEG or SVG graphics!</source>
-        <translation>Desteklenmeyen grafik dosyası biçimi.
+        <translation type="vanished">Desteklenmeyen grafik dosyası biçimi.
 PNG, JPEG veya SVG grafiklerini kullanın!</translation>
     </message>
     <message>
@@ -10020,15 +10124,15 @@ PNG, JPEG veya SVG grafiklerini kullanın!</translation>
         <translation>Hata: &quot;%1&quot; de zaman biçimi yanlış. Birimi olan artı değerlikli sayı kulanın</translation>
     </message>
     <message>
-        <location filename="../qucs/module.cpp" line="+149"/>
-        <location filename="../qucs/qucs.cpp" line="-2808"/>
         <location filename="../qucs/qucs_actions.cpp" line="+154"/>
         <location line="+21"/>
+        <location filename="../qucs/qucs.cpp" line="-2815"/>
+        <location filename="../qucs/module.cpp" line="+149"/>
         <source>verilog-a user devices</source>
         <translation>verilog-a kullanıcı cihazları</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location filename="../qucs/module.cpp" line="+68"/>
         <location line="+2"/>
         <source>lumped components</source>
         <translation>topaklanmış bileşenler</translation>
@@ -10127,23 +10231,23 @@ PNG, JPEG veya SVG grafiklerini kullanın!</translation>
         <translation>Qucs eski cihazlar</translation>
     </message>
     <message>
-        <location line="-26"/>
-        <location line="+4"/>
         <location filename="../qucs/qucs.cpp" line="+1948"/>
-        <location line="+96"/>
-        <location line="+1071"/>
+        <location line="+103"/>
+        <location line="+1121"/>
+        <location filename="../qucs/module.cpp" line="-26"/>
+        <location line="+4"/>
         <source>diagrams</source>
         <translation>diyagramlar</translation>
     </message>
     <message>
+        <location line="-3323"/>
+        <location filename="../qucs/module.cpp" line="+2"/>
         <location line="+2"/>
-        <location line="+2"/>
-        <location filename="../qucs/qucs.cpp" line="-3253"/>
         <source>paintings</source>
         <translation>tablolar</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/module.cpp" line="+2"/>
         <source>external sim components</source>
         <translation>harici sim bileşenleri</translation>
     </message>
@@ -10422,17 +10526,17 @@ Yanlış &apos;boyama - painting&apos; satır biçimi!</translation>
         <translation>Yanlış belge çeşidi:</translation>
     </message>
     <message>
-        <location filename="../qucs/components/component.cpp" line="-26"/>
+        <location line="+9"/>
         <location filename="../qucs/dialogs/matchdialog.cpp" line="-125"/>
         <location line="+131"/>
-        <location filename="../qucs/schematic_file.cpp" line="+9"/>
-        <location filename="../qucs-filter/stepz_filter.cpp" line="+45"/>
+        <location filename="../qucs/components/component.cpp" line="-26"/>
         <location filename="../qucs-transcalc/qucstrans.cpp" line="+1211"/>
+        <location filename="../qucs-filter/stepz_filter.cpp" line="+45"/>
         <source>Warning</source>
         <translation>Uyarı</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic_file.cpp" line="+1"/>
+        <location line="+1"/>
         <source>Wrong document version 
 </source>
         <translation>Yanlış belge sürümü
@@ -10721,45 +10825,45 @@ daha düşük geçirgenliğe ve daha büyük yüksekliğe sahip bir alt tabaka.
         <translation>BAHARAT V(TRNOISE):</translation>
     </message>
     <message>
+        <location line="+29"/>
         <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+60"/>
-        <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="+29"/>
         <source> Rms noise amplitude Gaussian)</source>
         <translation> Rms gürültü genliği Gauss)</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+2"/>
         <source>Time step</source>
         <translation>Zaman adımı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+2"/>
         <source>1/f exponent (0  &lt; alpha &lt; 2)</source>
         <translation>1/f üssü (0 &lt; alfa &lt; 2)</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+2"/>
         <location line="+2"/>
         <source>Amplitude (1/f)</source>
         <translation>Genlik (1/f)</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+2"/>
         <source>Trap capture time</source>
         <translation>Tuzak yakalama süresi</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/iTRNOISE.cpp" line="+2"/>
         <source>Trap emission time</source>
         <translation>Tuzak emisyon süresi</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/vTRNOISE.cpp" line="+16"/>
+        <location line="+16"/>
         <source>V(TRNOISE)</source>
         <translation>V(TRNOISE)</translation>
     </message>
@@ -10783,37 +10887,37 @@ Kullanılmadığında devam satırlarını boş bırakın.</translation>
         <translation>SPICE V(AM): sadece ngspice.</translation>
     </message>
     <message>
+        <location line="+28"/>
         <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="+55"/>
-        <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="+28"/>
         <source>voltage amplitude</source>
         <translation>gerilim genliği</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="+2"/>
         <source>offset voltage</source>
         <translation>ofset gerilimi</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="+2"/>
         <source>modulation frequency</source>
         <translation>modülasyon frekansı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="+2"/>
         <source>carrier frequency</source>
         <translation>taşıyıcı frekansı</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/iAmpMod.cpp" line="+2"/>
         <source>signal delay</source>
         <translation>sinyal gecikmesi</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/vAmpMod.cpp" line="+16"/>
+        <location line="+16"/>
         <source>V(AM)</source>
         <translation>V(AM)</translation>
     </message>
@@ -10920,19 +11024,19 @@ Kullanılmadığında devam satırlarını boş bırakın.  </translation>
         <translation>Xyce ile DC .SENS simülasyonu</translation>
     </message>
     <message>
+        <location line="+9"/>
         <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="-26"/>
-        <location filename="../qucs/spicecomponents/sp_sens_xyce.cpp" line="+9"/>
         <source>Output expressions</source>
         <translation>Çıktı ifadeleri</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../qucs/spicecomponents/sp_sens_xyce.cpp" line="+2"/>
+        <location filename="../qucs/spicecomponents/sp_sens_tr_xyce.cpp" line="+2"/>
         <source>Reference parameter for .SENS analysis</source>
         <translation>SENS analizi için referans parametre</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/sp_sens_xyce.cpp" line="+2"/>
+        <location line="+2"/>
         <source>Parameter for DC sweep</source>
         <translation>DC tarama için parametre</translation>
     </message>
@@ -10952,9 +11056,9 @@ Kullanılmadığında devam satırlarını boş bırakın.  </translation>
         <translation>DC taraması için simülasyon adımı</translation>
     </message>
     <message>
+        <location line="+14"/>
         <location filename="../qucs/spicecomponents/sp_sens.cpp" line="-17"/>
         <location line="+31"/>
-        <location filename="../qucs/spicecomponents/sp_sens_xyce.cpp" line="+14"/>
         <source>DC sensitivity simulation</source>
         <translation>DC duyarlılık simülasyonu</translation>
     </message>
@@ -11599,8 +11703,8 @@ Kullanılmadığında devam satırlarını boş bırakın.</translation>
         <translation>J(PJF) JFET</translation>
     </message>
     <message>
-        <location filename="../qucs/spicecomponents/BJT_SPICE.cpp" line="+28"/>
         <location filename="../qucs/spicecomponents/NPN_SPICE.cpp" line="+28"/>
+        <location filename="../qucs/spicecomponents/BJT_SPICE.cpp" line="+28"/>
         <source>Q(NPN) BJT:
 Multiple line ngspice or Xyce Q model specifications allowed using &quot;+&quot; continuation lines.
 Leave continuation lines blank when NOT in use.</source>
@@ -11609,8 +11713,8 @@ Leave continuation lines blank when NOT in use.</source>
 Kullanılmadığında devam satırlarını boş bırakın.</translation>
     </message>
     <message>
-        <location line="+88"/>
-        <location filename="../qucs/spicecomponents/NPN_SPICE.cpp" line="+57"/>
+        <location line="+57"/>
+        <location filename="../qucs/spicecomponents/BJT_SPICE.cpp" line="+88"/>
         <source>Q(NPN) BJT</source>
         <translation>Q(NPN) BJT</translation>
     </message>
@@ -11812,7 +11916,7 @@ Kullanılmadığında devam satırlarını boş bırakın.</translation>
         <translation>Q(PNP) 5 pin</translation>
     </message>
     <message>
-        <location filename="../qucs/schematic.cpp" line="+2230"/>
+        <location filename="../qucs/schematic.cpp" line="+2405"/>
         <source>The schematic name and dataset/display file name is not matching! This may happen if schematic was copied using the file manager instead of using File-&gt;SaveAs. Correct dataset and display names automatically?
 
 </source>
@@ -11882,25 +11986,25 @@ Kullanılmadığında devam satırlarını boş bırakın.</translation>
         <translation>Endüktans</translation>
     </message>
     <message>
+        <location line="+2"/>
         <location filename="../qucs/components/capq.cpp" line="-7"/>
-        <location filename="../qucs/components/indq.cpp" line="+2"/>
         <source>Quality factor</source>
         <translation>Kalite faktörü</translation>
     </message>
     <message>
-        <location line="+3"/>
-        <location filename="../qucs/components/indq.cpp" line="+4"/>
+        <location line="+4"/>
+        <location filename="../qucs/components/capq.cpp" line="+3"/>
         <source>Frequency at which Q is measured</source>
         <translation>Q&apos;nun ölçüldüğü frekans</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location filename="../qucs/components/indq.cpp" line="+2"/>
+        <location line="+2"/>
+        <location filename="../qucs/components/capq.cpp" line="+1"/>
         <source>Q frequency profile</source>
         <translation>Q frekans profili</translation>
     </message>
     <message>
-        <location filename="../qucs/components/indq.cpp" line="+18"/>
+        <location line="+18"/>
         <source>Inductor with Q</source>
         <translation>Q ile İndüktör</translation>
     </message>
@@ -11988,13 +12092,13 @@ Kullanılmadığında devam satırlarını boş bırakın.</translation>
         <translation>Baskılı döngü indüktörü</translation>
     </message>
     <message>
+        <location line="+25"/>
         <location filename="../qucs/components/circline.cpp" line="-29"/>
-        <location filename="../qucs/components/circularloop.cpp" line="+25"/>
         <source>Radius</source>
         <translation>Yarıçap</translation>
     </message>
     <message>
-        <location filename="../qucs/components/circularloop.cpp" line="+17"/>
+        <location line="+17"/>
         <source>Circular loop</source>
         <translation>Dairesel döngü</translation>
     </message>
@@ -12056,13 +12160,13 @@ Kullanılmadığında devam satırlarını boş bırakın.</translation>
         <translation>Spiral tip</translation>
     </message>
     <message>
+        <location line="+3"/>
         <location filename="../qucs/components/circularloop.cpp" line="-19"/>
-        <location filename="../qucs/components/spiralinductor.cpp" line="+3"/>
         <source>Width of line</source>
         <translation>Çizgi genişliği</translation>
     </message>
     <message>
-        <location filename="../qucs/components/spiralinductor.cpp" line="+2"/>
+        <location line="+2"/>
         <source>Inner diameter</source>
         <translation>İç çap</translation>
     </message>
@@ -12072,13 +12176,13 @@ Kullanılmadığında devam satırlarını boş bırakın.</translation>
         <translation>Dönüşler arasındaki boşluk</translation>
     </message>
     <message>
-        <location line="+2"/>
         <location filename="../qucs/magnetics/winding.cpp" line="+70"/>
+        <location filename="../qucs/components/spiralinductor.cpp" line="+2"/>
         <source>Number of turns</source>
         <translation>Dönüş sayısı</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location filename="../qucs/components/spiralinductor.cpp" line="+17"/>
         <source>Spiral inductor</source>
         <translation>Spiral indüktör</translation>
     </message>
@@ -12483,7 +12587,7 @@ De-embedding için uç sayısı çift olmalıdır.</translation>
         <translation>Hava aralığı uzunluğu (m)</translation>
     </message>
     <message>
-        <location line="+54"/>
+        <location line="+57"/>
         <source>Magnetic core</source>
         <translation>Manyetik nüve</translation>
     </message>
@@ -12676,7 +12780,7 @@ De-embedding için uç sayısı çift olmalıdır.</translation>
         <translation>Bu tek uçlu bir SP simülasyonuysa, negatif ucu GND&apos;ye bağlı bir AC güç kaynağı bileşeni daha ekleyin</translation>
     </message>
     <message>
-        <location line="+25"/>
+        <location line="+31"/>
         <source>Missing simulation block</source>
         <translation>Eksik simülasyon bloğu</translation>
     </message>
@@ -12738,6 +12842,11 @@ De-embedding için uç sayısı çift olmalıdır.</translation>
         <location line="+3"/>
         <source>Connect this pin to the intended net, or check for a typo in the net label.</source>
         <translation>Bu pini amaçlanan nete bağlayın ya da net etiketinde yazım hatası olup olmadığını kontrol edin.</translation>
+    </message>
+    <message>
+        <location filename="../qucs/diagrams/legend.cpp" line="+64"/>
+        <source> [%1 curves]</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -13068,12 +13177,12 @@ Aktif Filtre sentez programı
     <name>QucsApp</name>
     <message>
         <location filename="../qucs/qucs.cpp" line="-654"/>
-        <location line="+1833"/>
+        <location line="+1846"/>
         <source>Schematic</source>
         <translation>Tasarım</translation>
     </message>
     <message>
-        <location line="-1831"/>
+        <location line="-1844"/>
         <source>Data Display</source>
         <translation>Veri Göstergesi</translation>
     </message>
@@ -13084,47 +13193,47 @@ Aktif Filtre sentez programı
     </message>
     <message>
         <location line="+1"/>
-        <location line="+1801"/>
+        <location line="+1814"/>
         <source>VHDL Sources</source>
         <translation>VHDL Kaynakları</translation>
     </message>
     <message>
-        <location line="-1800"/>
-        <location line="+1801"/>
+        <location line="-1813"/>
+        <location line="+1814"/>
         <source>Verilog Sources</source>
         <translation>Verilog Kaynakları</translation>
     </message>
     <message>
-        <location line="-1800"/>
-        <location line="+1801"/>
+        <location line="-1813"/>
+        <location line="+1814"/>
         <source>Verilog-A Sources</source>
         <translation>Verilog-A Kaynakları</translation>
     </message>
     <message>
-        <location line="-1800"/>
-        <location line="+1801"/>
+        <location line="-1813"/>
+        <location line="+1814"/>
         <source>Octave Scripts</source>
         <translation>Octave Komut Dosyaları</translation>
     </message>
     <message>
-        <location line="-1800"/>
+        <location line="-1813"/>
         <source>Spice Files</source>
         <translation>Baharat Dosyaları</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+1803"/>
         <location filename="../qucs/qucs_actions.cpp" line="-20"/>
+        <location filename="../qucs/qucs.cpp" line="+1"/>
+        <location line="+1816"/>
         <source>Any File</source>
         <translation>Herhangi Bir Dosya</translation>
     </message>
     <message>
-        <location line="+424"/>
+        <location filename="../qucs/qucs.cpp" line="+424"/>
         <source>The schematic search path has been refreshed.</source>
         <translation>Şematik arama yolu yenilendi.</translation>
     </message>
     <message>
-        <location line="+782"/>
+        <location line="+789"/>
         <source>Verilog</source>
         <translation>Verilog</translation>
     </message>
@@ -13134,7 +13243,7 @@ Aktif Filtre sentez programı
         <translation>VHDL</translation>
     </message>
     <message>
-        <location line="-1348"/>
+        <location line="-1355"/>
         <source>Open file</source>
         <translation>Dosya aç</translation>
     </message>
@@ -13159,24 +13268,28 @@ Aktif Filtre sentez programı
         <translation>Açık örnek iptal edildi</translation>
     </message>
     <message>
-        <location line="+496"/>
-        <location line="+1057"/>
-        <location line="+31"/>
+        <location line="-1371"/>
+        <location line="+1867"/>
+        <location line="+177"/>
+        <location line="+844"/>
+        <location line="+42"/>
+        <location line="+36"/>
+        <location line="+43"/>
         <source>Simulate schematic</source>
         <translation>Şematik simülasyon</translation>
     </message>
     <message>
-        <location line="-1087"/>
+        <location line="-1141"/>
         <source>DC bias simulation mode is not supported for digital schematic!</source>
         <translation>DC bias simülasyon modu dijital şematik için desteklenmez!</translation>
     </message>
     <message>
-        <location line="+415"/>
+        <location line="+422"/>
         <source>Schematics</source>
         <translation>Tasarılar</translation>
     </message>
     <message>
-        <location line="-2787"/>
+        <location line="-2807"/>
         <source>New</source>
         <translation>Yeni</translation>
     </message>
@@ -13290,32 +13403,8 @@ NOT: Sadece QucsatorRF bulundu. Bu simülatör genel amaçlı şemalar için ön
         <translation>Octave Dock</translation>
     </message>
     <message>
-        <location line="+106"/>
-        <location line="+4"/>
-        <location line="+134"/>
-        <location line="+493"/>
-        <location line="+73"/>
-        <location line="+5"/>
-        <location line="+63"/>
-        <location line="+79"/>
-        <location line="+6"/>
-        <location line="+111"/>
-        <location line="+957"/>
-        <location line="+5"/>
-        <location line="+4"/>
-        <location line="+326"/>
-        <location line="+28"/>
-        <location line="+127"/>
-        <location line="+115"/>
-        <location line="+23"/>
-        <location line="+130"/>
-        <location line="+101"/>
-        <location line="+7"/>
-        <location line="+7"/>
-        <location line="+7"/>
-        <location line="+6"/>
-        <location filename="../qucs/qucs_actions.cpp" line="-671"/>
-        <location line="+162"/>
+        <location filename="../qucs/qucs_actions.cpp" line="-676"/>
+        <location line="+167"/>
         <location line="+13"/>
         <location line="+15"/>
         <location line="+11"/>
@@ -13330,23 +13419,47 @@ NOT: Sadece QucsatorRF bulundu. Bu simülatör genel amaçlı şemalar için ön
         <location line="+253"/>
         <location line="+50"/>
         <location line="+150"/>
+        <location filename="../qucs/qucs.cpp" line="+106"/>
+        <location line="+4"/>
+        <location line="+134"/>
+        <location line="+506"/>
+        <location line="+73"/>
+        <location line="+5"/>
+        <location line="+63"/>
+        <location line="+79"/>
+        <location line="+6"/>
+        <location line="+111"/>
+        <location line="+957"/>
+        <location line="+5"/>
+        <location line="+4"/>
+        <location line="+333"/>
+        <location line="+28"/>
+        <location line="+127"/>
+        <location line="+115"/>
+        <location line="+23"/>
+        <location line="+130"/>
+        <location line="+101"/>
+        <location line="+7"/>
+        <location line="+7"/>
+        <location line="+7"/>
+        <location line="+6"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location line="-2811"/>
+        <location filename="../qucs/qucs.cpp" line="-2831"/>
         <source>Cannot open &quot;%1&quot;.</source>
         <translation>&quot;%1&quot; açılamıyor.</translation>
     </message>
     <message>
         <location line="+4"/>
-        <location line="+2526"/>
+        <location line="+2546"/>
         <location line="+23"/>
         <source>Library is corrupt.</source>
         <translation>Kütüphane bozuk.</translation>
     </message>
     <message>
-        <location line="-2414"/>
+        <location line="-2434"/>
         <source>No simulation backend found! Simulaiton not possible.
 This may happen by the following reasons:
 
@@ -13365,7 +13478,14 @@ Lütfen simülatör yollarını Simülasyon-&gt;Simülatör ayarları menüsünd
 </translation>
     </message>
     <message>
-        <location line="+122"/>
+        <location filename="../qucs/qucs_actions.cpp" line="-989"/>
+        <location line="+12"/>
+        <location line="+12"/>
+        <location line="+12"/>
+        <location line="+32"/>
+        <location line="+12"/>
+        <location line="+785"/>
+        <location filename="../qucs/qucs.cpp" line="+135"/>
         <location line="+470"/>
         <location line="+99"/>
         <location line="+76"/>
@@ -13373,18 +13493,11 @@ Lütfen simülatör yollarını Simülasyon-&gt;Simülatör ayarları menüsünd
         <location line="+11"/>
         <location line="+26"/>
         <location line="+299"/>
-        <location filename="../qucs/qucs_actions.cpp" line="-984"/>
-        <location line="+12"/>
-        <location line="+12"/>
-        <location line="+12"/>
-        <location line="+32"/>
-        <location line="+12"/>
-        <location line="+780"/>
         <source>Info</source>
         <translation>Bilgi</translation>
     </message>
     <message>
-        <location line="-1050"/>
+        <location filename="../qucs/qucs.cpp" line="-1050"/>
         <source>Default icon not found:
  %1.png</source>
         <translation>Varsayılan simge bulunamadı:
@@ -13403,19 +13516,19 @@ Lütfen simülatör yollarını Simülasyon-&gt;Simülatör ayarları menüsünd
     <message>
         <location line="+1"/>
         <location line="+833"/>
-        <location line="+2184"/>
+        <location line="+2242"/>
         <source>The document contains unsaved changes!
 </source>
         <translation>Belge kaydedilmemiş değişiklikler içeriyor!
 </translation>
     </message>
     <message>
-        <location line="-3016"/>
+        <location line="-3074"/>
         <source>Do you want to save the changes before copying?</source>
         <translation>Kopyalamadan önce değişiklikleri kaydetmek istiyor musunuz?</translation>
     </message>
     <message>
-        <location line="+2987"/>
+        <location line="+3045"/>
         <location line="+5"/>
         <source>System Command</source>
         <translation>Sistem Komutu</translation>
@@ -13445,12 +13558,12 @@ Birini kurun ya da konsol modu olmadan çalıştırın.</translation>
         <translation>Kaydedip yeniden adlandırmak istiyor musunuz?</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="+76"/>
+        <location filename="../qucs/qucs_init.cpp" line="+78"/>
         <source>&amp;Save</source>
         <translation>&amp;Kaydet</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="-2994"/>
+        <location filename="../qucs/qucs.cpp" line="-3052"/>
         <source>Copy file</source>
         <translation>Dosya kopyalama</translation>
     </message>
@@ -13478,12 +13591,12 @@ Birini kurun ya da konsol modu olmadan çalıştırın.</translation>
         <translation type="vanished">Açık bir dosya silinemez!</translation>
     </message>
     <message>
-        <location line="-751"/>
-        <location line="+821"/>
+        <location line="-764"/>
+        <location line="+834"/>
         <location line="+240"/>
         <location line="+319"/>
         <location line="+777"/>
-        <location line="+609"/>
+        <location line="+616"/>
         <source>Warning</source>
         <translation>Uyarı</translation>
     </message>
@@ -13500,7 +13613,7 @@ Birini kurun ya da konsol modu olmadan çalıştırın.</translation>
         <translation type="vanished">Evet</translation>
     </message>
     <message>
-        <location line="-2138"/>
+        <location line="-2145"/>
         <source>unknown</source>
         <translation>Bilinmiyor</translation>
     </message>
@@ -13550,12 +13663,12 @@ Birini kurun ya da konsol modu olmadan çalıştırın.</translation>
         <translation>yapılandırma</translation>
     </message>
     <message>
-        <location line="-645"/>
+        <location line="-658"/>
         <source>Cannot create work directory !</source>
         <translation>Çalışma dizini oluşturulamıyor !</translation>
     </message>
     <message>
-        <location line="+909"/>
+        <location line="+922"/>
         <source>Cannot create project directory !</source>
         <translation>Tasarım dizini oluşturulamıyor !</translation>
     </message>
@@ -13591,7 +13704,7 @@ Birini kurun ya da konsol modu olmadan çalıştırın.</translation>
         <translation>Arama sonuçları</translation>
     </message>
     <message>
-        <location line="-660"/>
+        <location line="-673"/>
         <source>Search Lib Components</source>
         <translation>Lib Bileşenlerini Ara</translation>
     </message>
@@ -13611,7 +13724,15 @@ Birini kurun ya da konsol modu olmadan çalıştırın.</translation>
         <translation>Modeli göster</translation>
     </message>
     <message>
-        <location line="+540"/>
+        <location line="+329"/>
+        <location line="+2044"/>
+        <location line="+844"/>
+        <location line="+42"/>
+        <source>A simulation is already running. Please wait until it has finished.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-2706"/>
         <source>verilog-a user devices</source>
         <translation>verilog-a kullanıcı cihazları</translation>
     </message>
@@ -13727,7 +13848,12 @@ Birini kurun ya da konsol modu olmadan çalıştırın.</translation>
         <translation>Yeni tasarı oluşturuluyor...</translation>
     </message>
     <message>
-        <location line="-5"/>
+        <location filename="../qucs/qucs_init.cpp" line="+1140"/>
+        <location filename="../qucs/qucs_actions.cpp" line="-1081"/>
+        <location line="+14"/>
+        <location line="+339"/>
+        <location line="+412"/>
+        <location filename="../qucs/qucs.cpp" line="-5"/>
         <location line="+13"/>
         <location line="+12"/>
         <location line="+100"/>
@@ -13740,27 +13866,22 @@ Birini kurun ya da konsol modu olmadan çalıştırın.</translation>
         <location line="+99"/>
         <location line="+224"/>
         <location line="+30"/>
-        <location filename="../qucs/qucs_actions.cpp" line="-1076"/>
-        <location line="+14"/>
-        <location line="+339"/>
-        <location line="+407"/>
-        <location filename="../qucs/qucs_init.cpp" line="+1107"/>
         <source>Ready.</source>
         <translation>Hazır.</translation>
     </message>
     <message>
-        <location line="-744"/>
+        <location filename="../qucs/qucs.cpp" line="-744"/>
         <source>Creating new text editor...</source>
         <translation>Yeni metin düzenleyici oluşturuluyor...</translation>
     </message>
     <message>
-        <location line="+93"/>
-        <location filename="../qucs/qucs_actions.cpp" line="-416"/>
+        <location filename="../qucs/qucs_actions.cpp" line="-421"/>
+        <location filename="../qucs/qucs.cpp" line="+93"/>
         <source>Opening file...</source>
         <translation>Dosya açılıyor...</translation>
     </message>
     <message>
-        <location line="+2"/>
+        <location filename="../qucs/qucs.cpp" line="+2"/>
         <source>Enter a Schematic Name</source>
         <translation>Tasarı Adı Giriniz</translation>
     </message>
@@ -13892,7 +14013,7 @@ Birini kurun ya da konsol modu olmadan çalıştırın.</translation>
         <translation>Diyagramlar olmadan ayarlamanın hiçbir etkisi yoktur. Şematik üzerine en az bir diyagram ekleyin.</translation>
     </message>
     <message>
-        <location line="+750"/>
+        <location line="+757"/>
         <source>Symbol editing supported only for schematics and Verilog-A documents!</source>
         <translation>Sembol düzenleme yalnızca şemalar ve Verilog-A belgeleri için desteklenir!</translation>
     </message>
@@ -13902,12 +14023,12 @@ Birini kurun ya da konsol modu olmadan çalıştırın.</translation>
         <translation>Sembollerin Verilog-A kaynaklarına eklenmesi kullanımdan kaldırılmıştır ve yeni tasarımlar için önerilmez. Bunun yerine SPICE jenerik cihazını kullanın. Daha fazla ayrıntı için belgelere bakın.</translation>
     </message>
     <message>
-        <location line="+406"/>
+        <location line="+441"/>
         <source>Schematic not saved! Simulation of unsaved schematic not possible. Save schematic first!</source>
         <translation>Şematik kaydedilmedi! Kaydedilmemiş şemanın simülasyonu mümkün değil. Önce şemayı kaydedin!</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+43"/>
         <source>Simulation of text document is not possible!</source>
         <translation>Metin belgesinin simülasyonu mümkün değildir!</translation>
     </message>
@@ -13968,7 +14089,7 @@ Birini kurun ya da konsol modu olmadan çalıştırın.</translation>
         <translation>CDL net listesi kaydedilemedi!</translation>
     </message>
     <message>
-        <location line="+66"/>
+        <location line="+70"/>
         <source>Save Verilog-A module</source>
         <translation>Verilog-A modülünü kaydet</translation>
     </message>
@@ -13993,7 +14114,7 @@ Verilog-A modülünü oluşturmak için alt devre kullanın!</translation>
         <translation type="vanished">Uygulamadan gerçekten çıkmak mı istiyorsunuz?</translation>
     </message>
     <message>
-        <location line="-1310"/>
+        <location line="-1368"/>
         <source>The document was modified by another program !</source>
         <translation>Belge başka bir yazılım tarafından değiştirilmiş !</translation>
     </message>
@@ -14011,7 +14132,7 @@ Verilog-A modülünü oluşturmak için alt devre kullanın!</translation>
         <translation type="vanished">Tut</translation>
     </message>
     <message>
-        <location line="+180"/>
+        <location line="+187"/>
         <source>Cannot create </source>
         <translation>Oluşturulamıyor</translation>
     </message>
@@ -14095,7 +14216,7 @@ Verilog-A modülünü oluşturmak için alt devre kullanın!</translation>
         <translation>Şematik sekme değil!</translation>
     </message>
     <message>
-        <location line="+134"/>
+        <location line="+139"/>
         <source>Executable %1 not found! 
 
 (%2)</source>
@@ -14242,9 +14363,8 @@ Verilog-A sembollerini kaydettiniz mi?</translation>
         <translation>Derleyici</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>admsXml Dock</source>
-        <translation>admsXml Dock</translation>
+        <translation type="vanished">admsXml Dock</translation>
     </message>
     <message>
         <location line="+107"/>
@@ -14252,12 +14372,11 @@ Verilog-A sembollerini kaydettiniz mi?</translation>
         <translation>OpenVAF</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>OpenVAF Dock</source>
-        <translation>OpenVAF Dock</translation>
+        <translation type="vanished">OpenVAF Dock</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="-1135"/>
+        <location filename="../qucs/qucs_init.cpp" line="-1168"/>
         <source>&amp;New</source>
         <translation>&amp;Yeni</translation>
     </message>
@@ -15164,6 +15283,18 @@ Create Library from Subcircuits</source>
 Alt devrelerden bir kütüphane olusturur</translation>
     </message>
     <message>
+        <location line="+113"/>
+        <source>Rotates the selected component by 90<byte value="x0"/>B0</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Rotate
+
+Rotates the selected component by 90<byte value="x0"/>B0 counter-clockwise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>S-parameter Viewer</source>
         <translation type="vanished">S-parametre Görüntüleyici</translation>
     </message>
@@ -15180,7 +15311,7 @@ Starts S-parameter viewer</source>
 S-parametre görüntüleyiciyi başlatır</translation>
     </message>
     <message>
-        <location line="+291"/>
+        <location line="+192"/>
         <source>Tune</source>
         <translation>Ayarla</translation>
     </message>
@@ -15195,16 +15326,16 @@ S-parametre görüntüleyiciyi başlatır</translation>
         <translation>Değişkenleri canlı olarak ayarlamayı ve sonucu veri görünümünde göstermeyi sağlar</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="+469"/>
+        <location line="+27"/>
+        <location line="+1"/>
+        <location filename="../qucs/qucs.cpp" line="+516"/>
         <location line="+13"/>
         <location line="+18"/>
-        <location filename="../qucs/qucs_init.cpp" line="+27"/>
-        <location line="+1"/>
         <source>Save CDL netlist</source>
         <translation>CDL net listesini kaydet</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="+44"/>
+        <location line="+44"/>
         <source>Show Grid (current document)</source>
         <translation>Izgarayı Göster (geçerli belge)</translation>
     </message>
@@ -15228,7 +15359,7 @@ Show or hide the grid for the current document.</source>
 Geçerli belgenin ızgarasını gösterir ya da gizler.</translation>
     </message>
     <message>
-        <location line="+59"/>
+        <location line="+71"/>
         <source>&amp;About Qucs-S</source>
         <translation>&amp;Qucs-S Hakkında</translation>
     </message>
@@ -15270,7 +15401,7 @@ Install Content of a Package</source>
 Bohça içerigini yükle</translation>
     </message>
     <message>
-        <location line="-163"/>
+        <location line="-190"/>
         <source>Convert data file</source>
         <translation>Veri dosyasını dönüştür</translation>
     </message>
@@ -15600,21 +15731,19 @@ Belgedeki tüm çizge isaretleyicilerini seçer</translation>
         <translation>Ctrl+R</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Rotates the selected component by 90�</source>
-        <translation>Seçili bilşeni 90° çevirir {90�?}</translation>
+        <translation type="vanished">Seçili bilşeni 90° çevirir {90�?}</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Rotate
 
 Rotates the selected component by 90� counter-clockwise</source>
-        <translation>Döndür
+        <translation type="vanished">Döndür
 
 Seçili bileşeni saatin tersi yönde 90° çevirir {90�?}</translation>
     </message>
     <message>
-        <location line="+73"/>
+        <location line="+75"/>
         <source>Ctrl+W</source>
         <translation>Ctrl+W</translation>
     </message>
@@ -15707,7 +15836,41 @@ Alıcı hesaplayıcıyı başlatır</translation>
         <translation>Qucs-RFLayout&apos;u başlatır</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+5"/>
+        <source>Smith Chart tool</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Starts interactive Smith Chart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Smith Chart Tool
+
+Starts Starts interactive Smith Chart</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Stop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Stops the running simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Stop
+
+Stops the running SPICE simulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+17"/>
         <source>View Data Display/Schematic
 
 Changes to data display or schematic page</source>
@@ -15769,7 +15932,24 @@ Resets the limits for all axis to auto.</source>
 Tüm eksenler için limitleri otomatik olarak sıfırlar.</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+13"/>
+        <source>Show Net Names</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Show or hide the netlist node names of unlabeled nets.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show / Hide Net Names
+
+Show or hide the netlist node names over the schematic. Only nets without a label are annotated, as _net0, _net1, ...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
         <source>Simulators Settings...</source>
         <translation>Simülatör Ayarları...</translation>
     </message>
@@ -15786,7 +15966,7 @@ Rotates the selected component by 90° counter-clockwise</source>
 Seçili bileşeni saatin tersi yönde 90° çevirir</translation>
     </message>
     <message>
-        <location line="-269"/>
+        <location line="-296"/>
         <source>Mirror about X Axis</source>
         <translation>X Ekseni Etrafında Aynala</translation>
     </message>
@@ -16200,13 +16380,13 @@ Starts attenuator calculation program</source>
 Zayıflatıcı olusturma yazılımını baslatır</translation>
     </message>
     <message>
-        <location line="+40"/>
-        <location line="+448"/>
+        <location line="+46"/>
+        <location line="+475"/>
         <source>Simulate</source>
         <translation>Benzetimi Başlat</translation>
     </message>
     <message>
-        <location line="-446"/>
+        <location line="-473"/>
         <source>Simulates the current schematic</source>
         <translation>Geçerli tasarıyı benzetime tabi tutar</translation>
     </message>
@@ -16220,7 +16400,7 @@ Simulates the current schematic</source>
 Geçerli tasarıyı benzetime tabi tutar</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+21"/>
         <source>View Data Display/Schematic</source>
         <translation>Veri Göstergesi/Tasarı Görüntüle</translation>
     </message>
@@ -16257,9 +16437,9 @@ Calculates DC bias and shows it</source>
 DC kutuplanma durumunu hesaplar ve gösterir</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs.cpp" line="-69"/>
-        <location filename="../qucs/qucs_init.cpp" line="+3"/>
+        <location line="+3"/>
         <location line="+1"/>
+        <location filename="../qucs/qucs.cpp" line="-69"/>
         <source>Save netlist</source>
         <translation>Netlisti kaydet</translation>
     </message>
@@ -16268,7 +16448,7 @@ DC kutuplanma durumunu hesaplar ve gösterir</translation>
         <translation type="vanished">Netlisti dosyaya kaydet</translation>
     </message>
     <message>
-        <location filename="../qucs/qucs_init.cpp" line="+23"/>
+        <location line="+23"/>
         <source>Set Marker on Graph</source>
         <translation>Grafik Üzerine İşaretçi Koy</translation>
     </message>
@@ -16287,7 +16467,7 @@ Sets a marker on a diagram&apos;s graph</source>
 Çizgenin grafiği üzerine işaretçi koyar</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+45"/>
         <source>Show Last Messages</source>
         <translation>Son îletileri Göster</translation>
     </message>
@@ -16515,7 +16695,7 @@ Trolltech tarafından Qt hakkında</translation>
         <translation>&amp;Araçlar</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+15"/>
         <source>Compact modelling</source>
         <translation>Kompakt modelleme</translation>
     </message>
@@ -16525,12 +16705,12 @@ Trolltech tarafından Qt hakkında</translation>
         <translation>&amp;Benzetim</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+15"/>
         <source>&amp;View</source>
         <translation>&amp;Görünüm</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+16"/>
         <source>&amp;Help</source>
         <translation>&amp;Yardım</translation>
     </message>
@@ -16583,7 +16763,7 @@ Açık</translation>
         <translation>Görünüm</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+10"/>
         <source>Work</source>
         <translation>İş</translation>
     </message>
@@ -16599,7 +16779,7 @@ Açık</translation>
         <translation>Son benzetimdeki uyarılar ! için F5&apos;e basınız</translation>
     </message>
     <message>
-        <location filename="../qucs/mouseactions.cpp" line="-816"/>
+        <location filename="../qucs/mouseactions.cpp" line="-822"/>
         <source>Wiring mode: free. RMB to switch to orthogonal.</source>
         <translation>Bağlantı modu: serbest. Dik moda geçmek için sağ tıklayın.</translation>
     </message>
@@ -16678,7 +16858,13 @@ Açık</translation>
         <translation>R4:</translation>
     </message>
     <message>
-        <location line="+92"/>
+        <location line="+44"/>
+        <location line="+347"/>
+        <source></source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-299"/>
         <source>Copyright (C) 2024 by</source>
         <translation>Telif Hakkı (C) 2024 tarafından</translation>
     </message>
@@ -17657,7 +17843,12 @@ uygun bir uygulama ile açılabilsinler.</translation>
         <translation>Standart Yollar ve Harici Uygulamalar</translation>
     </message>
     <message>
-        <location line="+91"/>
+        <location line="+66"/>
+        <source></source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+25"/>
         <location line="+896"/>
         <source>Clear All Paths</source>
         <translation>Tüm Yolları Temizle</translation>
@@ -18781,7 +18972,7 @@ Telif Hakkı (C) 2024 tarafından</translation>
 <context>
     <name>Schematic</name>
     <message>
-        <location filename="../qucs/schematic.cpp" line="-2162"/>
+        <location filename="../qucs/schematic.cpp" line="-2332"/>
         <source>Title</source>
         <translation>Baslık</translation>
     </message>
@@ -18839,7 +19030,7 @@ Edits the symbol for this schematic</source>
 Bu tasarının simgesini düzenler</translation>
     </message>
     <message>
-        <location line="+1306"/>
+        <location line="+1452"/>
         <source>generic</source>
         <translation>jenerik</translation>
     </message>
@@ -20257,7 +20448,7 @@ Mikroelektronik grubundan kırmızı SPICE cihazı kullanın
 <context>
     <name>main</name>
     <message>
-        <location filename="../qucs/main.cpp" line="+1062"/>
+        <location filename="../qucs/main.cpp" line="+1070"/>
         <source>display this help and exit</source>
         <translation>bu yardımı göster ve çık</translation>
     </message>
