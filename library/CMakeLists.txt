@@ -15,6 +15,7 @@ Diodes_Extended.lib
 Digital_AUX.lib
 Digital_CD.lib
 Digital_HC.lib
+Digital_HC_CMOS.lib
 Digital_LV.lib
 Digital_XSPICE.lib
 DualGateMOSFET.lib

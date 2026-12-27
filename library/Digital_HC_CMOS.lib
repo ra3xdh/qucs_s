@@ -1,0 +1,254 @@
+<Qucs Library 1.0.0 "Digital_HC_CMOS">
+
+<Component 74HC4017>
+  <Description>
+5-stage Johnson decade counter with 10 decoded outputs
+Transistor level CMOS model with supply pins, VCC = 2 ... 6 V
+No mixed signal simulation, no .spiceinit settings required
+Counts on CP0 rising (CP1 = L) or on CP1 falling (CP0 = H)
+MR = H: reset to Q0. CO: carry output, H for 0 ... 4
+Fitted to typical data sheet timing at 25 C
+Ngspice only
+  </Description>
+  <Model>
+.Def:Digital_HC_CMOS_74HC4017 _net0 _net1 _net2 _net3 _net4 _net5 _net6 _net7 _net8 _net9 _net10 _net11 _net12 _net13 _net14 _net15
+Sub:X1 _net0 _net1 _net2 _net3 _net4 _net5 _net6 _net7 _net8 _net9 _net10 _net11 _net12 _net13 _net14 _net15 gnd Type="n74HC4017_CMOS_cir"
+.Def:End
+  </Model>
+  <ModelIncludes "74HC4017_CMOS.cir.lst">
+  <Spice>
+* 74HC4017 5-stage Johnson decade counter, 10 decoded outputs.
+* Pure transistor level CMOS: MOSFETs, diodes, R and C. The switches SZ*
+* are electrically inert, they only control the simulator time step.
+* No XSPICE code models, no digital primitives, no .spiceinit settings.
+* Pins 1..16 as in the DIP-16 package.
+*
+* Counts on CP0 rising while CP1 = L, or on CP1 falling while CP0 = H.
+* MR = H resets asynchronously (Q0 = H, CO = H). CO is H for 0..4.
+* Illegal states are corrected by the gate in front of flip-flop 3.
+*
+* Typical device at 25 C, VCC = 2..6 V. Channel widths and wiring
+* capacitances are fitted to typical data sheet delays, they are not
+* taken from the layout of a real chip.
+.SUBCKT HC4017_CMOS Q5 Q1 Q0 Q2 Q6 Q7 Q3 VSS Q8 Q4 Q9 CO CP1 CP0 MR VDD
+* input protection
+XEC0 CP0 c0 VDD VSS HC4017_ESD
+XEC1 CP1 c1 VDD VSS HC4017_ESD
+XEMR MR  r0 VDD VSS HC4017_ESD
+* clock = CP0 AND NOT CP1
+XC1 c0  c0n VDD VSS HC4017_INV
+XC2 c1  c1n VDD VSS HC4017_INV
+XC3 c1n c1b VDD VSS HC4017_INV
+* weak feedback at both clock inputs: a small hysteresis keeps the internal
+* clock edges steep and free of bounce at slow input edges
+XH1 c0n c0b VDD VSS HC4017_INVK
+XH2 c0b c0n VDD VSS HC4017_INVK
+XH3 c1b c1n VDD VSS HC4017_INVK
+XC4 c0n c1b ck1 VDD VSS HC4017_NOR2
+XC5 ck1 ck2 VDD VSS HC4017_INVM
+XC6 ck2 ck  VDD VSS HC4017_INVL
+XC7 ck  ckn VDD VSS HC4017_INVL
+* Time step control, electrically inactive: both contacts of the switches
+* are tied to VSS. Without it a clock edge or a flip-flop can change in one
+* large time step, which ends in a wrong or metastable state. ngspice
+* rejects steps in which the control voltage gets close to the threshold in
+* one jump, here at the end of each rising and falling edge.
+SZ1 VSS VSS ck VDD HC4017_SW
+SZ2 VSS VSS VSS ck HC4017_SW
+* master reset, active high
+XR1 r0 r1 VDD VSS HC4017_INV
+XR2 r1 r  VDD VSS HC4017_INVL
+* Johnson counter
+XF1 d1 ck ckn r a1 b1 VDD VSS HC4017_DFFR
+XF2 a1 ck ckn r a2 b2 VDD VSS HC4017_DFFR
+XF3 d3 ck ckn r a3 b3 VDD VSS HC4017_DFFR
+XF4 a3 ck ckn r a4 b4 VDD VSS HC4017_DFFR
+XF5 a4 ck ckn r a5 b5 VDD VSS HC4017_DFFR
+* separate driver, keeps the storage node of flip-flop 5 free of this load
+XG1 a5 d1 VDD VSS HC4017_INV
+* d3 = a2 AND (a1 OR a3): removes illegal states
+XG3 b1 b3 b2 d3 VDD VSS HC4017_AOI21
+* decoder and output drivers
+XY0 a1 a5 Q0 VDD VSS HC4017_DEC
+XY1 b1 a2 Q1 VDD VSS HC4017_DEC
+XY2 b2 a3 Q2 VDD VSS HC4017_DEC
+XY3 b3 a4 Q3 VDD VSS HC4017_DEC
+XY4 b4 a5 Q4 VDD VSS HC4017_DEC
+XY5 b1 b5 Q5 VDD VSS HC4017_DEC
+XY6 a1 b2 Q6 VDD VSS HC4017_DEC
+XY7 a2 b3 Q7 VDD VSS HC4017_DEC
+XY8 a3 b4 Q8 VDD VSS HC4017_DEC
+XY9 a4 b5 Q9 VDD VSS HC4017_DEC
+XK1 b5  co1 VDD VSS HC4017_INV
+XK2 co1 co2 VDD VSS HC4017_INV
+XK3 co2 co3 VDD VSS HC4017_INVM
+XK4 co3 CO  VDD VSS HC4017_OUT
+.ENDS HC4017_CMOS
+*
+* D flip-flop, master-slave with transmission gates, async. reset
+.SUBCKT HC4017_DFFR d c cn r q qb vdd vss
+XT1 d  m  cn c  vdd vss HC4017_TG
+XI1 m  mb vdd vss HC4017_INV
+XN1 mb r  mf vdd vss HC4017_NOR2
+XT2 mf m  c  cn vdd vss HC4017_TG
+XT3 mb s  c  cn vdd vss HC4017_TG
+XN2 s  r  q  vdd vss HC4017_NOR2
+XI2 q  qb vdd vss HC4017_INV
+XT4 qb s  cn c  vdd vss HC4017_TG
+* time step control for the storage nodes, see the clock section
+SZ1 vss vss m   vdd HC4017_SW
+SZ2 vss vss vss m   HC4017_SW
+SZ3 vss vss q   vdd HC4017_SW
+SZ4 vss vss vss q   HC4017_SW
+* power-up state without a reset pulse: q = L, the counter starts at 0
+.IC V(q)=0 V(m)=0
+.NODESET V(q)=0 V(m)=0
+.ENDS HC4017_DFFR
+* transmission gate, on when gn = H and gp = L
+.SUBCKT HC4017_TG a b gn gp vdd vss
+MN a gn b vss HC4017_MN L=2.5u W=12u AD=48p AS=48p PD=20u PS=20u
+MP a gp b vdd HC4017_MP L=2.5u W=24u AD=96p AS=96p PD=32u PS=32u
+.ENDS HC4017_TG
+.SUBCKT HC4017_INV a y vdd vss
+MN y a vss vss HC4017_MN L=2.5u W=18u AD=72p AS=72p PD=26u PS=26u
+MP y a vdd vdd HC4017_MP L=2.5u W=36u AD=144p AS=144p PD=44u PS=44u
+CW y vss 50f
+.ENDS HC4017_INV
+.SUBCKT HC4017_INVK a y vdd vss
+MN y a vss vss HC4017_MN L=10u W=3u AD=12p AS=12p PD=11u PS=11u
+MP y a vdd vdd HC4017_MP L=10u W=6u AD=24p AS=24p PD=14u PS=14u
+.ENDS HC4017_INVK
+.SUBCKT HC4017_INVM a y vdd vss
+MN y a vss vss HC4017_MN L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
+MP y a vdd vdd HC4017_MP L=2.5u W=144u AD=576p AS=576p PD=152u PS=152u
+CW y vss 100f
+.ENDS HC4017_INVM
+.SUBCKT HC4017_INVL a y vdd vss
+MN y a vss vss HC4017_MN L=2.5u W=320u AD=1280p AS=1280p PD=328u PS=328u
+MP y a vdd vdd HC4017_MP L=2.5u W=640u AD=2560p AS=2560p PD=648u PS=648u
+CW y vss 3p
+.ENDS HC4017_INVL
+.SUBCKT HC4017_NOR2 a b y vdd vss
+MN1 y a vss vss HC4017_MN L=2.5u W=18u AD=72p AS=72p PD=26u PS=26u
+MN2 y b vss vss HC4017_MN L=2.5u W=18u AD=72p AS=72p PD=26u PS=26u
+MP1 x b vdd vdd HC4017_MP L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
+MP2 y a x   vdd HC4017_MP L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
+CW y vss 50f
+.ENDS HC4017_NOR2
+* y = NOT (a AND b OR c)
+.SUBCKT HC4017_AOI21 a b c y vdd vss
+MN1 y a x   vss HC4017_MN L=2.5u W=36u AD=144p AS=144p PD=44u PS=44u
+MN2 x b vss vss HC4017_MN L=2.5u W=36u AD=144p AS=144p PD=44u PS=44u
+MN3 y c vss vss HC4017_MN L=2.5u W=18u AD=72p AS=72p PD=26u PS=26u
+MP1 z a vdd vdd HC4017_MP L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
+MP2 z b vdd vdd HC4017_MP L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
+MP3 y c z   vdd HC4017_MP L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
+CW y vss 50f
+.ENDS HC4017_AOI21
+* y = NOT a AND NOT b, with output driver
+.SUBCKT HC4017_DEC a b y vdd vss
+XN1 a b n vdd vss HC4017_NOR2
+XI1 n i vdd vss HC4017_INVM
+XO1 i y vdd vss HC4017_OUT
+.ENDS HC4017_DEC
+* output stage; the bulk diodes are the output clamps
+.SUBCKT HC4017_OUT a y vdd vss
+MN y a vss vss HC4017_MN L=2.5u W=650u AD=2600p AS=2600p PD=650u PS=650u
+MP y a vdd vdd HC4017_MP L=2.5u W=1550u AD=6200p AS=6200p PD=1550u PS=1550u
+.ENDS HC4017_OUT
+* input series resistor and clamp diodes, about 3.5 pF
+.SUBCKT HC4017_ESD a y vdd vss
+RS a y 120
+DP y vdd HC4017_MD
+DN vss y HC4017_MD
+CP a vss 1.8p
+.ENDS HC4017_ESD
+.MODEL HC4017_MN NMOS(LEVEL=3 VTO=0.55 TOX=60n UO=600 NSUB=1.5E16 PHI=0.7 GAMMA=0.4
++ VMAX=2.5E5 THETA=0.05 ETA=0 KAPPA=0.3 CGSO=0.25n CGDO=0.25n CGBO=0.2n
++ CJ=0.25m MJ=0.5 CJSW=0.3n MJSW=0.33 PB=0.8 IS=1E-15)
+.MODEL HC4017_MP PMOS(LEVEL=3 VTO=-0.6 TOX=60n UO=230 NSUB=1.0E16 PHI=0.7 GAMMA=0.5
++ VMAX=2.5E5 THETA=0.08 ETA=0 KAPPA=0.3 CGSO=0.25n CGDO=0.25n CGBO=0.2n
++ CJ=0.3m MJ=0.5 CJSW=0.35n MJSW=0.33 PB=0.8 IS=1E-15)
+.MODEL HC4017_SW SW(VT=0.05 VH=0 RON=1K ROFF=1MEG)
+.MODEL HC4017_MD D(IS=1E-14 N=1.05 RS=20 CJO=0.6p VJ=0.8 M=0.4 TT=5n)
+
+.SUBCKT Digital_HC_CMOS_74HC4017  gnd _net0 _net1 _net2 _net3 _net4 _net5 _net6 _net7 _net8 _net9 _net10 _net11 _net12 _net13 _net14 _net15
+X1 _net0 _net1 _net2 _net3 _net4 _net5 _net6 _net7 _net8 _net9 _net10 _net11 _net12 _net13 _net14 _net15 HC4017_CMOS
+.ENDS
+  </Spice>
+  <Symbol>
+    <Rectangle -50 -120 100 240 #000080 2 1 #c0c0c0 1 0>
+    <Line 50 -100 20 0 #000080 2 1>
+    <Text 28 -109 10 #000000 0 "Q0">
+    <.PortSym 70 -100 3 180 Q0>
+    <Text 54 -117 8 #000000 0 "3">
+    <Line 50 -80 20 0 #000080 2 1>
+    <Text 28 -89 10 #000000 0 "Q1">
+    <.PortSym 70 -80 2 180 Q1>
+    <Text 54 -97 8 #000000 0 "2">
+    <Line 50 -60 20 0 #000080 2 1>
+    <Text 28 -69 10 #000000 0 "Q2">
+    <.PortSym 70 -60 4 180 Q2>
+    <Text 54 -77 8 #000000 0 "4">
+    <Line 50 -40 20 0 #000080 2 1>
+    <Text 28 -49 10 #000000 0 "Q3">
+    <.PortSym 70 -40 7 180 Q3>
+    <Text 54 -57 8 #000000 0 "7">
+    <Line 50 -20 20 0 #000080 2 1>
+    <Text 28 -29 10 #000000 0 "Q4">
+    <.PortSym 70 -20 10 180 Q4>
+    <Text 54 -37 8 #000000 0 "10">
+    <Line 50 0 20 0 #000080 2 1>
+    <Text 28 -9 10 #000000 0 "Q5">
+    <.PortSym 70 0 1 180 Q5>
+    <Text 54 -17 8 #000000 0 "1">
+    <Line 50 20 20 0 #000080 2 1>
+    <Text 28 11 10 #000000 0 "Q6">
+    <.PortSym 70 20 5 180 Q6>
+    <Text 54 3 8 #000000 0 "5">
+    <Line 50 40 20 0 #000080 2 1>
+    <Text 28 31 10 #000000 0 "Q7">
+    <.PortSym 70 40 6 180 Q7>
+    <Text 54 23 8 #000000 0 "6">
+    <Line 50 60 20 0 #000080 2 1>
+    <Text 28 51 10 #000000 0 "Q8">
+    <.PortSym 70 60 9 180 Q8>
+    <Text 54 43 8 #000000 0 "9">
+    <Line 50 80 20 0 #000080 2 1>
+    <Text 28 71 10 #000000 0 "Q9">
+    <.PortSym 70 80 11 180 Q9>
+    <Text 54 63 8 #000000 0 "11">
+    <Line 50 100 20 0 #000080 2 1>
+    <Text 28 91 10 #000000 0 "CO">
+    <.PortSym 70 100 12 180 CO>
+    <Text 54 83 8 #000000 0 "12">
+    <Line -70 -100 20 0 #000080 2 1>
+    <Line -50 -106 9 6 #000080 2 1>
+    <Line -50 -94 9 -6 #000080 2 1>
+    <Text -38 -109 10 #000000 0 "CP0">
+    <.PortSym -70 -100 14 0 CP0>
+    <Text -70 -117 8 #000000 0 "14">
+    <Ellipse -58 -64 8 8 #000080 1 1 #000080 1 1>
+    <Line -70 -60 12 0 #000080 2 1>
+    <Line -50 -66 9 6 #000080 2 1>
+    <Line -50 -54 9 -6 #000080 2 1>
+    <Text -38 -69 10 #000000 0 "CP1">
+    <.PortSym -70 -60 13 0 CP1>
+    <Text -70 -77 8 #000000 0 "13">
+    <Line -70 0 20 0 #000080 2 1>
+    <Text -46 -9 10 #000000 0 "MR">
+    <.PortSym -70 0 15 0 MR>
+    <Text -70 -17 8 #000000 0 "15">
+    <Line 0 -120 0 -20 #000080 2 1>
+    <Text -13 -118 10 #000000 0 "VCC">
+    <.PortSym 0 -140 16 0 VCC>
+    <Text 4 -138 8 #000000 0 "16">
+    <Line 0 120 0 20 #000080 2 1>
+    <Text -13 102 10 #000000 0 "GND">
+    <.PortSym 0 140 8 0 GND>
+    <Text 4 122 8 #000000 0 "8">
+    <Text -44 40 10 #000000 0 "74HC">
+    <Text -44 54 10 #000000 0 "4017">
+    <.ID 60 -146 X>
+  </Symbol>
+</Component>
