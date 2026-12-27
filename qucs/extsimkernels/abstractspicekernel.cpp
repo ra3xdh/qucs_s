@@ -1461,6 +1461,13 @@ void AbstractSpiceKernel::convertToQucsData(const QString &qucs_dataset)
                 ds_stream<<"</indep>\n";
             }
 
+            // Inner loop is 1-point simulation;
+            // Remove its variable from dependent variables list
+            // Otherwise we get a set of 1x1 point curves which is not plottable
+            if (indep_cnt == 1) {
+              indep.clear();
+            }
+
             ds_stream<<QStringLiteral("<indep %1 %2>\n").arg(swp_var).arg(swp_var_val.count());
             for (const QString& val : std::as_const(swp_var_val)) {
                 ds_stream<<val<<"\n";
