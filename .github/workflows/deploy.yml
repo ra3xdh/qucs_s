@@ -233,6 +233,11 @@ jobs:
           cp -pR ${{ github.workspace }}/examples/* ${{ env.QUCS_MACOS_RESOURCES }}/examples
           cp -pR ${{ github.workspace }}/library/*.lib ${{ env.QUCS_MACOS_RESOURCES }}/library
           cp -pR ${{ github.workspace }}/library/*.blacklist ${{ env.QUCS_MACOS_RESOURCES }}/library
+          cp -pR ${{ github.workspace }}/library/TubesExtended ${{ env.QUCS_MACOS_RESOURCES }}/library
+          cp -pR ${{ github.workspace }}/library/BJT_Darlington ${{ env.QUCS_MACOS_RESOURCES }}/library
+          cp -pR ${{ github.workspace }}/library/Optocoupler ${{ env.QUCS_MACOS_RESOURCES }}/library
+          cp -pR ${{ github.workspace }}/library/DualGateMOSFET ${{ env.QUCS_MACOS_RESOURCES }}/library
+          cp -pR ${{ github.workspace }}/library/XyceDigital ${{ env.QUCS_MACOS_RESOURCES }}/library
           cp -pR ${{ github.workspace }}/library/spicelibrary/*.cir ${{ env.QUCS_MACOS_RESOURCES }}/spicelibrary
           cp -pR ${{ github.workspace }}/library/symbols/* ${{ env.QUCS_MACOS_RESOURCES }}/symbols
           cp -pR ${{ github.workspace }}/build/translations/*.qm ${{ env.QUCS_MACOS_RESOURCES }}/lang
