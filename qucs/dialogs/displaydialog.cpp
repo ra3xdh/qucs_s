@@ -27,6 +27,9 @@
 #include <QGroupBox>
 #include <QVBoxLayout>
 
+#include "main.h"
+#include "syntax.h"
+
 
 
 DisplayDialog::DisplayDialog(QWidget *parent, QString Text, QString SpiceText)
@@ -45,6 +48,11 @@ DisplayDialog::DisplayDialog(QWidget *parent, QString Text, QString SpiceText)
   QSpice->setReadOnly(true);
   QSpice->setMinimumSize(200, 80);
   QSpice->setLineWrapMode(QTextEdit::NoWrap);
+  QSpice->document()->setDefaultFont(QucsSettings.textFont);
+
+  hlSpice = new SyntaxHighlighter(this);
+  hlSpice->setLanguage(LANG_SPICE);
+  hlSpice->setDocument(QSpice->document());
 
   SpiceLayout->addWidget(QSpice);
   Spice->setLayout(SpiceLayout);

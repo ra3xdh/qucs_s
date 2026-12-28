@@ -10,6 +10,7 @@
 class Component;
 class Schematic;
 class SymbolWidget;
+class SyntaxHighlighter;
 
 
 class SpiceLibCompDialog : public QDialog {
@@ -50,6 +51,8 @@ private:
   QCheckBox* a_chbShowLib;
   QCheckBox* a_chbShowModel;
   QCheckBox* a_chbShowParams;
+
+  SyntaxHighlighter *hlSpice;
 
   QMap<QString, QStringList> a_subcirPins;
   QMap<QString, QString> a_subcirSPICE;

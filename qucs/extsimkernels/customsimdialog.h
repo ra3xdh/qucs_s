@@ -25,6 +25,7 @@
 #include "components/component.h"
 #include <QtGui>
 
+class SyntaxHighlighter;
 
 /*!
   \file customsimdialog.h
@@ -58,6 +59,8 @@ private:
 
     QLineEdit *a_edtVars;
     QLineEdit *a_edtOutputs;
+
+    SyntaxHighlighter *hlSpice;
 
 public:
     explicit CustomSimDialog(SpiceCustomSim *pc, Schematic *sch);

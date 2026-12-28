@@ -8,8 +8,11 @@
 
 #include "misc.h"
 #include "component.h"
+#include "syntax.h"
+#include "main.h"
 
 #include "fillfromspicedialog.h"
+
 
 fillFromSpiceDialog::fillFromSpiceDialog(Component *pc, QWidget *w)
     : QDialog(w)
@@ -18,6 +21,11 @@ fillFromSpiceDialog::fillFromSpiceDialog(Component *pc, QWidget *w)
   ModelLevel = 1;
 
   edtModel = new QPlainTextEdit;
+  edtModel->document()->setDefaultFont(QucsSettings.textFont);
+  hlSpice = new SyntaxHighlighter(this);
+  hlSpice->setLanguage(LANG_SPICE);
+  hlSpice->setDocument(edtModel->document());
+
   QLabel *lblModel = new QLabel(tr("Insert .MODEL text here"));
   btnOK = new QPushButton(tr("OK"));
   connect(btnOK,SIGNAL(clicked(bool)),this,SLOT(slotOK()));
