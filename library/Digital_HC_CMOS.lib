@@ -18,7 +18,7 @@ Sub:X1 _net0 _net1 _net2 _net3 _net4 _net5 _net6 _net7 _net8 _net9 _net10 _net11
   <ModelIncludes "74HC4017_CMOS.cir.lst">
   <Spice>
 * 74HC4017 5-stage Johnson decade counter, 10 decoded outputs.
-* Pure transistor level CMOS: MOSFETs, diodes, R and C. The switches SZ*
+* Pure transistor level CMOS: MOSFETs, R and C. The switches SZ*
 * are electrically inert, they only control the simulator time step.
 * No XSPICE code models, no digital primitives, no .spiceinit settings.
 * Pins 1..16 as in the DIP-16 package.
@@ -27,17 +27,18 @@ Sub:X1 _net0 _net1 _net2 _net3 _net4 _net5 _net6 _net7 _net8 _net9 _net10 _net11
 * MR = H resets asynchronously (Q0 = H, CO = H). CO is H for 0..4.
 * Illegal states are corrected by the gate in front of flip-flop 3.
 *
-* Typical device at 25 C, VCC = 2..6 V. Channel widths and wiring
-* capacitances are fitted to typical data sheet delays, they are not
-* taken from the layout of a real chip.
+* Typical device at 25 C, VCC = 2..6 V. MOSFET parameters, input stage,
+* output stage and drivers follow the Nexperia HC SPICE models, see
+* https://assets.nexperia.com/documents/spice-model/hc.zip
+* These models do not contain the 4017. The logic in between has its own
+* channel widths and wiring capacitances, fitted to typical data sheet
+* delays. It is not taken from the layout of a real chip.
 .SUBCKT HC4017_CMOS Q5 Q1 Q0 Q2 Q6 Q7 Q3 VSS Q8 Q4 Q9 CO CP1 CP0 MR VDD
-* input protection
-XEC0 CP0 c0 VDD VSS HC4017_ESD
-XEC1 CP1 c1 VDD VSS HC4017_ESD
-XEMR MR  r0 VDD VSS HC4017_ESD
+* input stages: protection and first inverter
+XC1 CP0 c0n VDD VSS HC4017_INP
+XC2 CP1 c1n VDD VSS HC4017_INP
+XR1 MR  r1  VDD VSS HC4017_INP
 * clock = CP0 AND NOT CP1
-XC1 c0  c0n VDD VSS HC4017_INV
-XC2 c1  c1n VDD VSS HC4017_INV
 XC3 c1n c1b VDD VSS HC4017_INV
 * weak feedback at both clock inputs: a small hysteresis keeps the internal
 * clock edges steep and free of bounce at slow input edges
@@ -46,8 +47,13 @@ XH2 c0b c0n VDD VSS HC4017_INVK
 XH3 c1b c1n VDD VSS HC4017_INVK
 XC4 c0n c1b ck1 VDD VSS HC4017_NOR2
 XC5 ck1 ck2 VDD VSS HC4017_INVM
-XC6 ck2 ck  VDD VSS HC4017_INVL
-XC7 ck  ckn VDD VSS HC4017_INVL
+XC6 ck2 ck  VDD VSS HC4017_INVN
+XC7 ck2 ck  VDD VSS HC4017_INVN
+XC8 ck  ckn VDD VSS HC4017_INVN
+XC9 ck  ckn VDD VSS HC4017_INVN
+* wiring of the clock net
+CC1 ck  VSS 6p
+CC2 ckn VSS 6p
 * Time step control, electrically inactive: both contacts of the switches
 * are tied to VSS. Without it a clock edge or a flip-flop can change in one
 * large time step, which ends in a wrong or metastable state. ngspice
@@ -56,8 +62,7 @@ XC7 ck  ckn VDD VSS HC4017_INVL
 SZ1 VSS VSS ck VDD HC4017_SW
 SZ2 VSS VSS VSS ck HC4017_SW
 * master reset, active high
-XR1 r0 r1 VDD VSS HC4017_INV
-XR2 r1 r  VDD VSS HC4017_INVL
+XR2 r1 r  VDD VSS HC4017_INVN
 * Johnson counter
 XF1 d1 ck ckn r a1 b1 VDD VSS HC4017_DFFR
 XF2 a1 ck ckn r a2 b2 VDD VSS HC4017_DFFR
@@ -81,7 +86,7 @@ XY8 a3 b4 Q8 VDD VSS HC4017_DEC
 XY9 a4 b5 Q9 VDD VSS HC4017_DEC
 XK1 b5  co1 VDD VSS HC4017_INV
 XK2 co1 co2 VDD VSS HC4017_INV
-XK3 co2 co3 VDD VSS HC4017_INVM
+XK3 co2 co3 VDD VSS HC4017_INVN
 XK4 co3 CO  VDD VSS HC4017_OUT
 .ENDS HC4017_CMOS
 *
@@ -106,71 +111,86 @@ SZ4 vss vss vss q   HC4017_SW
 .ENDS HC4017_DFFR
 * transmission gate, on when gn = H and gp = L
 .SUBCKT HC4017_TG a b gn gp vdd vss
-MN a gn b vss HC4017_MN L=2.5u W=12u AD=48p AS=48p PD=20u PS=20u
-MP a gp b vdd HC4017_MP L=2.5u W=24u AD=96p AS=96p PD=32u PS=32u
+MN a gn b vss HC4017_MN L=2.4u W=12u AD=48p AS=48p PD=20u PS=20u
+MP a gp b vdd HC4017_MP L=2.4u W=24u AD=96p AS=96p PD=32u PS=32u
 .ENDS HC4017_TG
 .SUBCKT HC4017_INV a y vdd vss
-MN y a vss vss HC4017_MN L=2.5u W=18u AD=72p AS=72p PD=26u PS=26u
-MP y a vdd vdd HC4017_MP L=2.5u W=36u AD=144p AS=144p PD=44u PS=44u
-CW y vss 50f
+MN y a vss vss HC4017_MN L=2.4u W=8u AD=32p AS=32p PD=16u PS=16u
+MP y a vdd vdd HC4017_MP L=2.4u W=16u AD=64p AS=64p PD=24u PS=24u
+CW y vss 330f
 .ENDS HC4017_INV
-.SUBCKT HC4017_INVK a y vdd vss
-MN y a vss vss HC4017_MN L=10u W=3u AD=12p AS=12p PD=11u PS=11u
-MP y a vdd vdd HC4017_MP L=10u W=6u AD=24p AS=24p PD=14u PS=14u
-.ENDS HC4017_INVK
 .SUBCKT HC4017_INVM a y vdd vss
-MN y a vss vss HC4017_MN L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
-MP y a vdd vdd HC4017_MP L=2.5u W=144u AD=576p AS=576p PD=152u PS=152u
-CW y vss 100f
+MN y a vss vss HC4017_MN L=2.4u W=72u AD=288p AS=288p PD=80u PS=80u
+MP y a vdd vdd HC4017_MP L=2.4u W=144u AD=576p AS=576p PD=152u PS=152u
+CW y vss 660f
 .ENDS HC4017_INVM
-.SUBCKT HC4017_INVL a y vdd vss
-MN y a vss vss HC4017_MN L=2.5u W=320u AD=1280p AS=1280p PD=328u PS=328u
-MP y a vdd vdd HC4017_MP L=2.5u W=640u AD=2560p AS=2560p PD=648u PS=648u
-CW y vss 3p
-.ENDS HC4017_INVL
+.SUBCKT HC4017_INVK a y vdd vss
+MN y a vss vss HC4017_MN L=10u W=11u AD=44p AS=44p PD=19u PS=19u
+MP y a vdd vdd HC4017_MP L=10u W=22u AD=88p AS=88p PD=30u PS=30u
+.ENDS HC4017_INVK
 .SUBCKT HC4017_NOR2 a b y vdd vss
-MN1 y a vss vss HC4017_MN L=2.5u W=18u AD=72p AS=72p PD=26u PS=26u
-MN2 y b vss vss HC4017_MN L=2.5u W=18u AD=72p AS=72p PD=26u PS=26u
-MP1 x b vdd vdd HC4017_MP L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
-MP2 y a x   vdd HC4017_MP L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
-CW y vss 50f
+MN1 y a vss vss HC4017_MN L=2.4u W=8u AD=32p AS=32p PD=16u PS=16u
+MN2 y b vss vss HC4017_MN L=2.4u W=8u AD=32p AS=32p PD=16u PS=16u
+MP1 x b vdd vdd HC4017_MP L=2.4u W=32u AD=128p AS=128p PD=40u PS=40u
+MP2 y a x vdd HC4017_MP L=2.4u W=32u AD=128p AS=128p PD=40u PS=40u
+CW y vss 330f
 .ENDS HC4017_NOR2
 * y = NOT (a AND b OR c)
 .SUBCKT HC4017_AOI21 a b c y vdd vss
-MN1 y a x   vss HC4017_MN L=2.5u W=36u AD=144p AS=144p PD=44u PS=44u
-MN2 x b vss vss HC4017_MN L=2.5u W=36u AD=144p AS=144p PD=44u PS=44u
-MN3 y c vss vss HC4017_MN L=2.5u W=18u AD=72p AS=72p PD=26u PS=26u
-MP1 z a vdd vdd HC4017_MP L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
-MP2 z b vdd vdd HC4017_MP L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
-MP3 y c z   vdd HC4017_MP L=2.5u W=72u AD=288p AS=288p PD=80u PS=80u
-CW y vss 50f
+MN1 y a x vss HC4017_MN L=2.4u W=16u AD=64p AS=64p PD=24u PS=24u
+MN2 x b vss vss HC4017_MN L=2.4u W=16u AD=64p AS=64p PD=24u PS=24u
+MN3 y c vss vss HC4017_MN L=2.4u W=8u AD=32p AS=32p PD=16u PS=16u
+MP1 z a vdd vdd HC4017_MP L=2.4u W=32u AD=128p AS=128p PD=40u PS=40u
+MP2 z b vdd vdd HC4017_MP L=2.4u W=32u AD=128p AS=128p PD=40u PS=40u
+MP3 y c z vdd HC4017_MP L=2.4u W=32u AD=128p AS=128p PD=40u PS=40u
+CW y vss 330f
 .ENDS HC4017_AOI21
 * y = NOT a AND NOT b, with output driver
 .SUBCKT HC4017_DEC a b y vdd vss
 XN1 a b n vdd vss HC4017_NOR2
-XI1 n i vdd vss HC4017_INVM
+XI1 n i vdd vss HC4017_INVN
 XO1 i y vdd vss HC4017_OUT
 .ENDS HC4017_DEC
-* output stage; the bulk diodes are the output clamps
-.SUBCKT HC4017_OUT a y vdd vss
-MN y a vss vss HC4017_MN L=2.5u W=650u AD=2600p AS=2600p PD=650u PS=650u
-MP y a vdd vdd HC4017_MP L=2.5u W=1550u AD=6200p AS=6200p PD=1550u PS=1550u
-.ENDS HC4017_OUT
-* input series resistor and clamp diodes, about 3.5 pF
-.SUBCKT HC4017_ESD a y vdd vss
-RS a y 120
-DP y vdd HC4017_MD
-DN vss y HC4017_MD
+* transistor sizes of the next three stages: INVN, INP1N and OUTPN of the
+* Nexperia HC SPICE models
+.SUBCKT HC4017_INVN a y vdd vss
+MP y a vdd vdd HC4017_MP L=2.4u W=364u AD=500p AS=500p PD=10u PS=430u
+MN y a vss vss HC4017_MN L=2.4u W=184u AD=275p AS=275p PD=10u PS=270u
+.ENDS HC4017_INVN
+* input: series resistor, clamps (transistors in off state), inverter.
+* CP is the pad and package capacitance, the input has about 3.5 pF.
+.SUBCKT HC4017_INP a y vdd vss
 CP a vss 1.8p
-.ENDS HC4017_ESD
-.MODEL HC4017_MN NMOS(LEVEL=3 VTO=0.55 TOX=60n UO=600 NSUB=1.5E16 PHI=0.7 GAMMA=0.4
-+ VMAX=2.5E5 THETA=0.05 ETA=0 KAPPA=0.3 CGSO=0.25n CGDO=0.25n CGBO=0.2n
-+ CJ=0.25m MJ=0.5 CJSW=0.3n MJSW=0.33 PB=0.8 IS=1E-15)
-.MODEL HC4017_MP PMOS(LEVEL=3 VTO=-0.6 TOX=60n UO=230 NSUB=1.0E16 PHI=0.7 GAMMA=0.5
-+ VMAX=2.5E5 THETA=0.08 ETA=0 KAPPA=0.3 CGSO=0.25n CGDO=0.25n CGBO=0.2n
-+ CJ=0.3m MJ=0.5 CJSW=0.35n MJSW=0.33 PB=0.8 IS=1E-15)
+R1 a g 100
+MP1 g vdd vdd vdd HC4017_MP L=2.4u W=20u AD=100p AS=100p PD=40u PS=20u
+MN1 g vss vss vss HC4017_MN L=2.4u W=35u AD=260p AS=260p PD=70u PS=20u
+MP2 y g vdd vdd HC4017_MP L=2.4u W=88u AD=290p AS=550p PD=10u PS=100u
+MN2 y g vss vss HC4017_MN L=2.4u W=56u AD=162p AS=550p PD=10u PS=75u
+.ENDS HC4017_INP
+* output: three transistor pairs that switch one after the other
+.SUBCKT HC4017_OUT a y vdd vss
+R1 a g1 100
+MP1 y g1 vdd vdd HC4017_MP L=2.4u W=360u AD=400p AS=400p PD=10u PS=180u
+MN1 y g1 vss vss HC4017_MN L=2.4u W=140u AD=200p AS=300p PD=10u PS=130u
+R2 g1 g2 50
+MP2 y g2 vdd vdd HC4017_MP L=2.4u W=360u AD=400p AS=400p PD=10u PS=180u
+MN2 y g2 vss vss HC4017_MN L=2.4u W=140u AD=200p AS=200p PD=10u PS=130u
+R3 g2 g3 50
+MP3 y g3 vdd vdd HC4017_MP L=2.4u W=360u AD=400p AS=400p PD=10u PS=180u
+MN3 y g3 vss vss HC4017_MN L=2.4u W=140u AD=200p AS=200p PD=10u PS=130u
+.ENDS HC4017_OUT
+* Nominal process corner of the Nexperia HC SPICE models (HC_TNOMI.CIR).
+* CGSO and CGDO are added here: gate oxide capacitance times LD. ngspice does
+* not converge without them.
+.MODEL HC4017_MN NMOS(LEVEL=3 KP=45.3E-6 VTO=0.72 TOX=51.5E-9 NSUB=2.8E15
++ GAMMA=0.94 PHI=0.65 VMAX=150E3 RS=40 RD=40 XJ=0.11E-6 LD=0.52E-6
++ DELTA=0.315 THETA=0.054 ETA=0.025 KAPPA=0 WD=0
++ CGSO=0.35n CGDO=0.35n)
+.MODEL HC4017_MP PMOS(LEVEL=3 KP=22.1E-6 VTO=-0.71 TOX=51.5E-9 NSUB=3.3E16
++ GAMMA=0.92 PHI=0.65 VMAX=970E3 RS=80 RD=80 XJ=0.63E-6 LD=0.23E-6
++ DELTA=2.24 THETA=0.108 ETA=0.322 KAPPA=0 WD=0
++ CGSO=0.154n CGDO=0.154n)
 .MODEL HC4017_SW SW(VT=0.05 VH=0 RON=1K ROFF=1MEG)
-.MODEL HC4017_MD D(IS=1E-14 N=1.05 RS=20 CJO=0.6p VJ=0.8 M=0.4 TT=5n)
 
 .SUBCKT Digital_HC_CMOS_74HC4017  gnd _net0 _net1 _net2 _net3 _net4 _net5 _net6 _net7 _net8 _net9 _net10 _net11 _net12 _net13 _net14 _net15
 X1 _net0 _net1 _net2 _net3 _net4 _net5 _net6 _net7 _net8 _net9 _net10 _net11 _net12 _net13 _net14 _net15 HC4017_CMOS
