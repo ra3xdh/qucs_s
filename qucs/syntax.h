@@ -28,6 +28,7 @@ enum language_type {
   LANG_VERILOG,
   LANG_VERILOGA,
   LANG_OCTAVE,
+  LANG_SPICE,
 };
 
 enum textstate_type {

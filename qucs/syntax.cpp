@@ -205,6 +205,47 @@ void SyntaxHighlighter::setLanguage(int lang)
         commentPattern << "//[^\n]*";
 
     break;
+  case LANG_SPICE:
+
+    reservedWordPattern <<
+        "^[ \t]*[RrCcLlDdQqMmJjVvIiEeFfGgHhKkXxTtBbSsWwUuOoNn][0-9A-Za-z_.]+" ;
+
+
+    unitPattern <<
+        "[0-9]+(\\.[0-9]*)?([eE][-+]?[0-9]+)?(meg|MEG|[tTgGkKmMuUnNpPfF])?" ;
+
+    datatypePattern <<
+        "\\b[Nn][Pp][Nn]\\b" << "\\b[Pp][Nn][Pp]\\b" <<
+        "\\b[Nn][Mm][Oo][Ss]\\b" << "\\b[Pp][Mm][Oo][Ss]\\b" <<
+        "\\b[Nn][Jj][Ff]\\b" << "\\b[Pp][Jj][Ff]\\b" <<
+        "\\b[Dd][Ii][Oo][Dd][Ee]\\b" <<
+        "\\b[Rr][Ee][Ss]\\b" << "\\b[Cc][Aa][Pp]\\b" << "\\b[Ii][Nn][Dd]\\b" ;
+
+    directivePattern <<
+        "^[ \t]*\\.[A-Za-z]+" ;
+
+    functionPattern <<
+        "\\b[Dd][Cc]\\b" << "\\b[Aa][Cc]\\b" << "\\b[Tt][Rr][Aa][Nn]\\b" <<
+        "\\b[Oo][Pp]\\b" << "\\b[Pp][Ll][Oo][Tt]\\b" << "\\b[Pp][Rr][Ii][Nn][Tt]\\b" <<
+        "\\b[Ww][Rr][Ii][Tt][Ee]\\b" << "\\b[Cc][Oo][Nn][Tt][Rr][Oo][Ll]\\b" <<
+        "\\b[Ee][Nn][Dd][Cc]\\b" << "\\babs\\b"<< "\\babsdelay\\b"<< "\\bacos\\b"<< "\\bacosh\\b"<<
+        "\\basin\\b"<< "\\basinh\\b"<< "\\batan\\b"<< "\\batan2\\b"<< "\\batanh\\b"<<
+        "\\bcbrt\\b"<< "\\bceil\\b"<< "\\bcos\\b"<< "\\bcosh\\b"<<
+        "\\bexp\\b"<< "\\bfloor\\b"<< "\\blog\\b"<< "\\blog10\\b"<<
+        "\\bln\\b"<< "\\blimexp\\b"<<
+        "\\bmax\\b"<< "\\bmin\\b"<< "\\bpow\\b"<< "\\bsgn\\b"<< "\\bsin\\b"<< "\\bsinh\\b"<<
+        "\\bsqrt\\b"<< "\\btan\\b"<< "\\btanh\\b"<<
+        "\\bu\\b"<< "\\bur\\b"<< "\\buramp\\b"<<
+        "\\bddt\\b"<< "\\biddt\\b"<< "\\bddx\\b"<<
+        "\\bdb\\b"<< "\\bphase\\b"<< "\\bvm\\b"<< "\\bvpm\\b"<< "\\bvr\\b"<<
+        "\\bim\\b"<< "\\bip\\b"<< "\\bdbm\\b"<< "\\bmag\\b"<< "\\brad\\b";
+
+    commentPattern <<
+        "^[ \t]*\\*.*" <<
+        ";[^\\n]*" <<
+        "\\$[^\\n]*" ;
+
+    break;
     }
 
   for (const QString &pattern : std::as_const(reservedWordPattern)) {
