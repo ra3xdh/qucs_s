@@ -25,9 +25,9 @@
 #include "syntax.h"
 
 
-SyntaxHighlighter::SyntaxHighlighter(TextDoc *textEdit) : QSyntaxHighlighter(textEdit)
+SyntaxHighlighter::SyntaxHighlighter(QObject *textEdit) : QSyntaxHighlighter(textEdit)
 {
-  Doc = textEdit;
+  //Doc = textEdit;
   language = LANG_NONE;
 
   reservedWordFormat.setForeground(Qt::darkBlue);

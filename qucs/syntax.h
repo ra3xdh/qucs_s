@@ -38,7 +38,7 @@ enum textstate_type {
 
 class SyntaxHighlighter : public QSyntaxHighlighter {
 public:
- SyntaxHighlighter(TextDoc*);
+ SyntaxHighlighter(QObject*);
  virtual ~SyntaxHighlighter();
 
  void setLanguage(int);
@@ -46,7 +46,7 @@ public:
 
 private:
   int language;
-  TextDoc *Doc;
+  //TextDoc *Doc;
 
   struct HighlightingRule
      {
