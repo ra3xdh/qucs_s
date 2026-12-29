@@ -1,6 +1,7 @@
 #ifndef SCHEMATIC_SELECTION_H
 #define SCHEMATIC_SELECTION_H
 
+#include <algorithm>
 #include <vector>
 #include <QRect>
 
@@ -77,7 +78,14 @@ struct SchematicSelection {
         pl->moveRoot(dx, dy);
       }
     }
-    for (auto* pm : markers)      pm->moveCenter(dx, dy);
+    for (auto* pm : markers) {
+      // Marker coordinates are relative to their parent diagram, so skip moving
+      // the marker when its diagram is already being moved in this selection.
+      if (std::find(diagrams.begin(), diagrams.end(), pm->diag()) ==
+          diagrams.end()) {
+        pm->moveCenter(dx, dy);
+      }
+    }
     // NOTE: nodes are synced through their owner (components/wires)
     // Special case: if we have isolated nodes, we move those
     for (auto* pn : isoNodes)     pn->moveCenter(dx, dy);
