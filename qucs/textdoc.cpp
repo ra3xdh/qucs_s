@@ -122,6 +122,8 @@ void TextDoc::setLanguage (const QString& FileName)
     setLanguage (LANG_VERILOGA);
   else if (ext == "m" || ext == "oct")
     setLanguage (LANG_OCTAVE);
+  else if (ext == "sp" || ext == "ckt" || ext == "cir")
+    setLanguage (LANG_SPICE);
   else
     setLanguage (LANG_NONE);
 }

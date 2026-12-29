@@ -9,6 +9,7 @@
 #include "schematic.h"
 #include "symbolwidget.h"
 #include "spicelibcompdialog.h"
+#include "syntax.h"
 
 
 SpiceLibCompDialog::SpiceLibCompDialog(Component *pc, Schematic *sch) :
@@ -132,6 +133,11 @@ SpiceLibCompDialog::SpiceLibCompDialog(Component *pc, Schematic *sch) :
 
   a_edtSPICE->setReadOnly(true);
   a_edtSPICE->setMinimumSize(a_tbwPinsTable->minimumSize());
+  a_edtSPICE->document()->setDefaultFont(QucsSettings.textFont);
+
+  hlSpice = new SyntaxHighlighter(this);
+  hlSpice->setLanguage(LANG_SPICE);
+  hlSpice->setDocument(a_edtSPICE->document());
 
   connect(a_btnOK,SIGNAL(clicked(bool)),this,SLOT(slotBtnOK()));
   connect(a_btnApply,SIGNAL(clicked(bool)),this,SLOT(slotBtnApply()));

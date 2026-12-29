@@ -21,6 +21,7 @@
 #include "customsimdialog.h"
 #include "node.h"
 #include "wire.h"
+#include "syntax.h"
 
 /*!
   \file customsimdialog.cpp
@@ -97,6 +98,10 @@ CustomSimDialog::CustomSimDialog(SpiceCustomSim *pc, Schematic *sch) :
 
     this->setLayout(vl1);
     this->setWindowTitle(tr("Edit SPICE code"));
+
+    hlSpice = new SyntaxHighlighter(this);
+    hlSpice->setLanguage(LANG_SPICE);
+    hlSpice->setDocument(a_edtCode->document());
 
     if (a_comp->Model == ".XYCESCR") {
         lblVars->setEnabled(false);

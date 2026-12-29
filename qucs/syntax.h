@@ -28,6 +28,7 @@ enum language_type {
   LANG_VERILOG,
   LANG_VERILOGA,
   LANG_OCTAVE,
+  LANG_SPICE,
 };
 
 enum textstate_type {
@@ -37,7 +38,7 @@ enum textstate_type {
 
 class SyntaxHighlighter : public QSyntaxHighlighter {
 public:
- SyntaxHighlighter(TextDoc*);
+ SyntaxHighlighter(QObject*);
  virtual ~SyntaxHighlighter();
 
  void setLanguage(int);
@@ -45,7 +46,7 @@ public:
 
 private:
   int language;
-  TextDoc *Doc;
+  //TextDoc *Doc;
 
   struct HighlightingRule
      {

@@ -23,6 +23,7 @@
 
 class QTextEdit;
 class QVBoxLayout;
+class SyntaxHighlighter;
 
 
 class DisplayDialog : public QDialog  {
@@ -37,6 +38,7 @@ private slots:
 private:
   QVBoxLayout *vLayout;
   QTextEdit *QText, *QSpice;
+  SyntaxHighlighter *hlSpice;
 };
 
 #endif

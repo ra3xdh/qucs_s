@@ -9,6 +9,7 @@ class Schematic;
 class QPushButton;
 class QPlainTextEdit;
 class QCheckBox;
+class SyntaxHighlighter;
 
 class fillFromSpiceDialog : public QDialog {
   Q_OBJECT
@@ -27,6 +28,7 @@ private:
   QPlainTextEdit *edtModel;
   QPushButton *btnOK, *btnCancel;
   QCheckBox *chbNumNotation;
+  SyntaxHighlighter *hlSpice;
 
   int parseModelcard();
   void fillCompProps();
