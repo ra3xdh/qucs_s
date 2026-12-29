@@ -16,8 +16,13 @@
 #include <QDebug>
 #include <QMessageBox>
 
-#include "misc.h"
-
+namespace {
+bool hasDarkBackground(const QTextEdit* edit) {
+  const QPalette& pal = edit->palette();
+  return pal.color(QPalette::Text).lightness() >
+         pal.color(QPalette::Base).lightness();
+}
+} // namespace
 
 #if defined(_WIN32) || defined(__MINGW32__)
 #define executableSuffix ".exe"
@@ -43,7 +48,6 @@ OctaveWindow::OctaveWindow(QDockWidget *parent_): QWidget()
   output->setUndoRedoEnabled(false);
   output->toPlainText();
   output->setLineWrapMode(QTextEdit::NoWrap);
-  misc::setWidgetBackgroundColor(output,QucsSettings.BGColor);
   allLayout->addWidget(output);
 
   input = new QLineEdit(this);
@@ -135,11 +139,11 @@ void OctaveWindow::adjustDirectory()
 }
 
 // ------------------------------------------------------------------------
-void OctaveWindow::sendCommand(const QString& cmd)
-{
-  //int par = output->paragraphs() - 1;
-  //int idx = output->paragraphLength(par);
-  output->setTextColor(QColor(Qt::blue));
+void OctaveWindow::sendCommand(const QString& cmd) {
+  // int par = output->paragraphs() - 1;
+  // int idx = output->paragraphLength(par);
+  output->setTextColor(hasDarkBackground(output) ? QColor(108, 180, 255)
+                                                 : QColor(Qt::blue));
   output->append(cmd);
   QString cmdstr = cmd + "\n";
   QByteArray ba = cmdstr.toLatin1();
@@ -204,14 +208,13 @@ void OctaveWindow::slotDisplayMsg()
   //int idx = output->paragraphLength(par);
   //output->insertAt(QString(octProcess.readAllStandardOutput()), par, idx);
   //output->scrollToBottom();
-  output->setTextColor(QColor(Qt::black));
+  output->setTextColor(output->palette().color(QPalette::Text));
   output->append(octProcess.readAllStandardOutput());
 }
 
 // ------------------------------------------------------------------------
 // Is called when the process sends an output to stderr.
-void OctaveWindow::slotDisplayErr()
-{
+void OctaveWindow::slotDisplayErr() {
   //if(!isVisible())
   //  ((Q3DockWindow*)parent())->show();  // always show an error
 
@@ -219,7 +222,8 @@ void OctaveWindow::slotDisplayErr()
   //int idx = output->paragraphLength(par);
   //output->insertAt(QString(octProcess.readAllStandardError()), par, idx);
   //output->scrollToBottom();
-    output->setTextColor(QColor(Qt::red));
+  output->setTextColor(hasDarkBackground(output) ? QColor(255, 107, 107)
+                                                 : QColor(Qt::red));
     output->append(octProcess.readAllStandardError());
 }
 
