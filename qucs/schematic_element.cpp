@@ -925,40 +925,45 @@ Element* Schematic::selectElement(float fX, float fY, bool flag, int *index)
     }
 
     const double Corr = 5.0 / a_Scale;  // size of line select and area for resizing
+
+    // Test all diagram markers first so a selected marker lying inside a
+    // diagram is not deselected in favor of the diagram or graph beneath it.
+    Element* firstMarker    = nullptr;
+    Element* selectedMarker = nullptr;
+    for (Diagram* pd : *a_Diagrams) {
+      for (Graph* pg : std::as_const(pd->Graphs)) {
+        for (Marker* pm : std::as_const(pg->Markers)) {
+          if (pm->getSelected(x - pd->cx, y - pd->cy)) {
+            if (flag) {
+              // The element can be deselected
+              pm->isSelected ^= flag;
+              return pm;
+            }
+            if (pe_sel) {
+              pe_sel->isSelected = false;
+              return pm;
+            }
+            if (selectedMarker) {
+              selectedMarker->isSelected = false;
+              return pm;
+            }
+            if (firstMarker == nullptr) {
+              firstMarker = pm;
+            }
+            if (pm->isSelected) {
+              selectedMarker = pm;
+            }
+          }
+        }
+      }
+    }
+    if (firstMarker != nullptr && pe_1st == nullptr) {
+      return firstMarker;
+    }
+
     // test all diagrams
     for (Diagram* pd : *a_Diagrams)
     {
-
-      for (Graph *pg : std::as_const(pd->Graphs))
-        {
-            // test markers of graphs
-        for (Marker *pm : std::as_const(pg->Markers))
-            {
-                if(pm->getSelected(x-pd->cx, y-pd->cy))
-                {
-                    if(flag)
-                    {
-                        // The element can be deselected
-                        pm->isSelected ^= flag;
-                        return pm;
-                    }
-                    if(pe_sel)
-                    {
-                        pe_sel->isSelected = false;
-                        return pm;
-                    }
-                    if(pe_1st == nullptr)
-                    {
-                        pe_1st = pm;   // give access to elements beneath
-                    }
-                    if(pm->isSelected)
-                    {
-                        pe_sel = pm;
-                    }
-                }
-            }
-        }
-
         // resize area clicked ?
         if(pd->isSelected)
         {
