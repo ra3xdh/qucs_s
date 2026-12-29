@@ -1230,15 +1230,17 @@ void QucsApp::slotShowWarnings() {
   }
 
   ResultState++;
-  if (ResultState & 1)
+  if (ResultState & 1) {
     misc::setWidgetForegroundColor(WarningLabel, Qt::red);
-  else
-    misc::setWidgetForegroundColor(WarningLabel, Qt::black);
+  } else {
+    WarningLabel->setPalette(QPalette());
+  }
 
-  if (ResultState < 9)
+  if (ResultState < 9) {
     QTimer::singleShot(500, this, SLOT(slotShowWarnings()));
-  else
+  } else {
     ResultState = 0;
+  }
 }
 
 // ----------------------------------------------------------
@@ -1246,7 +1248,7 @@ void QucsApp::slotResetWarnings() {
   QFont f = WarningLabel->font(); // reset warning label
   f.setWeight(QFont::Normal);
   WarningLabel->setFont(f);
-  misc::setWidgetForegroundColor(WarningLabel, Qt::black);
+  WarningLabel->setPalette(QPalette());
   WarningLabel->setText(tr("no warnings"));
 }
 
