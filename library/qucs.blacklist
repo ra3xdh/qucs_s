@@ -6,6 +6,7 @@ FerritesEpcos.lib
 FerritesFerroxcube.lib
 Digital_CD.lib
 Digital_HC.lib
+Digital_HC_CMOS.lib
 Digital_LV.lib
 LaserDiodes.lib
 Transformers.lib
